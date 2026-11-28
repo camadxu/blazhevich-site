@@ -775,6 +775,11 @@ shutil.copytree(ROOT / 'assets', OUT / 'assets')
 # статические файлы для прямых ссылок (ноты и т.п.): files/ → site/files/ как есть, без обработки
 if (ROOT / 'files').is_dir():
     shutil.copytree(ROOT / 'files', OUT / 'files')
+# закрытая библиотека (решение владельца 27.11.2026, docs/LIBRARY.md): единственный PHP-файл
+# сайта уезжает в сборку как есть; файлы и список доступа лежат вне репозитория и public_html
+if (ROOT / 'src' / 'library' / 'index.php').is_file():
+    (OUT / 'library').mkdir()
+    shutil.copy2(ROOT / 'src' / 'library' / 'index.php', OUT / 'library' / 'index.php')
 
 # карта «id → (страница, главная секция страницы)»
 id_page = {}
@@ -940,7 +945,7 @@ if a.release:
         + ''.join(sitemap_url(u, today) for u in urls)
         + (sitemap_url('news/', NEWS[0]["release"]) if NEWS else '')
         + ''.join(sitemap_url(f'news/{i["release"]}.html', i["release"]) for i in NEWS) + '</urlset>\n')
-    (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nContent-Signal: search=yes, ai-train=no\n\nSitemap: {DOM}/sitemap.xml\n')
+    (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /library/\nContent-Signal: search=yes, ai-train=no\n\nSitemap: {DOM}/sitemap.xml\n')
 
 # ---------------- Одностраничная версия для предпросмотра на claude.ai ----------------
 one = ''.join(deco(sec(s_)) for s_ in WORKS_SECS + ['listen', 'biography', 'schools', 'about'])
