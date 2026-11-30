@@ -164,9 +164,13 @@ DRAFT = '' if a.release else '<div class="draft">Предварительный 
 
 def header(nav_html, lang_link, home, hero_page=False, skip_text='Перейти к содержимому'):
     bar_cls = ' class="on-hero"' if hero_page else ''   # витрина: шапка стоит под первым экраном
+    # «Меню» — на всех страницах: на телефоне шапка в одну строку, разделы живут в поповере.
+    # На витрине поповером служит меню первого экрана (#menu в hero), на внутренних — свой ниже.
+    fab = '<button class="fab" type="button" popovertarget="menu">Меню</button>\n'
+    pop = '' if hero_page else f'<nav id="menu" class="hero-menu" popover aria-label="Разделы">{nav_html}</nav>\n'
     return (f'<a class="skip" href="#main">{skip_text}</a>\n' + DRAFT
             + f'<header id="top-bar"{bar_cls}><div class="wrap bar">\n  <a href="{home}" class="brand" aria-label="Blazhevich — на главную">Blazhevich</a>\n'
-            f'  <nav aria-label="Основная навигация">{nav_html}{lang_link}</nav>\n</div></header>\n')
+            f'  {fab}<nav aria-label="Основная навигация">{nav_html}{lang_link}</nav>\n</div></header>\n' + pop)
 
 # архивная виньетка в шапке раздела: декоративная (alt=""), источники снимков — в «О проекте»
 VIGNETTE = {'works': 'v-conservatory-portico.webp', 'listen': 'v-bolshoi-colonnade.webp',
@@ -427,7 +431,7 @@ def shelf_page(lang, prefix=''):
         src = (f'<a href="{e(w["source_url"])}">{e(w.get("source_title"))}</a>' if w.get('source_url')
                else e(w.get('source_title')))
         rows += (f'    <tr id="shelf-{w["id"]}"><td><b>{e(pick(w, "title"))}</b></td><td>{e(pick(w, "edition"))}</td>'
-                 f'<td>{own_rights}</td><td><a href="{prefix}{w["notes_url"]}">{label}</a> · {src}</td></tr>\n')
+                 f'<td>{own_rights}</td><td><a href="{prefix}{w["notes_url"]}">{label}</a>&nbsp;· {src}</td></tr>\n')
     xrows = ''
     for it in SHELF:
         if not it.get('url') and not it.get('file'):   # карточка без издания и ссылки — на «Полке» не о чём сказать
@@ -436,7 +440,8 @@ def shelf_page(lang, prefix=''):
                 else f'<a href="{e(it["url"])}">{e(pick(it, "url_title"))}</a>')
         xrows += (f'    <tr id="shelf-{it["id"]}"><td><b>{e(pick(it, "title"))}</b><br>{e(pick(it, "description"))}</td>'
                   f'<td>{e(pick(it, "edition"))}</td><td>{e(pick(it, "rights"))}</td><td>{link}</td></tr>\n')
-    return ('<section id="shelf" class="chapter"><div class="wrap">\n  <div class="staff" aria-hidden="true"></div>\n'
+    # секция «block», не «chapter»: grid главы зажимал .wrap в колонку 200px, таблица жила на своём min-width
+    return ('<section id="shelf" class="block"><div class="wrap">\n  <div class="staff" aria-hidden="true"></div>\n'
             f'  <div class="section-head"><h2>{title}</h2><div class="eyebrow">{eye}</div><p>{lead}</p></div>\n'
             f'  <h3>{own}</h3>\n' + table(rows) + f'  <h3>{ext}</h3>\n' + table(xrows) + '</div></section>\n')
 
@@ -448,7 +453,8 @@ def stub(target, title, lang):
             f'<p><a href="{target}">{title}</a></p>\n</body>\n</html>\n')
 
 EN_WORDS = [('Перейти к содержимому', 'Skip to content'), ('Основная навигация', 'Main navigation'), ('на главную', 'home'),
-            ('Предварительный просмотр · не опубликовано', 'Preview · not published')]
+            ('Предварительный просмотр · не опубликовано', 'Preview · not published'),
+            ('Меню', 'Menu'), ('aria-label="Разделы"', 'aria-label="Sections"')]
 def en_words(html):
     for ru, en_ in EN_WORDS:
         html = html.replace(ru, en_)
@@ -805,8 +811,7 @@ for f, (ss, title, desc) in PAGES.items():
         hdr = header(nav, '<a class="lang" href="en/index.html" hreflang="en" lang="en">EN</a>', 'index.html', hero_page=True)
         hero = sec('hero')
         # Шапка — banner-landmark перед main; CSS оставляет её fixed/sticky и показывает после hero.
-        body = (hdr + '<button class="fab" type="button" popovertarget="menu">Меню</button>\n'
-                + '<main id="main">\n' + hero + bio_school('ru', sec('biography'), sec('schools'))
+        body = (hdr + '<main id="main">\n' + hero + bio_school('ru', sec('biography'), sec('schools'))
                 + (news_panel(NEWS[0]) if NEWS else '') + '</main>\n')
         footer = FOOTER_RU()
     else:
@@ -891,8 +896,7 @@ FONTS_EN = f'<link rel="stylesheet" href="../assets/{FONTS_FILE}">'
 hdr_en = header(nav_en, '<a class="lang" href="../index.html" hreflang="ru" lang="ru">RU</a>', 'index.html',
                 hero_page=True, skip_text='Skip to content')
 hero = en_secs['hero']
-body = (hdr_en + '<button class="fab" type="button" popovertarget="menu">Menu</button>\n'
-        + '<main id="main">\n' + hero + bio_school('en', en_secs['biography'], en_secs['schools']) + '</main>\n')
+body = (hdr_en + '<main id="main">\n' + hero + bio_school('en', en_secs['biography'], en_secs['schools']) + '</main>\n')
 (OUT / 'en' / 'index.html').write_text(page(
     'en', 'Vladislav Blazhevich — trombone',
     'Vladislav Blazhevich (1881–1942): biography, the 13 trombone concertos, Clef Studies and other method books, how his music reached America.',
