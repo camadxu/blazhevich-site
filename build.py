@@ -602,11 +602,14 @@ def load_news():
 
 def news_card(i):
     tags = [NEWS_INSTR[t] for t in i.get('instruments', []) if t in NEWS_INSTR] + [NEWS_KIND[t] for t in i.get('kinds', []) if t in NEWS_KIND]
-    lang = '' if i.get('lang', 'ru') == 'ru' else f' lang="{_esc(i["lang"])}"'
+    ilang = i.get('lang', 'ru')
+    lang = '' if ilang == 'ru' else f' lang="{_esc(ilang)}"'
+    # русский перевод заголовка в данных не ведётся — непереведённый заголовок помечается честно
+    mark = '' if ilang == 'ru' else f'<span class="news-lang">заголовок источника, {_esc(ilang)}</span>'
     more = ''.join(f'<a href="{_esc(c["url"])}" rel="noopener">{_esc(c.get("source", "ещё источник"))}</a>'
                    for c in i.get('cluster', []) if _weburl(c.get('url')))
     return (f'<li class="news-item" data-agent-instruments="{_esc(" ".join(i.get("instruments", [])))}">'
-            f'<p class="news-meta"><span class="news-source">{_esc(i.get("source", ""))}</span><time datetime="{_esc(i["published"])}">{ru_date(i["published"])}</time></p>'
+            f'<p class="news-meta"><span class="news-source">{_esc(i.get("source", ""))}</span><time datetime="{_esc(i["published"])}">{ru_date(i["published"])}</time>{mark}</p>'
             f'<h3{lang}><a href="{_esc(i["url"])}" rel="noopener">{_esc(i["title"])}</a></h3>'
             + (f'<p class="news-sum">{_esc(i["summary"])}</p>' if i.get('summary') else '')
             + (f'<p class="news-tags">{"".join(f"<span>{t}</span>" for t in tags)}</p>' if tags else '')
