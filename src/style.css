@@ -973,13 +973,14 @@ body > footer{position:relative;margin-top:0;border-top:0;padding-top:calc(var(-
 .news-chips button:hover{color:var(--ink);border-color:var(--ink)}
 .news-chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--on-accent)}
 .news-chips button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-.news-list{list-style:none;margin:0;padding:var(--s-2) var(--s-6);display:grid;background:var(--surface);
+.news-list{list-style:none;margin:0;padding:var(--s-2) var(--s-6);display:grid;max-width:800px;background:var(--surface);
   border:14px solid transparent;border-image:var(--frame-gold) 14 / 14px / 0 stretch;box-shadow:var(--lift-1)}
 .news-item{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);gap:var(--s-1) var(--s-6);padding-block:var(--s-5);border-bottom:1px solid var(--line);min-width:0}
 .news-item:last-child,.news-item.is-last{border-bottom:0}
 .news-item > *{grid-column:2;margin:0;min-width:0}
 .news-item .news-meta{grid-column:1;grid-row:1 / span 4;display:grid;align-content:start;gap:var(--s-1);font-size:var(--t-small);color:var(--muted)}
 .news-source{font:italic 600 18px/1.2 var(--display);color:var(--gold)}
+.news-lang{font-style:italic}   /* честная пометка у непереведённого заголовка */
 .news-item h3{font:500 var(--t-title-s)/1.2 var(--display);overflow-wrap:anywhere}
 .news-item h3 a{color:var(--ink);text-decoration:none}
 .news-item h3 a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:.18em}
@@ -1035,4 +1036,9 @@ body > footer{position:relative;margin-top:0;border-top:0;padding-top:calc(var(-
   .bar{flex-wrap:nowrap;justify-content:space-between;min-height:calc(var(--header-h) - 1px);padding-block:0}
   .bar nav > a:not(.lang){display:none}
   .fab{position:static;display:inline-flex;align-items:center;opacity:1;pointer-events:auto}
+  /* меандр в тёмных зонах на телефоне не тянется: выглядит глитчем (30.11.2026) */
+  main > section#listen::after{content:none}
+  body > footer{background:
+    radial-gradient(60% 22rem at 50% 0,var(--deep-glow),transparent 72%),
+    radial-gradient(120% 100% at 50% 40%,transparent 40%,var(--deep-band) 100%),var(--deep-paper) var(--grain)}
 }
