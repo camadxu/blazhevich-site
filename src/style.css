@@ -581,9 +581,12 @@ ol.lineage .role{font-size:14px;line-height:1.45;color:var(--muted)}
 .city{inset:0;height:auto}
 .city-scene{object-position:50% 30%;opacity:1}
 .hero-lang{background:var(--ink);color:var(--paper);border-color:var(--rule);position:absolute;z-index:2;top:calc(var(--s-5) + env(safe-area-inset-top,0px));right:calc(var(--s-5) + env(safe-area-inset-right,0px))}
+/* строка-пояснение на телефоне (решение владельца 30.11): на десктопе её нет —
+   там состав первого экрана не трогаем; кроп на лице Блажевича */
+.hero-tag{display:none;margin:0;font:italic 500 15px/1.4 var(--display);color:var(--ink);max-width:36ch;text-wrap:balance}
 @media(max-width:620px){
-  /* узкий экран: в кадре фигура с тромбоном, здания по краям */
-  .city-scene{object-position:55% 30%}
+  .hero-tag{display:block}
+  .city-scene{object-position:50% 28%}
   .hero-lang{top:var(--s-3);right:var(--s-3)}
 }
 .hero-lang:hover{background:var(--accent-hi);color:var(--paper)}
