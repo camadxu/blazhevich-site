@@ -73,7 +73,7 @@
 
   --col-gap:var(--s-8);     /* просвет между колонками текста на широком экране; на ≤820px секции сами ставят 32px */
   --radius:2px;
-  --measure:65ch;
+  --measure:620px;          /* читательская мера 68–72 знака при 17px (30.11.2026; было 65ch ≈ 735px) */
   --container:1200px;
   --header-h:64px;
   --gutter-l:max(var(--s-4),env(safe-area-inset-left,0px));
@@ -238,7 +238,7 @@ input:disabled,select:disabled{opacity:.6;cursor:not-allowed}
 .insight-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,22rem);gap:var(--s-3) var(--s-7);align-items:end}
 .insight-head .insight-kicker,.insight-head h3{grid-column:1}
 .insight-head h3{margin:0}
-.insight-kicker{display:flex;align-items:center;gap:var(--s-3);font:600 11px/1.35 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.insight-kicker{display:flex;align-items:center;gap:var(--s-3);font:600 12px/1.35 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
 .insight-kicker::before{content:"";flex:none;width:var(--s-5);height:1px;background:var(--rule)}
 .insight h3{font-size:clamp(28px,2.3vw,34px)}
 .insight .note{grid-column:2;grid-row:1 / span 2;align-self:end;margin:0;
@@ -327,6 +327,7 @@ input:disabled,select:disabled{opacity:.6;cursor:not-allowed}
 .conc td:first-child{font-family:var(--display);font-size:28px;font-weight:600;color:var(--gold);width:56px;font-variant-numeric:lining-nums tabular-nums}
 .conc td:nth-child(2){color:var(--ink);white-space:nowrap}
 .conc td:nth-child(3){white-space:nowrap;font-variant-numeric:tabular-nums}
+.conc td:last-child{width:520px}   /* примечание не растягивается: auto-layout раздаёт избыток ширины, игнорируя max-width */
 /* плашка об издании/записи — своей строкой: в потоке текста они съезжали то вправо, то влево */
 .conc td:last-child .chip{display:block;width:max-content;margin:var(--s-2) 0 0}
 .conc tbody tr:hover td{background:var(--tint)}
@@ -416,7 +417,7 @@ input:disabled,select:disabled{opacity:.6;cursor:not-allowed}
 }
 
 /* ---------- Страницы-досье школ (moscow.html, leningrad.html) ---------- */
-.warn{color:var(--gold);font-weight:700;cursor:help}
+.warn{color:var(--gold);font-weight:600;cursor:help}
 .dossier-tree{border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:var(--s-5) var(--s-6);margin-bottom:var(--s-7);overflow-x:auto}
 .dossier-tree h3{margin-bottom:var(--s-3)}
 .facts-list{margin:0;padding-left:20px;display:grid;gap:var(--s-2);color:var(--muted)}
@@ -443,7 +444,9 @@ input:disabled,select:disabled{opacity:.6;cursor:not-allowed}
 /* архивная виньетка в шапке внутреннего раздела: справа от заголовка, на узких экранах — полосой под крошкой */
 .section-head{position:relative}
 .head-vignette{margin:0;order:-1;pointer-events:none}
-.head-vignette img{display:block;width:100%;height:100%;object-fit:contain;object-position:right center}
+/* снимок лежит на бумаге отпечатком (multiply): запечённое в webp светлое перо края
+   больше не даёт прямоугольника светлее фона (30.11.2026) */
+.head-vignette img{display:block;width:100%;height:100%;object-fit:contain;object-position:right center;mix-blend-mode:multiply}
 @media(min-width:1101px){
   /* ширина = остаток контейнера справа от заголовка (с запасом на полосу прокрутки), не больше 420px */
   section.block > .wrap{container-type:inline-size}
@@ -461,7 +464,7 @@ input:disabled,select:disabled{opacity:.6;cursor:not-allowed}
 /* сцена во всю ширину: здание вблизи, второе вдали, площадь; текст шапки поверх неба */
 .section-head.scene{max-width:none;justify-content:flex-start;min-height:min(59.9vw,1150px);
   margin:calc(-1 * var(--s-9)) calc(50% - 50vw) var(--s-7);padding:var(--s-7) calc(50vw - 50%) var(--s-7);
-  background:var(--paper) var(--scene) center bottom/100% auto no-repeat}
+  background:var(--paper) var(--scene) center bottom/100% auto no-repeat;background-blend-mode:multiply}
 .section-head.scene > *{max-width:var(--measure)}
 .section-head.scene .page-title{max-width:none}
 .section-head.scene p{color:var(--ink)}
@@ -469,7 +472,8 @@ input:disabled,select:disabled{opacity:.6;cursor:not-allowed}
 .scene-leningrad{--scene:url(scene-leningrad.webp)}
 @media(max-width:1100px){
   .section-head.scene{min-height:0;margin-top:calc(-1 * var(--s-8));padding-top:52.5vw;
-    background:linear-gradient(to bottom,transparent calc(52.5vw - 60px),var(--paper) 52.5vw),var(--paper) var(--scene-sm,var(--scene)) center top/100% auto no-repeat}
+    background:linear-gradient(to bottom,transparent calc(52.5vw - 60px),var(--paper) 52.5vw),var(--paper) var(--scene-sm,var(--scene)) center top/100% auto no-repeat;
+    background-blend-mode:normal,multiply}
   .scene-moscow{--scene-sm:url(scene-moscow-960.webp)}
   .scene-leningrad{--scene-sm:url(scene-leningrad-960.webp)}
 }
@@ -485,7 +489,7 @@ html:not(.js) #top-bar.on-hero{position:sticky;top:0}
 .fab{position:fixed;z-index:22;top:calc(var(--s-3) + env(safe-area-inset-top,0px));right:calc(var(--s-3) + env(safe-area-inset-right,0px));
   display:none;min-height:40px;padding:0 var(--s-4);border:1px solid var(--rule);border-radius:var(--radius);
   background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
-  color:var(--ink);font:600 12px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
+  color:var(--ink);font:600 13px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
 .hero-menu{position:fixed}
 /* Кнопка «Меню»: плавающая — только на витрине (шапка on-hero) после первого экрана;
    на внутренних страницах разделы и так в шапке, кнопка живёт в строке шапки на телефоне (см. блок ≤560px). */
@@ -516,7 +520,7 @@ html:not(.js) #top-bar.on-hero{position:sticky;top:0}
 .pager{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:var(--s-3) var(--s-5);
   padding-block:var(--s-5);border-top:1px solid var(--line)}
 .pager a{color:var(--muted);text-decoration:none;font-size:15px;padding:var(--s-2) 0;transition:color .2s}
-.pager .pg-all{font:600 12px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.pager .pg-all{font:600 13px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
 .pager .pg-way{font-family:var(--display);font-size:18px;font-weight:500;color:var(--ink)}
 .pager a:hover{color:var(--accent)}
 .pager a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
@@ -695,7 +699,7 @@ html:not(.js) .player{display:none}
 .lede{padding-block:var(--s-9) var(--s-8);border-bottom:1px solid var(--line)}
 .lede-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:var(--col-gap);align-items:start}
 .lede-copy{display:grid;gap:var(--s-5);align-content:start}
-.lede-kicker{display:flex;align-items:center;gap:var(--s-4);font:600 12px/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.lede-kicker{display:flex;align-items:center;gap:var(--s-4);font:600 13px/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
 .lede-kicker::after{content:"";flex:1;max-width:120px;height:1px;background:var(--rule)}
 .lede-text{font:500 clamp(28px,3.3vw,44px)/1.16 var(--display);letter-spacing:-.005em;color:var(--ink);text-wrap:balance}
 .lede-sub{color:var(--muted);max-width:52ch}
@@ -719,7 +723,7 @@ html:not(.js) .player{display:none}
 /* ---------- Цитата: слова самого Блажевича набраны антиквой с золочёной линейкой ---------- */
 .quote{margin:var(--s-2) 0 var(--s-3);padding:var(--s-2) 0 var(--s-2) var(--s-5);border-left:2px solid var(--rule);display:grid;gap:var(--s-3)}
 .quote p{font:italic 500 21px/1.45 var(--display);color:var(--ink)!important;max-width:none}
-.quote footer{border:0;padding:0;font:600 12px/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.quote footer{border:0;padding:0;font:600 13px/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
 
 /* ---------- О проекте: источники по темам, во всю ширину, в две колонки ---------- */
 .about{margin-bottom:var(--s-8)}
@@ -729,7 +733,7 @@ html:not(.js) .player{display:none}
 .src-lead{color:var(--muted)}
 .src-groups{columns:2;column-gap:var(--col-gap)}
 .src-group{break-inside:avoid;margin:0 0 var(--s-6);font-weight:400}
-.src-group h4{margin:0 0 var(--s-3);padding-bottom:var(--s-2);border-bottom:1px solid var(--rule);font:600 12px/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.src-group h4{margin:0 0 var(--s-3);padding-bottom:var(--s-2);border-bottom:1px solid var(--rule);font:600 13px/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
 .src-group .sources{font-size:15.5px;line-height:1.6;gap:var(--s-3)}
 .src-group .sources li::marker{font:italic 600 17px var(--display);color:var(--gold)}
 .sources li:target{outline:1px solid var(--rule);outline-offset:6px}
@@ -742,7 +746,7 @@ body > footer{margin-top:var(--s-8);border-top:3px double var(--rule);background
 .foot .brand{font-size:20px;padding:0}
 .foot-name{font:500 24px/1.2 var(--display);color:var(--ink)}
 .foot-name span{color:var(--gold);font-style:italic;font-variant-numeric:lining-nums;white-space:nowrap}
-.foot h2{margin:0 0 var(--s-3);font:600 12px/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.foot h2{margin:0 0 var(--s-3);font:600 13px/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
 .foot ul + h2{margin-top:var(--s-5)}
 .foot ul{list-style:none;margin:0;padding:0;display:grid;gap:var(--s-2)}
 .foot-secs{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--s-5)}
