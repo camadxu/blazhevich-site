@@ -13,13 +13,21 @@
   • витрина: список разделов и короткий вход в «Школу» на месте, меню ведёт на разделы, бокового меню (rail) нет;
   • переадресации со старых адресов (scores, concertos, usa) ведут на существующие страницы;
   • страница 404 собрана и ведёт на разделы;
-  • состояние публикации: robots, плашка черновика, canonical, sitemap.xml, robots.txt.
+  • состояние публикации: robots, плашка черновика, canonical, sitemap.xml, robots.txt;
+  • баланс тегов: лишний или невложенный закрывающий тег (W3C: «End tag seen, but there were open elements»);
+  • aria-имя только у элемента с ролью, aria-labelledby ведёт на существующий id; в оглавлении страницы
+    нет скачков через уровень (aria-level учитывается, явный role="heading" на теге — лишний);
+  • favicon — один data-URI SVG без пробелов во всех файлах, включая 404.html;
+  • на страницах нет служебных пометок реестра (data/works.md) и ссылок на известные мёртвые сайты;
+  • ссылки, не отличимые от текста цветом, подчёркнуты; отдельные цели — не меньше 24 px;
+  • CSP из .deploy/htaccess: форма директив, хэш каждого инлайн-скрипта сборки; HSTS с includeSubDomains.
 Внешние ссылки (<a href="https://…">) только перечисляются; их доступность не проверяется.
 Код выхода 1 — если найдены ошибки.
 """
-import json, pathlib, re, sys
+import base64, hashlib, json, pathlib, re, sys
 from html.parser import HTMLParser
 from urllib.parse import unquote, urlsplit
+from xml.etree import ElementTree
 
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent.parent / 'site').resolve()
 # Сайт — витрина index.html, пять разделов и три досье на каждом языке; старые адреса — переадресации
@@ -30,13 +38,45 @@ PAGES = ['index.html', *HUB, 'moscow.html', 'leningrad.html', 'us-schools.html',
 STUBS = (('scores.html', 'works.html', ''), ('concertos.html', 'works.html', 'concertos'), ('usa.html', 'us-schools.html', '?'),
          ('biography.html', 'index.html', 'biography'))
 errors, external = [], set()
+# сайты, которые больше не отвечают (аудит 03.12.2026): вместо прямой ссылки — архивная копия или без ссылки
+DEAD = ('www.alexandergorbunov.ru',)
+# фразы внутренней кухни (решения владельца, сверки сканов, даты публикации файла) — им место в git-истории
+SERVICE = re.compile('решению владельца|предоставлен владельцем|подтверждено владельцем|запись реестра|PR #|'
+                     'owner’s decision|provided by the project owner|entry in the works registry|confirmed by the owner|'
+                     'Совпадает со сканом|Matches the IMSLP scan|на сайте с \\d|on the site since \\d|взято \\d|taken \\d')
+
+# Баланс тегов: лишний или невложенный закрывающий тег (W3C: «End tag seen, but there were open elements»).
+# Стек повторяет правила парсера HTML о неявном закрытии: <p> перед блочным тегом, <li> перед <li>, ячейки таблицы.
+VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'}
+BLOCKS = {'address', 'article', 'aside', 'blockquote', 'center', 'details', 'dialog', 'dir', 'div', 'dl', 'fieldset',
+          'figcaption', 'figure', 'footer', 'form', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'header', 'hgroup', 'main',
+          'menu', 'nav', 'ol', 'p', 'pre', 'section', 'summary', 'table', 'ul'}
+CELLS = {'td', 'th'}
+IMPLIED = {'li': {'p'}, 'ul': {'p', 'li'}, 'ol': {'p', 'li'}, 'dt': {'p'}, 'dd': {'p'},
+           'dl': {'p', 'dt', 'dd'}, 'table': CELLS | {'tr', 'tbody', 'thead', 'tfoot'}, 'tbody': CELLS | {'tr'},
+           'thead': CELLS | {'tr'}, 'tfoot': CELLS | {'tr'}, 'tr': CELLS, 'td': CELLS, 'th': CELLS,
+           'optgroup': {'option'}, 'select': {'option', 'optgroup'},
+           'body': {'p', 'li', 'dt', 'dd', 'option', 'optgroup'}, 'html': {'p', 'li', 'dt', 'dd', 'option', 'optgroup'}}
+# старт-тег → что он неявно закрывает, пока то открыто сверху стека
+CLOSES = {t: {'p'} for t in BLOCKS} | {'li': {'p', 'li'}, 'dt': {'p', 'dt', 'dd'}, 'dd': {'p', 'dt', 'dd'},
+          'option': {'option'}, 'optgroup': {'option'}, 'tr': CELLS | {'tr'}, 'td': CELLS, 'th': CELLS,
+          'tbody': CELLS | {'tr'}, 'thead': CELLS | {'tr'}, 'tfoot': CELLS | {'tr'}}
 
 class P(HTMLParser):
     def __init__(self):
         super().__init__(); self.refs = []; self.ids = []; self.h1 = 0; self.res = []
-        self.alternates = []; self.json_ld = []; self._json_ld = None
+        self.alternates = []; self.json_ld = []; self._json_ld = None; self.stack = []; self.bal = []
+        self.named = []; self.heads = []; self.hrole = 0
     def handle_starttag(self, tag, attrs):
         d = dict(attrs)
+        if re.fullmatch(r'h[1-6]', tag):   # действующий уровень: тег или aria-level
+            if d.get('role') == 'heading': self.hrole += 1   # роль у тега заголовка неявная: явный role — предупреждение W3C
+            self.heads.append(int(d['aria-level']) if d.get('aria-level') else int(tag[1]))
+        if 'aria-labelledby' in d or 'aria-label' in d: self.named.append((tag, d.get('role', ''), d.get('aria-labelledby', '')))
+        if tag not in VOID:
+            shut = CLOSES.get(tag, set())
+            while self.stack and self.stack[-1][0] in shut: self.stack.pop()
+            self.stack.append((tag, d.get('class', '')))
         if 'id' in d: self.ids.append(d['id'])
         if tag == 'h1': self.h1 += 1
         for k in ('href', 'src'):
@@ -56,6 +96,12 @@ class P(HTMLParser):
         if tag == 'script' and self._json_ld is not None:
             self.json_ld.append(''.join(self._json_ld))
             self._json_ld = None
+        if tag in VOID: return
+        shut = IMPLIED.get(tag, {'p'})
+        while self.stack and self.stack[-1][0] != tag and self.stack[-1][0] in shut: self.stack.pop()
+        if self.stack and self.stack[-1][0] == tag: self.stack.pop()
+        elif self.stack: self.bal.append(f'</{tag}> при открытом <{self.stack[-1][0]} class="{self.stack[-1][1]}">')
+        else: self.bal.append(f'лишний </{tag}>')
 
 parsed = {}
 for pg in PAGES:
@@ -78,6 +124,62 @@ for f in sorted(SITE.rglob('*.html')):
             json.loads(payload)
         except json.JSONDecodeError as exc:
             errors.append(f'{pg}: невалидный JSON-LD #{n}: {exc.msg} (строка {exc.lineno}, столбец {exc.colno})')
+    # Баланс тегов проверяется у всех HTML-файлов сборки.
+    errors += [f'{pg}: {msg}' for msg in p.bal]
+    # Служебные пометки реестра не публикуются (data/works.md): поля works.json пишутся для читателя.
+    for m in SERVICE.finditer(re.sub(r'\s+', ' ', f.read_text(encoding='utf-8'))):
+        errors.append(f'{pg}: служебная пометка «{m.group(0)}»')
+    # Имя через aria-label(ledby) имеет смысл только у элемента с ролью: у div/span/p без роли оно запрещено (ARIA 1.2).
+    for tag, role, refs in p.named:
+        if not role and tag in ('div', 'span', 'p'): errors.append(f'{pg}: aria-имя на <{tag}> без role')
+        for i in refs.split():
+            if i not in p.ids: errors.append(f'{pg}: aria-labelledby ссылается на несуществующий id "{i}"')
+    # В действующем оглавлении страницы нет скачков через уровень (h1 → h3 недопустимо): уровень задаёт aria-level.
+    if p.hrole: errors.append(f'{pg}: role="heading" лишний на теге заголовка (предупреждение W3C) — уровень задаёт aria-level')
+    stack = []
+    for lvl in p.heads:
+        while stack and stack[-1] >= lvl: stack.pop()
+        if lvl > len(stack) + 1:
+            errors.append(f'{pg}: заголовок уровня {lvl} сразу после уровня {len(stack)}'); break
+        stack.append(lvl)
+
+# CSP из .deploy/htaccess (уезжает в корень артефакт-ветки): инлайн-скрипты разрешены только по хэшу, поэтому каждый
+# исполняемый <script> сборки должен быть перечислен в script-src. После правки src/script.js перенесите новый хэш
+# из сообщения об ошибке в .deploy/htaccess — иначе на живом сайте не работает меню шапки и фильтр ленты.
+htaccess = pathlib.Path(__file__).resolve().parent.parent / '.deploy' / 'htaccess'
+if htaccess.exists():
+    header = lambda name: (re.search(r'Header always set ' + name + r' "([^"]*)"', htaccess.read_text(encoding='utf-8')) or [None, ''])[1]
+    csp, hsts = header('Content-Security-Policy'), header('Strict-Transport-Security')
+    directive = lambda name: ((re.search(r'(?:^|;)\s*' + name + r'\s+([^;]*)', csp) or re.search(r'(?:^|;)\s*default-src\s+([^;]*)', csp)) or [None, ''])[1].replace("'", '').split()
+    script = directive('script-src')
+    for need in ("default-src 'self'", "object-src 'none'", "base-uri 'self'", "form-action 'self'", "frame-ancestors 'self'"):
+        if need not in csp: errors.append(f'.deploy/htaccess: в CSP нет «{need}»')
+    if not script or "'unsafe-inline'" in script or "'unsafe-eval'" in script:
+        errors.append('.deploy/htaccess: script-src в CSP разрешает любой инлайн-скрипт')
+    for f in sorted(SITE.rglob('*')):
+        if f.suffix not in ('.html', '.php'): continue
+        text = f.read_text(encoding='utf-8')
+        for m in re.finditer(r'<script\b([^>]*)>(.*?)</script>', text, re.S | re.I):   # JSON-LD не исполняется — CSP его не касается
+            if re.search(r'\bsrc\s*=', m.group(1)) or (re.search(r'type="([^"]*)"', m.group(1)) or [None, 'text/javascript'])[1] not in ('', 'module', 'text/javascript', 'application/javascript'):
+                continue
+            digest = 'sha256-' + base64.b64encode(hashlib.sha256(m.group(2).encode('utf-8')).digest()).decode()
+            if digest not in script:
+                errors.append(f'{f.relative_to(SITE).as_posix()}: инлайн-скрипт не перечислен в CSP script-src ({digest})')
+        if re.search(r'\son[a-z]+\s*=', text): errors.append(f'{f.relative_to(SITE).as_posix()}: обработчик on*= — CSP его блокирует')
+    if 'max-age=31536000' not in hsts or 'includeSubDomains' not in hsts:
+        errors.append('.deploy/htaccess: HSTS без includeSubDomains')
+
+# favicon: один и тот же data-URI SVG во всех файлах, без пробелов (ошибка W3C) и не обрезан (404.html).
+icons = {h for f in sorted(SITE.rglob('*.html')) for h in re.findall(r'<link rel="icon" href="([^"]*)"', f.read_text(encoding='utf-8'))}
+for href in sorted(icons):
+    try:
+        svg = ElementTree.fromstring(unquote(href.split(',', 1)[1])).tag if href.startswith('data:image/svg+xml,') else ''
+    except ElementTree.ParseError:
+        svg = ''
+    if re.search(r'\s', href) or svg != '{http://www.w3.org/2000/svg}svg':
+        errors.append('favicon: data-URI SVG с пробелом в адресе или обрезан')
+if len(icons) > 1:
+    errors.append('favicon: в сборке больше одного варианта иконки')
 
 def local_html(source, href):
     """Возвращает локальный HTML-путь для absolute/root-relative/relative URL."""
@@ -119,7 +221,10 @@ for pg, p in list(parsed.items()):
     base = (SITE / pg).parent
     for tag, attr, url, rel in p.refs:
         if url.startswith(('http://', 'https://')):
-            if tag == 'a': external.add(re.sub(r'^https?://([^/]+).*', r'\1', url))
+            if tag == 'a':
+                host = re.sub(r'^https?://([^/]+).*', r'\1', url)
+                external.add(host)
+                if host in DEAD: errors.append(f'{pg}: ссылка на мёртвый сайт {host}')
             elif not (tag == 'link' and rel in ('canonical', 'alternate')) and not (tag == 'meta'):
                 errors.append(f'{pg}: внешний ресурс <{tag} {attr}> {url}')
             continue
@@ -174,6 +279,13 @@ else:
     for p_ in ('/works.html', '/about.html'):
         if f'href="{p_}"' not in t: errors.append(f'404.html: нет ссылки {p_}')
 
+# «Полка»: чужое переложение под авторским правом (Cofield, 1994) не подписывается общественным достоянием.
+for name in ('shelf.html', 'en/shelf.html'):
+    row = re.search(r'<tr id="shelf-valse-de-concert">(.*?)</tr>', (SITE / name).read_text(encoding='utf-8'), re.S) \
+        if (SITE / name).exists() else None
+    if row and re.search('общественное достояние|public domain', row.group(1)):
+        errors.append(f'{name}: переложение Cofield (1994) помечено общественным достоянием')
+
 # sitemap.xml (публичная сборка) не должен перечислять переадресации с noindex
 sm = SITE / 'sitemap.xml'
 if sm.exists():
@@ -198,6 +310,27 @@ for css in sorted(SITE.rglob('*.css')):
         target = SITE / path.lstrip('/') if path.startswith('/') else css.parent / path
         checked += 1
         if not target.is_file(): errors.append(f'{css.relative_to(SITE)}: нет файла {url}')
+
+# Ссылки, не отличимые от текста цветом, подчёркнуты по умолчанию (WCAG 1.4.1): записи «Слушать», заголовки ленты.
+for css in sorted(SITE.rglob('*.css')):
+    for sel, body in re.findall(r'([^{}]+)\{([^{}]*)\}', css.read_text(encoding='utf-8')):
+        if any(re.search(r'(?:^|,|\{)\s*' + re.escape(t) + r'\s*$', sel.split('}')[-1]) for t in ('.record-links a', '.news-item h3 a')) \
+                and re.search(r'text-decoration(?:-line)?:\s*none', body):
+            errors.append(f'{css.relative_to(SITE)}: {sel.strip().splitlines()[-1]} — ссылка без подчёркивания')
+
+# Цели вне текста — не меньше 24 px (WCAG 2.5.8): хлебная крошка и ссылка в чипе таблицы концертов.
+# Ссылки внутри текста меньше (исключение «inline», у сносок зона расширена ::after) — их замер в браузере не считает.
+main_css = next(iter((SITE / 'assets').glob('main.*.css')), None)
+if main_css is not None:
+    css = main_css.read_text(encoding='utf-8')
+    def rules(selector):
+        return [body for sel, body in re.findall(r'([^{}]+)\{([^{}]*)\}', css)
+                if selector in [x.strip() for x in sel.split('}')[-1].split(',')]]
+    heights = [float(m.group(1)) for body in rules('.crumb') if (m := re.search(r'min-height:\s*([\d.]+)px', body))]
+    if not any(h >= 24 for h in heights):
+        errors.append(f'{main_css.name}: .crumb — цель меньше 24 px (нужен min-height:24px)')
+    if not any('position:absolute' in b and re.search(r'(?:inset|top|bottom):\s*-\d', b) for b in rules('.chip a::after')):
+        errors.append(f'{main_css.name}: .chip a::after — зона нажатия ссылки в чипе меньше 24 px (нужен ::after с отрицательным inset)')
 
 idx = (SITE / 'index.html').read_text(encoding='utf-8') if (SITE / 'index.html').exists() else ''
 robots = re.search(r'<meta name="robots" content="([^"]+)"', idx)

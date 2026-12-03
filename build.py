@@ -15,6 +15,7 @@ us-schools.html и английские зеркала всех страниц �
 страницей (нужна только для предпросмотра в Claude, на сервер не загружается; шрифты берёт с Google Fonts).
 """
 import argparse, atexit, datetime, hashlib, html, json, pathlib, re, shutil, time
+from urllib.parse import quote
 
 ROOT = pathlib.Path(__file__).parent
 
@@ -74,7 +75,11 @@ def asset_urls(html):
 FONTS_GOOGLE = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
                 '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
                 '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Onest:wght@400;600&display=swap">')
-FAVICON = ("<link rel=\"icon\" href=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect width='64' height='64' rx='14' fill='%23e8dbbf'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Georgia,serif' font-weight='600' font-size='40' fill='%232a2118'%3EB%3C/text%3E%3C/svg%3E\">")
+# favicon одним data-URI (тот же адрес — в 404.html): знаки SVG кодируются percent-ом, сырые пробелы
+# в адресе дают ошибку W3C на каждой странице.
+FAVICON_SVG = ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='#e8dbbf'/>"
+               "<text x='32' y='46' text-anchor='middle' font-family='Georgia,serif' font-weight='600' font-size='40' fill='#2a2118'>B</text></svg>")
+FAVICON = '<link rel="icon" href="data:image/svg+xml,' + quote(FAVICON_SVG, safe="'=,/:") + '">'
 
 def sec(name, lang='ru'):
     return (SRC / lang / f'{name}.html').read_text()
@@ -197,6 +202,21 @@ def inner(h, crumb, href='index.html', prefix=''):
     h = h.replace('<div class="section-head">',
                   f'<div class="section-head{cls}"{sty}><a class="crumb" href="{href}">← {crumb}</a>{fig}', 1)
     return re.sub(r'<h2>(.*?)</h2>', r'<h1 class="page-title">\1</h1>', h, count=1)
+
+def heading_levels(html):
+    """Действующее оглавление без скачков через уровень (решение владельца 23.11.2026). Теги не меняются — CSS завязан
+    на h3/h4, — а заголовку, чей тег глубже своего места в оглавлении, добавляется aria-level="<место>": на внутренней
+    странице h1 → h3 читается как 1 → 2. Роль heading у тега неявная, явный role="heading" валидатор считает лишним.
+    Заголовок с вручную заданным role или aria-level не трогается."""
+    stack = []
+    def fix(m):
+        tag, attrs = m.group(1), m.group(2)
+        if re.search(r'\s(?:role|aria-level)=', attrs): return m.group(0)
+        while stack and stack[-1] >= int(tag[1]): stack.pop()
+        place = len(stack) + 1
+        stack.append(int(tag[1]))
+        return m.group(0) if place == int(tag[1]) else f'<{tag}{attrs} aria-level="{place}">'
+    return re.sub(r'<(h[1-6])((?:\s[^>]*)?)>', fix, html)
 
 def deco(h, prefix=''):
     """Раздел на общей странице: заголовок остаётся h2, справа — архивная виньетка."""
@@ -409,13 +429,15 @@ def shelf_page(lang, prefix=''):
     if ru:
         title, eye = 'Полка тромбониста', 'Что издано и где лежит'
         lead = ('Блажевич умер в 1942 году, его музыка — общественное достояние. Свои файлы лежат на сайте, '
-                'для каждого назван источник; остальное — ссылками на библиотеки и издателей.')
+                'для каждого назван источник; остальное — ссылками на библиотеки и издателей. '
+                'Переложения других авторов отмечены собственным статусом.')
         heads = ('Что', 'Издание', 'Статус', 'Где взять')
         own, own_rights, ext, label = 'Файлы на сайте', 'Файл на сайте, общественное достояние', 'По ссылкам', 'Открыть PDF'
     else:
         title, eye = 'Trombonist’s shelf', 'What was published and where it lives'
         lead = ('Blazhevich died in 1942 and his music is in the public domain. Our own files are hosted here, '
-                'each with its source named; everything else is given as links to libraries and publishers.')
+                'each with its source named; everything else is given as links to libraries and publishers. '
+                'Arrangements by other authors carry their own status.')
         heads = ('What', 'Edition', 'Status', 'Where to get it')
         own, own_rights, ext, label = 'Files on this site', 'File on this site, public domain', 'By link', 'Open PDF'
 
@@ -430,8 +452,10 @@ def shelf_page(lang, prefix=''):
             continue
         src = (f'<a href="{e(w["source_url"])}">{e(w.get("source_title"))}</a>' if w.get('source_url')
                else e(w.get('source_title')))
+        # статус прав по записи: своя запись реестра по умолчанию — общественное достояние, чужое переложение — rights
+        rights = e(pick(w, 'rights')) if w.get('rights') else own_rights
         rows += (f'    <tr id="shelf-{w["id"]}"><td><b>{e(pick(w, "title"))}</b></td><td>{e(pick(w, "edition"))}</td>'
-                 f'<td>{own_rights}</td><td><a href="{prefix}{w["notes_url"]}">{label}</a>&nbsp;· {src}</td></tr>\n')
+                 f'<td>{rights}</td><td><a href="{prefix}{w["notes_url"]}">{label}</a>&nbsp;· {src}</td></tr>\n')
     xrows = ''
     for it in SHELF:
         if not it.get('url') and not it.get('file'):   # карточка без издания и ссылки — на «Полке» не о чём сказать
@@ -733,6 +757,7 @@ def head(title, desc, path, lang, prefix, fonts):
 def page(lang, title, desc, path, prefix, body, fonts, footer):
     if lang == 'ru':
         body, footer = typo(body), typo(footer)
+    body = heading_levels(body)
     html = ('<!doctype html>\n'
             f'<html lang="{lang}">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'

@@ -74,11 +74,17 @@ RedirectMatch 301 ^/en/biography\.html$ /en/index.html#biography
   </FilesMatch>
 
   # ---------- безопасность ----------
-  # HSTS без includeSubDomains и preload: откат — снять строку и дождаться max-age.
-  Header always set Strict-Transport-Security "max-age=31536000"
+  # HSTS с includeSubDomains (аудит 03.12.2026): www и test отвечают по HTTPS с действующим сертификатом,
+  # иных поддоменов у домена нет (autodiscover — почтовый CNAME). Новый поддомен обязан с первого дня работать
+  # по HTTPS. Откат — снять строку и дождаться max-age.
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), interest-cohort=()"
-  # Запрет встраивать сайт в чужие фреймы; полный CSP не ставим — на страницах есть инлайн-стили и плеер.
-  Header always set Content-Security-Policy "frame-ancestors 'self'"
+  # CSP: всё своё. Инлайн-скрипт на сайте один — src/script.js, сборка встраивает его в каждую страницу; он разрешён
+  # по хэшу (sha256 от содержимого <script> вместе с ведущим переводом строки). После правки script.js перенесите
+  # новое значение из ошибки tools/check_site.py — иначе на живой странице не работают меню шапки и фильтр ленты.
+  # Инлайн-стили остаются разрешёнными: style="" сцен досье и <style> в 404.html и library/index.php.
+  # Плагинов нет (object-src), форма одна — вход в библиотеку (form-action), чужих фреймов нет (frame-ancestors).
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-znEphczqR//zXJfqdwX93sH5I8pIkCcDRdlSOcX6dS8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
 </IfModule>
