@@ -594,7 +594,7 @@ def jsonld(path, lang, url, title, desc):
     data = json.dumps({'@context': 'https://schema.org', '@graph': g}, ensure_ascii=False, separators=(',', ':'))
     return '<script type="application/ld+json">' + data.replace('</', '<\\/') + '</script>'
 
-# ---------------- «Лента»: ежедневный дайджест новостей медных (docs/PLAN.md, этап «Лента») ----------------
+# ---------------- «Лента»: дайджест новостей медных (docs/PLAN.md, этап «Лента») ----------------
 # Выпуски лежат в data/news/ГГГГ-ММ-ДД.json, их пишет tools/news_agent.py. Пока выпусков нет,
 # сборка ничего не добавляет: ни панели на главной, ни /news/, ни feed.xml.
 NEWS_DIR = pathlib.Path(a.news_dir) if a.news_dir else ROOT / 'data' / 'news'
@@ -628,8 +628,11 @@ def news_card(i):
     tags = [NEWS_INSTR[t] for t in i.get('instruments', []) if t in NEWS_INSTR] + [NEWS_KIND[t] for t in i.get('kinds', []) if t in NEWS_KIND]
     ilang = i.get('lang', 'ru')
     lang = '' if ilang == 'ru' else f' lang="{_esc(ilang)}"'
-    # русский перевод заголовка в данных не ведётся — непереведённый заголовок помечается честно
-    mark = '' if ilang == 'ru' else f'<span class="news-lang">заголовок источника, {_esc(ilang)}</span>'
+    # русский перевод заголовка в данных не ведётся — непереведённый заголовок помечается честно;
+    # формулировка — как для читателя: «заголовок источника, en» выглядело незаполненным шаблоном (решение владельца 07.12.2026)
+    on_lang = {'en': 'английском', 'de': 'немецком', 'fr': 'французском', 'nl': 'нидерландском'}.get(ilang) \
+        or f'языке оригинала ({_esc(ilang)})'
+    mark = '' if ilang == 'ru' else f'<span class="news-lang">заголовок на {on_lang}</span>'
     more = ''.join(f'<a href="{_esc(c["url"])}" rel="noopener">{_esc(c.get("source", "ещё источник"))}</a>'
                    for c in i.get('cluster', []) if _weburl(c.get('url')))
     return (f'<li class="news-item" data-agent-instruments="{_esc(" ".join(i.get("instruments", [])))}">'
@@ -667,7 +670,7 @@ def news_page(issue, issues, permalink):
     return ('<section id="news" class="block news-page"><div class="wrap">\n'
             '  <div class="section-head"><a class="crumb" href="../index.html">← Главная</a>'
             f'<h1 class="page-title">Лента</h1><div class="eyebrow">Выпуск от <time datetime="{issue["release"]}">{ru_date(issue["release"])}</time></div>'
-            '<p>Ежедневный дайджест новостей медных духовых. Заметки ведут на первоисточники; пересказ не заменяет оригинал.</p></div>\n'
+            '<p>Дайджест новостей медных духовых. Заметки ведут на первоисточники; пересказ не заменяет оригинал.</p></div>\n'
             + news_chips(issue['items'])
             + f'<ol class="news-list" data-agent-list data-agent-release="{issue["release"]}">' + ''.join(news_card(i) for i in issue['items']) + '</ol>\n'
             + f'  <div class="news-archive"><h2>Архив по дням</h2><ol>{arch}</ol><p class="note"><a href="../feed.xml">RSS-лента</a></p></div>\n'
@@ -686,7 +689,7 @@ def news_feed(issues):
         + (f'<description>{escape(i["summary"])}</description>' if i.get('summary') else '') + '</item>\n' for i, rel in rows)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
             f'  <title>Blazhevich — Лента: новости медных духовых</title>\n  <link>{base}/news/</link>\n'
-            '  <description>Ежедневный дайджест: тромбон, труба, валторна, туба, брасс-бэнды. Ссылки на первоисточники.</description>\n'
+            '  <description>Дайджест: тромбон, труба, валторна, туба, брасс-бэнды. Ссылки на первоисточники.</description>\n'
             f'  <language>ru</language>\n  <lastBuildDate>{rfc(issues[0]["release"])}</lastBuildDate>\n'
             f'  <atom:link href="{base}/feed.xml" rel="self" type="application/rss+xml"/>\n{items}</channel>\n</rss>\n')
 
