@@ -65,7 +65,7 @@
 - **[проверено — главная]** Конкурс **«Michel Becquet International Trombone Competition»**, 2-й выпуск: **5–10.04.2027, Conservatoire de la Ville de Luxembourg**; présélection (видео) — **Cavatine Saint-Saëns**; 1-й тур (06–08.04.2027) — **Arrieu «Movements»** (ed. Amphion) + 1 произведение на выбор из трёх (список урезан в выдаче); взнос €60; дедлайн 30.11.2026 (часть анонсов — 30.10.2026); возраст до 34 (born after 1993); президент жюри — Michel Becquet; фестиваль — 5 вечерних концертов. https://www.michelbecquet.fr — **Блажевича нет** (полный /programme/ не отдался). Первый выпуск выиграл испанец Roberto de la Guia (trombone.net/newsitem/roberto-de-la-guia-wins-michel-becquet-solo-competition).
 - **[по поиску]** **«Concours de Trombone Solo 2021 Luxembourg»** — Concerto №1 Блажевича был **обязательным произведением** (помета на Scribd-скане клавира: scribd.com/document/373329326/Blazevich-Concerto-no-1-Klaver-pdf; там же «version orchestre également disponible»). Люксембург второй раз связан с Блажевичем.
 - **[по поиску]** Французское издание: титул **«Études spéciales sur les clefs»** (Alphonse Leduc, Париж), орфография на французских обложках «Blazhevitch»/«Blaschevitch» — подтверждение слабое (вторичные упоминания), сверить с каталогом Leduc перед публикацией.
-- **[по поиску]** **Ben van Dijk** (Codarts Rotterdam, бас-тромбон Rotterdam Philharmonic): записал **«Concerto No. 1, First Song»** с пианисткой **Аллой Либо** (Thein LC, CD, 2003) — упомянуто в диссертации Roberts; его «Ben's Basics» и чужая методика «Utility Trombone Playing» (тезис, 119 стр.) цитируют Clef Studies.
+- **[опровергнуто 06.12.2026]** **Ben van Dijk** (Codarts Rotterdam, бас-тромбон Rotterdam Philharmonic): альбом **«First Song»** с Аллой Либо (Thein LC, CD, 2003) **Блажевича не содержит** — «Concerto No. 1» на диске это концерт **Алексея Лебедева**, «First Song» — пьеса **Ника Вуда** (Nick Woud) (трек-лист: Online Trombone Journal, рецензия от 24.07.2004 — trombone.org/reviews/view.php?id=245; van Dijk подтверждает в описании своего YouTube-ролика: «Concerto no:1 Alexei Lebedev»). Формулировка Roberts «van Dijk recording (Concerto No. 1, First Song)» — склейка двух разных треков, за Блажевича не считать. Отдельно остаётся в силе: «Ben's Basics» и методика «Utility Trombone Playing» (тезис, 119 стр.) цитируют Clef Studies.
 - **[по поиску]** Codarts/Koninklijk Conservatorium/CvA — требования формулированы «этюды контрастного характера», Блажевич не назван (codarts.nl — admission requirements trombone).
 
 ## 9. Германия / Австрия
@@ -99,7 +99,7 @@
 
 ## 12. Scholarly и дискография (европейский контекст)
 
-- **[по поиску]** Jay Roberts, «Introduction of Soviet Trombone Literature to Western Trombone Repertoire», DMA, Arizona State, 2015 — https://keep.lib.asu.edu/items/154198 (репозиторий — JS-страница, полный текст Roberts_asu_0010E_15441.pdf); в нём упомянута запись van Dijk (Concerto №1, First Song); цитируется Ламбертом (2020).
+- **[по поиску]** Jay Roberts, «Introduction of Soviet Trombone Literature to Western Trombone Repertoire», DMA, Arizona State, 2015 — https://keep.lib.asu.edu/items/154198 (репозиторий — JS-страница, полный текст Roberts_asu_0010E_15441.pdf); в нём упомянута запись van Dijk (Concerto №1, First Song) — по факту альбом Блажевича не содержит, см. строку о van Dijk выше; цитируется Ламбертом (2020).
 - **[по поиску]** **Alain Trudel** записал **Concert Piece No. 5** на альбоме «Conversations» — на момент диссертации Ламберта (2020) единственная коммерческая запись соло-Блажевича; у Trudel также Naxos 8.553831 (концерты с Northern Sinfonia — английский оркестр).
 - **[по поиску]** «Vladislav Blazhevich giving a lesson» — винтажный клип самого Блажевича на YouTube (найден в выдаче, URL не зафиксирован; транскрипт не снимался).
 - **[по поиску]** Kalmus/Alfred издаёт «Concert Duets» (38 дуэтов, первое издание 1942) — западная нотная база дуэтов.
@@ -126,7 +126,7 @@
 5. **Лента**: ITF-2026 Рига (29.07–01.08) — первый ITF в Восточной Европе, Линдберг + Liepāja SO; честная оговорка — Блажевича в программе нет. Конкурс Бекке-2027 (Люксембург) — дедлайн 30.11.2026. Концерт Lindberg–Bousfield–Alessi в Эсбьерге 04.09.2026.
 6. **listen.html / дискография — поправка**: Vol. I дуэтов вышел **11.02.2025 на ALOADED AB** (лейбл Линдберга), в записи Peter Moore (RAM/экс-LSO); дата «2016» из прежнего ресёрча не подтверждается — сверить перед правкой.
 7. **Португалия**: Carolino — «Lento Fantastico» на контрабас-тубе (видео 09.2025).
-8. **Нидерланды**: Ben van Dijk — «First Song» из Концерта №1 (2003, Thein LC).
+8. **Нидерланды** — снято 06.12.2026: CD van Dijk «First Song» (2003) Блажевича не содержит (там Concerto No. 1 Лебедева и «First Song» Ника Вуда) — на сайт не ставить.
 9. **Восприятие/цитаты** (с пометкой «мнение»): «BIG Hollywood finish» (robcat2075); «Did Blazhevich constitute a "school"?» (MStarke); «king o' de fonk»; факт 1935 — факультет военного дирижирования МГК основан Чернецким и Блажевичем.
 10. **Не ставить**: NMH-«этюд 22» (это Листьевская), Brass Wind/Гейн-издание, Porcia-этюды (не сверены), Leduc-титул (слабое подтверждение).
 

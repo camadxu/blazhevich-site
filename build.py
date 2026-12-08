@@ -15,6 +15,7 @@ us-schools.html и английские зеркала всех страниц �
 страницей (нужна только для предпросмотра в Claude, на сервер не загружается; шрифты берёт с Google Fonts).
 """
 import argparse, atexit, datetime, hashlib, html, json, pathlib, re, shutil, time
+from urllib.parse import quote
 
 ROOT = pathlib.Path(__file__).parent
 
@@ -74,7 +75,11 @@ def asset_urls(html):
 FONTS_GOOGLE = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
                 '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
                 '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Onest:wght@400;600&display=swap">')
-FAVICON = ("<link rel=\"icon\" href=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect width='64' height='64' rx='14' fill='%23e8dbbf'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Georgia,serif' font-weight='600' font-size='40' fill='%232a2118'%3EB%3C/text%3E%3C/svg%3E\">")
+# favicon одним data-URI (тот же адрес — в 404.html): знаки SVG кодируются percent-ом, сырые пробелы
+# в адресе дают ошибку W3C на каждой странице.
+FAVICON_SVG = ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='#e8dbbf'/>"
+               "<text x='32' y='46' text-anchor='middle' font-family='Georgia,serif' font-weight='600' font-size='40' fill='#2a2118'>B</text></svg>")
+FAVICON = '<link rel="icon" href="data:image/svg+xml,' + quote(FAVICON_SVG, safe="'=,/:") + '">'
 
 def sec(name, lang='ru'):
     return (SRC / lang / f'{name}.html').read_text()
@@ -164,9 +169,13 @@ DRAFT = '' if a.release else '<div class="draft">Предварительный 
 
 def header(nav_html, lang_link, home, hero_page=False, skip_text='Перейти к содержимому'):
     bar_cls = ' class="on-hero"' if hero_page else ''   # витрина: шапка стоит под первым экраном
+    # «Меню» — на всех страницах: на телефоне шапка в одну строку, разделы живут в поповере.
+    # На витрине поповером служит меню первого экрана (#menu в hero), на внутренних — свой ниже.
+    fab = '<button class="fab" type="button" popovertarget="menu">Меню</button>\n'
+    pop = '' if hero_page else f'<nav id="menu" class="hero-menu" popover aria-label="Разделы">{nav_html}</nav>\n'
     return (f'<a class="skip" href="#main">{skip_text}</a>\n' + DRAFT
             + f'<header id="top-bar"{bar_cls}><div class="wrap bar">\n  <a href="{home}" class="brand" aria-label="Blazhevich — на главную">Blazhevich</a>\n'
-            f'  <nav aria-label="Основная навигация">{nav_html}{lang_link}</nav>\n</div></header>\n')
+            f'  {fab}<nav aria-label="Основная навигация">{nav_html}{lang_link}</nav>\n</div></header>\n' + pop)
 
 # архивная виньетка в шапке раздела: декоративная (alt=""), источники снимков — в «О проекте»
 VIGNETTE = {'works': 'v-conservatory-portico.webp', 'listen': 'v-bolshoi-colonnade.webp',
@@ -193,6 +202,21 @@ def inner(h, crumb, href='index.html', prefix=''):
     h = h.replace('<div class="section-head">',
                   f'<div class="section-head{cls}"{sty}><a class="crumb" href="{href}">← {crumb}</a>{fig}', 1)
     return re.sub(r'<h2>(.*?)</h2>', r'<h1 class="page-title">\1</h1>', h, count=1)
+
+def heading_levels(html):
+    """Действующее оглавление без скачков через уровень (решение владельца 23.11.2026). Теги не меняются — CSS завязан
+    на h3/h4, — а заголовку, чей тег глубже своего места в оглавлении, добавляется aria-level="<место>": на внутренней
+    странице h1 → h3 читается как 1 → 2. Роль heading у тега неявная, явный role="heading" валидатор считает лишним.
+    Заголовок с вручную заданным role или aria-level не трогается."""
+    stack = []
+    def fix(m):
+        tag, attrs = m.group(1), m.group(2)
+        if re.search(r'\s(?:role|aria-level)=', attrs): return m.group(0)
+        while stack and stack[-1] >= int(tag[1]): stack.pop()
+        place = len(stack) + 1
+        stack.append(int(tag[1]))
+        return m.group(0) if place == int(tag[1]) else f'<{tag}{attrs} aria-level="{place}">'
+    return re.sub(r'<(h[1-6])((?:\s[^>]*)?)>', fix, html)
 
 def deco(h, prefix=''):
     """Раздел на общей странице: заголовок остаётся h2, справа — архивная виньетка."""
@@ -405,13 +429,15 @@ def shelf_page(lang, prefix=''):
     if ru:
         title, eye = 'Полка тромбониста', 'Что издано и где лежит'
         lead = ('Блажевич умер в 1942 году, его музыка — общественное достояние. Свои файлы лежат на сайте, '
-                'для каждого назван источник; остальное — ссылками на библиотеки и издателей.')
+                'для каждого назван источник; остальное — ссылками на библиотеки и издателей. '
+                'Переложения других авторов отмечены собственным статусом.')
         heads = ('Что', 'Издание', 'Статус', 'Где взять')
         own, own_rights, ext, label = 'Файлы на сайте', 'Файл на сайте, общественное достояние', 'По ссылкам', 'Открыть PDF'
     else:
         title, eye = 'Trombonist’s shelf', 'What was published and where it lives'
         lead = ('Blazhevich died in 1942 and his music is in the public domain. Our own files are hosted here, '
-                'each with its source named; everything else is given as links to libraries and publishers.')
+                'each with its source named; everything else is given as links to libraries and publishers. '
+                'Arrangements by other authors carry their own status.')
         heads = ('What', 'Edition', 'Status', 'Where to get it')
         own, own_rights, ext, label = 'Files on this site', 'File on this site, public domain', 'By link', 'Open PDF'
 
@@ -426,8 +452,10 @@ def shelf_page(lang, prefix=''):
             continue
         src = (f'<a href="{e(w["source_url"])}">{e(w.get("source_title"))}</a>' if w.get('source_url')
                else e(w.get('source_title')))
+        # статус прав по записи: своя запись реестра по умолчанию — общественное достояние, чужое переложение — rights
+        rights = e(pick(w, 'rights')) if w.get('rights') else own_rights
         rows += (f'    <tr id="shelf-{w["id"]}"><td><b>{e(pick(w, "title"))}</b></td><td>{e(pick(w, "edition"))}</td>'
-                 f'<td>{own_rights}</td><td><a href="{prefix}{w["notes_url"]}">{label}</a> · {src}</td></tr>\n')
+                 f'<td>{rights}</td><td><a href="{prefix}{w["notes_url"]}">{label}</a>&nbsp;· {src}</td></tr>\n')
     xrows = ''
     for it in SHELF:
         if not it.get('url') and not it.get('file'):   # карточка без издания и ссылки — на «Полке» не о чём сказать
@@ -436,7 +464,8 @@ def shelf_page(lang, prefix=''):
                 else f'<a href="{e(it["url"])}">{e(pick(it, "url_title"))}</a>')
         xrows += (f'    <tr id="shelf-{it["id"]}"><td><b>{e(pick(it, "title"))}</b><br>{e(pick(it, "description"))}</td>'
                   f'<td>{e(pick(it, "edition"))}</td><td>{e(pick(it, "rights"))}</td><td>{link}</td></tr>\n')
-    return ('<section id="shelf" class="chapter"><div class="wrap">\n  <div class="staff" aria-hidden="true"></div>\n'
+    # секция «block», не «chapter»: grid главы зажимал .wrap в колонку 200px, таблица жила на своём min-width
+    return ('<section id="shelf" class="block"><div class="wrap">\n  <div class="staff" aria-hidden="true"></div>\n'
             f'  <div class="section-head"><h2>{title}</h2><div class="eyebrow">{eye}</div><p>{lead}</p></div>\n'
             f'  <h3>{own}</h3>\n' + table(rows) + f'  <h3>{ext}</h3>\n' + table(xrows) + '</div></section>\n')
 
@@ -448,7 +477,8 @@ def stub(target, title, lang):
             f'<p><a href="{target}">{title}</a></p>\n</body>\n</html>\n')
 
 EN_WORDS = [('Перейти к содержимому', 'Skip to content'), ('Основная навигация', 'Main navigation'), ('на главную', 'home'),
-            ('Предварительный просмотр · не опубликовано', 'Preview · not published')]
+            ('Предварительный просмотр · не опубликовано', 'Preview · not published'),
+            ('Меню', 'Menu'), ('aria-label="Разделы"', 'aria-label="Sections"')]
 def en_words(html):
     for ru, en_ in EN_WORDS:
         html = html.replace(ru, en_)
@@ -564,7 +594,7 @@ def jsonld(path, lang, url, title, desc):
     data = json.dumps({'@context': 'https://schema.org', '@graph': g}, ensure_ascii=False, separators=(',', ':'))
     return '<script type="application/ld+json">' + data.replace('</', '<\\/') + '</script>'
 
-# ---------------- «Лента»: ежедневный дайджест новостей медных (docs/PLAN.md, этап «Лента») ----------------
+# ---------------- «Лента»: дайджест новостей медных (docs/PLAN.md, этап «Лента») ----------------
 # Выпуски лежат в data/news/ГГГГ-ММ-ДД.json, их пишет tools/news_agent.py. Пока выпусков нет,
 # сборка ничего не добавляет: ни панели на главной, ни /news/, ни feed.xml.
 NEWS_DIR = pathlib.Path(a.news_dir) if a.news_dir else ROOT / 'data' / 'news'
@@ -596,11 +626,17 @@ def load_news():
 
 def news_card(i):
     tags = [NEWS_INSTR[t] for t in i.get('instruments', []) if t in NEWS_INSTR] + [NEWS_KIND[t] for t in i.get('kinds', []) if t in NEWS_KIND]
-    lang = '' if i.get('lang', 'ru') == 'ru' else f' lang="{_esc(i["lang"])}"'
+    ilang = i.get('lang', 'ru')
+    lang = '' if ilang == 'ru' else f' lang="{_esc(ilang)}"'
+    # русский перевод заголовка в данных не ведётся — непереведённый заголовок помечается честно;
+    # формулировка — как для читателя: «заголовок источника, en» выглядело незаполненным шаблоном (решение владельца 07.12.2026)
+    on_lang = {'en': 'английском', 'de': 'немецком', 'fr': 'французском', 'nl': 'нидерландском'}.get(ilang) \
+        or f'языке оригинала ({_esc(ilang)})'
+    mark = '' if ilang == 'ru' else f'<span class="news-lang">заголовок на {on_lang}</span>'
     more = ''.join(f'<a href="{_esc(c["url"])}" rel="noopener">{_esc(c.get("source", "ещё источник"))}</a>'
                    for c in i.get('cluster', []) if _weburl(c.get('url')))
     return (f'<li class="news-item" data-agent-instruments="{_esc(" ".join(i.get("instruments", [])))}">'
-            f'<p class="news-meta"><span class="news-source">{_esc(i.get("source", ""))}</span><time datetime="{_esc(i["published"])}">{ru_date(i["published"])}</time></p>'
+            f'<p class="news-meta"><span class="news-source">{_esc(i.get("source", ""))}</span><time datetime="{_esc(i["published"])}">{ru_date(i["published"])}</time>{mark}</p>'
             f'<h3{lang}><a href="{_esc(i["url"])}" rel="noopener">{_esc(i["title"])}</a></h3>'
             + (f'<p class="news-sum">{_esc(i["summary"])}</p>' if i.get('summary') else '')
             + (f'<p class="news-tags">{"".join(f"<span>{t}</span>" for t in tags)}</p>' if tags else '')
@@ -634,7 +670,7 @@ def news_page(issue, issues, permalink):
     return ('<section id="news" class="block news-page"><div class="wrap">\n'
             '  <div class="section-head"><a class="crumb" href="../index.html">← Главная</a>'
             f'<h1 class="page-title">Лента</h1><div class="eyebrow">Выпуск от <time datetime="{issue["release"]}">{ru_date(issue["release"])}</time></div>'
-            '<p>Ежедневный дайджест новостей медных духовых. Заметки ведут на первоисточники; пересказ не заменяет оригинал.</p></div>\n'
+            '<p>Дайджест новостей медных духовых. Заметки ведут на первоисточники; пересказ не заменяет оригинал.</p></div>\n'
             + news_chips(issue['items'])
             + f'<ol class="news-list" data-agent-list data-agent-release="{issue["release"]}">' + ''.join(news_card(i) for i in issue['items']) + '</ol>\n'
             + f'  <div class="news-archive"><h2>Архив по дням</h2><ol>{arch}</ol><p class="note"><a href="../feed.xml">RSS-лента</a></p></div>\n'
@@ -653,7 +689,7 @@ def news_feed(issues):
         + (f'<description>{escape(i["summary"])}</description>' if i.get('summary') else '') + '</item>\n' for i, rel in rows)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
             f'  <title>Blazhevich — Лента: новости медных духовых</title>\n  <link>{base}/news/</link>\n'
-            '  <description>Ежедневный дайджест: тромбон, труба, валторна, туба, брасс-бэнды. Ссылки на первоисточники.</description>\n'
+            '  <description>Дайджест: тромбон, труба, валторна, туба, брасс-бэнды. Ссылки на первоисточники.</description>\n'
             f'  <language>ru</language>\n  <lastBuildDate>{rfc(issues[0]["release"])}</lastBuildDate>\n'
             f'  <atom:link href="{base}/feed.xml" rel="self" type="application/rss+xml"/>\n{items}</channel>\n</rss>\n')
 
@@ -724,6 +760,7 @@ def head(title, desc, path, lang, prefix, fonts):
 def page(lang, title, desc, path, prefix, body, fonts, footer):
     if lang == 'ru':
         body, footer = typo(body), typo(footer)
+    body = heading_levels(body)
     html = ('<!doctype html>\n'
             f'<html lang="{lang}">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
@@ -775,6 +812,11 @@ shutil.copytree(ROOT / 'assets', OUT / 'assets')
 # статические файлы для прямых ссылок (ноты и т.п.): files/ → site/files/ как есть, без обработки
 if (ROOT / 'files').is_dir():
     shutil.copytree(ROOT / 'files', OUT / 'files')
+# закрытая библиотека (решение владельца 27.11.2026, docs/LIBRARY.md): единственный PHP-файл
+# сайта уезжает в сборку как есть; файлы и список доступа лежат вне репозитория и public_html
+if (ROOT / 'src' / 'library' / 'index.php').is_file():
+    (OUT / 'library').mkdir()
+    shutil.copy2(ROOT / 'src' / 'library' / 'index.php', OUT / 'library' / 'index.php')
 
 # карта «id → (страница, главная секция страницы)»
 id_page = {}
@@ -800,8 +842,7 @@ for f, (ss, title, desc) in PAGES.items():
         hdr = header(nav, '<a class="lang" href="en/index.html" hreflang="en" lang="en">EN</a>', 'index.html', hero_page=True)
         hero = sec('hero')
         # Шапка — banner-landmark перед main; CSS оставляет её fixed/sticky и показывает после hero.
-        body = (hdr + '<button class="fab" type="button" popovertarget="menu">Меню</button>\n'
-                + '<main id="main">\n' + hero + bio_school('ru', sec('biography'), sec('schools'))
+        body = (hdr + '<main id="main">\n' + hero + bio_school('ru', sec('biography'), sec('schools'))
                 + (news_panel(NEWS[0]) if NEWS else '') + '</main>\n')
         footer = FOOTER_RU()
     else:
@@ -886,8 +927,7 @@ FONTS_EN = f'<link rel="stylesheet" href="../assets/{FONTS_FILE}">'
 hdr_en = header(nav_en, '<a class="lang" href="../index.html" hreflang="ru" lang="ru">RU</a>', 'index.html',
                 hero_page=True, skip_text='Skip to content')
 hero = en_secs['hero']
-body = (hdr_en + '<button class="fab" type="button" popovertarget="menu">Menu</button>\n'
-        + '<main id="main">\n' + hero + bio_school('en', en_secs['biography'], en_secs['schools']) + '</main>\n')
+body = (hdr_en + '<main id="main">\n' + hero + bio_school('en', en_secs['biography'], en_secs['schools']) + '</main>\n')
 (OUT / 'en' / 'index.html').write_text(page(
     'en', 'Vladislav Blazhevich — trombone',
     'Vladislav Blazhevich (1881–1942): biography, the 13 trombone concertos, Clef Studies and other method books, how his music reached America.',
@@ -940,7 +980,7 @@ if a.release:
         + ''.join(sitemap_url(u, today) for u in urls)
         + (sitemap_url('news/', NEWS[0]["release"]) if NEWS else '')
         + ''.join(sitemap_url(f'news/{i["release"]}.html', i["release"]) for i in NEWS) + '</urlset>\n')
-    (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nContent-Signal: search=yes, ai-train=no\n\nSitemap: {DOM}/sitemap.xml\n')
+    (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /library/\nContent-Signal: search=yes, ai-train=no\n\nSitemap: {DOM}/sitemap.xml\n')
 
 # ---------------- Одностраничная версия для предпросмотра на claude.ai ----------------
 one = ''.join(deco(sec(s_)) for s_ in WORKS_SECS + ['listen', 'biography', 'schools', 'about'])
