@@ -981,6 +981,8 @@ if a.release:
         + (sitemap_url('news/', NEWS[0]["release"]) if NEWS else '')
         + ''.join(sitemap_url(f'news/{i["release"]}.html', i["release"]) for i in NEWS) + '</urlset>\n')
     (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /library/\nContent-Signal: search=yes, ai-train=no\n\nSitemap: {DOM}/sitemap.xml\n')
+else:   # черновая сборка (тест-поддомен): meta noindex закрывает страницы, robots.txt закрывает весь сайт (аудит 03.12.2026)
+    (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /\n')
 
 # ---------------- Одностраничная версия для предпросмотра на claude.ai ----------------
 one = ''.join(deco(sec(s_)) for s_ in WORKS_SECS + ['listen', 'biography', 'schools', 'about'])
