@@ -364,7 +364,7 @@ def files_block(lang, prefix=''):
         note = w.get('comment') if ru else (w.get('comment_en') or w.get('comment', ''))
         origin = w.get('origin') if ru else (w.get('origin_en') or w.get('origin', ''))
         edition = w.get('edition') if ru else (w.get('edition_en') or w.get('edition', ''))
-        source = w.get('source_title')
+        source = w.get('source_title_en') if not ru and w.get('source_title_en') else w.get('source_title')
         source_html = (f'<a href="{e(w["source_url"])}">{e(source)}</a>' if w.get('source_url') else e(source)) if source else ''
         facts = ' · '.join(x for x in (edition, f'{w["pages"]} {"стр." if ru else "pp."}' if w.get('pages') else '') if x)
         year = f' <span class="tag">{e(w["year"])}</span>' if w.get('year') else ''
@@ -450,8 +450,8 @@ def shelf_page(lang, prefix=''):
     for w in WORKS_REGISTRY:
         if not w.get('notes_url'):
             continue
-        src = (f'<a href="{e(w["source_url"])}">{e(w.get("source_title"))}</a>' if w.get('source_url')
-               else e(w.get('source_title')))
+        source_title = w.get('source_title_en') if not ru and w.get('source_title_en') else w.get('source_title')
+        src = (f'<a href="{e(w["source_url"])}">{e(source_title)}</a>' if w.get('source_url') else e(source_title))
         # статус прав по записи: своя запись реестра по умолчанию — общественное достояние, чужое переложение — rights
         rights = e(pick(w, 'rights')) if w.get('rights') else own_rights
         rows += (f'    <tr id="shelf-{w["id"]}"><td><b>{e(pick(w, "title"))}</b></td><td>{e(pick(w, "edition"))}</td>'

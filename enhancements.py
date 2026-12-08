@@ -9,7 +9,7 @@ PEOPLE=[
 ('Даты','Dates','Преподавание в МГК: 1920–1942; смерть в 1942 подтверждена МГК.','Teaching at Moscow Conservatory: 1920–1942; death in 1942 stated by the Conservatory.',4),
 ('Обучение и педагог','Studies and teacher','1900–1905, Московская консерватория, класс Х. Борка.','1900–1905, Moscow Conservatory, class of H. Bork.',1),
 ('Деятельность и сочинения','Work and publications','Преподаватель тромбона и тубы; автор школ, концертных дуэтов и секвенций.','Teacher of trombone and tuba; author of methods, concert duets and sequences.',1),
-('Ученики','Pupils','Владимир Щербинин, Борис Григорьев.','Vladimir Shcherbinin, Boris Grigoryev.',1)]),
+('Ученики','Pupils','Владимир Щербинин, Борис Григорьев.','Vladimir Shcherbinin, Boris Grigoriev.',1)]),
 ('shcherbinin','Владимир Арнольдович Щербинин','Vladimir Arnoldovich Shcherbinin',[
 ('Даты','Dates','18 января 1896 — 5 июня 1963, по очерку.','18 January 1896 – 5 June 1963, according to the essay.',3),
 ('Обучение и педагог','Studies and teacher','Ученик Блажевича. Очерк различает версии окончания обучения: 1930 и экстерном 1947; объяснение расхождения не доказано.','Pupil of Blazhevich. The essay gives conflicting completion dates: 1930 and external graduation in 1947; the explanation is unconfirmed.',3),
@@ -30,7 +30,7 @@ PEOPLE=[
 ('Обучение и педагог','Studies and teacher','По приложению: Горьковская консерватория 1952, класс Щербинина; аспирантура МГК 1956.','According to the appendix: Gorky Conservatory 1952, class of Shcherbinin; postgraduate studies at Moscow Conservatory completed in 1956.',3),
 ('Работа','Work','По приложению: солист Госоркестра СССР 1957–1983; преподавание в Гнесинском институте с 1964.','According to the appendix: USSR State Symphony Orchestra soloist 1957–1983; teaching at the Gnessin Institute from 1964.',3),
 ('Достижения','Awards','По приложению: I премия фестиваля в Бухаресте, 1953.','According to the appendix: first prize at the Bucharest festival, 1953.',3)])]
-EDGES=[('Борк','Bork','Блажевич','Blazhevich',1),('Блажевич','Blazhevich','Щербинин','Shcherbinin',1),('Блажевич','Blazhevich','Григорьев','Grigoryev',1),('Щербинин','Shcherbinin','Баташёв','Batashev',2),('Щербинин','Shcherbinin','Ладилов','Ladilov',3),('Щербинин','Shcherbinin','Турусин','Turusin',3),('Щербинин','Shcherbinin','Миронов','Mironov',3),('Щербинин','Shcherbinin','Лебедев','Lebedev',1),('Григорьев','Grigoryev','Досадин','Dosadin',1),('Баташёв','Batashev','Мажорин','Mazhorin',2),('Баташёв','Batashev','Шаров','Sharov',2)]
+EDGES=[('Борк','Bork','Блажевич','Blazhevich',1),('Блажевич','Blazhevich','Щербинин','Shcherbinin',1),('Блажевич','Blazhevich','Григорьев','Grigoriev',1),('Щербинин','Shcherbinin','Баташёв','Batashev',2),('Щербинин','Shcherbinin','Ладилов','Ladilov',3),('Щербинин','Shcherbinin','Турусин','Turusin',3),('Щербинин','Shcherbinin','Миронов','Mironov',3),('Щербинин','Shcherbinin','Лебедев','Lebedev',1),('Григорьев','Grigoriev','Досадин','Dosadin',1),('Баташёв','Batashev','Мажорин','Mazhorin',2),('Баташёв','Batashev','Шаров','Sharov',2)]
 def people_section(en=False):
  def ref(i):return f' <a href="#v3-source-{i}">[{i}]</a>'
  s='<section id="people-v3" class="block"><div class="wrap"><h2>'+('Teachers and pupils: biographical cards' if en else 'Педагоги и ученики: биографические карточки')+'</h2>'

@@ -347,6 +347,28 @@ for page in sorted(SITE.rglob('*.html')):
 if (SITE / 'feed.xml').exists() and re.search('ежедневн', (SITE / 'feed.xml').read_text(encoding='utf-8'), re.I):
     errors.append('feed.xml: лента названа ежедневной — выпуски собираются вручную')
 
+# P3 аудита 03.12.2026. Большой театр — с 1905 года (решение владельца 27.11.2026): в полосе фактов и оглавлении не «1905/06»
+# (в абзаце об анкете 1928 года остаётся её собственное «1906–1928»). В английских страницах — устоявшиеся написания имён
+# и ни одной подписи на русском, кроме ссылки на русскую версию и имён в оригинале.
+EN_SPELLING = ('trombons', 'Grigoryev', 'Majorin', 'Slusny')
+EN_RU_ALLOWED = ('Русская версия', 'Баташёв', 'Виктор Борисович', 'Виктор Борисович Баташёв', 'Владимир Арнольдович Щербинин',
+                 'Владислав Михайлович Блажевич', 'Константин Михайлович Ладилов', 'Михаил Николаевич Турусин')
+for page in sorted(SITE.rglob('*.html')):
+    html = page.read_text(encoding='utf-8')
+    rel = page.relative_to(SITE)
+    if '1905/06' in html: errors.append(f'{rel}: «1905/06» — Большой театр с 1905 года')
+    if rel.parts[0] != 'en': continue
+    body = re.sub(r'<(script|style)\b.*?</\1>', ' ', html, flags=re.S)
+    body = re.sub(r'<[^>]+>', ' ', body)
+    for bad in EN_SPELLING:
+        if bad in body: errors.append(f'{rel}: написание «{bad}»')
+    left = body
+    for ok in EN_RU_ALLOWED: left = left.replace(ok, ' ')
+    left = re.sub(r'\b(?:Д|СМ|С)\s*\d[\d\s/-]*', ' ', left)   # номера пластинок «Д 005678-9», «СМ 01921/22» — каталожная подпись
+    if re.search('[А-Яа-яЁё]{2,}', left):
+        bad = re.search('[А-Яа-яЁё][А-Яа-яЁё ,.«»-]*', left).group(0).strip()
+        errors.append(f'{rel}: текст на русском в английской странице — «{bad}»')
+
 idx = (SITE / 'index.html').read_text(encoding='utf-8') if (SITE / 'index.html').exists() else ''
 robots = re.search(r'<meta name="robots" content="([^"]+)"', idx)
 canon = re.search(r'<link rel="canonical" href="([^"]+)"', idx)
