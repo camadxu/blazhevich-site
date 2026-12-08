@@ -332,6 +332,21 @@ if main_css is not None:
     if not any('position:absolute' in b and re.search(r'(?:inset|top|bottom):\s*-\d', b) for b in rules('.chip a::after')):
         errors.append(f'{main_css.name}: .chip a::after — зона нажатия ссылки в чипе меньше 24 px (нужен ::after с отрицательным inset)')
 
+# Лента (решение владельца 07.12.2026): подпись непереведённого заголовка читается как текст — «заголовок источника, en»
+# выглядело незаполненным шаблоном; слова «ежедневный» в ленте нет — выпуски собираются вручную, расписания не существует.
+NEWS_LANG = re.compile(r'<span class="news-lang">([^<]*)</span>')
+news_lang_ok = re.compile(r'заголовок\s+на\s+(?:английском|немецком|французском|нидерландском|языке оригинала\s+\([a-z]{2,3}(?:-[A-Za-z0-9]{2,8})?\))')  # typo() ставит неразрывные пробелы
+for page in sorted(SITE.rglob('*.html')):
+    html = page.read_text(encoding='utf-8')
+    if 'заголовок источника' in html: errors.append(f'{page.relative_to(SITE)}: подпись непереведённого заголовка «заголовок источника»')
+    for mark in NEWS_LANG.findall(html):
+        if not news_lang_ok.fullmatch(mark): errors.append(f'{page.relative_to(SITE)}: подпись непереведённого заголовка «{mark}»')
+    if page.parent.name != 'news' and 'id="news"' in html: html = html[html.index('id="news"'):].split('</section>')[0]   # на витрине — только панель ленты
+    if (page.parent.name == 'news' or 'id="news"' in html) and re.search('ежедневн', html, re.I):
+        errors.append(f'{page.relative_to(SITE)}: лента названа ежедневной — выпуски собираются вручную')
+if (SITE / 'feed.xml').exists() and re.search('ежедневн', (SITE / 'feed.xml').read_text(encoding='utf-8'), re.I):
+    errors.append('feed.xml: лента названа ежедневной — выпуски собираются вручную')
+
 idx = (SITE / 'index.html').read_text(encoding='utf-8') if (SITE / 'index.html').exists() else ''
 robots = re.search(r'<meta name="robots" content="([^"]+)"', idx)
 canon = re.search(r'<link rel="canonical" href="([^"]+)"', idx)
