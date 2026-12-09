@@ -372,6 +372,10 @@ for page in sorted(SITE.rglob('*.html')):
 idx = (SITE / 'index.html').read_text(encoding='utf-8') if (SITE / 'index.html').exists() else ''
 robots = re.search(r'<meta name="robots" content="([^"]+)"', idx)
 canon = re.search(r'<link rel="canonical" href="([^"]+)"', idx)
+# Черновая сборка (тест-поддомен) закрывается от индексации не только meta noindex, но и robots.txt целиком (аудит 03.12.2026).
+_robots_txt = (SITE / 'robots.txt').read_text(encoding='utf-8') if (SITE / 'robots.txt').exists() else ''
+if robots and robots.group(1).startswith('noindex') and 'Disallow: /' not in _robots_txt:
+    errors.append('robots.txt: в черновой сборке нужен Disallow: / — тест-поддомен закрыт от индексации')
 print(f'Папка: {SITE}')
 print(f'Страниц: {sum(1 for p in PAGES if (SITE / p).exists())} из {len(PAGES)}; проверено локальных ссылок и путей: {checked}')
 print('Режим:', 'ПУБЛИЧНЫЙ' if robots and robots.group(1).startswith('index') else 'ЧЕРНОВИК (noindex)',
