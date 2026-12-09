@@ -117,5 +117,25 @@
   "source_url": "https://tubastas.ru/scores",
   "comment": "На титульном листе издательство и год не указаны; выходные данные (М.: Музыка, 1991) — по каталогу РНБ (rusneb.ru).",
   "comment_en": "The title page carries no publisher or year; the imprint (Moscow: Muzyka, 1991) follows the RSL catalogue (rusneb.ru)."
+ },
+ {
+  "id": "concert-duets",
+  "title": "Концертные дуэты для двух тромбонов",
+  "title_en": "Concert Duets for Two Trombones",
+  "type": "ensemble",
+  "instrument": "тромбон",
+  "year": "",
+  "edition": "International Music Company, New York, № 1454; год не указан",
+  "edition_en": "International Music Company, New York, No. 1454; no year",
+  "pages": 63,
+  "notes_url": "files/blazhevich-concert-duets-2-trombones.pdf",
+  "sha256": "dcd7ab1afdde452ff0d2ce0673859694acb6b5f591e0bb51e8cfed83ceccdbb3",
+  "origin": "Скан издания (перепечатка издания Музгиза, по карточке IMSLP)",
+  "origin_en": "Scan of the edition (a Muzgiz reprint, per the IMSLP entry)",
+  "source_title": "IMSLP",
+  "source_title_en": "IMSLP",
+  "source_url": "https://imslp.org/wiki/Concert_Duets_for_Trombone_(Blazhevich,_Vladislav)",
+  "comment": "По карточке IMSLP — Музгиз, перепечатка International Music Company; на титуле скана только IMC № 1454 без года.",
+  "comment_en": "Per the IMSLP entry, Muzgiz reprinted by International Music Company; the scanned title page shows only IMC No. 1454, no year."
  }
 ]
