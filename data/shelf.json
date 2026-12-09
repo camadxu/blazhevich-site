@@ -205,7 +205,7 @@
     "url_title_en": "Scan on IMSLP"
   },
   {
-    "id": "concert-duets",
+    "id": "concert-duets-own",
     "shelf": "ensembles",
     "instrument": "тромбон",
     "instrument_en": "trombone",
@@ -213,15 +213,15 @@
     "title_en": "Concert Duets",
     "tag": "Ансамбль для двух тромбонов",
     "tag_en": "Ensemble for two trombones",
-    "description": "Музгиз, год не указан; перепечатка International Music Company, № 1454 (63 страницы).",
-    "description_en": "Muzgiz, no year; reprinted by International Music Company, No. 1454 (63 pages).",
-    "edition": "Музгиз; International Music Company",
-    "edition_en": "Muzgiz; International Music Company",
-    "rights": "Только ссылка: скан на IMSLP",
-    "rights_en": "Link only: scan on IMSLP",
-    "url": "https://imslp.org/wiki/Concert_Duets_for_Trombone_(Blazhevich,_Vladislav)",
-    "url_title": "Скан на IMSLP",
-    "url_title_en": "Scan on IMSLP"
+    "description": "38 дуэтов. Перепечатка International Music Company, № 1454 (63 страницы); по карточке IMSLP — перепечатка Музгиза.",
+    "description_en": "38 duets. International Music Company reprint, No. 1454 (63 pages); per the IMSLP entry, a Muzgiz reprint.",
+    "edition": "International Music Company, № 1454; год не указан",
+    "edition_en": "International Music Company, No. 1454; no year",
+    "rights": "Файл на сайте; источник — IMSLP",
+    "rights_en": "File on this site; source: IMSLP",
+    "file": "concert-duets",
+    "url_title": "Открыть PDF · 63 стр.",
+    "url_title_en": "Open PDF · 63 pp."
   },
   {
     "id": "lambert-essay",
