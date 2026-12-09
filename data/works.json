@@ -7,7 +7,7 @@
   "instrument": "тромбон",
   "year": "",
   "edition": "Переложение для четырёх тромбонов Frank G. Cofield (Balcony Music, 1994)",
-  "edition_en": "Arrangement for four trombons by Frank G. Cofield (Balcony Music, 1994)",
+  "edition_en": "Arrangement for four trombones by Frank G. Cofield (Balcony Music, 1994)",
   "pages": 5,
   "rights": "Переложение Frank G. Cofield (1994) под авторским правом",
   "rights_en": "Arrangement by Frank G. Cofield (1994) under copyright",
@@ -16,6 +16,7 @@
   "origin": "Файл из архива проекта",
   "origin_en": "File from the project’s archive",
   "source_title": "Архив проекта",
+  "source_title_en": "Project archive",
   "source_url": "",
   "comment": "Переложение 1994 года охраняется авторским правом; музыка Блажевича — общественное достояние.",
   "comment_en": "The 1994 arrangement is protected by copyright; Blazhevich’s music is in the public domain."
@@ -36,6 +37,7 @@
   "origin": "Скан издания 1933 года",
   "origin_en": "Scan of the 1933 edition",
   "source_title": "IMSLP · Российская государственная библиотека",
+  "source_title_en": "IMSLP · Russian State Library",
   "source_url": "https://imslp.org/wiki/Trombone_Concerto_No.2_(Blazhevich,_Vladislav)"
  },
  {
@@ -54,6 +56,7 @@
   "origin": "Скан издания 1930 года",
   "origin_en": "Scan of the 1930 edition",
   "source_title": "IMSLP · Российская государственная библиотека",
+  "source_title_en": "IMSLP · Russian State Library",
   "source_url": "https://imslp.org/wiki/Trombone_Concerto_No.5_(Blazhevich,_Vladislav)"
  },
  {
@@ -71,6 +74,7 @@
   "origin": "Скан издания",
   "origin_en": "Scan of the edition",
   "source_title": "IMSLP · Российская государственная библиотека",
+  "source_title_en": "IMSLP · Russian State Library",
   "source_url": "https://imslp.org/wiki/Sequences_(Blazhevich,_Vladislav)",
   "comment": "Год издания — по карточке IMSLP; на титульном листе скана год не пропечатан.",
   "comment_en": "The year follows the IMSLP entry; no year is printed on the scan’s title page."
@@ -89,6 +93,7 @@
   "origin": "Скан без титульного листа (начинается предисловием на русском и немецком)",
   "origin_en": "Scan without a title page (opens with a preface in Russian and German)",
   "source_title": "Архив проекта",
+  "source_title_en": "Project archive",
   "source_url": "",
   "comment": "Выходные данные на скане не указаны; в открытых каталогах издание не найдено.",
   "comment_en": "The scan carries no publisher data; the edition is not found in open catalogues."
@@ -108,6 +113,7 @@
   "origin": "Копия из открытого раздела нот tubastas.ru",
   "origin_en": "Copied from the open scores section of tubastas.ru",
   "source_title": "tubastas.ru · раздел «Ноты»",
+  "source_title_en": "tubastas.ru · scores section",
   "source_url": "https://tubastas.ru/scores",
   "comment": "На титульном листе издательство и год не указаны; выходные данные (М.: Музыка, 1991) — по каталогу РНБ (rusneb.ru).",
   "comment_en": "The title page carries no publisher or year; the imprint (Moscow: Muzyka, 1991) follows the RSL catalogue (rusneb.ru)."
