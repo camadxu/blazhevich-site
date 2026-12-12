@@ -344,6 +344,51 @@ validate_shelf(SHELF)
 
 validate_works(WORKS_REGISTRY)
 
+# ---------------- Реестр 13 концертов: data/concerts.json ----------------
+# Таблица концертов на «Трудах» и разметка MusicComposition собираются отсюда; в src/ остаётся
+# маркер <!--concert-rows-->. Каталожный ID (VB-01…VB-13) — внутренний ключ проекта: он идёт
+# в identifier разметки и станет анкором постоянных ссылок и цитат (data/works.md).
+CONCERTS_PATH = ROOT / 'data' / 'concerts.json'
+CONCERTS = json.loads(CONCERTS_PATH.read_text(encoding='utf-8')) if CONCERTS_PATH.exists() else []
+CONCERT_RECORDING = {'lambert': ('запись Ламберта', 'Lambert recording')}
+
+def validate_concerts(registry):
+    """Реестр концертов не молча ломает страницу: номер, каталожный ID и тексты проверяются сборкой."""
+    seen_num, seen_id = set(), set()
+    for c in registry:
+        n = c.get('number')
+        if not isinstance(n, int) or not 1 <= n <= 13 or n in seen_num:
+            raise SystemExit(f'data/concerts.json: плохой или повторный number {n!r}')
+        seen_num.add(n)
+        cid = c.get('catalog_id', '')
+        if not re.fullmatch(r'VB-\d{2}', cid) or cid in seen_id:
+            raise SystemExit(f'data/concerts.json: плохой или повторный catalog_id {cid!r} (у № {n})')
+        seen_id.add(cid)
+        for field in ('key', 'key_en', 'date', 'date_en', 'summary', 'summary_en'):
+            if not c.get(field):
+                raise SystemExit(f'data/concerts.json: у концерта № {n} пусто поле {field}')
+        unknown = set(c.get('recordings', [])) - set(CONCERT_RECORDING)
+        if unknown:
+            raise SystemExit(f'data/concerts.json: у концерта № {n} неизвестная запись {sorted(unknown)!r}')
+    if seen_num != set(range(1, 14)):
+        raise SystemExit('data/concerts.json: в реестре должны быть 13 концертов (№ 1–13)')
+
+validate_concerts(CONCERTS)
+
+def concerts_table_rows(lang):
+    """Строки таблицы концертов: 4-я колонка — пояснение из реестра и чип записи, если она есть."""
+    e = lambda t: html.escape(str(t), quote=False)
+    ru = lang == 'ru'
+    out = []
+    for c in sorted(CONCERTS, key=lambda x: x['number']):
+        key = c['key'] if ru else c['key_en']
+        date = c['date'] if ru else c['date_en']
+        cell = e(c['summary'] if ru else c['summary_en'])
+        for rec in c.get('recordings', []):
+            cell += f' <span class="chip">{e(CONCERT_RECORDING[rec][0 if ru else 1])}</span>'
+        out.append(f'        <tr><td>{c["number"]}</td><td>{e(key)}</td><td>{e(date)}</td><td>{cell}</td></tr>')
+    return '\n'.join(out)
+
 def files_block(lang, prefix=''):
     """Блок «Файлы для скачивания» на странице «Труды»: рендерится из data/works.json."""
     rows = [w for w in WORKS_REGISTRY if w.get('notes_url') or w.get('audio_url')]
@@ -419,6 +464,7 @@ def link_concertos(h, lang, prefix=''):
     return h
 
 def work_render(h, lang, prefix=''):
+    h = h.replace('<!--concert-rows-->', concerts_table_rows(lang))
     return link_concertos(h.replace('<!--catalog-->', shelves_block(lang, prefix)), lang, prefix)
 
 def shelf_page(lang, prefix=''):
@@ -542,16 +588,6 @@ CRUMBS = {  # страница: цепочка «хлебных крошек» (
     'en/leningrad.html': [('Home', 'en/'), ('The school and its lineage', 'en/schools.html'), ('The Leningrad trombone school', 'en/leningrad.html')],
     'en/us-schools.html': [('Home', 'en/'), ('The school and its lineage', 'en/schools.html'), ('American trombone schools', 'en/us-schools.html')],
 }
-_plain = lambda t: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', t)).strip()
-
-def concerto_rows(lang):
-    """Номер, тональность и дата каждого концерта — из таблицы раздела «Труды», чтобы разметка не расходилась с текстом."""
-    if lang == 'ru':
-        src = ''.join(sec(s) for s in PAGES['works.html'][0])
-    else:
-        src = ''.join(en_secs[s] for s in EN_PAGES['works.html'][0])
-    body = re.search(r'<table class="conc">.*?<tbody>(.*?)</tbody>', src, re.S).group(1)
-    return [tuple(_plain(c) for c in re.findall(r'<td>(.*?)</td>', r, re.S)[:3]) for r in re.findall(r'<tr>(.*?)</tr>', body, re.S)]
 
 def jsonld(path, lang, url, title, desc):
     ru = lang == 'ru'
@@ -576,15 +612,25 @@ def jsonld(path, lang, url, title, desc):
             g += [{**wp, 'about': {'@id': person['@id']}}, person]
     if path in ('works.html', 'en/works.html'):   # список концертов живёт на странице «Трудов»
         items = []
-        for n, key, date in concerto_rows(lang):
-            c = {'@type': 'MusicComposition', '@id': f'{url}#concerto-{n}',
-                 'name': f'Концерт № {n} для тромбона' if ru else f'Trombone Concerto No. {n}',
-                 'composer': {'@id': person['@id']}, 'url': f'{url}#concertos'}
+        for c in sorted(CONCERTS, key=lambda x: x['number']):
+            n = c['number']
+            compose = {'@type': 'MusicComposition', '@id': f'{url}#concerto-{n}',
+                       'identifier': {'@type': 'PropertyValue', 'propertyID': 'Blazhevich catalogue',
+                                      'value': c['catalog_id']},
+                       'name': f'Концерт № {n} для тромбона' if ru else f'Trombone Concerto No. {n}',
+                       'composer': {'@id': person['@id']}, 'url': f'{url}#concertos'}
+            key = c['key'] if ru else c['key_en']
+            date = c['date'] if ru else c['date_en']
             if key != '—':
-                c['musicalKey'] = key
+                compose['musicalKey'] = key
             if re.fullmatch(r'\d{4}', date):   # спорные даты («1926 или 1930-е») в разметку не идут
-                c['dateCreated'] = date
-            items.append({'@type': 'ListItem', 'position': int(n), 'item': c})
+                compose['dateCreated'] = date
+            # карточка IMSLP того же концерта — только если она уже записана в реестре трудов
+            imslp = next((w['source_url'] for w in WORKS_REGISTRY
+                          if w.get('number') == n and (w.get('source_url') or '').startswith('https://imslp.org/')), '')
+            if imslp:
+                compose['sameAs'] = imslp
+            items.append({'@type': 'ListItem', 'position': n, 'item': compose})
         g.append({'@type': 'ItemList', '@id': f'{url}#concertos-list',
                   'name': '13 концертов для тромбона' if ru else 'The 13 trombone concertos',
                   'numberOfItems': len(items), 'itemListElement': items})
