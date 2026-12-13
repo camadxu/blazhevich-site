@@ -1,0 +1,179 @@
+# Vladislav Blazhevich — trombone
+
+<https://blazhevich.tech/en/index.html>
+
+[RU](https://blazhevich.tech/index.html)
+
+## Blazhevich Vladislav Blazhevich, 1881–1942
+
+Trombonist of the Bolshoi Theatre, professor of the Moscow Conservatory
+
+Vladislav Mikhailovich Blazhevich · 1881–1942
+
+Trombonist of the Bolshoi Theatre, professor at the Moscow Conservatory, and author of the method books and studies that trombonists in Russia and the United States still learn from.
+
+This site gathers his scores, recordings, biography and the story of two Russian trombone schools. Facts are given with their sources, and disagreements between sources are marked.
+
+## The making of Blazhevich
+
+A life in music · 1881–1942
+
+From an orphan on a poor Smolensk farm to a professor at the Moscow Conservatory whose etudes are still assigned at American universities.
+
+3 (15) August 1881born at the Tregubovka farm, Smolensk Governorate
+
+Age 6lost his mother; his father was serving a hard-labour sentence
+
+1905–1928in the Bolshoi Theatre orchestra, finally as principal trombone
+
+13trombone concertos
+
+A life in years · 1881–1942
+
+- Smolensk region1881–1893
+
+- Army bands1893–1900
+
+- Conservatory1900–1905
+
+- Bolshoi Theatre1905–1928
+
+- Conservatory professor1920–1942
+
+- Persimfans1922–1932
+
+- USSR State Wind Band1937–1939
+
+1881–1893Smolensk region
+
+### An orphan from the Tregubovka farm
+
+Vladislav Mikhailovich Blazhevich was born on 3 (15) August 1881 at the Tregubovka farm in the Katyn district of Smolensk. His father Mikhail came from the Polish nobility. ⚠ In a 1928 questionnaire Blazhevich himself gave his nationality as Lithuanian (see the [Moscow school page](https://blazhevich.tech/en/moscow.html#m-blazhevich)). According to the researcher Andrey Kharlamov, in the year of his son’s birth the father was arrested for anti-government views and sentenced to twenty years of hard labour.[[2]](https://blazhevich.tech/en/about.html#s2)
+
+His mother could not manage the household alone and died in 1887, when the boy was six. An uncle on his father’s side became his guardian. They lived in poverty: according to Kharlamov, the boy had no shoes of his own until he was twelve. His first instrument was an ocarina. Colleagues later said that these early losses made him withdrawn, but also gave him a strong will and the habit of relying only on himself.[[2]](https://blazhevich.tech/en/about.html#s2)
+
+1893–1900Military bands
+
+### Twelve years old — and into the army
+
+At twelve his uncle placed him as a band pupil with the 3rd Artillery Brigade in Smolensk. There he had his own clothes and his own instrument for the first time. According to Brass Bulletin No. 38 (V. Sumerkin’s article), in the Smolensk band he played the baritone (from the age of 12, a soloist three years later). He started on the euphonium but asked to switch to the trombone, which offered more chances to play solos and to get into a real orchestra. In 1899 he served in the Astrakhan Grenadier Regiment, and in 1900 he left the army to study.[[2]](https://blazhevich.tech/en/about.html#s2) Before the revolution he taught at a private music school; his transcriptions were supported by Bolshoi colleagues — Barshay, Linaev, Krotov, Nikitin, Mandryka.
+
+1900–1905Moscow
+
+### The Conservatory and Bork’s class
+
+In 1900 Blazhevich entered the Moscow Conservatory in the trombone class of Christoph Bork. He later remembered his teacher as “a dry and pedantic teacher who liked discipline and demanded unquestioning fulfilment of his instructions.” Besides trombone he studied music theory, orchestration and piano, and persuaded the administration to let him attend lessons for other instruments to understand how they were taught and played. He later carried this broad training into his own teaching. He graduated in 1905.[[1]](https://blazhevich.tech/en/about.html#s1)[[2]](https://blazhevich.tech/en/about.html#s2)
+
+Blazhevich as a student, 1903, with his signature. Photographer unknown; [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:VM_Blazhevich_1903_Portrait_w-Signature.jpg), public domain.
+
+1905–1928Bolshoi Theatre
+
+### The Bolshoi, the war, Persimfans
+
+After the Conservatory Blazhevich won a place in the Bolshoi Theatre orchestra in 1905. Colleagues remembered him as strong-willed and kind, and an excellent section leader. He also played in the Moscow Brass Quartet with S. Loginov, A. Kolpinsky and A. Andrushkevich.[[1]](https://blazhevich.tech/en/about.html#s1)[[2]](https://blazhevich.tech/en/about.html#s2)[[7]](https://blazhevich.tech/en/about.html#s7)
+
+During the First World War he was drafted as an assistant superintendent of a military hospital. He kept playing at the Bolshoi and composed at night. In 1916 he organised a benefit concert of his own works in memory of the fallen.[[2]](https://blazhevich.tech/en/about.html#s2)
+
+In 1922–1932 he played in Persimfans, the First Conductorless Symphony Ensemble. In 1926, according to Russian Wikipedia, he organised and led the wind band of the Special Armed Detachment. He left the Bolshoi in 1928 as principal trombone; his last performance was Borodin’s Prince Igor. Colleagues thought retiring at 47 was too early.[[2]](https://blazhevich.tech/en/about.html#s2)
+
+The Bolshoi Theatre, about 1905, the years when Blazhevich joined its orchestra. Toned photograph, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bolshoi_Theatre_1905.jpg), public domain.
+
+1920–1942Conservatory
+
+### Professor and author of methods
+
+In 1920 the rector of the Moscow Conservatory, M. M. Ippolitov-Ivanov, invited Blazhevich to become professor of trombone and tuba. He founded the military bandmasters’ class, which later grew into the faculty of military conductors, and headed that department in 1929–1936. In the 1930s he also taught at the Gnesin school.[[1]](https://blazhevich.tech/en/about.html#s1)[[2]](https://blazhevich.tech/en/about.html#s2)
+
+As the Conservatory puts it, there were almost no methods, etudes or pieces for trombone and tuba in Russia at the time, and this “repertoire hunger” made Blazhevich write them himself. He wrote two trombone methods: an advanced school in clefs in 1925 and a beginners’ school with piano accompaniment in 1936. He also wrote a legato school, 26 sequences, 38 concert duets, 12 melodic and 24 virtuoso etudes, etudes for alto and bass trombone, and a tuba method and 70 studies for tuba. By his own account, he wrote the thirteen concertos to show all the capabilities of the trombone and to give students solo repertoire. Most of the concertos date from the 1920s; Nos. 11–13 were probably written in the 1930s.[[1]](https://blazhevich.tech/en/about.html#s1)[[3]](https://blazhevich.tech/en/about.html#s3)[[6]](https://blazhevich.tech/en/about.html#s6)
+
+Over twenty-two years at the Conservatory he trained many trombonists and tuba players. His best pupils are named as V. A. Shcherbinin, soloist of the Bolshoi and Conservatory professor, and B. P. Grigoriev, professor at the Gnesin Institute.[[1]](https://blazhevich.tech/en/about.html#s1)[[7]](https://blazhevich.tech/en/about.html#s7)
+
+The Moscow Conservatory in the 1940s. Blazhevich taught here from 1920 until the end of his life. Toned photograph, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Moscow_Cnservatory_1940-e.JPG), public domain.
+
+1920–1941Conductor and author
+
+### Goznak and the State Wind Orchestra of the USSR
+
+According to the Krugosvet encyclopedia, from 1920 Blazhevich directed the wind band of the Goznak factory, and led it for many years.[[8]](https://blazhevich.tech/en/about.html#s8)
+
+Blazhevich founded the State Wind Orchestra of the USSR himself. An order of the All-Union Committee for the Arts of 28 January 1937 appointed him its artistic director retroactively, from 1 January 1937. The orchestra was at its height in 1937–1939, under Blazhevich; after he left, the baton passed to B. P. Moshkov.[[12]](https://blazhevich.tech/en/about.html#s12)
+
+In July 1941 almost the whole orchestra, about sixty musicians, enlisted in the 6th People’s Militia Division of Moscow’s Dzerzhinsky district. Within two or three months the musicians went missing in the Vyazma pocket. The newspaper Vechernyaya Moskva is still searching for their names.[[12]](https://blazhevich.tech/en/about.html#s12)
+
+1942Moscow
+
+### Last years and legacy
+
+Late in life he wrote a book on the methods of teaching the trombone. Kharlamov cites it as Methods, 1941; English Wikipedia gives 1948, probably the year of publication. There is also an Autobiography of 1939.[[2]](https://blazhevich.tech/en/about.html#s2)[[3]](https://blazhevich.tech/en/about.html#s3)
+
+Blazhevich died in Moscow on 10 April 1942 and is buried at the Vvedenskoye Cemetery (plot 10). In 1980 the Moscow children’s music school for wind and percussion No. 80 was named after him. On 17 January 2011 the Moscow Conservatory held a concert for the 130th anniversary of his birth.[[2]](https://blazhevich.tech/en/about.html#s2)
+
+Editorial summary of the sources
+
+### What made him who he was
+
+This is the editors’ summary of the facts above, not a quotation from a source.
+
+- Character. Orphaned early and raised in poverty, he learned to rely only on himself. Colleagues saw this as the basis of his success.
+
+- Early practice. From the age of twelve he played every day in military bands, first on euphonium, then on trombone.
+
+- Broad training. Strict Bork, plus theory, orchestration, piano and lessons for other instruments.
+
+- A top-level stage. More than twenty years at the Bolshoi and ten in Persimfans, where the ensemble holds together without a conductor.
+
+- A gap in the repertoire. There was nothing to teach from, so he wrote it himself: methods, etudes, duets, concertos.
+
+### Timeline
+
+- 18813 (15) August — born. His father is arrested the same year.
+
+- 1887His mother dies; an uncle becomes his guardian.
+
+- ≈1893Band pupil with the 3rd Artillery Brigade in Smolensk.
+
+- 1899–1900Serves in the Astrakhan Grenadier Regiment.
+
+- 1900–1905Moscow Conservatory, trombone class of Ch. Bork.
+
+- 1905Joins the Bolshoi Theatre orchestra.
+
+- 1916Benefit concert of his own compositions.
+
+- 1920Ippolitov-Ivanov invites him to be a Conservatory professor.
+
+- from 1920According to Krugosvet, directs the Goznak factory wind band.
+
+- 1922–1932Plays in Persimfans.
+
+- 1924–1926Concerto manuscripts are dated 1924. In 1926 Muzgiz publishes Concerto No. 9, the first concerto in print.
+
+- 1925School for Trombone in Clefs, the future American “Clef Studies.”
+
+- 1928Leaves the Bolshoi as principal trombone. Last performance: Prince Igor.
+
+- 1929–1936Heads the military bandmasters’ department.
+
+- 1930, 1933Muzsektor, the State Publishing House (with Universal Edition), publishes Concerto No. 5; Muzgiz publishes Concerto No. 2.
+
+- 1936Second trombone method, for beginners.
+
+- 1937Order of 28 January: artistic director of the State Wind Orchestra of the USSR from 1 January. Muzgiz publishes the School for Contrabass Tuba.
+
+- 1937–1939Leads the State Wind Orchestra of the USSR.
+
+- 1941In July the orchestra joins the People’s Militia and goes missing near Vyazma.
+
+- 194210 April — dies in Moscow.
+
+## School and tradition
+
+Two schools of the Russian trombone
+
+The Moscow and St. Petersburg schools developed side by side, and Jacob Raichman linked both of them with America. Below: who the professors studied with, and whom they trained themselves. Gaps in the sources are marked in the text.
+
+[EssayThe Moscow schoolWittneben and Bork, Blazhevich, Shcherbinin and his pupils→](https://blazhevich.tech/en/moscow.html) [CollectionThe Leningrad schoolTürner, Volkov, Kozlov, Venglovsky; the Philharmonic Trombone Quartet→](https://blazhevich.tech/en/leningrad.html) [DossierThe American lineRaichman, the Clef Studies and the editions that linked the Russian school with the USA→](https://blazhevich.tech/en/us-schools.html)
+
+[The full section: the school and its lineage →](https://blazhevich.tech/en/schools.html)
+
+[tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)
