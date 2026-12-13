@@ -8,6 +8,8 @@
 
 Live sound
 
+[Blazhevich in the words of trombonists](https://blazhevich.tech/en/listen.html#voices) · [Video](https://blazhevich.tech/en/listen.html#videos)
+
 ## Audio
 
 ### Caleb Lambert’s recordings
@@ -72,7 +74,65 @@ The tuba branch of the legacy: six etudes in a new edition with piano, about 17 
 
 - [Blazhevich: Neue Etüden für Bass- und Kontrabasstuba (EP, 2026)Spotify](https://open.spotify.com/album/7wNGRKxQxRgraeue6ajUom)
 
+## Blazhevich in the words of trombonists
+
+### Andrew Glendening
+
+Getting ready for the Clef Studies
+
+“Many of us have done battle with the time honored Blazhevich Clef Studies either as a student, teacher or both.”
+
+The first studies use only a few positions. Once all positions and keys come into play, younger students can find the jump daunting. Glendening explains how Brad Edwards’s Before Blazhevich bridges that gap.
+
+[Read the Online Trombone Journal review](https://www.trombone.org/reviews/view.php?id=224)
+
+### David Vining
+
+Two trombones in a lesson
+
+“This list is by no means exhaustive, but these are some that I find myself turning to often.”
+
+Vining includes Blazhevich’s Concert Duets among his favourites. Playing alongside a teacher gives students a chance to listen closely and match pitch, style and note lengths.
+
+[Read “Duets” on Trombonetools](https://trombonetools.com/duets)
+
+[Brian Wilson’s recording of all 38 duets · International Trombone Association](https://trombone.net/newsitem/complete-blazhevich-concert-duets-for-two-trombones-now-available-on-youtube)
+
+### David Vining
+
+Echoes of the studies
+
+“…its melodies could easily have come from the Clef Studies”
+
+Vining hears a familiar voice in the Musical Impromptu. In just 51 measures, the ensemble moves from a march through a lyrical episode to the finale. The score calls for twelve trombones or ten trombones and two tubas.
+
+[Read the review of the Musical Impromptu](https://www.trombone.org/reviews/view.php?id=249)
+
+### Douglas Yeo
+
+From the Bolshoi to Boston
+
+“Raichman played alongside Vladislav Blazhevich in the Bolshoi Theater Orchestra in Moscow…”
+
+Writing about the Boston Symphony Orchestra’s trombone section, Yeo traces Jacob Raichman’s career back to Moscow. Raichman joined the Boston section in 1927.
+
+[Read the article in The Last Trombone](https://thelasttrombone.com/2020/10/02/joannes-rochut-the-boston-symphony-and-his-trombone)
+
 ## Video
+
+- [Brian Wilson · all 38 Concert DuetsYouTube](https://youtube.com/playlist?list=PLoicqoIlTClY27_iZAIfgLDqiMCylSQuL)
+
+- [Alexander Burdiss · play along with Duet No. 4YouTube](https://www.youtube.com/watch?v=cFV9o7uTJZ8)
+
+- [Miriam Snyder and Margaret Halbig · Concert Piece No. 5YouTube](https://www.youtube.com/watch?v=MoIwgLkhI64)
+
+- [Hao Guo · another reading of Concert Piece No. 5YouTube](https://www.youtube.com/watch?v=ahg_C753VZw)
+
+- [Hao Guo · Concerto No. 2YouTube](https://www.youtube.com/watch?v=-5f5isB_45k)
+
+- [Jonathan Randazzo · Clef Studies No. 56YouTube](https://www.youtube.com/watch?v=u6OwsW1AadI)
+
+- [Cristina Cutts · a lesson on Tuba Study No. 23YouTube](https://www.youtube.com/watch?v=l8gQqMZIYqE)
 
 - [Joseph Alessi masterclass excerptBreathing and sound production; ends with a Blazhevich etude per the channel’s description, 2024 · YouTube (may not open from Russia)](https://youtu.be/49jCax1C9YU)
 
