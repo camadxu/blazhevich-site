@@ -1,0 +1,216 @@
+{
+ "groups": {
+  "ru": [
+   {
+    "title": "Жизнь и биография",
+    "items": [
+     "s1",
+     "s2",
+     "s8",
+     "s12"
+    ]
+   },
+   {
+    "title": "Сочинения и издания",
+    "items": [
+     "s3",
+     "s6",
+     "s10"
+    ]
+   },
+   {
+    "title": "Школы и педагоги",
+    "items": [
+     "s5",
+     "s7",
+     "s9"
+    ]
+   },
+   {
+    "title": "Райхман и Бостон",
+    "items": [
+     "s4"
+    ]
+   },
+   {
+    "title": "Иллюстрации",
+    "items": [
+     "s11"
+    ]
+   }
+  ],
+  "en": [
+   {
+    "title": "Life and biography",
+    "items": [
+     "s1",
+     "s2",
+     "s8",
+     "s9"
+    ]
+   },
+   {
+    "title": "Works and editions",
+    "items": [
+     "s3",
+     "s6"
+    ]
+   },
+   {
+    "title": "Schools and teachers",
+    "items": [
+     "s5",
+     "s7"
+    ]
+   },
+   {
+    "title": "Raichman and Boston",
+    "items": [
+     "s4",
+     "s10"
+    ]
+   },
+   {
+    "title": "Moscow orchestra · illustrations",
+    "items": [
+     "s12",
+     "s11"
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "s1",
+   "ru": {
+    "number": 1,
+    "html": "<a href=\"https://www.mosconsv.ru/ru/groups/11202\">Московская консерватория — история кафедры медных духовых инструментов</a>; <a href=\"https://www.mosconsv.ru/ru/person/131869\">персоналия Х. И. Борка</a>."
+   },
+   "en": {
+    "number": 1,
+    "html": "Moscow Conservatory, <a href=\"https://www.mosconsv.ru/ru/groups/11202\">history of the brass department</a> and <a href=\"https://www.mosconsv.ru/ru/person/131869\">Bork’s personal file</a> (Russian)."
+   }
+  },
+  {
+   "id": "s2",
+   "ru": {
+    "number": 2,
+    "html": "<a href=\"https://ru.wikipedia.org/wiki/Блажевич,_Владислав_Михайлович\">Википедия (рус.): Блажевич</a>; <a href=\"https://en.wikipedia.org/wiki/Vladislav_Blazhevich\">Wikipedia (англ.)</a> и <a href=\"https://en.wikipedia.org/wiki/List_of_compositions_by_Vladislav_Blazhevich\">список сочинений</a>. Ранняя биография в английской статье ссылается на: А. Г. Харламов, «Blazhevich: His life and work», ITA Journal, т. 36, № 3, 2008, с. 30–34."
+   },
+   "en": {
+    "number": 2,
+    "html": "Wikipedia: <a href=\"https://en.wikipedia.org/wiki/Vladislav_Blazhevich\">Vladislav Blazhevich</a> and <a href=\"https://en.wikipedia.org/wiki/List_of_compositions_by_Vladislav_Blazhevich\">list of compositions</a>; the early life cites A. G. Kharlamov, “Blazhevich: His life and work,” ITA Journal 36/3 (2008), 30–34."
+   }
+  },
+  {
+   "id": "s3",
+   "ru": {
+    "number": 3,
+    "html": "A. Kharlamov, <a href=\"https://www.jayfriedman.net/blazhevich-the-history-of-selected-works/\">Blazhevich: The History of Selected Works</a> и <a href=\"https://www.jayfriedman.net/blazhevich-destiny-of-works-in-the-west/\">Destiny of Works in the West</a> (блог Джея Фридмана, 2009). Главы диссертации Харламова (Северо-Западный университет, 2005)."
+   },
+   "en": {
+    "number": 3,
+    "html": "A. Kharlamov, <a href=\"https://www.jayfriedman.net/blazhevich-the-history-of-selected-works/\">The History of Selected Works</a> and <a href=\"https://www.jayfriedman.net/blazhevich-destiny-of-works-in-the-west/\">Destiny of Works in the West</a> (2009); chapters of Kharlamov’s dissertation (Northwestern University, 2005)."
+   }
+  },
+  {
+   "id": "s4",
+   "ru": {
+    "number": 4,
+    "html": "D. Yeo, <a href=\"https://www.yeodoug.com/Yeo_ITAJ_January_2025_Joannes_Rochut.pdf\">«Joannès Rochut…», ITA Journal, январь 2025</a>, с. 74 и далее, примеч. 159–194 (опирается на архив Бостонского симфонического оркестра и интервью дочери Райхмана, 1994); <a href=\"https://thelasttrombone.com/2020/10/02/joannes-rochut-the-boston-symphony-and-his-trombone/\">The Last Trombone, 2020</a>; <a href=\"https://thelasttrombone.com/2025/01/\">The Last Trombone, январь 2025</a>."
+   },
+   "en": {
+    "number": 4,
+    "html": "D. Yeo, <a href=\"https://www.yeodoug.com/Yeo_ITAJ_January_2025_Joannes_Rochut.pdf\">“Joannès Rochut…”, ITA Journal, January 2025</a>, pp. 74 ff., notes 159–194 (based on the Boston Symphony Orchestra archive and an interview with Raichman’s daughter, 1994); <a href=\"https://thelasttrombone.com/2020/10/02/joannes-rochut-the-boston-symphony-and-his-trombone/\">The Last Trombone, 2020</a>; <a href=\"https://thelasttrombone.com/2025/01/\">The Last Trombone, January 2025</a>."
+   }
+  },
+  {
+   "id": "s5",
+   "ru": {
+    "number": 5,
+    "html": "Википедия: <a href=\"https://ru.wikipedia.org/wiki/Борк,_Христофор_Иванович\">Борк</a>, <a href=\"https://ru.wikipedia.org/wiki/Рейхе,_Евгений_Адольфович\">Рейхе</a>, <a href=\"https://ru.wikipedia.org/wiki/Коршунов,_Николай_Сергеевич\">Коршунов</a>. Энциклопедия Санкт-Петербургской консерватории: <a href=\"https://www.conservatory.ru/esweb/kozlov-akim-alekseevich-1908-1992\">Козлов</a>, <a href=\"https://www.conservatory.ru/esweb/venglovskiy-viktor-fyodorovich-1926-1994\">Венгловский</a>."
+   },
+   "en": {
+    "number": 5,
+    "html": "Wikipedia (Russian): <a href=\"https://ru.wikipedia.org/wiki/Борк,_Христофор_Иванович\">Bork</a>, <a href=\"https://ru.wikipedia.org/wiki/Рейхе,_Евгений_Адольфович\">Reiche</a>, <a href=\"https://ru.wikipedia.org/wiki/Коршунов,_Николай_Сергеевич\">Korshunov</a>; Saint Petersburg Conservatory encyclopedia: <a href=\"https://www.conservatory.ru/esweb/kozlov-akim-alekseevich-1908-1992\">A. Kozlov</a>, <a href=\"https://www.conservatory.ru/esweb/venglovskiy-viktor-fyodorovich-1926-1994\">V. Venglovsky</a>; <a href=\"https://conservatory.ru/x-letka/ads/vypusk-1942-goda-orkestrovye-dukhovye-i-udarnye-instrumenty\">class of 1942</a> (Russian)."
+   }
+  },
+  {
+   "id": "s6",
+   "ru": {
+    "number": 6,
+    "html": "C. Lambert, <a href=\"https://static1.squarespace.com/static/5f68ca3f4f54480b7bf578b0/t/5f6a4799bd059e17895aa1db/1600800678933/The+Solo+Trombone+Works+of+Vladislav+Blazhevich.pdf\">The Solo Trombone Works of Vladislav Blazhevich</a>, Университет Айовы, 2020; <a href=\"https://www.caleblambertlowbrass.com/blazhevich-recording-project\">Blazhevich Recording Project</a>."
+   },
+   "en": {
+    "number": 6,
+    "html": "C. Lambert, <a href=\"https://static1.squarespace.com/static/5f68ca3f4f54480b7bf578b0/t/5f6a4799bd059e17895aa1db/1600800678933/The+Solo+Trombone+Works+of+Vladislav+Blazhevich.pdf\">The Solo Trombone Works of Vladislav Blazhevich</a>, University of Iowa, 2020; <a href=\"https://www.caleblambertlowbrass.com/blazhevich-recording-project\">Blazhevich Recording Project</a>."
+   }
+  },
+  {
+   "id": "s7",
+   "ru": {
+    "number": 7,
+    "html": "<a href=\"https://www.gnesin.ru/mediateka/metodicheskie_materialy/metodicheskie_posobiya/maslov_dukhovaya_shkola\">Музыкальное училище имени Гнесиных: «К истории московской духовой исполнительской школы»</a>; <a href=\"https://www.classon.ru/lib/catalog/blazhevich/\">classON</a>."
+   },
+   "en": {
+    "number": 7,
+    "html": "Gnesin Music College, <a href=\"https://www.gnesin.ru/mediateka/metodicheskie_materialy/metodicheskie_posobiya/maslov_dukhovaya_shkola\">history of the Moscow wind school</a>; <a href=\"https://www.classon.ru/lib/catalog/blazhevich/\">classON</a> (Russian)."
+   }
+  },
+  {
+   "id": "s8",
+   "ru": {
+    "number": 8,
+    "html": "<a href=\"http://web.archive.org/web/20250515121712/https://www.krugosvet.ru/enc/kultura_i_obrazovanie/muzyka/BLAZHEVICH_VLADISLAV_MIHALOVICH.html\">Энциклопедия «Кругосвет»</a>. <em class=\"st st-no\">оригинал не открывается: домен припаркован</em>; текст прочитан в Web Archive (снимок 15 мая 2025). Годы в Большом театре, Персимфансе и на кафедре совпадают с [1], [2] и [7]. Сведение об оркестре фабрики «Гознак» (с 1920 года) в архивной копии есть; другими прочитанными источниками оно не подтверждено. Датировка концертов 1934–1940 годами в этой же копии расходится с [2] и [6] и в текст не взята."
+   },
+   "en": {
+    "number": 8,
+    "html": "<a href=\"http://web.archive.org/web/20250515121712/https://www.krugosvet.ru/enc/kultura_i_obrazovanie/muzyka/BLAZHEVICH_VLADISLAV_MIHALOVICH.html\">Krugosvet encyclopedia</a> (Russian). <em class=\"st st-no\">the original domain is parked</em>; the text was read in the Web Archive (snapshot 15 May 2025). The Bolshoi, Persimfans and chair dates match [1], [2] and [7]. The Goznak factory band (from 1920) appears in the archived copy and is not confirmed by the other sources read. The same copy dates the concertos 1934–1940, which contradicts [2] and [6]; that dating is not used in the text."
+   }
+  },
+  {
+   "id": "s9",
+   "ru": {
+    "number": 9,
+    "html": "А. Штильман, <a href=\"https://www.litres.ru/book/artur-shtilman/v-bolshom-teatre-i-metropoliten-opera-gody-zhizni-v-moskve-11961952/chitat-onlayn/\">«В Большом театре и Метрополитен-опера»</a> (фрагмент о Райхмане); список преподавателей Санкт-Петербургской консерватории в Циклопедии (домен приостановлен, архивной копии нет; по состоянию на 8 ноября 2026 Волков в этом списке отсутствовал); <a href=\"https://conservatory.ru/x-letka/ads/vypusk-1942-goda-orkestrovye-dukhovye-i-udarnye-instrumenty\">выпуск 1942 года</a>. <em class=\"st st-ok\">прочитаны 8 ноября 2026</em>"
+   },
+   "en": {
+    "number": 9,
+    "html": "A. Shtilman, <a href=\"https://www.litres.ru/book/artur-shtilman/v-bolshom-teatre-i-metropoliten-opera-gody-zhizni-v-moskve-11961952/chitat-onlayn/\">In the Bolshoi Theatre and the Metropolitan Opera</a> (fragment on Raichman, Russian). The Cyclowiki list of St. Petersburg Conservatory teachers is no longer online (domain suspended; no archive snapshot). As of 8 November 2026 Volkov was absent from that list."
+   }
+  },
+  {
+   "id": "s10",
+   "ru": {
+    "number": 10,
+    "html": "J. M. Thompson, <a href=\"https://trombone.net/resources-events/reviews-list/review/?reviewid=1706\">рецензия на «School for Trombone in Clefs» (East-West)</a>, ITA Journal 39:1, 2011, со списком американских изданий; <a href=\"https://trombone.org/reviews/view.php?id=224\">Online Trombone Journal — рецензия на сборник «Before Blazhevich»</a>; библиотечная запись <a href=\"https://vaara.finna.fi/Record/vaarakirjastot.11126370\">«Studies in Clefs», IMC, 1957</a>. <em class=\"st st-ok\">прочитаны 8 ноября 2026</em>"
+   },
+   "en": {
+    "number": 10,
+    "html": "J. M. Thompson, <a href=\"https://trombone.net/resources-events/reviews-list/review/?reviewid=1706\">review of “School for Trombone in Clefs” (East-West)</a>, ITA Journal 39:1, 2011, with a list of American editions; <a href=\"https://trombone.org/reviews/view.php?id=224\">Online Trombone Journal — review of “Before Blazhevich”</a>; library record of <a href=\"https://vaara.finna.fi/Record/vaarakirjastot.11126370\">“Studies in Clefs”, IMC, 1957</a>. <em class=\"st st-ok\">read 8 November 2026</em>"
+   }
+  },
+  {
+   "id": "s11",
+   "ru": {
+    "number": 11,
+    "html": "Иллюстрации (Wikimedia Commons): <a href=\"https://commons.wikimedia.org/wiki/File:VM_Blazhevich_1903_Portrait_w-Signature.jpg\">фотография 1903 года с автографом (основа портрета; сама фотография — в биографии, глава «Консерватория и класс Борка»)</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Bolshoi_Theatre_1905.jpg\">Большой театр, около 1905</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Moscow_Cnservatory_1940-e.JPG\">Московская консерватория, 1940-е</a>. Шапка страницы «Московская тромбоновая школа» — коллаж из двух последних снимков на фоне нарисованной площади; так здания рядом не снимали."
+   },
+   "en": {
+    "number": 11,
+    "html": "Illustrations (Wikimedia Commons): <a href=\"https://commons.wikimedia.org/wiki/File:VM_Blazhevich_1903_Portrait_w-Signature.jpg\">the 1903 photograph with autograph</a> (the basis of the portrait; the photograph itself is in the biography), <a href=\"https://commons.wikimedia.org/wiki/File:Bolshoi_Theatre_1905.jpg\">the Bolshoi Theatre, about 1905</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Moscow_Cnservatory_1940-e.JPG\">the Moscow Conservatory, 1940s</a>. The Moscow school page header is a collage of the last two shots against a painted square; the buildings were not photographed side by side like that."
+   }
+  },
+  {
+   "id": "s12",
+   "ru": {
+    "number": 12,
+    "html": "«Вечерняя Москва»: Е. Пятунина, В. Богданов, <a href=\"https://vm.ru/society/114265-trubachi-pod-zvuki-marsha-bojcy-vyhodili-na-ulicy-stolicy\">«Трубачи. Под звуки марша бойцы выходили на улицы столицы»</a>, 17 октября 2012; Е. Пятунина, <a href=\"https://vm.ru/society/551256-orkestr-nashej-pamyati\">«Оркестр нашей памяти»</a>, 9 ноября 2017. <em class=\"st st-ok\">прочитаны 9 ноября 2026</em>"
+   },
+   "en": {
+    "number": 12,
+    "html": "<i>Vechernyaya Moskva</i>: E. Pyatunina, V. Bogdanov, <a href=\"https://vm.ru/society/114265-trubachi-pod-zvuki-marsha-bojcy-vyhodili-na-ulicy-stolicy\">“Trumpeters”</a>, 17 October 2012; E. Pyatunina, <a href=\"https://vm.ru/society/551256-orkestr-nashej-pamyati\">“The orchestra of our memory”</a>, 9 November 2017 (Russian). Read 9 November 2026."
+   }
+  }
+ ]
+}

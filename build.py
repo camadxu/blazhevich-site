@@ -375,6 +375,155 @@ def validate_concerts(registry):
 
 validate_concerts(CONCERTS)
 
+# ---------------- Реестр персон: data/entities/persons.json ----------------
+# Персоны школы — учителя, ученики, исполнители. Пока из реестра берутся только авторитетные
+# ID для sameAs в JSON-LD; на этапе 2 из него же собираются страницы /people/. Схема, правила
+# заполнения и дата сверки ID — data/entities/README.md.
+PERSONS_PATH = ROOT / 'data' / 'entities' / 'persons.json'
+PERSONS = json.loads(PERSONS_PATH.read_text(encoding='utf-8')) if PERSONS_PATH.exists() else []
+PERSON_ROLE = {'trombonist', 'tubist', 'composer', 'conductor', 'teacher'}
+PERSON_SCHOOL = {'moscow', 'petersburg', 'usa', 'europe'}
+PERSON_AUTHORITY = {   # ключ: (регулярное выражение значения, шаблон постоянного адреса)
+    'wikidata': (r'Q\d+', 'https://www.wikidata.org/wiki/{}'),
+    'viaf': (r'\d{6,22}', 'https://viaf.org/viaf/{}'),
+    'gnd': (r'[1-9][\dX]{6,11}', 'https://d-nb.info/gnd/{}'),
+    'lccn': (r'[a-z]{1,3}\d{6,10}', 'https://id.loc.gov/authorities/names/{}.html'),
+    'isni': (r'\d{15}[\dX]', 'https://isni.org/isni/{}'),
+    'musicbrainz': (r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}',
+                    'https://musicbrainz.org/artist/{}'),
+}
+PERSONS_BY_ID = {p['id']: p for p in PERSONS if isinstance(p, dict) and p.get('id')}
+PERSON_DATE = re.compile(r'\d{4}(?:-\d{2}-\d{2})?')
+
+
+def validate_persons(registry):
+    """Реестр персон не молча ломает страницу: ID, даты, роли и парные связи проверяются сборкой."""
+    seen = set()
+    for p in registry:
+        pid = p.get('id', '')
+        if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', pid):
+            raise SystemExit(f'data/entities/persons.json: плохой id {pid!r} (нужен латинский slug)')
+        if pid in seen:
+            raise SystemExit(f'data/entities/persons.json: дублируется id {pid!r}')
+        seen.add(pid)
+        for field in ('name', 'name_en', 'bio', 'bio_en'):
+            if not p.get(field):
+                raise SystemExit(f'data/entities/persons.json: у записи {pid!r} пусто поле {field}')
+        roles = p.get('roles') or []
+        if not roles or not set(roles) <= PERSON_ROLE:
+            raise SystemExit(f'data/entities/persons.json: {pid!r}: роли {roles!r} не из {sorted(PERSON_ROLE)}')
+        schools = p.get('schools') or []
+        if not schools or not set(schools) <= PERSON_SCHOOL:
+            raise SystemExit(f'data/entities/persons.json: {pid!r}: школы {schools!r} не из {sorted(PERSON_SCHOOL)}')
+        for field in ('born', 'died'):
+            value = p.get(field, '')
+            if value and not PERSON_DATE.fullmatch(value):
+                raise SystemExit(f'data/entities/persons.json: {pid!r}: {field}={value!r} — нужен ГГГГ или ГГГГ-ММ-ДД')
+            if value and len(value) == 10:
+                try:
+                    datetime.date.fromisoformat(value)
+                except ValueError:
+                    raise SystemExit(f'data/entities/persons.json: {pid!r}: {field}={value!r} — такой даты нет')
+        if p.get('born') and p.get('died') and p['born'] > p['died']:
+            raise SystemExit(f'data/entities/persons.json: {pid!r}: died раньше born')
+        for field in ('teacher', 'students'):
+            for other in p.get(field) or []:
+                if other == pid:
+                    raise SystemExit(f'data/entities/persons.json: {pid!r} ссылается сам на себя в {field}')
+                if other not in PERSONS_BY_ID:
+                    raise SystemExit(f'data/entities/persons.json: {pid!r}: {field}={other!r} — такой персоны нет')
+        for authority, value in (p.get('authority') or {}).items():
+            pattern, _ = PERSON_AUTHORITY.get(authority, (None, None))
+            if not pattern:
+                raise SystemExit(f'data/entities/persons.json: {pid!r}: неизвестный авторитетный ID {authority!r}')
+            if not re.fullmatch(pattern, str(value)):
+                raise SystemExit(f'data/entities/persons.json: {pid!r}: {authority}={value!r} не похож на ID')
+    for p in registry:   # связи «педагог → ученик» обязаны быть парными
+        for student in p.get('students') or []:
+            if p['id'] not in (PERSONS_BY_ID[student].get('teacher') or []):
+                raise SystemExit(f'data/entities/persons.json: {p["id"]} → {student} в students, '
+                                 f'но у {student} этого педагога нет в teacher')
+        for teacher in p.get('teacher') or []:
+            if p['id'] not in (PERSONS_BY_ID[teacher].get('students') or []):
+                raise SystemExit(f'data/entities/persons.json: {p["id"]} → {teacher} в teacher, '
+                                 f'но у {teacher} этого ученика нет в students')
+    if registry and 'blazhevich' not in {p.get('id') for p in registry}:
+        raise SystemExit('data/entities/persons.json: нет записи blazhevich — от неё зависит разметка сайта')
+
+
+validate_persons(PERSONS)
+
+# ---------------- Реестр источников: data/entities/sources.json ----------------
+# Библиография «О проекте» живёт в данных, а не в разметке: в src/ остаётся маркер
+# <!--source-groups-->. Нумерация у RU и EN своя (так подписано на английской странице),
+# поэтому id источника один на обе версии, а номер, группа и текст пункта — свои у каждого
+# языка. Схема — data/entities/README.md.
+SOURCES_PATH = ROOT / 'data' / 'entities' / 'sources.json'
+SOURCES = (json.loads(SOURCES_PATH.read_text(encoding='utf-8')) if SOURCES_PATH.exists()
+           else {'groups': {'ru': [], 'en': []}, 'items': []})
+SOURCES_BY_ID = {s['id']: s for s in SOURCES.get('items', []) if isinstance(s, dict) and s.get('id')}
+SOURCE_LANGS = ('ru', 'en')
+
+
+def validate_sources(registry):
+    """Библиография не молча теряет пункт: id, номера по языкам и группы проверяются сборкой."""
+    if not SOURCES_BY_ID:
+        return
+    numbers = {lang: {} for lang in SOURCE_LANGS}
+    for sid, item in SOURCES_BY_ID.items():
+        if not re.fullmatch(r's\d+', sid):
+            raise SystemExit(f'data/entities/sources.json: плохой id {sid!r} (нужен s1, s2, …)')
+        for lang in SOURCE_LANGS:
+            entry = item.get(lang) or {}
+            number, text = entry.get('number'), entry.get('html')
+            if not isinstance(number, int) or number < 1:
+                raise SystemExit(f'data/entities/sources.json: {sid} [{lang}]: нет номера')
+            if not text:
+                raise SystemExit(f'data/entities/sources.json: {sid} [{lang}]: пустой текст пункта')
+            if '<li' in text or '</li>' in text:
+                raise SystemExit(f'data/entities/sources.json: {sid} [{lang}]: в тексте пункта не должно быть <li>')
+            if number in numbers[lang]:
+                raise SystemExit(f'data/entities/sources.json: {lang}: номер {number} у {sid} и {numbers[lang][number]}')
+            numbers[lang][number] = sid
+        for url in re.findall(r'href="([^"]+)"', item['ru']['html'] + item['en']['html']):
+            if not url.startswith(('https://', 'http://')):
+                raise SystemExit(f'data/entities/sources.json: {sid}: ссылка {url!r} должна быть http(s)')
+    for lang in SOURCE_LANGS:
+        groups = (registry.get('groups') or {}).get(lang) or []
+        placed = [sid for g in groups for sid in g.get('items') or []]
+        if not groups or not placed:
+            raise SystemExit(f'data/entities/sources.json: нет групп для языка {lang}')
+        if sorted(numbers[lang]) != list(range(1, len(numbers[lang]) + 1)):
+            raise SystemExit(f'data/entities/sources.json: {lang}: номера должны идти подряд с 1')
+        if sorted(placed) != sorted(SOURCES_BY_ID) or len(placed) != len(set(placed)):
+            raise SystemExit(f'data/entities/sources.json: {lang}: каждый источник должен стоять в группах ровно один раз')
+        for g in groups:
+            if not g.get('title'):
+                raise SystemExit(f'data/entities/sources.json: {lang}: у группы нет заголовка')
+            for sid in g.get('items') or []:
+                if sid not in SOURCES_BY_ID:
+                    raise SystemExit(f'data/entities/sources.json: {lang}: группа «{g["title"]}» ссылается на {sid}, которого нет')
+
+
+validate_sources(SOURCES)
+
+
+def sources_render(h, lang):
+    """Список источников на «О проекте»: пункты и группы из реестра вместо разметки в src/."""
+    if not SOURCES_BY_ID:
+        return h
+    if h.count('<!--source-groups-->') != 1:
+        raise SystemExit(f'about [{lang}]: в исходнике страницы нет единственного маркера <!--source-groups-->')
+    e = lambda t: html.escape(str(t), quote=False)
+    out = '<div class="src-groups">\n'
+    for group in SOURCES['groups'][lang]:
+        out += f'      <section class="src-group"><h4>{e(group["title"])}</h4><ol class="sources">\n'
+        for sid in group['items']:
+            entry = SOURCES_BY_ID[sid][lang]
+            out += f'        <li id="{sid}" value="{entry["number"]}">{entry["html"]}</li>\n'
+        out += '      </ol></section>\n'
+    return h.replace('<!--source-groups-->', out + '    </div>')
+
 def concerts_table_rows(lang):
     """Строки таблицы концертов: 4-я колонка — пояснение из реестра и чип записи, если она есть."""
     e = lambda t: html.escape(str(t), quote=False)
@@ -577,9 +726,15 @@ FOOTER_RU = lambda: site_footer('ru')
 FOOTER_EN = lambda: site_footer('en')
 
 # ---------------- JSON-LD: разметка для поисковиков (только в публичной сборке, адреса абсолютные) ----------------
+def person_authority_urls(pid):
+    """Постоянные адреса авторитетных записей персоны для sameAs — из data/entities/persons.json."""
+    authority = (PERSONS_BY_ID.get(pid) or {}).get('authority') or {}
+    return [PERSON_AUTHORITY[k][1].format(authority[k]) for k in PERSON_AUTHORITY if k in authority]
+
 PERSON_SAME_AS = ['https://ru.wikipedia.org/wiki/Блажевич,_Владислав_Михайлович',
                   'https://en.wikipedia.org/wiki/Vladislav_Blazhevich',
-                  'https://imslp.org/wiki/Category:Blazhevich,_Vladislav']
+                  'https://imslp.org/wiki/Category:Blazhevich,_Vladislav',
+                  *person_authority_urls('blazhevich')]
 CRUMBS = {  # страница: цепочка «хлебных крошек» (подпись, адрес от корня сайта)
     'moscow.html': [('Главная', ''), ('Школа и традиция', 'schools.html'), ('Московская тромбоновая школа', 'moscow.html')],
     'leningrad.html': [('Главная', ''), ('Школа и традиция', 'schools.html'), ('Ленинградская тромбоновая школа', 'leningrad.html')],
@@ -870,6 +1025,8 @@ for f, (ss, _, _) in PAGES.items():
     for s_ in ([] if f == 'shelf.html' else ss):   # «Полка» собирается из данных, у неё нет исходника в src/
         for i in ids_in(sec(s_)):
             id_page[i] = (f, s_)
+for sid in SOURCES_BY_ID:   # якоря #s1…#s12 остаются на «О проекте», хотя список собирается из реестра
+    id_page[sid] = ('about.html', 'about')
 # старые якоря одностраничника: куда теперь ведёт каждый раздел (ссылки из контента и стабы).
 # «В США» переехала в досье us-schools.html; якорь #usa появляется вместе с главой.
 OLD_RU = {'scores': 'works.html', 'concertos': 'works.html#concertos', 'listen': 'listen.html',
@@ -881,8 +1038,12 @@ nav = ''.join(f'<a href="{"index.html#biography" if i == "biography" else i + ".
 HUB_N = {f'{i}.html': n for n, (i, _, _) in enumerate(HUB_RU)}   # номер страницы в порядке разделов 01–05
 for f, (ss, title, desc) in PAGES.items():
     par = PARENT_RU.get(f)
-    parts = ([] if f == 'shelf.html' else   # «Полка» собирается из данных, у неё нет исходника в src/
-             [work_render(sec(s_), 'ru') if f == 'works.html' else sec(s_) for s_ in ss])
+    def ru_part(s_):   # у страниц с данными (Труды, О проекте) секцию собирает реестр
+        h = sec(s_)
+        if f == 'works.html':
+            return work_render(h, 'ru')
+        return sources_render(h, 'ru') if f == 'about.html' else h
+    parts = [] if f == 'shelf.html' else [ru_part(s_) for s_ in ss]   # «Полка» собирается из данных, у неё нет исходника в src/
     en_href = 'en/index.html' if f == 'index.html' else f'en/{f}'
     if f == 'index.html':   # витрина: первый экран, вступление, биография + полоса «Школы», лента
         hdr = header(nav, '<a class="lang" href="en/index.html" hreflang="en" lang="en">EN</a>', 'index.html', hero_page=True)
@@ -954,6 +1115,8 @@ if need - set(en_secs):
     raise SystemExit(f'В src/en/page.html нет секций: {", ".join(sorted(need - set(en_secs)))}')
 if 'works' in en_secs:
     en_secs['works'] = work_render(en_secs['works'], 'en', '../')
+if 'about' in en_secs:
+    en_secs['about'] = sources_render(en_secs['about'], 'en')
 id_page_en = {}
 for f_, (ss_, _, _) in EN_PAGES.items():
     for s_ in ss_:
