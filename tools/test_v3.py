@@ -104,11 +104,11 @@ for pg in ['index.html',*HUB,'moscow.html','leningrad.html','us-schools.html','e
  assert 'property="og:image" content=' in _s and 'og:image:alt' in _s,pg
 for pg,img in [('works.html','og-works.jpg'),('moscow.html','og-moscow.jpg'),('us-schools.html','og-us-schools.jpg')]:
  for pre in ('','en/'):assert img in (ROOT/'site'/pre/pg).read_text(),pre+pg
-# sitemap: адреса считаются, а не зашиты — 18 основных страниц (вместе с «Полкой»), индекс ленты и по адресу на выпуск
+# sitemap: адреса считаются, а не зашиты — 22 основные страницы (включая контакты и условия), индекс ленты и по адресу на выпуск
 _sm=(ROOT/'site'/'sitemap.xml').read_text()
 _urls=re.findall(r'<loc>([^<]+)</loc>',_sm)
 _news=[p for p in (ROOT/'data'/'news').glob('*.json') if p.stem[:4].isdigit()]
-assert len(_urls)==18+(1 if _news else 0)+len(_news) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
+assert len(_urls)==22+(1 if _news else 0)+len(_news) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
 assert 'biography.html' not in _sm
 # hreflang в sitemap повторяет языковые пары из <head> тех же страниц (ru, en, x-default)
 _dom=os.environ.get('BLZ_DOMAIN','https://blazhevich.tech').rstrip('/')
