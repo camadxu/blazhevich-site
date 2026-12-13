@@ -1,12 +1,145 @@
 {
  "release": "2026-12-13",
- "generated_at": "2026-12-13T08:27:36Z",
+ "generated_at": "2026-12-13T09:52:48Z",
  "counts": {
   "fetched": 0,
-  "kept": 3,
+  "kept": 11,
   "dropped_dupes": 0
  },
  "items": [
+  {
+   "title": "Этюд № 60: как скрыть работу кулисы",
+   "url": "https://blazhevich.tech/listen.html#texas-60",
+   "source": "Обновления сайта",
+   "lang": "ru",
+   "published": "2026-12-13",
+   "summary": "В такте 36 си, ля и соль играют на второй позиции, но кулиса не остаётся на месте. Перевели фрагмент американского разбора и разобрали, как сохранить певучесть на спуске.",
+   "instruments": [
+    "trombone"
+   ],
+   "kinds": [],
+   "score": 11,
+   "cluster": [
+    {
+     "url": "https://cincoranchcougarband.com/wp-content/uploads/2019/07/2019-trombone-all-state.pdf",
+     "source": "Оригинал на английском"
+    }
+   ],
+   "id": "2026-12-13-04"
+  },
+  {
+   "title": "Туба: как сыграть короткую ноту полным звуком",
+   "url": "https://blazhevich.tech/listen.html#texas-tuba",
+   "source": "Обновления сайта",
+   "lang": "ru",
+   "published": "2026-12-13",
+   "summary": "Этюды № 17 и 16 Блажевича в программе прослушиваний Техаса. Чем различаются два пунктирных рисунка и как услышать арпеджио в быстром пассаже? Перевод фрагмента и разбор по тактам.",
+   "instruments": [
+    "tuba"
+   ],
+   "kinds": [],
+   "score": 10,
+   "cluster": [
+    {
+     "url": "https://www.tmea.org/band/audition-material/etudes/",
+     "source": "Оригинал на английском"
+    }
+   ],
+   "id": "2026-12-13-05"
+  },
+  {
+   "title": "Анатолий Скобелев. Слышать всю группу",
+   "url": "https://blazhevich.tech/leningrad.html#skobelev-profile",
+   "source": "Обновления сайта",
+   "lang": "ru",
+   "published": "2026-12-13",
+   "summary": "От первых ансамблей в классе Страутмана до квартета Большого театра. В очерке — воспоминания Алексея Левашкина и записи Скобелева с учителем и коллегами.",
+   "instruments": [
+    "trombone"
+   ],
+   "kinds": [],
+   "score": 9,
+   "cluster": [],
+   "id": "2026-12-13-06"
+  },
+  {
+   "title": "«Тяжёлый комплекс» Щербинина: два варианта занятий",
+   "url": "https://blazhevich.tech/moscow.html#heavy-routine",
+   "source": "Обновления сайта",
+   "lang": "ru",
+   "published": "2026-12-13",
+   "summary": "Зачем после громкой гаммы играть тихую с отрывом мундштука? Разбираем последовательность упражнений и объясняем, что проверить по записи.",
+   "instruments": [
+    "trombone",
+    "tuba"
+   ],
+   "kinds": [],
+   "score": 8,
+   "cluster": [],
+   "id": "2026-12-13-07"
+  },
+  {
+   "title": "Как вернуться к игре после нагрузки и подготовиться к выходу на сцену",
+   "url": "https://blazhevich.tech/schools.html#practice-guide",
+   "source": "Обновления сайта",
+   "lang": "ru",
+   "published": "2026-12-13",
+   "summary": "В мастерской тромбониста — возвращение к занятиям, уход за кожей губ и подготовка к первому вступлению. Отдельно разобрали, что известно о L-карнитине.",
+   "instruments": [
+    "trombone",
+    "tuba"
+   ],
+   "kinds": [],
+   "score": 7,
+   "cluster": [],
+   "id": "2026-12-13-08"
+  },
+  {
+   "title": "Блажевич и Шостакович: о чём говорят даты рукописей",
+   "url": "https://blazhevich.tech/works.html#style-dates",
+   "source": "Обновления сайта",
+   "lang": "ru",
+   "published": "2026-12-13",
+   "summary": "Сопоставили датировки двух концертов Блажевича и Первой симфонии Шостаковича. Прямого свидетельства о влиянии одного композитора на другого пока нет.",
+   "instruments": [
+    "trombone"
+   ],
+   "kinds": [],
+   "score": 6,
+   "cluster": [],
+   "id": "2026-12-13-09"
+  },
+  {
+   "title": "На нотной полке: квартет и два переложения для духового состава",
+   "url": "https://blazhevich.tech/shelf.html#shelf-lyden-quartet",
+   "source": "Обновления сайта",
+   "lang": "ru",
+   "published": "2026-12-13",
+   "summary": "Добавили три издания Cherry Classics: квартет по этюдам в ключах, Концертную пьесу № 5 и Второй концерт. У каждой записи есть ссылка на издателя.",
+   "instruments": [
+    "trombone"
+   ],
+   "kinds": [],
+   "score": 5,
+   "cluster": [],
+   "id": "2026-12-13-10"
+  },
+  {
+   "title": "Как занимаются по Блажевичу в США и Японии",
+   "url": "https://blazhevich.tech/listen.html#world-practice",
+   "source": "Обновления сайта",
+   "lang": "ru",
+   "published": "2026-12-13",
+   "summary": "Подкаст Ноа Гладстоуна, рекомендации Канзасского университета и шесть видео с этюдами для тенор-тромбона, бас-тромбона и тубы.",
+   "instruments": [
+    "trombone",
+    "tuba"
+   ],
+   "kinds": [],
+   "score": 4,
+   "cluster": [],
+   "id": "2026-12-13-11"
+  },
   {
    "title": "Какие ноты Яков Райхман увёз в Бостон?",
    "url": "https://blazhevich.tech/us-schools.html#usa",
