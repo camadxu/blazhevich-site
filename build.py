@@ -117,7 +117,9 @@ HUB_RU = [('works', 'Труды', 'Каталог: 13 концертов, шко
           ('about', 'О проекте', 'Источники, права на изображения и принципы работы')]
 NAV_RU = [(i, t) for i, t, _ in HUB_RU]
 # английские зеркала есть у всех страниц, кроме витрины (у неё — en/index.html)
-EN_TWINS = {'works.html', 'listen.html', 'schools.html', 'about.html', 'shelf.html',
+from archive_info import EMAIL, MAIL, INFO, footer_links
+
+EN_TWINS = {*INFO['ru'], 'works.html', 'listen.html', 'schools.html', 'about.html', 'shelf.html',
             'moscow.html', 'leningrad.html', 'us-schools.html'}
 # досье-подстраницы: крошка ведёт на родительский раздел, в меню подсвечен он же
 PARENT_RU = {f: ('schools', 'Школа и традиция') for f in ('moscow.html', 'leningrad.html', 'us-schools.html')}
@@ -510,7 +512,7 @@ def site_footer(lang):
             f'  <div class="foot-col" role="navigation" aria-label="{T["nav"]}"><h2>{T["s"]}</h2><ul class="foot-secs">{secs}</ul></div>\n'
             f'  <div class="foot-col"><h2>{T["d"]}</h2><ul><li><a href="moscow.html">{T["m"]}</a></li><li><a href="leningrad.html">{T["l"]}</a></li><li><a href="us-schools.html">{T["u"]}</a></li></ul>'
             f'<h2>{T["o"]}</h2><ul><li>{T["other"]}</li></ul></div>\n'
-            f'  <p class="foot-fine">{T["fine"]}</p>\n'
+            f'  <p class="foot-fine">{T["fine"]}<br>{footer_links(lang)}</p>\n'
             '</div></footer>\n')
 
 # ---- типографика русских страниц ----
@@ -562,18 +564,24 @@ def jsonld(path, lang, url, title, desc):
               'birthDate': '1881-08-15', 'deathDate': '1942-04-10',
               'jobTitle': 'Тромбонист, педагог, композитор' if ru else 'Trombonist, teacher, composer',
               'sameAs': PERSON_SAME_AS}
-    g = []
-    if path in ('index.html', 'en/index.html'):
+    name = path.removeprefix('en/')
+    kind = {'contact.html': 'ContactPage', 'about.html': 'AboutPage',
+            'works.html': 'CollectionPage', 'listen.html': 'CollectionPage',
+            'schools.html': 'CollectionPage', 'shelf.html': 'CollectionPage'}.get(name, 'WebPage')
+    wp = {'@type': kind, '@id': f'{url}#page', 'url': url, 'name': title, 'description': desc,
+          'inLanguage': lang, 'isPartOf': {'@id': f'{DOM}/#website'}}
+    g = [wp]
+    if not path.startswith('news/') and name not in INFO[lang]:
+        wp['about'] = {'@id': person['@id']}
+        g.append(person)
+    if name == 'index.html':
         g.append({'@type': 'WebSite', '@id': f'{DOM}/#website', 'url': f'{DOM}/', 'name': 'Blazhevich',
                   'inLanguage': ['ru', 'en'], 'about': {'@id': person['@id']}})
-        g.append(person)
-    else:
-        wp = {'@type': 'WebPage', '@id': f'{url}#page', 'url': url, 'name': title, 'description': desc,
-              'inLanguage': lang, 'isPartOf': {'@id': f'{DOM}/#website'}}
-        if path.startswith('news/'):   # лента — новости медных, а не страница о Блажевиче
-            g.append(wp)
-        else:
-            g += [{**wp, 'about': {'@id': person['@id']}}, person]
+    if name in ('index.html', 'contact.html'):
+        contact = {'@type': 'ContactPoint', '@id': f'{DOM}/#contact', 'email': EMAIL,
+                   'url': f'{DOM}/contact.html', 'contactType': 'Corrections and rights inquiries'}
+        wp['mainEntity' if name == 'contact.html' else 'mentions'] = {'@id': contact['@id']}
+        g.append(contact)
     if path in ('works.html', 'en/works.html'):   # список концертов живёт на странице «Трудов»
         items = []
         for n, key, date in concerto_rows(lang):
@@ -588,6 +596,7 @@ def jsonld(path, lang, url, title, desc):
         g.append({'@type': 'ItemList', '@id': f'{url}#concertos-list',
                   'name': '13 концертов для тромбона' if ru else 'The 13 trombone concertos',
                   'numberOfItems': len(items), 'itemListElement': items})
+        wp['mainEntity'] = {'@id': f'{url}#concertos-list'}
     if path in CRUMBS:
         g.append({'@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': i, 'name': n_, 'item': f'{DOM}/{u}'} for i, (n_, u) in enumerate(CRUMBS[path], 1)]})
@@ -962,9 +971,29 @@ for f, (title, desc) in EN_DOSSIERS.items():
     body = relink(body, f, id_page_en, OLD_EN)
     (OUT / 'en' / f).write_text(page('en', title, desc, f'en/{f}', '../', en_words(body), FONTS_EN, FOOTER_EN()))
 
+for lang, folder, prefix, menu in [('ru', '', '', nav), ('en', 'en/', '../', nav_en)]:
+    ru = lang == 'ru'
+    other = 'en' if ru else 'ru'
+    for name, (title, desc, text) in INFO[lang].items():
+        twin = ('en/' if ru else '../') + name
+        switch = f'<a class="lang" href="{twin}" hreflang="{other}" lang="{other}">{other.upper()}</a>'
+        section = (f'<section id="{name[:-5]}" class="block"><div class="wrap">'
+                   f'<div class="section-head"><h2>{title}</h2><div class="eyebrow">{desc}</div></div>'
+                   f'<div class="about"><div><p>{text}</p></div><div class="about-credit"><p>{MAIL}</p></div></div>'
+                   '</div></section>')
+        body = (header(menu, switch, 'index.html', skip_text='Перейти к содержимому' if ru else 'Skip to content')
+                + '<main id="main">' + inner(section, 'Разделы' if ru else 'Sections') + '</main>')
+        fonts = f'<link rel="stylesheet" href="{prefix}assets/{FONTS_FILE}">'
+        (OUT / folder / name).write_text(page(lang, title + ' — Blazhevich', desc, folder + name, prefix,
+                                              body if ru else en_words(body), fonts, site_footer(lang)))
+
+from archive_markdown import export
+export(OUT, DOM or 'https://blazhevich.tech', EN_TWINS)
+
 if a.release:
     today = datetime.date.fromisoformat(a.lastmod).isoformat() if a.lastmod else datetime.date.today().isoformat()
     urls = [''] + [f for f in PAGES if f != 'index.html'] + ['en/', 'en/shelf.html'] + [f'en/{f}' for f in (*EN_PAGES, *EN_DOSSIERS)]
+    urls += [prefix + name for prefix in ('', 'en/') for name in INFO['ru']]
     def sitemap_url(u, lastmod):
         """Адрес + языковые пары (hreflang), те же, что в <head> страницы; для поисковиков без обхода HTML."""
         row = f'  <url><loc>{DOM}/{u}</loc><lastmod>{lastmod}</lastmod>'

@@ -40,6 +40,26 @@ RedirectMatch 301 ^/en/usa\.html$ /en/us-schools.html
 RedirectMatch 301 ^/biography\.html$ /index.html#biography
 RedirectMatch 301 ^/en/biography\.html$ /en/index.html#biography
 
+# Markdown only when explicitly requested first; ordinary browser requests stay HTML.
+<IfModule mod_mime.c>
+  AddType text/markdown .md
+  AddCharset UTF-8 .md .txt
+  <IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP:Accept} ^text/markdown\s*(,|$) [NC]
+    RewriteRule ^(en/)?(index\.html)?$ $1index.md [L]
+  </IfModule>
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "^index\.(html|md)$">
+    Header merge Vary Accept
+    Header add Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  </FilesMatch>
+  <FilesMatch "\.md$">
+    Header set Cache-Control "private, no-store"
+  </FilesMatch>
+</IfModule>
+
 # ---------- кэш ----------
 # LiteSpeed на Hostinger кэширует HTML и после деплоя отдаёт старую страницу
 # (так тест-сайт два дня показывал удалённый раздел). Кэш выключаем здесь,
