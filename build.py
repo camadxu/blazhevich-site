@@ -453,6 +453,77 @@ def validate_persons(registry):
 
 validate_persons(PERSONS)
 
+# ---------------- Реестр источников: data/entities/sources.json ----------------
+# Библиография «О проекте» живёт в данных, а не в разметке: в src/ остаётся маркер
+# <!--source-groups-->. Нумерация у RU и EN своя (так подписано на английской странице),
+# поэтому id источника один на обе версии, а номер, группа и текст пункта — свои у каждого
+# языка. Схема — data/entities/README.md.
+SOURCES_PATH = ROOT / 'data' / 'entities' / 'sources.json'
+SOURCES = (json.loads(SOURCES_PATH.read_text(encoding='utf-8')) if SOURCES_PATH.exists()
+           else {'groups': {'ru': [], 'en': []}, 'items': []})
+SOURCES_BY_ID = {s['id']: s for s in SOURCES.get('items', []) if isinstance(s, dict) and s.get('id')}
+SOURCE_LANGS = ('ru', 'en')
+
+
+def validate_sources(registry):
+    """Библиография не молча теряет пункт: id, номера по языкам и группы проверяются сборкой."""
+    if not SOURCES_BY_ID:
+        return
+    numbers = {lang: {} for lang in SOURCE_LANGS}
+    for sid, item in SOURCES_BY_ID.items():
+        if not re.fullmatch(r's\d+', sid):
+            raise SystemExit(f'data/entities/sources.json: плохой id {sid!r} (нужен s1, s2, …)')
+        for lang in SOURCE_LANGS:
+            entry = item.get(lang) or {}
+            number, text = entry.get('number'), entry.get('html')
+            if not isinstance(number, int) or number < 1:
+                raise SystemExit(f'data/entities/sources.json: {sid} [{lang}]: нет номера')
+            if not text:
+                raise SystemExit(f'data/entities/sources.json: {sid} [{lang}]: пустой текст пункта')
+            if '<li' in text or '</li>' in text:
+                raise SystemExit(f'data/entities/sources.json: {sid} [{lang}]: в тексте пункта не должно быть <li>')
+            if number in numbers[lang]:
+                raise SystemExit(f'data/entities/sources.json: {lang}: номер {number} у {sid} и {numbers[lang][number]}')
+            numbers[lang][number] = sid
+        for url in re.findall(r'href="([^"]+)"', item['ru']['html'] + item['en']['html']):
+            if not url.startswith(('https://', 'http://')):
+                raise SystemExit(f'data/entities/sources.json: {sid}: ссылка {url!r} должна быть http(s)')
+    for lang in SOURCE_LANGS:
+        groups = (registry.get('groups') or {}).get(lang) or []
+        placed = [sid for g in groups for sid in g.get('items') or []]
+        if not groups or not placed:
+            raise SystemExit(f'data/entities/sources.json: нет групп для языка {lang}')
+        if sorted(numbers[lang]) != list(range(1, len(numbers[lang]) + 1)):
+            raise SystemExit(f'data/entities/sources.json: {lang}: номера должны идти подряд с 1')
+        if sorted(placed) != sorted(SOURCES_BY_ID) or len(placed) != len(set(placed)):
+            raise SystemExit(f'data/entities/sources.json: {lang}: каждый источник должен стоять в группах ровно один раз')
+        for g in groups:
+            if not g.get('title'):
+                raise SystemExit(f'data/entities/sources.json: {lang}: у группы нет заголовка')
+            for sid in g.get('items') or []:
+                if sid not in SOURCES_BY_ID:
+                    raise SystemExit(f'data/entities/sources.json: {lang}: группа «{g["title"]}» ссылается на {sid}, которого нет')
+
+
+validate_sources(SOURCES)
+
+
+def sources_render(h, lang):
+    """Список источников на «О проекте»: пункты и группы из реестра вместо разметки в src/."""
+    if not SOURCES_BY_ID:
+        return h
+    if h.count('<!--source-groups-->') != 1:
+        raise SystemExit(f'about [{lang}]: в исходнике страницы нет единственного маркера <!--source-groups-->')
+    e = lambda t: html.escape(str(t), quote=False)
+    out = '<div class="src-groups">\n'
+    for group in SOURCES['groups'][lang]:
+        out += f'      <section class="src-group"><h4>{e(group["title"])}</h4><ol class="sources">\n'
+        for sid in group['items']:
+            entry = SOURCES_BY_ID[sid][lang]
+            out += f'        <li id="{sid}" value="{entry["number"]}">{entry["html"]}</li>\n'
+        out += '      </ol></section>\n'
+    return h.replace('<!--source-groups-->', out + '    </div>')
+
 def concerts_table_rows(lang):
     """Строки таблицы концертов: 4-я колонка — пояснение из реестра и чип записи, если она есть."""
     e = lambda t: html.escape(str(t), quote=False)
@@ -954,6 +1025,8 @@ for f, (ss, _, _) in PAGES.items():
     for s_ in ([] if f == 'shelf.html' else ss):   # «Полка» собирается из данных, у неё нет исходника в src/
         for i in ids_in(sec(s_)):
             id_page[i] = (f, s_)
+for sid in SOURCES_BY_ID:   # якоря #s1…#s12 остаются на «О проекте», хотя список собирается из реестра
+    id_page[sid] = ('about.html', 'about')
 # старые якоря одностраничника: куда теперь ведёт каждый раздел (ссылки из контента и стабы).
 # «В США» переехала в досье us-schools.html; якорь #usa появляется вместе с главой.
 OLD_RU = {'scores': 'works.html', 'concertos': 'works.html#concertos', 'listen': 'listen.html',
@@ -965,8 +1038,12 @@ nav = ''.join(f'<a href="{"index.html#biography" if i == "biography" else i + ".
 HUB_N = {f'{i}.html': n for n, (i, _, _) in enumerate(HUB_RU)}   # номер страницы в порядке разделов 01–05
 for f, (ss, title, desc) in PAGES.items():
     par = PARENT_RU.get(f)
-    parts = ([] if f == 'shelf.html' else   # «Полка» собирается из данных, у неё нет исходника в src/
-             [work_render(sec(s_), 'ru') if f == 'works.html' else sec(s_) for s_ in ss])
+    def ru_part(s_):   # у страниц с данными (Труды, О проекте) секцию собирает реестр
+        h = sec(s_)
+        if f == 'works.html':
+            return work_render(h, 'ru')
+        return sources_render(h, 'ru') if f == 'about.html' else h
+    parts = [] if f == 'shelf.html' else [ru_part(s_) for s_ in ss]   # «Полка» собирается из данных, у неё нет исходника в src/
     en_href = 'en/index.html' if f == 'index.html' else f'en/{f}'
     if f == 'index.html':   # витрина: первый экран, вступление, биография + полоса «Школы», лента
         hdr = header(nav, '<a class="lang" href="en/index.html" hreflang="en" lang="en">EN</a>', 'index.html', hero_page=True)
@@ -1038,6 +1115,8 @@ if need - set(en_secs):
     raise SystemExit(f'В src/en/page.html нет секций: {", ".join(sorted(need - set(en_secs)))}')
 if 'works' in en_secs:
     en_secs['works'] = work_render(en_secs['works'], 'en', '../')
+if 'about' in en_secs:
+    en_secs['about'] = sources_render(en_secs['about'], 'en')
 id_page_en = {}
 for f_, (ss_, _, _) in EN_PAGES.items():
     for s_ in ss_:
