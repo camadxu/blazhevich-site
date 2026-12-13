@@ -20,7 +20,8 @@
   • favicon — один data-URI SVG без пробелов во всех файлах, включая 404.html;
   • на страницах нет служебных пометок реестра (data/works.md) и ссылок на известные мёртвые сайты;
   • реестры сущностей (data/entities/): уникальные id, ссылки на произведения, персон и записи не висят,
-    у каждого своего файла на «Трудах» есть блок «Источник · Права · Как цитировать»;
+    у каждого своего файла на «Трудах» есть блок «Источник · Права · Как цитировать», а постоянный адрес
+    файла в нём совпадает с notes_url и ведёт на канонический домен по https (в черновой сборке — относительный);
   • ссылки, не отличимые от текста цветом, подчёркнуты; отдельные цели — не меньше 24 px;
   • CSP из .deploy/htaccess: форма директив, хэш каждого инлайн-скрипта сборки; HSTS с includeSubDomains.
 Внешние ссылки (<a href="https://…">) только перечисляются; их доступность не проверяется.
@@ -327,6 +328,13 @@ for _name, _keys in (('works.html', ('Источник', 'Права', 'Как �
     if not (SITE / _name).is_file():
         continue
     _page = (SITE / _name).read_text(encoding='utf-8')
+    # Постоянный адрес в цитате сверяется целиком: домен — с canonical этой же страницы, путь — с notes_url.
+    # В черновой сборке без --domain canonical нет, адрес относительный — тогда проверяется только путь.
+    _canon = re.search(r'<link rel="canonical" href="([^"]+)"', _page)
+    _origin = ''
+    if _canon:
+        _u0 = urlsplit(_canon.group(1))
+        _origin = f'{_u0.scheme}://{_u0.netloc}'
     for _w in _works:
         if not _w.get('notes_url'):
             continue
@@ -335,8 +343,21 @@ for _name, _keys in (('works.html', ('Источник', 'Права', 'Как �
             errors.append(f'{_name}: нет блока «Источник · Права · Как цитировать» у файла {_w["id"]}')
             continue
         errors += [f'{_name}: в блоке цитирования {_w["id"]} нет «{key}»' for key in _keys if f'<b>{key}</b>' not in _m.group(1)]
-        if _w['notes_url'].rsplit('/', 1)[-1] not in _m.group(1):
+        _addr = re.search(r'<span class="cite-url">([^<]+)</span>', _m.group(1))
+        if not _addr:
             errors.append(f'{_name}: в цитате {_w["id"]} нет адреса файла')
+        else:
+            _u = urlsplit(_addr.group(1))
+            _path = unquote(_u.path).lstrip('/')
+            if _path.startswith('../'):   # черновая сборка en/: адрес относительный
+                _path = _path[3:]
+            if _path != _w['notes_url']:
+                errors.append(f'{_name}: в цитате {_w["id"]} адрес файла не совпадает с notes_url')
+            if _u.scheme or _u.netloc:
+                if _u.scheme != 'https':
+                    errors.append(f'{_name}: в цитате {_w["id"]} адрес файла не по https')
+                elif _origin and f'{_u.scheme}://{_u.netloc}' != _origin:
+                    errors.append(f'{_name}: в цитате {_w["id"]} адрес файла вне канонического домена')
         if re.search(r'<b>(?:Права|Rights)</b>\s*</p>', _m.group(1)):
             errors.append(f'{_name}: в блоке цитирования {_w["id"]} пустой статус прав')
 

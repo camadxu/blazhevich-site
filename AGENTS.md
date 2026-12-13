@@ -22,6 +22,7 @@
    python build.py
    python tools/check_site.py
    python tools/test_v3.py
+   python tools/test_cite_address.py   # адрес файла в блоке цитирования: нужна сборка
    python tools/test_library_gate.py   # только если менялся src/library/: нужен локальный PHP
    ```
    Все команды обязаны пройти без ошибок. `tools/test_library_gate.py` запускается на собранном `site/` и требует PHP (портативный, без установки; без PHP — провал, а не «SKIPPED», потому что CI этот тест не запускает). `test_v3.py` нужно запускать сразу после сборки с теми же аргументами `--release/--domain/--lastmod` (или задать их через `BLZ_DOMAIN`/`BLZ_LASTMOD`) — он проверяет воспроизводимость пересборкой.
