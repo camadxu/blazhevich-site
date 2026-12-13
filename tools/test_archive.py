@@ -27,7 +27,9 @@ for link in re.findall(r'\]\((https?://[^)]+)\)', index):
     assert (site / urlsplit(link).path.lstrip('/')).is_file(), link
 assert 'BlazhevichВладислав' not in (site / 'index.md').read_text(encoding='utf-8')
 rules = (site.parent / '.deploy' / 'htaccess').read_text(encoding='utf-8')
-assert 'Header merge Vary Accept' in rules and '</llms.txt>' in rules
+assert 'Header merge Vary Accept' in rules
+# Хостинг сохраняет обратные слеши перед кавычками в заголовке Link.
+assert 'Header add Link "</llms.txt>; rel=describedby"' in map(str.strip, rules.splitlines())
 assert 'AddType text/markdown .md' in rules
 accept = re.search(r'RewriteCond %\{HTTP:Accept\} (\S+) \[NC\]', rules)
 assert accept
