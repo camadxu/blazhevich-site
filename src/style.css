@@ -536,6 +536,11 @@ html:not(.js) #top-bar.on-hero{position:sticky;top:0}
 .file-row .file-links{display:flex;flex-wrap:wrap;gap:var(--s-4);margin:0}
 .file-row .file-links a{color:var(--accent);font-weight:600;text-decoration-thickness:1px;text-underline-offset:.15em}
 .file-row p:not(.file-name):not(.file-links){margin:0;color:var(--muted)}
+/* блок «Источник · Права · Как цитировать» — один шаблон на весь сайт (data/entities/editions.json) */
+.cite{display:grid;gap:2px;margin-top:var(--s-2);padding-top:var(--s-3);border-top:1px solid var(--line);font-size:var(--t-small)}
+.cite p{margin:0;color:var(--muted)}
+.cite b{font-weight:600;color:var(--ink);margin-right:var(--s-2)}
+.cite .cite-url{overflow-wrap:anywhere}
 
 /* надпись и кнопки на первом экране лежат на снимке: под ними мягкая бумажная подложка, чтобы буквы не путались с фасадом */
 .hero-copy{position:relative}
