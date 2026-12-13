@@ -76,4 +76,16 @@ F minor. A scan from the China Conservatory of Music with no publisher data (3 p
 
 Doctoral essay, University of Iowa, 2020. 44 pages; not a score. | University of Iowa, 2020 | Link only: the author’s text, 2020 | [PDF on the author’s site](https://static1.squarespace.com/static/5f68ca3f4f54480b7bf578b0/t/5f6a4799bd059e17895aa1db/1600800678933/The+Solo+Trombone+Works+of+Vladislav+Blazhevich.pdf)
 
+| Three Studies for Trombone Quartet
+
+Karl Lyden draws on Clef Studies Nos. 54, 56 and 64. The publisher links to his performance. | Cherry Classics Music | Commercial edition, link only | [Publisher](https://cherryclassics.com/products/blazhevich-three-etudes-for-trombone-quartet)
+
+| Concert Piece No. 5 for Solo Trombone and Concert Band
+
+Coy’s concert band arrangement, distinct from Concerto No. 5. | Cherry Classics Music | Commercial edition, link only | [Publisher](https://cherryclassics.com/collections/solos/products/blazhevich-concerto-piece-no-5-for-solo-trombone-wind-ensemble)
+
+| Concerto No. 2 for Solo Trombone and Wind Ensemble
+
+Castronovo’s arrangement replaces piano accompaniment with wind ensemble. | Cherry Classics Music | Commercial edition, link only | [Publisher](https://cherryclassics.com/products/blazhevich-concerto-no-2-for-solo-trombone-concert-band)
+
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)

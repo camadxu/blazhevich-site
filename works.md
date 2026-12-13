@@ -162,6 +162,30 @@
 
 [Открыть PDF · 63 стр.](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
 
+### Три этюда для квартета тромбонов
+
+Переложение
+
+Карл Лайден использует материал этюдов в ключах № 54, 56 и 64. На странице издателя есть запись.
+
+[У издателя](https://cherryclassics.com/products/blazhevich-three-etudes-for-trombone-quartet)
+
+### Концертная пьеса № 5 с духовым оркестром
+
+Переложение
+
+Переложение Coy для солиста и духового оркестра. Не путать с Концертом № 5.
+
+[У издателя](https://cherryclassics.com/collections/solos/products/blazhevich-concerto-piece-no-5-for-solo-trombone-wind-ensemble)
+
+### Концерт № 2 для тромбона с духовым ансамблем
+
+Переложение
+
+Переложение Castronovo. Для выступления с духовым составом вместо фортепиано.
+
+[У издателя](https://cherryclassics.com/products/blazhevich-concerto-no-2-for-solo-trombone-concert-band)
+
 ## Исследования
 
 ### Caleb Lambert — The Solo Trombone Works of Vladislav Blazhevich
@@ -172,9 +196,27 @@
 
 [PDF на сайте автора](https://static1.squarespace.com/static/5f68ca3f4f54480b7bf578b0/t/5f6a4799bd059e17895aa1db/1600800678933/The+Solo+Trombone+Works+of+Vladislav+Blazhevich.pdf)
 
+[Блажевич и Шостакович · ноты и записи](https://blazhevich.tech/works.html#style-dates)
+
 Что ещё издано, где лежит файл и что охраняется, — на отдельной странице.
 
 [Полка тромбониста](https://blazhevich.tech/shelf.html)
+
+## Блажевич и Шостакович. Что известно о датах
+
+[Андрей Харламов](https://jayfriedman.net/blazhevich-the-history-of-selected-works) сообщает об авторской дате 1924 на рукописях концертов № 2 и 9. [Издательство DSCH](https://shostakovich.ru/268ru) датирует работу над Первой симфонией Шостаковича февралем 1924 — июлем 1925 года и упоминает ранний автограф 1923 года. В партитуре три тромбона. Когда именно были написаны их партии, эти даты не говорят.
+
+В концерте один тромбон ведёт сольную линию, в симфонии три инструмента могут составить аккорд. Сравнивая их звучание, попробуйте отделить сходство тембра от сходства мелодий: пропойте фразы без инструмента. Документированного высказывания музыканта, прямо сравнивающего стили двух авторов, мы пока не нашли. Совпадение дат не доказывает влияния.
+
+### От нот к записи
+
+[Концерт № 2 с фортепиано, издание 1933 года](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf) · [Другие концерты: записи Ламберта № 1, 3 и 4](https://www.caleblambertlowbrass.com/blazhevich-recording-project) · [Переложение для духового состава](https://blazhevich.tech/shelf.html#shelf-concerto-two-winds).
+
+В американских программах 1972–2013 годов, исследованных [Джеем Дэниелом Робертсом, с. 27 и 32](https://keep.lib.asu.edu/items/154198), среди сольных сочинений Блажевича чаще всего встречалась Концертная пьеса № 5. Это не Пятый концерт. [Издание для тромбона с духовым оркестром](https://blazhevich.tech/shelf.html#shelf-piece-five-band).
+
+### Как один этюд становится квартетом
+
+[Карл Лайден: запись трёх этюдов](https://www.youtube.com/watch?v=4nLpGZLw2IE) · [Ноты квартета](https://blazhevich.tech/shelf.html#shelf-lyden-quartet). Сначала следите за темой, затем за тем, что делают остальные голоса в паузах мелодии.
 
 ## Файлы для скачивания
 
