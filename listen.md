@@ -8,6 +8,8 @@
 
 Живое звучание
 
+[Мир о Блажевиче](https://blazhevich.tech/listen.html#voices) · [Видео](https://blazhevich.tech/listen.html#videos)
+
 ## Аудио
 
 ### Записи Калеба Ламберта
@@ -72,7 +74,73 @@ Neue Etüden für Bass- und Kontrabasstuba · EP, 2026
 
 - [Blazhevich: Neue Etüden für Bass- und Kontrabasstuba (EP, 2026)Spotify](https://open.spotify.com/album/7wNGRKxQxRgraeue6ajUom)
 
+## Мир о Блажевиче
+
+### Эндрю Гленденинг
+
+Как подступиться к «Школе»
+
+«Многим из нас довелось сражаться с испытанными временем этюдами Блажевича в ключах — в роли ученика, преподавателя или и того и другого».
+
+“Many of us have done battle with the time honored Blazhevich Clef Studies either as a student, teacher or both.”
+
+Первые этюды ограничены несколькими позициями. А когда в ход идут все позиции и тональности, юному тромбонисту приходится решать сразу слишком много задач. Так Гленденинг объясняет, зачем Брэд Эдвардс написал подготовительный сборник Before Blazhevich.
+
+[Рецензия в Online Trombone Journal](https://www.trombone.org/reviews/view.php?id=224)
+
+### Дэвид Вайнинг
+
+Два тромбона на уроке
+
+«Список далеко не полный, но к этим сборникам я часто возвращаюсь».
+
+“This list is by no means exhaustive, but these are some that I find myself turning to often.”
+
+Среди них — «Концертные дуэты» Блажевича. Вайнинг играет вместе с учеником: тот слышит, как партнёр ведёт фразу, и учится согласовывать с ним строй и длину нот.
+
+[Заметка «Дуэты» на Trombonetools](https://trombonetools.com/duets)
+
+[О записи всех 38 дуэтов Брайаном Уилсоном · International Trombone Association](https://trombone.net/newsitem/complete-blazhevich-concert-duets-for-two-trombones-now-available-on-youtube)
+
+### Дэвид Вайнинг
+
+Этюды в музыке для ансамбля
+
+«…его мелодии вполне могли бы быть взяты из „Школы в ключах“».
+
+“…its melodies could easily have come from the Clef Studies”
+
+Так Вайнинг описывает знакомый почерк Блажевича в «Музыкальном экспромте». Всего за 51 такт ансамбль успевает перейти от марша к лирическому эпизоду и финалу. Пьесу могут сыграть двенадцать тромбонов или десять тромбонов и две тубы.
+
+[Рецензия на «Музыкальный экспромт»](https://www.trombone.org/reviews/view.php?id=249)
+
+### Дуглас Йео
+
+Из Большого театра в Бостон
+
+«Райхман играл вместе с Владиславом Блажевичем в оркестре Большого театра в Москве…»
+
+“Raichman played alongside Vladislav Blazhevich in the Bolshoi Theater Orchestra in Moscow…”
+
+В истории тромбоновой группы Бостонского симфонического оркестра Йео прослеживает московскую связь Якова Райхмана. В бостонский оркестр Райхман пришёл в 1927 году.
+
+[Статья в The Last Trombone](https://thelasttrombone.com/2020/10/02/joannes-rochut-the-boston-symphony-and-his-trombone)
+
 ## Видео
+
+- [Брайан Уилсон · все 38 концертных дуэтовYouTube](https://youtube.com/playlist?list=PLoicqoIlTClY27_iZAIfgLDqiMCylSQuL)
+
+- [Александр Бёрдисс · сыграйте вместе дуэт № 4YouTube](https://www.youtube.com/watch?v=cFV9o7uTJZ8)
+
+- [Мириам Снайдер и Маргарет Хэлбиг · Концертная пьеса № 5YouTube](https://www.youtube.com/watch?v=MoIwgLkhI64)
+
+- [Хао Го · Концертная пьеса № 5YouTube](https://www.youtube.com/watch?v=ahg_C753VZw)
+
+- [Хао Го · Концерт № 2YouTube](https://www.youtube.com/watch?v=-5f5isB_45k)
+
+- [Джонатан Рандаццо · этюд № 56 из «Школы в ключах»YouTube](https://www.youtube.com/watch?v=u6OwsW1AadI)
+
+- [Кристина Каттс · разбор этюда № 23 для тубыYouTube](https://www.youtube.com/watch?v=l8gQqMZIYqE)
 
 - [Фрагмент мастер-класса Джозефа АлессиДыхание и подача звука; по описанию канала, завершается этюдом Блажевича, 2024 · YouTube (в России может не открываться)](https://youtu.be/49jCax1C9YU)
 
