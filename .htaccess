@@ -53,7 +53,7 @@ RedirectMatch 301 ^/en/biography\.html$ /en/index.html#biography
 <IfModule mod_headers.c>
   <FilesMatch "^index\.(html|md)$">
     Header merge Vary Accept
-    Header add Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    Header add Link "</llms.txt>; rel=describedby"
   </FilesMatch>
   <FilesMatch "\.md$">
     Header set Cache-Control "private, no-store"
