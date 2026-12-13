@@ -1,0 +1,33 @@
+# Blazhevich
+
+> Independent bilingual archive about Vladislav Blazhevich (1881–1942), trombonist, teacher and composer. Biography, scores, recordings and sources.
+
+Corrections and rights inquiries: tbn@blazhevich.blazhevich.tech
+
+## Русский
+
+- [Blazhevich — Владислав Блажевич: тромбон, ноты, история](https://blazhevich.tech/index.md)
+- [О проекте — Blazhevich](https://blazhevich.tech/about.md)
+- [Контакты — Blazhevich](https://blazhevich.tech/contact.md)
+- [Ленинградская тромбоновая школа — Blazhevich](https://blazhevich.tech/leningrad.md)
+- [Слушать Блажевича — записи и видео](https://blazhevich.tech/listen.md)
+- [Московская тромбоновая школа — Blazhevich](https://blazhevich.tech/moscow.md)
+- [Школа и традиция — две школы русского тромбона](https://blazhevich.tech/schools.md)
+- [Полка тромбониста — Blazhevich](https://blazhevich.tech/shelf.md)
+- [Условия использования — Blazhevich](https://blazhevich.tech/terms.md)
+- [Американские школы тромбона — Blazhevich](https://blazhevich.tech/us-schools.md)
+- [Труды Блажевича — концерты, школы, этюды](https://blazhevich.tech/works.md)
+
+## English
+
+- [Vladislav Blazhevich — trombone](https://blazhevich.tech/en/index.md)
+- [About the project — Blazhevich](https://blazhevich.tech/en/about.md)
+- [Contact — Blazhevich](https://blazhevich.tech/en/contact.md)
+- [The Leningrad trombone school — Blazhevich](https://blazhevich.tech/en/leningrad.md)
+- [Listen to Blazhevich — Blazhevich](https://blazhevich.tech/en/listen.md)
+- [The Moscow trombone school — Blazhevich](https://blazhevich.tech/en/moscow.md)
+- [The Moscow and St Petersburg trombone schools — Blazhevich](https://blazhevich.tech/en/schools.md)
+- [Trombonist’s shelf — Blazhevich](https://blazhevich.tech/en/shelf.md)
+- [Terms of use — Blazhevich](https://blazhevich.tech/en/terms.md)
+- [American trombone schools — Blazhevich](https://blazhevich.tech/en/us-schools.md)
+- [Works by Vladislav Blazhevich — Blazhevich](https://blazhevich.tech/en/works.md)
