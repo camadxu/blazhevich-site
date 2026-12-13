@@ -375,6 +375,84 @@ def validate_concerts(registry):
 
 validate_concerts(CONCERTS)
 
+# ---------------- Реестр персон: data/entities/persons.json ----------------
+# Персоны школы — учителя, ученики, исполнители. Пока из реестра берутся только авторитетные
+# ID для sameAs в JSON-LD; на этапе 2 из него же собираются страницы /people/. Схема, правила
+# заполнения и дата сверки ID — data/entities/README.md.
+PERSONS_PATH = ROOT / 'data' / 'entities' / 'persons.json'
+PERSONS = json.loads(PERSONS_PATH.read_text(encoding='utf-8')) if PERSONS_PATH.exists() else []
+PERSON_ROLE = {'trombonist', 'tubist', 'composer', 'conductor', 'teacher'}
+PERSON_SCHOOL = {'moscow', 'petersburg', 'usa', 'europe'}
+PERSON_AUTHORITY = {   # ключ: (регулярное выражение значения, шаблон постоянного адреса)
+    'wikidata': (r'Q\d+', 'https://www.wikidata.org/wiki/{}'),
+    'viaf': (r'\d{6,22}', 'https://viaf.org/viaf/{}'),
+    'gnd': (r'[1-9][\dX]{6,11}', 'https://d-nb.info/gnd/{}'),
+    'lccn': (r'[a-z]{1,3}\d{6,10}', 'https://id.loc.gov/authorities/names/{}.html'),
+    'isni': (r'\d{15}[\dX]', 'https://isni.org/isni/{}'),
+    'musicbrainz': (r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}',
+                    'https://musicbrainz.org/artist/{}'),
+}
+PERSONS_BY_ID = {p['id']: p for p in PERSONS if isinstance(p, dict) and p.get('id')}
+PERSON_DATE = re.compile(r'\d{4}(?:-\d{2}-\d{2})?')
+
+
+def validate_persons(registry):
+    """Реестр персон не молча ломает страницу: ID, даты, роли и парные связи проверяются сборкой."""
+    seen = set()
+    for p in registry:
+        pid = p.get('id', '')
+        if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', pid):
+            raise SystemExit(f'data/entities/persons.json: плохой id {pid!r} (нужен латинский slug)')
+        if pid in seen:
+            raise SystemExit(f'data/entities/persons.json: дублируется id {pid!r}')
+        seen.add(pid)
+        for field in ('name', 'name_en', 'bio', 'bio_en'):
+            if not p.get(field):
+                raise SystemExit(f'data/entities/persons.json: у записи {pid!r} пусто поле {field}')
+        roles = p.get('roles') or []
+        if not roles or not set(roles) <= PERSON_ROLE:
+            raise SystemExit(f'data/entities/persons.json: {pid!r}: роли {roles!r} не из {sorted(PERSON_ROLE)}')
+        schools = p.get('schools') or []
+        if not schools or not set(schools) <= PERSON_SCHOOL:
+            raise SystemExit(f'data/entities/persons.json: {pid!r}: школы {schools!r} не из {sorted(PERSON_SCHOOL)}')
+        for field in ('born', 'died'):
+            value = p.get(field, '')
+            if value and not PERSON_DATE.fullmatch(value):
+                raise SystemExit(f'data/entities/persons.json: {pid!r}: {field}={value!r} — нужен ГГГГ или ГГГГ-ММ-ДД')
+            if value and len(value) == 10:
+                try:
+                    datetime.date.fromisoformat(value)
+                except ValueError:
+                    raise SystemExit(f'data/entities/persons.json: {pid!r}: {field}={value!r} — такой даты нет')
+        if p.get('born') and p.get('died') and p['born'] > p['died']:
+            raise SystemExit(f'data/entities/persons.json: {pid!r}: died раньше born')
+        for field in ('teacher', 'students'):
+            for other in p.get(field) or []:
+                if other == pid:
+                    raise SystemExit(f'data/entities/persons.json: {pid!r} ссылается сам на себя в {field}')
+                if other not in PERSONS_BY_ID:
+                    raise SystemExit(f'data/entities/persons.json: {pid!r}: {field}={other!r} — такой персоны нет')
+        for authority, value in (p.get('authority') or {}).items():
+            pattern, _ = PERSON_AUTHORITY.get(authority, (None, None))
+            if not pattern:
+                raise SystemExit(f'data/entities/persons.json: {pid!r}: неизвестный авторитетный ID {authority!r}')
+            if not re.fullmatch(pattern, str(value)):
+                raise SystemExit(f'data/entities/persons.json: {pid!r}: {authority}={value!r} не похож на ID')
+    for p in registry:   # связи «педагог → ученик» обязаны быть парными
+        for student in p.get('students') or []:
+            if p['id'] not in (PERSONS_BY_ID[student].get('teacher') or []):
+                raise SystemExit(f'data/entities/persons.json: {p["id"]} → {student} в students, '
+                                 f'но у {student} этого педагога нет в teacher')
+        for teacher in p.get('teacher') or []:
+            if p['id'] not in (PERSONS_BY_ID[teacher].get('students') or []):
+                raise SystemExit(f'data/entities/persons.json: {p["id"]} → {teacher} в teacher, '
+                                 f'но у {teacher} этого ученика нет в students')
+    if registry and 'blazhevich' not in {p.get('id') for p in registry}:
+        raise SystemExit('data/entities/persons.json: нет записи blazhevich — от неё зависит разметка сайта')
+
+
+validate_persons(PERSONS)
+
 def concerts_table_rows(lang):
     """Строки таблицы концертов: 4-я колонка — пояснение из реестра и чип записи, если она есть."""
     e = lambda t: html.escape(str(t), quote=False)
@@ -577,9 +655,15 @@ FOOTER_RU = lambda: site_footer('ru')
 FOOTER_EN = lambda: site_footer('en')
 
 # ---------------- JSON-LD: разметка для поисковиков (только в публичной сборке, адреса абсолютные) ----------------
+def person_authority_urls(pid):
+    """Постоянные адреса авторитетных записей персоны для sameAs — из data/entities/persons.json."""
+    authority = (PERSONS_BY_ID.get(pid) or {}).get('authority') or {}
+    return [PERSON_AUTHORITY[k][1].format(authority[k]) for k in PERSON_AUTHORITY if k in authority]
+
 PERSON_SAME_AS = ['https://ru.wikipedia.org/wiki/Блажевич,_Владислав_Михайлович',
                   'https://en.wikipedia.org/wiki/Vladislav_Blazhevich',
-                  'https://imslp.org/wiki/Category:Blazhevich,_Vladislav']
+                  'https://imslp.org/wiki/Category:Blazhevich,_Vladislav',
+                  *person_authority_urls('blazhevich')]
 CRUMBS = {  # страница: цепочка «хлебных крошек» (подпись, адрес от корня сайта)
     'moscow.html': [('Главная', ''), ('Школа и традиция', 'schools.html'), ('Московская тромбоновая школа', 'moscow.html')],
     'leningrad.html': [('Главная', ''), ('Школа и традиция', 'schools.html'), ('Ленинградская тромбоновая школа', 'leningrad.html')],
