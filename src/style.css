@@ -439,7 +439,11 @@ input:disabled,select:disabled{opacity:.6;cursor:not-allowed}
 @media(max-width:820px){.persons,.two-col,.school-links{grid-template-columns:1fr}}
 @media(max-width:620px){
   .conc.plain{min-width:0}
-  .conc.plain td:first-child{white-space:normal;font-size:15px;color:var(--gold)}
+  /* В таблицах школ первая ячейка — имя или период, не номер концерта. */
+  .conc.plain tbody,.conc.plain tr{grid-template-columns:minmax(0,1fr)}
+  .conc.plain tr{row-gap:var(--s-1);overflow-wrap:anywhere}
+  .conc.plain td:last-child{width:auto}
+  .conc.plain td:first-child{grid-row:auto;white-space:normal;font-size:15px;line-height:1.35;color:var(--gold)}
   .conc.plain td:nth-child(3){color:var(--muted);font-size:14px}
   .dossier-tree{padding:var(--s-4)}
 }
