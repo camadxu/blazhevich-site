@@ -19,6 +19,9 @@
     нет скачков через уровень (aria-level учитывается, явный role="heading" на теге — лишний);
   • favicon — один data-URI SVG без пробелов во всех файлах, включая 404.html;
   • на страницах нет служебных пометок реестра (data/works.md) и ссылок на известные мёртвые сайты;
+  • реестры сущностей (data/entities/): уникальные id, ссылки на произведения, персон и записи не висят,
+    у каждого своего файла на «Трудах» есть блок «Источник · Права · Как цитировать», а постоянный адрес
+    файла в нём совпадает с notes_url и ведёт на канонический домен по https (в черновой сборке — относительный);
   • ссылки, не отличимые от текста цветом, подчёркнуты; отдельные цели — не меньше 24 px;
   • CSP из .deploy/htaccess: форма директив, хэш каждого инлайн-скрипта сборки; HSTS с includeSubDomains.
 Внешние ссылки (<a href="https://…">) только перечисляются; их доступность не проверяется.
@@ -285,6 +288,78 @@ for name in ('shelf.html', 'en/shelf.html'):
         if (SITE / name).exists() else None
     if row and re.search('общественное достояние|public domain', row.group(1)):
         errors.append(f'{name}: переложение Cofield (1994) помечено общественным достоянием')
+
+# Реестры сущностей (data/entities/): id не повторяются, ссылки на произведения, персон и записи не висят,
+# у каждого своего файла на «Трудах» стоит блок «Источник · Права · Как цитировать» (data/entities/README.md).
+# Полные правила полей проверяет сборка (validate_editions/validate_recordings); здесь — связи и вывод.
+DATA = pathlib.Path(__file__).resolve().parent.parent / 'data'
+def _registry(name):
+    p = DATA / name
+    return json.loads(p.read_text(encoding='utf-8')) if p.is_file() else []
+_works, _shelf, _concerts = _registry('works.json'), _registry('shelf.json'), _registry('concerts.json')
+_persons, _editions, _recordings = (_registry('entities/persons.json'), _registry('entities/editions.json'),
+                                    _registry('entities/recordings.json'))
+_work_keys = {w['id'] for w in _works} | {f'concerto-{c["number"]}' for c in _concerts} | {it['id'] for it in _shelf}
+_person_ids = {p['id'] for p in _persons}
+_rec_ids, _ed_ids = set(), set()
+for _rec in _recordings:
+    if _rec['id'] in _rec_ids:
+        errors.append(f'data/entities/recordings.json: повторяется id {_rec["id"]}')
+    _rec_ids.add(_rec['id'])
+    errors += [f'data/entities/recordings.json: {_rec["id"]}: персоны {pid} нет в persons.json'
+               for pid in _rec.get('persons') or [] if pid not in _person_ids]
+    errors += [f'data/entities/recordings.json: {_rec["id"]}: произведения {work} нет ни в одном реестре'
+               for work in _rec.get('works') or [] if work not in _work_keys]
+for _ed in _editions:
+    if _ed['id'] in _ed_ids:
+        errors.append(f'data/entities/editions.json: повторяется id {_ed["id"]}')
+    _ed_ids.add(_ed['id'])
+    if _ed.get('work') not in _work_keys:
+        errors.append(f'data/entities/editions.json: {_ed["id"]}: произведения {_ed.get("work")} нет ни в одном реестре')
+_covered = {_ed.get('work') for _ed in _editions}
+errors += [f'data/entities/editions.json: у произведения {w["id"]} нет ни одного издания'
+           for w in _works if w['id'] not in _covered]
+errors += [f'data/entities/editions.json: у позиции «Полки» {it["id"]} нет издания'
+           for it in _shelf if it['id'] not in _covered and it.get('file') not in _covered]
+errors += [f'data/concerts.json: у концерта № {c["number"]} записи {rid} нет в recordings.json'
+           for c in _concerts for rid in c.get('recordings') or [] if rid not in _rec_ids]
+for _name, _keys in (('works.html', ('Источник', 'Права', 'Как цитировать')),
+                     ('en/works.html', ('Source', 'Rights', 'How to cite'))):
+    if not (SITE / _name).is_file():
+        continue
+    _page = (SITE / _name).read_text(encoding='utf-8')
+    # Постоянный адрес в цитате сверяется целиком: домен — с canonical этой же страницы, путь — с notes_url.
+    # В черновой сборке без --domain canonical нет, адрес относительный — тогда проверяется только путь.
+    _canon = re.search(r'<link rel="canonical" href="([^"]+)"', _page)
+    _origin = ''
+    if _canon:
+        _u0 = urlsplit(_canon.group(1))
+        _origin = f'{_u0.scheme}://{_u0.netloc}'
+    for _w in _works:
+        if not _w.get('notes_url'):
+            continue
+        _m = re.search(r'<div class="cite" id="cite-%s">(.*?)</div>' % re.escape(_w['id']), _page, re.S)
+        if not _m:
+            errors.append(f'{_name}: нет блока «Источник · Права · Как цитировать» у файла {_w["id"]}')
+            continue
+        errors += [f'{_name}: в блоке цитирования {_w["id"]} нет «{key}»' for key in _keys if f'<b>{key}</b>' not in _m.group(1)]
+        _addr = re.search(r'<span class="cite-url">([^<]+)</span>', _m.group(1))
+        if not _addr:
+            errors.append(f'{_name}: в цитате {_w["id"]} нет адреса файла')
+        else:
+            _u = urlsplit(_addr.group(1))
+            _path = unquote(_u.path).lstrip('/')
+            if _path.startswith('../'):   # черновая сборка en/: адрес относительный
+                _path = _path[3:]
+            if _path != _w['notes_url']:
+                errors.append(f'{_name}: в цитате {_w["id"]} адрес файла не совпадает с notes_url')
+            if _u.scheme or _u.netloc:
+                if _u.scheme != 'https':
+                    errors.append(f'{_name}: в цитате {_w["id"]} адрес файла не по https')
+                elif _origin and f'{_u.scheme}://{_u.netloc}' != _origin:
+                    errors.append(f'{_name}: в цитате {_w["id"]} адрес файла вне канонического домена')
+        if re.search(r'<b>(?:Права|Rights)</b>\s*</p>', _m.group(1)):
+            errors.append(f'{_name}: в блоке цитирования {_w["id"]} пустой статус прав')
 
 # sitemap.xml (публичная сборка) не должен перечислять переадресации с noindex
 sm = SITE / 'sitemap.xml'

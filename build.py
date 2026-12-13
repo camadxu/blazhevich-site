@@ -350,7 +350,8 @@ validate_works(WORKS_REGISTRY)
 # в identifier разметки и станет анкором постоянных ссылок и цитат (data/works.md).
 CONCERTS_PATH = ROOT / 'data' / 'concerts.json'
 CONCERTS = json.loads(CONCERTS_PATH.read_text(encoding='utf-8')) if CONCERTS_PATH.exists() else []
-CONCERT_RECORDING = {'lambert': ('запись Ламберта', 'Lambert recording')}
+# Чип «есть запись» в таблице концертов берётся из реестра записей (data/entities/recordings.json):
+# поле recordings хранит id записи, подпись — её short/short_en. Проверка id — в validate_registry_links().
 
 def validate_concerts(registry):
     """Реестр концертов не молча ломает страницу: номер, каталожный ID и тексты проверяются сборкой."""
@@ -367,9 +368,6 @@ def validate_concerts(registry):
         for field in ('key', 'key_en', 'date', 'date_en', 'summary', 'summary_en'):
             if not c.get(field):
                 raise SystemExit(f'data/concerts.json: у концерта № {n} пусто поле {field}')
-        unknown = set(c.get('recordings', [])) - set(CONCERT_RECORDING)
-        if unknown:
-            raise SystemExit(f'data/concerts.json: у концерта № {n} неизвестная запись {sorted(unknown)!r}')
     if seen_num != set(range(1, 14)):
         raise SystemExit('data/concerts.json: в реестре должны быть 13 концертов (№ 1–13)')
 
@@ -508,6 +506,142 @@ def validate_sources(registry):
 validate_sources(SOURCES)
 
 
+# ---------------- Реестры изданий и записей: data/entities/editions.json, recordings.json ----------------
+# Издание — публикация произведения (или исследование о нём): издатель, место, год, доска, права,
+# держатель скана, страница IMSLP. Запись — исполнение: исполнители, год, лейбл, ссылка, права.
+# Произведения живут в трёх реестрах (works.json — свои файлы, concerts.json — 13 концертов,
+# shelf.json — «Полка»), у каждого своё пространство ключей; единственный ключ, на который
+# ссылаются издания и записи, — work_index(). Схема и правила — data/entities/README.md.
+EDITION_KIND = {'score', 'arrangement', 'reprint', 'study'}
+RIGHTS = {   # код статуса прав → подпись для читателя: права — фасет, а не сноска
+    'public-domain': ('Общественное достояние', 'Public domain'),
+    'copyright': ('Охраняется авторским правом', 'In copyright'),
+    'library-terms': ('Условия использования определяет библиотека', 'Terms of use set by the library'),
+    'not-verified': ('Статус не установлен', 'Status not established'),
+    'link-only': ('Только ссылка на запись', 'Link to the recording only'),
+}
+
+
+def work_index():
+    """Все произведения реестров под одним ключом: id works.json, `concerto-N` и id «Полки»."""
+    idx = {}
+    for w in WORKS_REGISTRY:
+        idx[w['id']] = {'title': w.get('title', ''), 'title_en': w.get('title_en') or w.get('title', '')}
+    for c in CONCERTS:
+        idx.setdefault(f'concerto-{c["number"]}',
+                       {'title': f'Концерт № {c["number"]}', 'title_en': f'Trombone Concerto No. {c["number"]}'})
+    for it in SHELF:
+        idx.setdefault(it['id'], {'title': it['title'], 'title_en': it.get('title_en') or it['title']})
+    return idx
+
+
+WORKS_INDEX = work_index()
+EDITIONS_PATH = ROOT / 'data' / 'entities' / 'editions.json'
+EDITIONS = json.loads(EDITIONS_PATH.read_text(encoding='utf-8')) if EDITIONS_PATH.exists() else []
+EDITIONS_BY_ID = {ed['id']: ed for ed in EDITIONS if isinstance(ed, dict) and ed.get('id')}
+RECORDINGS_PATH = ROOT / 'data' / 'entities' / 'recordings.json'
+RECORDINGS = json.loads(RECORDINGS_PATH.read_text(encoding='utf-8')) if RECORDINGS_PATH.exists() else []
+RECORDINGS_BY_ID = {rec['id']: rec for rec in RECORDINGS if isinstance(rec, dict) and rec.get('id')}
+SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
+
+
+def validate_editions(registry):
+    """Издание не молча теряет связь с произведением: id, вид, права и парность языков проверяются сборкой."""
+    seen = set()
+    for ed in registry:
+        eid = ed.get('id', '')
+        if not SLUG.fullmatch(eid):
+            raise SystemExit(f'data/entities/editions.json: плохой id {eid!r} (нужен латинский slug)')
+        if eid in seen:
+            raise SystemExit(f'data/entities/editions.json: дублируется id {eid!r}')
+        seen.add(eid)
+        if ed.get('work') not in WORKS_INDEX:
+            raise SystemExit(f'data/entities/editions.json: {eid!r}: произведения {ed.get("work")!r} нет ни в одном реестре')
+        if ed.get('kind') not in EDITION_KIND:
+            raise SystemExit(f'data/entities/editions.json: {eid!r}: вид {ed.get("kind")!r} не из {sorted(EDITION_KIND)}')
+        if ed.get('rights') not in RIGHTS:
+            raise SystemExit(f'data/entities/editions.json: {eid!r}: статус прав {ed.get("rights")!r} не из {sorted(RIGHTS)}')
+        year = ed.get('year', '')
+        if year and not re.fullmatch(r'\d{4}', year):
+            raise SystemExit(f'data/entities/editions.json: {eid!r}: year={year!r} — нужен год из четырёх цифр')
+        for field in ('publisher', 'place', 'holder', 'editor', 'note'):
+            ru, en = ed.get(field) or '', ed.get(field + '_en') or ''
+            if bool(ru) != bool(en):
+                raise SystemExit(f'data/entities/editions.json: {eid!r}: поле {field} заполнено только на одном языке')
+        if ed.get('url') and not ed['url'].startswith('https://'):
+            raise SystemExit(f'data/entities/editions.json: {eid!r}: url должен начинаться с https://')
+        if ed.get('imslp_id') and not re.fullmatch(r'[A-Za-z0-9_,.()\-]+', ed['imslp_id']):
+            raise SystemExit(f'data/entities/editions.json: {eid!r}: imslp_id={ed["imslp_id"]!r} не похож на страницу IMSLP')
+
+
+def validate_recordings(registry):
+    """Запись не молча теряет исполнителя: id, исполнители, произведение, права и ссылка проверяются сборкой."""
+    seen = set()
+    for rec in registry:
+        rid = rec.get('id', '')
+        if not SLUG.fullmatch(rid):
+            raise SystemExit(f'data/entities/recordings.json: плохой id {rid!r} (нужен латинский slug)')
+        if rid in seen:
+            raise SystemExit(f'data/entities/recordings.json: дублируется id {rid!r}')
+        seen.add(rid)
+        for field in ('title', 'title_en', 'url_title', 'url_title_en'):
+            if not rec.get(field):
+                raise SystemExit(f'data/entities/recordings.json: у записи {rid!r} пусто поле {field}')
+        performers, performers_en = rec.get('performers') or [], rec.get('performers_en') or []
+        if not performers or len(performers) != len(performers_en):
+            raise SystemExit(f'data/entities/recordings.json: {rid!r}: исполнители нужны на двух языках и поровну')
+        for pid in rec.get('persons') or []:
+            if pid not in PERSONS_BY_ID:
+                raise SystemExit(f'data/entities/recordings.json: {rid!r}: персоны {pid!r} нет в persons.json')
+        for work in rec.get('works') or []:
+            if work not in WORKS_INDEX:
+                raise SystemExit(f'data/entities/recordings.json: {rid!r}: произведения {work!r} нет ни в одном реестре')
+        if rec.get('rights') not in RIGHTS:
+            raise SystemExit(f'data/entities/recordings.json: {rid!r}: статус прав {rec.get("rights")!r} не из {sorted(RIGHTS)}')
+        year = rec.get('year', '')
+        if year and not re.fullmatch(r'\d{4}', year):
+            raise SystemExit(f'data/entities/recordings.json: {rid!r}: year={year!r} — нужен год из четырёх цифр')
+        if not (rec.get('url') or '').startswith('https://'):
+            raise SystemExit(f'data/entities/recordings.json: {rid!r}: нужна ссылка https://')
+
+
+def validate_registry_links():
+    """Связи реестров: ни одна не висит. Произведение без издания и чип без записи — ошибка сборки."""
+    covered = {ed.get('work') for ed in EDITIONS}
+    for w in WORKS_REGISTRY:
+        if w.get('number') and w['id'] != f'concerto-{w["number"]}':
+            raise SystemExit(f'data/works.json: {w["id"]!r}: у концерта № {w["number"]} id должен быть concerto-{w["number"]}')
+        if w['id'] not in covered:
+            raise SystemExit(f'data/entities/editions.json: у произведения {w["id"]!r} нет ни одного издания')
+        if w.get('notes_url') and not w.get('edition_id'):
+            raise SystemExit(f'data/works.json: у записи {w["id"]!r} есть файл, но нет edition_id (какое издание отдаём)')
+    used = set()
+    for w in WORKS_REGISTRY:
+        eid = w.get('edition_id')
+        if not eid:
+            continue
+        ed = EDITIONS_BY_ID.get(eid)
+        if not ed:
+            raise SystemExit(f'data/works.json: {w["id"]!r}: edition_id={eid!r} — такого издания нет')
+        if ed.get('work') != w['id']:
+            raise SystemExit(f'data/works.json: {w["id"]!r}: издание {eid!r} относится к {ed.get("work")!r}')
+        if eid in used:
+            raise SystemExit(f'data/works.json: издание {eid!r} выбрано дважды')
+        used.add(eid)
+    for it in SHELF:   # позиция «Полки» либо сама описана изданием, либо ведёт на запись works.json
+        if it['id'] not in covered and it.get('file') not in covered:
+            raise SystemExit(f'data/entities/editions.json: у позиции «Полки» {it["id"]!r} нет издания')
+    for c in CONCERTS:
+        for rid in c.get('recordings') or []:
+            if rid not in RECORDINGS_BY_ID:
+                raise SystemExit(f'data/concerts.json: у концерта № {c["number"]} запись {rid!r} не найдена в recordings.json')
+
+
+validate_editions(EDITIONS)
+validate_recordings(RECORDINGS)
+validate_registry_links()
+
+
 def sources_render(h, lang):
     """Список источников на «О проекте»: пункты и группы из реестра вместо разметки в src/."""
     if not SOURCES_BY_ID:
@@ -533,10 +667,60 @@ def concerts_table_rows(lang):
         key = c['key'] if ru else c['key_en']
         date = c['date'] if ru else c['date_en']
         cell = e(c['summary'] if ru else c['summary_en'])
-        for rec in c.get('recordings', []):
-            cell += f' <span class="chip">{e(CONCERT_RECORDING[rec][0 if ru else 1])}</span>'
+        for rid in c.get('recordings') or []:   # чип «есть запись»: подпись из реестра записей
+            rec = RECORDINGS_BY_ID[rid]
+            label = rec.get('short') if ru else (rec.get('short_en') or rec.get('short'))
+            cell += f' <span class="chip">{e(label or rec["title"])}</span>'
         out.append(f'        <tr><td>{c["number"]}</td><td>{e(key)}</td><td>{e(date)}</td><td>{cell}</td></tr>')
     return '\n'.join(out)
+
+CITE_AUTHOR = {'ru': 'Блажевич В. М.', 'en': 'Blazhevich, V.'}
+
+
+def edition_imprint(edition, lang):
+    """Выходные данные издания для цитаты: «Москва: Музгиз, 1933»."""
+    ru = lang == 'ru'
+    pick = lambda k: (edition.get(k) or '') if ru else (edition.get(k + '_en') or edition.get(k) or '')
+    publisher, place, year = pick('publisher'), pick('place'), edition.get('year') or ''
+    if place and publisher and year:
+        return f'{place}: {publisher}, {year}'
+    if place and publisher:
+        return f'{place}: {publisher}'
+    if publisher and year:
+        return f'{publisher}, {year}'
+    return publisher or year
+
+
+def citation_text(work, edition, lang):
+    """Строка цитаты: автор, название, выходные данные. Адрес файла дописывает citation_block()."""
+    ru = lang == 'ru'
+    parts = [f'{CITE_AUTHOR["ru" if ru else "en"]} {work["title"] if ru else work["title_en"]}']
+    imprint = edition_imprint(edition, lang) if edition else ''
+    if imprint:
+        parts.append(imprint)
+    return '. '.join(parts) + '.'
+
+
+def citation_block(work, lang, prefix=''):
+    """Блок «Источник · Права · Как цитировать» — один шаблон на весь сайт (страницы и медиа).
+    Источник и права берутся из записи реестра и её издания, цитата собирается из тех же полей."""
+    ru = lang == 'ru'
+    e = lambda t: html.escape(str(t), quote=False)
+    edition = EDITIONS_BY_ID.get(work.get('edition_id') or '')
+    source = (work.get('source_title_en') if not ru and work.get('source_title_en') else work.get('source_title')) or ''
+    source_html = (f'<a href="{html.escape(work["source_url"], quote=True)}">{e(source)}</a>'
+                   if work.get('source_url') else e(source))
+    rights = ((work.get('rights') if ru else (work.get('rights_en') or work.get('rights')))
+              or (RIGHTS[edition['rights']][0 if ru else 1] if edition else ''))
+    notes = work.get('notes_url') or ''
+    url = f'{DOM}/{notes}' if DOM else f'{prefix}{notes}'
+    keys = ('Источник', 'Права', 'Как цитировать') if ru else ('Source', 'Rights', 'How to cite')
+    return ('<div class="cite" id="cite-' + e(work['id']) + '">\n'
+            f'  <p><b>{keys[0]}</b> {source_html}</p>\n'
+            f'  <p><b>{keys[1]}</b> {e(rights)}</p>\n'
+            f'  <p><b>{keys[2]}</b> {e(citation_text(work, edition, lang))} <span class="cite-url">{e(url)}</span></p>\n'
+            '</div>\n')
+
 
 def files_block(lang, prefix=''):
     """Блок «Файлы для скачивания» на странице «Труды»: рендерится из data/works.json."""
@@ -547,10 +731,10 @@ def files_block(lang, prefix=''):
     e = lambda t: html.escape(str(t), quote=True)
     T = (('Файлы для скачивания', 'Локальная база нот и аудио',
           'Файлы хранятся в собственной базе проекта и отдаются напрямую; записи появляются здесь по мере наполнения реестра.',
-          'Партитура (PDF)', 'Аудио', 'Источник файла', 'Источник') if ru else
+          'Партитура (PDF)', 'Аудио', 'Источник файла') if ru else
          ('Downloads', 'The local score and audio base',
           'The files live in the project’s own base and are served directly; entries appear here as the registry grows.',
-          'Score (PDF)', 'Audio', 'File origin', 'Source'))
+          'Score (PDF)', 'Audio', 'File origin'))
     items = ''
     for w in rows:
         kind = WORK_TYPE.get(w.get('type'), ('', ''))[0 if ru else 1]
@@ -558,8 +742,6 @@ def files_block(lang, prefix=''):
         note = w.get('comment') if ru else (w.get('comment_en') or w.get('comment', ''))
         origin = w.get('origin') if ru else (w.get('origin_en') or w.get('origin', ''))
         edition = w.get('edition') if ru else (w.get('edition_en') or w.get('edition', ''))
-        source = w.get('source_title_en') if not ru and w.get('source_title_en') else w.get('source_title')
-        source_html = (f'<a href="{e(w["source_url"])}">{e(source)}</a>' if w.get('source_url') else e(source)) if source else ''
         facts = ' · '.join(x for x in (edition, f'{w["pages"]} {"стр." if ru else "pp."}' if w.get('pages') else '') if x)
         year = f' <span class="tag">{e(w["year"])}</span>' if w.get('year') else ''
         links = ''
@@ -571,9 +753,9 @@ def files_block(lang, prefix=''):
                   + (f' <span class="tag">{e(kind)}</span>' if kind else '') + year + '</p>'
                   + (f'<p>{note}</p>' if note else '')
                   + (f'<p>{facts}</p>' if facts else '')
-                  + (f'<p>{T[6]}: {source_html}</p>' if source_html else '')
                   + (f'<p>{T[5]}: {e(origin)}</p>' if origin else '')
-                  + (f'<p class="file-links">{links}</p>' if links else '') + '</li>\n')
+                  + (f'<p class="file-links">{links}</p>' if links else '')
+                  + (citation_block(w, lang, prefix) if w.get('notes_url') else '') + '</li>\n')
     return ('<section id="files" class="block files-block" aria-labelledby="files-title"><div class="wrap">\n'
             f'  <div class="section-head"><h2 id="files-title">{T[0]}</h2><div class="eyebrow">{T[1]}</div><p>{T[2]}</p></div>\n'
             f'  <ul class="files-list">\n{items}  </ul>\n'
