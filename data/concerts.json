@@ -1,0 +1,153 @@
+[
+ {
+  "number": 1,
+  "catalog_id": "VB-01",
+  "key": "Ми-бемоль мажор",
+  "key_en": "E♭ major",
+  "date": "1923",
+  "date_en": "1923",
+  "summary": "Опубликован только в Edition BIM. Тромбонист Бенни Слюшен получил копию рукописи в 1981 году в Москве, по Харламову, соглашения с семьёй не было.",
+  "summary_en": "Only edition: Edition BIM, from a manuscript copy that Benny Sluchin received in Moscow in 1981; according to Kharlamov, without an agreement with the family.",
+  "recordings": [
+   "lambert"
+  ]
+ },
+ {
+  "number": 2,
+  "catalog_id": "VB-02",
+  "key": "Ре-бемоль мажор",
+  "key_en": "D♭ major",
+  "date": "1924",
+  "date_en": "1924",
+  "summary": "Музгиз, 1933. В 1939 году вышел в Бостоне (Cundy-Bettoney) — одно из двух первых американских изданий Блажевича. IMC, 1950.",
+  "summary_en": "Muzgiz 1933; Cundy-Bettoney, Boston 1939; IMC 1950.",
+  "recordings": [
+   "lambert"
+  ]
+ },
+ {
+  "number": 3,
+  "catalog_id": "VB-03",
+  "key": "Ми-бемоль мажор",
+  "key_en": "E♭ major",
+  "date": "1924",
+  "date_en": "1924",
+  "summary": "Одно опубликованное издание.",
+  "summary_en": "One published edition.",
+  "recordings": [
+   "lambert"
+  ]
+ },
+ {
+  "number": 4,
+  "catalog_id": "VB-04",
+  "key": "Си-бемоль мажор",
+  "key_en": "B♭ major",
+  "date": "1924",
+  "date_en": "1924",
+  "summary": "Одно опубликованное издание.",
+  "summary_en": "One published edition.",
+  "recordings": [
+   "lambert"
+  ]
+ },
+ {
+  "number": 5,
+  "catalog_id": "VB-05",
+  "key": "Ми-бемоль мажор",
+  "key_en": "E♭ major",
+  "date": "1924",
+  "date_en": "1924",
+  "summary": "Музсектор Госиздата / Universal Edition, 1930; IMC, 1956. Часто был обязательной пьесой на конкурсах тромбонистов в Восточной Европе.",
+  "summary_en": "Muzsektor (State Publishing House) / Universal Edition 1930; IMC 1956. Often a set piece in Eastern European competitions.",
+  "recordings": []
+ },
+ {
+  "number": 6,
+  "catalog_id": "VB-06",
+  "key": "Си-бемоль мажор",
+  "key_en": "B♭ major",
+  "date": "1924",
+  "date_en": "1924",
+  "summary": "—",
+  "summary_en": "—",
+  "recordings": []
+ },
+ {
+  "number": 7,
+  "catalog_id": "VB-07",
+  "key": "Ми-бемоль мажор",
+  "key_en": "E♭ major",
+  "date": "1924",
+  "date_en": "1924",
+  "summary": "—",
+  "summary_en": "—",
+  "recordings": []
+ },
+ {
+  "number": 8,
+  "catalog_id": "VB-08",
+  "key": "Ля-бемоль мажор",
+  "key_en": "A♭ major",
+  "date": "1925",
+  "date_en": "1925",
+  "summary": "—",
+  "summary_en": "—",
+  "recordings": []
+ },
+ {
+  "number": 9,
+  "catalog_id": "VB-09",
+  "key": "ми минор",
+  "key_en": "E minor",
+  "date": "1925 (в рукописи 1924)",
+  "date_en": "1925 (MS 1924)",
+  "summary": "Первый изданный концерт (Музгиз, 1926). Райхман увёз его в Америку, но за пределами России концерт так и не издали.",
+  "summary_en": "First concerto published (Muzgiz 1926). Raichman took it to America, but it was never published outside Russia.",
+  "recordings": []
+ },
+ {
+  "number": 10,
+  "catalog_id": "VB-10",
+  "key": "фа минор",
+  "key_en": "F minor",
+  "date": "1924",
+  "date_en": "1924",
+  "summary": "Впервые издан в России в 1963 году, по Харламову, Leeds продавала русское издание в США без ведома семьи. Сам Блажевич считал его самым трудным.",
+  "summary_en": "First published in Russia in 1963; according to Kharlamov, Leeds sold the Russian edition in the US without the family’s knowledge. Blazhevich considered it the hardest.",
+  "recordings": []
+ },
+ {
+  "number": 11,
+  "catalog_id": "VB-11",
+  "key": "—",
+  "key_en": "—",
+  "date": "1926 или 1930-е",
+  "date_en": "1926 or 1930s",
+  "summary": "Единственный концерт в сонатной форме. Написан для тромбона, а не для тубы, как иногда считают в США. Есть в архиве Уильяма Крамера в Университете штата Флорида.",
+  "summary_en": "The only one in sonata form; written for trombone, not tuba. It is in William Cramer’s archive at Florida State University.",
+  "recordings": []
+ },
+ {
+  "number": 12,
+  "catalog_id": "VB-12",
+  "key": "—",
+  "key_en": "—",
+  "date": "1926 или 1930-е",
+  "date_en": "1926 or 1930s",
+  "summary": "Существует только в рукописи.",
+  "summary_en": "Manuscript only.",
+  "recordings": []
+ },
+ {
+  "number": 13,
+  "catalog_id": "VB-13",
+  "key": "Ля-бемоль мажор",
+  "key_en": "A♭ major",
+  "date": "1927 или 1930-е",
+  "date_en": "1927 or 1930s",
+  "summary": "Существует только в рукописи. Одна из рукописей озаглавлена «Концерт-фантазия».",
+  "summary_en": "Manuscript only; one copy titled “Concert Fantasy.”",
+  "recordings": []
+ }
+]
