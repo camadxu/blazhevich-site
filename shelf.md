@@ -76,4 +76,16 @@
 
 Диссертация, Университет Айовы, 2020. На английском языке, 44 страницы; не нотное издание. | University of Iowa, 2020 | Только ссылка: текст автора, 2020 | [PDF на сайте автора](https://static1.squarespace.com/static/5f68ca3f4f54480b7bf578b0/t/5f6a4799bd059e17895aa1db/1600800678933/The+Solo+Trombone+Works+of+Vladislav+Blazhevich.pdf)
 
+| Три этюда для квартета тромбонов
+
+Карл Лайден использует материал этюдов в ключах № 54, 56 и 64. На странице издателя есть запись. | Cherry Classics Music | Коммерческое издание, только ссылка | [У издателя](https://cherryclassics.com/products/blazhevich-three-etudes-for-trombone-quartet)
+
+| Концертная пьеса № 5 с духовым оркестром
+
+Переложение Coy для солиста и духового оркестра. Не путать с Концертом № 5. | Cherry Classics Music | Коммерческое издание, только ссылка | [У издателя](https://cherryclassics.com/collections/solos/products/blazhevich-concerto-piece-no-5-for-solo-trombone-wind-ensemble)
+
+| Концерт № 2 для тромбона с духовым ансамблем
+
+Переложение Castronovo. Для выступления с духовым составом вместо фортепиано. | Cherry Classics Music | Коммерческое издание, только ссылка | [У издателя](https://cherryclassics.com/products/blazhevich-concerto-no-2-for-solo-trombone-concert-band)
+
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)

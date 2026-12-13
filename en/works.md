@@ -160,6 +160,30 @@ Ensemble for two trombones
 
 [Open PDF · 63 pp.](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
 
+### Three Studies for Trombone Quartet
+
+Arrangement
+
+Karl Lyden draws on Clef Studies Nos. 54, 56 and 64. The publisher links to his performance.
+
+[Publisher](https://cherryclassics.com/products/blazhevich-three-etudes-for-trombone-quartet)
+
+### Concert Piece No. 5 for Solo Trombone and Concert Band
+
+Arrangement
+
+Coy’s concert band arrangement, distinct from Concerto No. 5.
+
+[Publisher](https://cherryclassics.com/collections/solos/products/blazhevich-concerto-piece-no-5-for-solo-trombone-wind-ensemble)
+
+### Concerto No. 2 for Solo Trombone and Wind Ensemble
+
+Arrangement
+
+Castronovo’s arrangement replaces piano accompaniment with wind ensemble.
+
+[Publisher](https://cherryclassics.com/products/blazhevich-concerto-no-2-for-solo-trombone-concert-band)
+
 ## Research
 
 ### Caleb Lambert — The Solo Trombone Works of Vladislav Blazhevich
@@ -170,9 +194,27 @@ Doctoral essay, University of Iowa, 2020. 44 pages; not a score.
 
 [PDF on the author’s site](https://static1.squarespace.com/static/5f68ca3f4f54480b7bf578b0/t/5f6a4799bd059e17895aa1db/1600800678933/The+Solo+Trombone+Works+of+Vladislav+Blazhevich.pdf)
 
+[Blazhevich and Shostakovich · scores and recordings](https://blazhevich.tech/en/works.html#style-dates)
+
 What else was published, where the file lives and what is protected — on a separate page.
 
 [Trombonist’s shelf](https://blazhevich.tech/en/shelf.html)
+
+## Blazhevich and Shostakovich. What the dates tell us
+
+[Andrey Kharlamov](https://jayfriedman.net/blazhevich-the-history-of-selected-works) reports that the manuscripts of Concertos Nos. 2 and 9 bear the composer’s date of 1924. [DSCH Publishers](https://shostakovich.ru/268ru) dates work on Shostakovich’s First Symphony to February 1924 – July 1925 and mentions an early autograph from 1923. The score calls for three trombones. These dates do not tell us when the parts were written.
+
+A solo trombone carries the concerto line; three orchestral trombones can form a chord. Try singing a phrase without the instrument to separate similarities of colour from those of melody. We have yet to locate an attributable statement by a musician explicitly comparing the two styles. Overlapping dates do not establish influence.
+
+### From score to recording
+
+[Concerto No. 2 with piano, 1933 edition](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf) · [Other concertos: Lambert’s recordings of Nos. 1, 3 and 4](https://www.caleblambertlowbrass.com/blazhevich-recording-project) · [Wind ensemble arrangement](https://blazhevich.tech/en/shelf.html#shelf-concerto-two-winds).
+
+In the 1972–2013 US programmes surveyed by [Jay Daniel Roberts, pp. 27 and 32](https://keep.lib.asu.edu/items/154198), Concert Piece No. 5 was the most frequently performed Blazhevich solo. It is distinct from Concerto No. 5. [Concert band edition](https://blazhevich.tech/en/shelf.html#shelf-piece-five-band).
+
+### From study to quartet
+
+[Karl Lyden performs three studies](https://www.youtube.com/watch?v=4nLpGZLw2IE) · [Quartet music](https://blazhevich.tech/en/shelf.html#shelf-lyden-quartet). Follow the tune first, then listen to the other parts in its rests.
 
 ## Downloads
 

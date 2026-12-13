@@ -1050,3 +1050,17 @@ body > footer{position:relative;margin-top:0;border-top:0;padding-top:calc(var(-
     radial-gradient(60% 22rem at 50% 0,var(--deep-glow),transparent 72%),
     radial-gradient(120% 100% at 50% 40%,transparent 40%,var(--deep-band) 100%),var(--deep-paper) var(--grain)}
 }
+
+/* Essays share the site's paper, type and link colours. */
+.study-text{max-width:70ch;margin:3rem auto;line-height:1.65;overflow-wrap:anywhere}
+.study-text h3,.study-text h4{line-height:1.25;margin:1.6em 0 .65em;text-wrap:balance}
+.study-text h3{font-size:clamp(1.45rem,3vw,2rem)}
+.study-text h4{font-size:1.2rem}
+.study-text p,.study-text li{margin:.75em 0}
+.study-text ul{padding-inline-start:1.3em;list-style:disc}
+.study-text blockquote{margin:1em 0;padding-inline-start:1em;border-inline-start:2px solid}
+.study-text a{text-decoration:underline;text-underline-offset:.16em}
+.study-scroll{overflow-x:auto}
+.study-scroll table{width:100%;border-collapse:collapse;overflow-wrap:normal}
+.study-scroll td,.study-scroll th{text-align:start;vertical-align:top;padding:.45em;border-bottom:1px solid}
+.study-text[id]{scroll-margin-top:6rem}
