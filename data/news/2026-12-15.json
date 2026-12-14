@@ -3,10 +3,25 @@
  "generated_at": "2026-12-14T22:59:02Z",
  "counts": {
   "fetched": 230,
-  "kept": 4,
+  "kept": 5,
   "dropped_dupes": 0
  },
  "items": [
+  {
+   "title": "Каких нот ждал Рошю? Письмо из Бостона",
+   "url": "https://blazhevich.tech/us-schools.html#rochut-1927",
+   "source": "Из архива Блажевича",
+   "lang": "ru",
+   "published": "2026-12-15",
+   "summary": "Рошю хотел заказать сочинения Блажевича и отправить часть нот в Париж. А что он сам посылал в Москву в подарок? Об этом Яков Райхман писал Блажевичу 10 ноября 1927 года.",
+   "instruments": [
+    "trombone"
+   ],
+   "kinds": [],
+   "score": 6,
+   "cluster": [],
+   "id": "2026-12-15-05"
+  },
   {
    "title": "Почему Девятый концерт не вышел в Америке?",
    "url": "https://www.jayfriedman.net/blazhevich-destiny-of-works-in-the-west/",
