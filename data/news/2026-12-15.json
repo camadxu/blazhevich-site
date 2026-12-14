@@ -1,0 +1,74 @@
+{
+ "release": "2026-12-15",
+ "generated_at": "2026-12-14T22:59:02Z",
+ "counts": {
+  "fetched": 230,
+  "kept": 4,
+  "dropped_dupes": 0
+ },
+ "items": [
+  {
+   "title": "Почему Девятый концерт не вышел в Америке?",
+   "url": "https://www.jayfriedman.net/blazhevich-destiny-of-works-in-the-west/",
+   "source": "Из архива Блажевича",
+   "lang": "ru",
+   "published": "2026-12-15",
+   "summary": "В 1926 году Яков Райхман привёз ноты в Бостон. Андрей Харламов предполагает, что Райхман считал учебные сборники более востребованными, чем трудные концерты. Точная причина, по которой он не издал Девятый, неизвестна.",
+   "instruments": [
+    "trombone"
+   ],
+   "kinds": [],
+   "score": 5,
+   "cluster": [],
+   "id": "2026-12-15-01"
+  },
+  {
+   "title": "Второй концерт Блажевича в финале конкурса имени Гилберто Гальярди",
+   "url": "https://trombone.net/competition/gilberto-gagliardi-tenor-trombone-competition/",
+   "source": "По материалам ITA",
+   "lang": "ru",
+   "published": "2026-12-15",
+   "summary": "В 2027 году финалисты исполнят Второй концерт Блажевича. Для отборочного тура тромбонистам нужно записать «Романс» Дэвида Убера с живым фортепианным сопровождением.",
+   "instruments": [
+    "trombone"
+   ],
+   "kinds": [],
+   "score": 4,
+   "cluster": [],
+   "id": "2026-12-15-02"
+  },
+  {
+   "title": "Ombra: труба, туба и фортепиано",
+   "url": "https://www.lastrowmusic.com/ombra-by-brookwood-trio/",
+   "source": "Last Row Music",
+   "source_weight": 3,
+   "lang": "ru",
+   "published": "2026-12-14",
+   "summary": "На диске Brookwood Trio послушайте Сонату Артура Фракенпола. В трёх частях — Fast, Slowly и Lively — можно проследить, как меняются роли трубы и тубы.",
+   "instruments": [
+    "trumpet",
+    "tuba"
+   ],
+   "kinds": [],
+   "score": 3.09,
+   "cluster": [],
+   "id": "2026-12-15-03"
+  },
+  {
+   "title": "Даг Биверс и его секстет: Another Sunrise",
+   "url": "https://www.lastrowmusic.com/another-sunrise-by-doug-beavers/",
+   "source": "Last Row Music",
+   "source_weight": 3,
+   "lang": "ru",
+   "published": "2026-12-13",
+   "summary": "Вместе с тромбоном Биверса в ансамбле звучит тенор-саксофон Майкла Зилбера. Открывает альбом заглавная пьеса, а завершает «Колыбельная для бессонной ночи».",
+   "instruments": [
+    "trombone"
+   ],
+   "kinds": [],
+   "score": 2.57,
+   "cluster": [],
+   "id": "2026-12-15-04"
+  }
+ ]
+}
