@@ -10,6 +10,11 @@ ErrorDocument 404 /404.html
 RedirectMatch 404 (?i)^/\.git
 RedirectMatch 404 (?i)^/\.github
 
+# Закрытая библиотека: private/ теста лежит внутри public_html (docroot теста вложен:
+# public_html/test → его ../../private = public_html/private). Свой .htaccess там есть,
+# это страховка на уровне корня: список доступа и файлы наружу не отдаются никогда.
+RedirectMatch 403 (?i)^/private(/|$)
+
 # Режим «сайт временно закрыт» (503) снят 24.11.2026, сайт снова открыт.
 # Включить обратно: вернуть блок ErrorDocument 503 /maintenance.html + RewriteRule R=503
 # (см. историю git, коммит «Режим «сайт временно закрыт»» от 23.11) и переопубликовать прод.
