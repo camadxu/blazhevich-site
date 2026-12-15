@@ -699,9 +699,22 @@ def news_card(i):
         head = f'<h3{lang}><a href="{_esc(i["url"])}" rel="noopener">{_esc(i["title"])}</a></h3>'
     more = ''.join(f'<a href="{_esc(c["url"])}" rel="noopener">{_esc(c.get("source", "ещё источник"))}</a>'
                    for c in i.get('cluster', []) if _weburl(c.get('url')))
+    # Решение владельца 15.12.2026: иностранные статьи переводятся полностью — перевод живёт в
+    # body_ru (список абзацев) и показывается в карточке с указанием источника оригинала.
+    body_ru = i.get('body_ru') or []
+    if body_ru:
+        from_lang = {'en': 'с английского', 'de': 'с немецкого', 'fr': 'с французского',
+                     'nl': 'с нидерландского'}.get(ilang) or f'с языка оригинала ({_esc(ilang)})'
+        paras = ''.join(f'<p>{_esc(p)}</p>' for p in body_ru)
+        orig = f'<a href="{_esc(i["url"])}" rel="noopener">{_esc(i.get("source") or i["title"])}</a>'
+        body_html = (f'<div class="news-body" lang="ru">{paras}'
+                     f'<p class="news-trans">Перевод {from_lang} — blazhevich.tech · оригинал: {orig}</p></div>')
+    else:
+        body_html = ''
     return (f'<li class="news-item" data-agent-instruments="{_esc(" ".join(i.get("instruments", [])))}">'
             f'<p class="news-meta"><span class="news-source">{_esc(i.get("source", ""))}</span><time datetime="{_esc(i["published"])}">{ru_date(i["published"])}</time>{mark}</p>'
             + head
+            + body_html
             + (f'<p class="news-sum">{_esc(i["summary"])}</p>' if i.get('summary') else '')
             + (f'<p class="news-tags">{"".join(f"<span>{t}</span>" for t in tags)}</p>' if tags else '')
             + (f'<p class="news-more">Об этом же: {more}</p>' if more else '') + '</li>')
@@ -750,7 +763,8 @@ def news_feed(issues):
     items = ''.join(
         f'  <item><title>{escape(i.get("title_ru") or i["title"])}</title><link>{escape(i["url"])}</link><guid isPermaLink="false">{escape(i.get("id") or i["url"])}</guid>'
         f'<pubDate>{rfc(i["published"])}</pubDate><source url="{escape(base)}/news/{rel}.html">{escape(i.get("source", ""))}</source>'
-        + (f'<description>{escape(i["summary"])}</description>' if i.get('summary') else '') + '</item>\n' for i, rel in rows)
+        + (f'<description>{escape(i["summary"] or " ".join(i.get("body_ru") or []))}</description>'
+           if (i.get('summary') or i.get('body_ru')) else '') + '</item>\n' for i, rel in rows)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
             f'  <title>Blazhevich — Лента: новости медных духовых</title>\n  <link>{base}/news/</link>\n'
             '  <description>Дайджест: тромбон, труба, валторна, туба, брасс-бэнды. Ссылки на первоисточники.</description>\n'
