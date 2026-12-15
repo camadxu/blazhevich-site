@@ -50,11 +50,12 @@
   "description_en": "His method for beginners, with piano accompaniment.",
   "edition": "Музгиз (Музсектор Госиздата), 1925 — по карточке РГБ; в источниках год расходится (1924, 1935)",
   "edition_en": "Muzgiz (Muzsektor), 1925 per the RSL card; sources disagree on the year (1924, 1935)",
-  "rights": "Только ссылка: скан в НЭБ, свободный доступ",
-  "rights_en": "Link only: scan in the National Electronic Library, free access",
+  "rights": "Файл на сайте, общественное достояние",
+  "rights_en": "File on this site, public domain",
   "url": "https://rusneb.ru/catalog/000199_000009_004466669",
   "url_title": "Скан в НЭБ (РГБ)",
-  "url_title_en": "Scan at the National Electronic Library (RSL)"
+  "url_title_en": "Scan at the National Electronic Library (RSL)",
+  "file": "slide-trombone-school-1925"
  },
  {
   "id": "legato-school",
@@ -109,7 +110,8 @@
   "rights_en": "Link only: terms set by the library",
   "url": "https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-1/",
   "url_title": "Ноты в библиотеке",
-  "url_title_en": "Score in the library (in Russian)"
+  "url_title_en": "Score in the library (in Russian)",
+  "file": "tuba-school-part1"
  },
  {
   "id": "tuba-school-2a",
@@ -128,7 +130,8 @@
   "rights_en": "Link only: terms set by the library",
   "url": "https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-29-47/",
   "url_title": "Ноты в библиотеке",
-  "url_title_en": "Score in the library (in Russian)"
+  "url_title_en": "Score in the library (in Russian)",
+  "file": "tuba-school-part2-etudes-29-47"
  },
  {
   "id": "tuba-school-2b",
@@ -147,7 +150,8 @@
   "rights_en": "Link only: terms set by the library",
   "url": "https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-48-66/",
   "url_title": "Ноты в библиотеке",
-  "url_title_en": "Score in the library (in Russian)"
+  "url_title_en": "Score in the library (in Russian)",
+  "file": "tuba-school-part2-etudes-48-66"
  },
  {
   "id": "tuba-studies-1",
