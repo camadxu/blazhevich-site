@@ -28,6 +28,18 @@ Blazhevich died in 1942 and his music is in the public domain. Our own files are
 
 | Concert Duets for Two Trombones | International Music Company, New York, No. 1454; no year | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf) · [IMSLP](https://imslp.org/wiki/Concert_Duets_for_Trombone_%28Blazhevich,_Vladislav%29)
 
+| Tuba School. Part 1 | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-1/)
+
+| Tuba School. Part 1. Piano Score | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1-klavir.pdf) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/lebedev/Composition/shkola-igry-na-tube-chast-1-klavir/)
+
+| Tuba School. Part 1. Tuba Part | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1-tuba-part.pdf) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/lebedev/Composition/shkola-igry-na-tube-chast-1-partiya-tuby/)
+
+| Tuba School. Part 2. Etudes, pp. 29–47 | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-29-47/)
+
+| Tuba School. Part 2. Etudes, pp. 48–66 | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-48-66/)
+
+| School for the Slide Trombone | Muzgiz (Muzsektor), 1925 per the RSL card; sources disagree on the year (1924, 1935) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf) · [National Electronic Library (RSL) · blagovest.net mirror](https://rusneb.ru/catalog/000199_000009_004466669)
+
 ## By link
 
 | What | Edition | Status | Where to get it
@@ -40,21 +52,25 @@ Blazhevich died in 1942 and his music is in the public domain. Our own files are
 
 A scan without a title page; it opens with a preface in Russian and German. | No publisher data on the scan | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf)
 
+| School for the Slide Trombone
+
+His method for beginners, with piano accompaniment. | Muzgiz (Muzsektor), 1925 per the RSL card; sources disagree on the year (1924, 1935) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
+
 | School for Trombone in Clefs (Clef Studies)
 
 His best-known work in the US. American editions: Raichman (Leeds, 1948), Ostrander (IMC, 1957), Hunsberger (MCA, 1965). The current East-West urtext follows the 1939 Russian edition. | Current editions are commercial | Link only: current editions are protected | [History of the editions](https://www.jayfriedman.net/blazhevich-the-history-of-selected-works/)
 
 | Tuba School, Part 1
 
-Score entry in the classON library. Access and terms of use are set by the library. | Russian edition | Link only: terms set by the library | [Score in the library (in Russian)](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-1/)
+Score entry in the classON library. Access and terms of use are set by the library. | Russian edition | Link only: terms set by the library | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf)
 
 | Tuba School, Part 2, etudes pp. 29–47
 
-Page numbers follow the classON entry. | Russian edition | Link only: terms set by the library | [Score in the library (in Russian)](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-29-47/)
+Page numbers follow the classON entry. | Russian edition | Link only: terms set by the library | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf)
 
 | Tuba School, Part 2, etudes pp. 48–66
 
-A continuation of the classON library listing. | Russian edition | Link only: terms set by the library | [Score in the library (in Russian)](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-48-66/)
+A continuation of the classON library listing. | Russian edition | Link only: terms set by the library | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf)
 
 | 70 Studies for Tuba — Volume I
 

@@ -78,6 +78,8 @@ Method for trombone
 
 His method for beginners, with piano accompaniment.
 
+[Scan at the National Electronic Library (RSL)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
+
 ### School of Legato Development
 
 Method for trombone
@@ -98,7 +100,7 @@ Method for tuba
 
 Score entry in the classON library. Access and terms of use are set by the library.
 
-[Score in the library (in Russian)](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-1/)
+[Score in the library (in Russian)](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf)
 
 ## Studies and exercises
 
@@ -116,7 +118,7 @@ Etudes for tuba
 
 Page numbers follow the classON entry.
 
-[Score in the library (in Russian)](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-29-47/)
+[Score in the library (in Russian)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf)
 
 ### Tuba School, Part 2, etudes pp. 48–66
 
@@ -124,7 +126,7 @@ Etudes for tuba
 
 A continuation of the classON library listing.
 
-[Score in the library (in Russian)](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-48-66/)
+[Score in the library (in Russian)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf)
 
 ### 70 Studies for Tuba — Volume I
 
@@ -301,5 +303,77 @@ Source: [IMSLP](https://imslp.org/wiki/Concert_Duets_for_Trombone_%28Blazhevich,
 File origin: Scan of the edition (a Muzgiz reprint, per the IMSLP entry)
 
 [Score (PDF)](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
+
+Tuba School. Part 1 School
+
+The source library’s terms: non-commercial, familiarization use.
+
+1943 edition per the classON library; not collated against the scan’s title page · 29 pp.
+
+Source: [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-1/)
+
+File origin: File from the open classON.ru sheet music library
+
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf)
+
+Tuba School. Part 1. Piano Score School
+
+The source library’s terms: non-commercial, familiarization use.
+
+1943 edition per the classON library; not collated against the scan’s title page · 65 pp.
+
+Source: [classON Sheet Music Library](https://www.classon.ru/lib/catalog/lebedev/Composition/shkola-igry-na-tube-chast-1-klavir/)
+
+File origin: File from the open classON.ru sheet music library
+
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1-klavir.pdf)
+
+Tuba School. Part 1. Tuba Part School
+
+The source library’s terms: non-commercial, familiarization use.
+
+1943 edition per the classON library; not collated against the scan’s title page · 73 pp.
+
+Source: [classON Sheet Music Library](https://www.classon.ru/lib/catalog/lebedev/Composition/shkola-igry-na-tube-chast-1-partiya-tuby/)
+
+File origin: File from the open classON.ru sheet music library
+
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1-tuba-part.pdf)
+
+Tuba School. Part 2. Etudes, pp. 29–47 School
+
+The source library’s terms: non-commercial, familiarization use.
+
+1943 edition per the classON library; not collated against the scan’s title page · 20 pp.
+
+Source: [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-29-47/)
+
+File origin: File from the open classON.ru sheet music library
+
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf)
+
+Tuba School. Part 2. Etudes, pp. 48–66 School
+
+The source library’s terms: non-commercial, familiarization use.
+
+1943 edition per the classON library; not collated against the scan’s title page · 20 pp.
+
+Source: [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-48-66/)
+
+File origin: File from the open classON.ru sheet music library
+
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf)
+
+School for the Slide Trombone School 1925
+
+Scan without a title page; bilingual edition (Russian and German preface). 90 pages in the file against 83 pp. on the RSL card.
+
+Muzgiz (Muzsektor), 1925 per the RSL card; sources disagree on the year (1924, 1935) · 90 pp.
+
+Source: [National Electronic Library (RSL) · blagovest.net mirror](https://rusneb.ru/catalog/000199_000009_004466669)
+
+File origin: File from the open blagovest.net mirror; the original scan is held by the Russian State Library
+
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
 
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)

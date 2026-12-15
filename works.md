@@ -80,6 +80,8 @@
 
 Работа с ключами и исполнительской техникой.
 
+[Скан в НЭБ (РГБ)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
+
 ### Школа развития легато на цуг-тромбоне
 
 Школа для тромбона
@@ -100,7 +102,7 @@
 
 Карточка нотного материала в библиотеке classON. Условия доступа и использования определяет библиотека.
 
-[Ноты в библиотеке](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-1/)
+[Ноты в библиотеке](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf)
 
 ## Этюды и упражнения
 
@@ -118,7 +120,7 @@
 
 Нумерация страниц приведена по карточке classON.
 
-[Ноты в библиотеке](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-29-47/)
+[Ноты в библиотеке](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf)
 
 ### Школа игры на тубе. Часть 2, этюды с. 48–66
 
@@ -126,7 +128,7 @@
 
 Продолжение подборки библиотеки classON.
 
-[Ноты в библиотеке](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-48-66/)
+[Ноты в библиотеке](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf)
 
 ### 70 этюдов для тубы — том I
 
@@ -303,5 +305,77 @@ International Music Company, New York, № 1454; год не указан · 63 
 Источник файла: Скан издания (перепечатка издания Музгиза, по карточке IMSLP)
 
 [Партитура (PDF)](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
+
+Школа игры на тубе. Часть 1 Школа
+
+Условия использования источника — некоммерческое ознакомительное пользование.
+
+Издание 1943 года по данным библиотеки classON; по титульному листу скана не сверено · 29 стр.
+
+Источник: [Нотная библиотека classON](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-1/)
+
+Источник файла: Файл из открытой нотной библиотеки classON.ru
+
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf)
+
+Школа игры на тубе. Часть 1. Клавир Школа
+
+Условия использования источника — некоммерческое ознакомительное пользование.
+
+Издание 1943 года по данным библиотеки classON; по титульному листу скана не сверено · 65 стр.
+
+Источник: [Нотная библиотека classON](https://www.classon.ru/lib/catalog/lebedev/Composition/shkola-igry-na-tube-chast-1-klavir/)
+
+Источник файла: Файл из открытой нотной библиотеки classON.ru
+
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1-klavir.pdf)
+
+Школа игры на тубе. Часть 1. Партия тубы Школа
+
+Условия использования источника — некоммерческое ознакомительное пользование.
+
+Издание 1943 года по данным библиотеки classON; по титульному листу скана не сверено · 73 стр.
+
+Источник: [Нотная библиотека classON](https://www.classon.ru/lib/catalog/lebedev/Composition/shkola-igry-na-tube-chast-1-partiya-tuby/)
+
+Источник файла: Файл из открытой нотной библиотеки classON.ru
+
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1-tuba-part.pdf)
+
+Школа игры на тубе. Часть 2. Этюды, стр. 29–47 Школа
+
+Условия использования источника — некоммерческое ознакомительное пользование.
+
+Издание 1943 года по данным библиотеки classON; по титульному листу скана не сверено · 20 стр.
+
+Источник: [Нотная библиотека classON](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-29-47/)
+
+Источник файла: Файл из открытой нотной библиотеки classON.ru
+
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf)
+
+Школа игры на тубе. Часть 2. Этюды, стр. 48–66 Школа
+
+Условия использования источника — некоммерческое ознакомительное пользование.
+
+Издание 1943 года по данным библиотеки classON; по титульному листу скана не сверено · 20 стр.
+
+Источник: [Нотная библиотека classON](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-48-66/)
+
+Источник файла: Файл из открытой нотной библиотеки classON.ru
+
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf)
+
+Школа для раздвижного тромбона Школа 1925
+
+Скан без титульного листа; издание двуязычное (предисловие на русском и немецком). В файле 90 страниц при 83 с. по карточке РГБ.
+
+Музгиз (Музсектор Госиздата), 1925 — по карточке РГБ; в источниках год расходится (1924, 1935) · 90 стр.
+
+Источник: [Нацэлектронная библиотека (РГБ) · зеркало blagovest.net](https://rusneb.ru/catalog/000199_000009_004466669)
+
+Источник файла: Файл из открытого зеркала blagovest.net; оригинальный скан — РГБ
+
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
 
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)

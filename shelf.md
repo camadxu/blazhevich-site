@@ -28,6 +28,18 @@
 
 | Концертные дуэты для двух тромбонов | International Music Company, New York, № 1454; год не указан | Файл на сайте, общественное достояние | [Открыть PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf) · [IMSLP](https://imslp.org/wiki/Concert_Duets_for_Trombone_%28Blazhevich,_Vladislav%29)
 
+| Школа игры на тубе. Часть 1 | Издание 1943 года по данным библиотеки classON; по титульному листу скана не сверено | Файл на сайте, общественное достояние | [Открыть PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf) · [Нотная библиотека classON](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-1/)
+
+| Школа игры на тубе. Часть 1. Клавир | Издание 1943 года по данным библиотеки classON; по титульному листу скана не сверено | Файл на сайте, общественное достояние | [Открыть PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1-klavir.pdf) · [Нотная библиотека classON](https://www.classon.ru/lib/catalog/lebedev/Composition/shkola-igry-na-tube-chast-1-klavir/)
+
+| Школа игры на тубе. Часть 1. Партия тубы | Издание 1943 года по данным библиотеки classON; по титульному листу скана не сверено | Файл на сайте, общественное достояние | [Открыть PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1-tuba-part.pdf) · [Нотная библиотека classON](https://www.classon.ru/lib/catalog/lebedev/Composition/shkola-igry-na-tube-chast-1-partiya-tuby/)
+
+| Школа игры на тубе. Часть 2. Этюды, стр. 29–47 | Издание 1943 года по данным библиотеки classON; по титульному листу скана не сверено | Файл на сайте, общественное достояние | [Открыть PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf) · [Нотная библиотека classON](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-29-47/)
+
+| Школа игры на тубе. Часть 2. Этюды, стр. 48–66 | Издание 1943 года по данным библиотеки classON; по титульному листу скана не сверено | Файл на сайте, общественное достояние | [Открыть PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf) · [Нотная библиотека classON](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-48-66/)
+
+| Школа для раздвижного тромбона | Музгиз (Музсектор Госиздата), 1925 — по карточке РГБ; в источниках год расходится (1924, 1935) | Файл на сайте, общественное достояние | [Открыть PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf) · [Нацэлектронная библиотека (РГБ) · зеркало blagovest.net](https://rusneb.ru/catalog/000199_000009_004466669)
+
 ## По ссылкам
 
 | Что | Издание | Статус | Где взять
@@ -40,21 +52,25 @@
 
 Скан без титульного листа; начинается предисловием на русском и немецком. | Выходные данные на скане не указаны | Файл на сайте, общественное достояние | [Открыть PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf)
 
+| Школа для раздвижного тромбона
+
+Работа с ключами и исполнительской техникой. | Музгиз (Музсектор Госиздата), 1925 — по карточке РГБ; в источниках год расходится (1924, 1935) | Файл на сайте, общественное достояние | [Открыть PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
+
 | Школа для тромбона в ключах (Clef Studies)
 
 Самая известная в США работа Блажевича. Американские издания: Райхман (Leeds, 1948), Острандер (IMC, 1957), Хансбергер (MCA, 1965). Современный уртекст East-West сделан по русскому изданию 1939 года. | Действующие издания — коммерческие | Только ссылка: действующие издания охраняются | [История изданий](https://www.jayfriedman.net/blazhevich-the-history-of-selected-works/)
 
 | Школа игры на тубе. Часть 1
 
-Карточка нотного материала в библиотеке classON. Условия доступа и использования определяет библиотека. | Русское издание | Только ссылка: условия определяет библиотека | [Ноты в библиотеке](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-1/)
+Карточка нотного материала в библиотеке classON. Условия доступа и использования определяет библиотека. | Русское издание | Только ссылка: условия определяет библиотека | [Открыть PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf)
 
 | Школа игры на тубе. Часть 2, этюды с. 29–47
 
-Нумерация страниц приведена по карточке classON. | Русское издание | Только ссылка: условия определяет библиотека | [Ноты в библиотеке](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-29-47/)
+Нумерация страниц приведена по карточке classON. | Русское издание | Только ссылка: условия определяет библиотека | [Открыть PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf)
 
 | Школа игры на тубе. Часть 2, этюды с. 48–66
 
-Продолжение подборки библиотеки classON. | Русское издание | Только ссылка: условия определяет библиотека | [Ноты в библиотеке](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-48-66/)
+Продолжение подборки библиотеки classON. | Русское издание | Только ссылка: условия определяет библиотека | [Открыть PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf)
 
 | 70 этюдов для тубы — том I
 
