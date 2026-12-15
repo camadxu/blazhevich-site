@@ -992,6 +992,8 @@ body > footer{position:relative;margin-top:0;border-top:0;padding-top:calc(var(-
 /* заголовок заметки — ссылка тем же цветом, что текст: подчёркнут по умолчанию (WCAG 1.4.1) */
 .news-item h3 a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:var(--rule)}
 .news-item h3 a:hover{color:var(--accent);text-decoration-thickness:2px}
+.news-head{display:grid;gap:var(--s-1)}           /* переведённая карточка: h3 + оригинальный заголовок ниже */
+.news-orig{font-size:var(--t-small);font-style:italic;color:var(--muted);overflow-wrap:anywhere}
 .news-sum{max-width:var(--measure);color:var(--ink)}
 .news-tags{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-top:var(--s-1)}
 .news-tags span{padding:0 var(--s-2);border:1px solid var(--rule);border-radius:var(--radius);font-size:var(--t-small);font-weight:600;color:var(--gold);white-space:nowrap}

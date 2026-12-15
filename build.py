@@ -683,16 +683,25 @@ def news_card(i):
     tags = [NEWS_INSTR[t] for t in i.get('instruments', []) if t in NEWS_INSTR] + [NEWS_KIND[t] for t in i.get('kinds', []) if t in NEWS_KIND]
     ilang = i.get('lang', 'ru')
     lang = '' if ilang == 'ru' else f' lang="{_esc(ilang)}"'
-    # русский перевод заголовка в данных не ведётся — непереведённый заголовок помечается честно;
-    # формулировка — как для читателя: «заголовок источника, en» выглядело незаполненным шаблоном (решение владельца 07.12.2026)
-    on_lang = {'en': 'английском', 'de': 'немецком', 'fr': 'французском', 'nl': 'нидерландском'}.get(ilang) \
-        or f'языке оригинала ({_esc(ilang)})'
-    mark = '' if ilang == 'ru' else f'<span class="news-lang">заголовок на {on_lang}</span>'
+    # Решение владельца 15.12.2026: иностранные заголовки переводятся — перевод живёт в поле title_ru рядом
+    # с оригиналом. Карточка показывает русский заголовок, оригинал — строкой ниже (.news-head/.news-orig).
+    # Для ещё не переведённых действует честная пометка; формулировка — как для читателя:
+    # «заголовок источника, en» выглядело незаполненным шаблоном (решение владельца 07.12.2026).
+    tru = i.get('title_ru')
+    if tru:
+        head = (f'<div class="news-head"><h3><a href="{_esc(i["url"])}" rel="noopener">{_esc(tru)}</a></h3>'
+                f'<p class="news-orig"{lang}>{_esc(i["title"])}</p></div>')
+        mark = ''
+    else:
+        on_lang = {'en': 'английском', 'de': 'немецком', 'fr': 'французском', 'nl': 'нидерландском'}.get(ilang) \
+            or f'языке оригинала ({_esc(ilang)})'
+        mark = '' if ilang == 'ru' else f'<span class="news-lang">заголовок на {on_lang}</span>'
+        head = f'<h3{lang}><a href="{_esc(i["url"])}" rel="noopener">{_esc(i["title"])}</a></h3>'
     more = ''.join(f'<a href="{_esc(c["url"])}" rel="noopener">{_esc(c.get("source", "ещё источник"))}</a>'
                    for c in i.get('cluster', []) if _weburl(c.get('url')))
     return (f'<li class="news-item" data-agent-instruments="{_esc(" ".join(i.get("instruments", [])))}">'
             f'<p class="news-meta"><span class="news-source">{_esc(i.get("source", ""))}</span><time datetime="{_esc(i["published"])}">{ru_date(i["published"])}</time>{mark}</p>'
-            f'<h3{lang}><a href="{_esc(i["url"])}" rel="noopener">{_esc(i["title"])}</a></h3>'
+            + head
             + (f'<p class="news-sum">{_esc(i["summary"])}</p>' if i.get('summary') else '')
             + (f'<p class="news-tags">{"".join(f"<span>{t}</span>" for t in tags)}</p>' if tags else '')
             + (f'<p class="news-more">Об этом же: {more}</p>' if more else '') + '</li>')
@@ -739,7 +748,7 @@ def news_feed(issues):
     rfc = lambda iso: format_datetime(datetime.datetime.fromisoformat(iso + 'T00:00:00+00:00'))
     rows = [(i, s['release']) for s in issues for i in s['items']][:NEWS_FEED]
     items = ''.join(
-        f'  <item><title>{escape(i["title"])}</title><link>{escape(i["url"])}</link><guid isPermaLink="false">{escape(i.get("id") or i["url"])}</guid>'
+        f'  <item><title>{escape(i.get("title_ru") or i["title"])}</title><link>{escape(i["url"])}</link><guid isPermaLink="false">{escape(i.get("id") or i["url"])}</guid>'
         f'<pubDate>{rfc(i["published"])}</pubDate><source url="{escape(base)}/news/{rel}.html">{escape(i.get("source", ""))}</source>'
         + (f'<description>{escape(i["summary"])}</description>' if i.get('summary') else '') + '</item>\n' for i, rel in rows)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
