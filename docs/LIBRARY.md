@@ -39,8 +39,14 @@ domains/blazhevich.tech/
     └── scores/*.pdf         ← файлы
 ```
 
-На тест-сайте то же самое в `domains/test.blazhevich.tech/private/` (свой адрес и один файл
-с кириллическим именем — так проверяется `open_basedir` до прода).
+На тест-сайте (проверено 15.12.2026, после переезда аккаунта на `us-phx-web772`) docroot
+вложен в основной: `domains/blazhevich.tech/public_html/test`. Скрипт
+`public_html/test/library/index.php` считает `../../private` от своего каталога, то есть
+читает `domains/blazhevich.tech/public_html/private/` — **внутри `public_html` прода**.
+Поэтому там обязателен свой `.htaccess` с `Require all denied`: без него
+`https://blazhevich.tech/private/allow.txt` открыт по прямой ссылке (проверка — 403).
+Свой адрес и один файл с кириллическим именем на тесте — так проверяется `open_basedir`
+до прода.
 
 ### Формат `allow.txt`
 
