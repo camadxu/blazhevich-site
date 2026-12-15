@@ -210,7 +210,7 @@ def main():
     idx = []
     for f in sorted(data.glob('[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json'), reverse=True)[:90]:
         d = json.loads(f.read_text(encoding='utf-8'))
-        idx.append({'release': f.stem, 'count': len(d.get('items', [])), 'top': [i['title'] for i in d.get('items', [])[:3]]})
+        idx.append({'release': f.stem, 'count': len(d.get('items', [])), 'top': [i.get('title_ru') or i['title'] for i in d.get('items', [])[:3]]})
     dump(data / 'index.json', idx)
     print(f'{a.date}: получено {fetched}, в выпуске {len(items)}, дублей {dupes}' + (f'; не ответили: {", ".join(failed)}' if failed else ''))
     # код возврата для расписания: 2 — выпуск пуст, 3 — не ответили больше трёх источников (повод написать владельцу)
