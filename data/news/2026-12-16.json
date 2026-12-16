@@ -3,7 +3,7 @@
  "generated_at": "2026-12-16T06:20:17Z",
  "counts": {
   "fetched": 13,
-  "kept": 11,
+  "kept": 13,
   "dropped_dupes": 0
  },
  "items": [
@@ -230,6 +230,49 @@
    "score": 3,
    "cluster": [],
    "id": "2026-12-16-11"
+  },
+  {
+   "title": "Концертный марш \"Сталинский маршрут\" (Владислав Блажевич)",
+   "title_ru": "«Сталинский маршрут» в Большом зале консерватории: Центральный военный оркестр",
+   "url": "https://www.youtube.com/watch?v=CH9FJAjFQjU",
+   "source": "YouTube · Центральный военный оркестр МО РФ",
+   "source_en": "YouTube · Central Military Band of the Russian Ministry of Defence",
+   "lang": "ru",
+   "published": "2026-03-29",
+   "summary": "Россия, Москва. 23 февраля 2026 года Центральный военный оркестр Министерства обороны РФ под управлением капитана Владелена Бабичева сыграл марш Блажевича 1937 года в Большом зале Московской консерватории. Запись выложена 29 марта; у неё почти четыре тысячи просмотров.",
+   "title_en": "Stalin’s Route in the Conservatory Great Hall: the Central Military Band",
+   "summary_en": "Moscow, Russia. On 23 February 2026 the Central Military Band of the Russian Ministry of Defence under Captain Vladelen Babichev played Blazhevich’s 1937 march in the Great Hall of the Moscow Conservatory. The recording was posted on 29 March and has close to four thousand views.",
+   "instruments": [
+    "brass-band"
+   ],
+   "kinds": [],
+   "score": 5.2,
+   "cluster": [
+    {
+     "url": "https://www.youtube.com/watch?v=H7HZhmpbroY",
+     "source": "духовой оркестр МГИК"
+    }
+   ],
+   "id": "2026-12-16-12"
+  },
+  {
+   "title": "Vladislav Blazhevich - Solo Etude for Contrabass Tuba and Piano",
+   "title_ru": "«Соло-этюд» для контрабасовой тубы: запись в Валенсии",
+   "url": "https://www.youtube.com/watch?v=uSdZhZu65ng",
+   "source": "YouTube",
+   "source_en": "YouTube",
+   "lang": "en",
+   "published": "2026-11-20",
+   "summary": "Испания. Тубист Пау Гарсия Сальт и пианист Адольфо Гарсия Бараса записали «Соло-этюд» Блажевича одной попыткой 29 октября 2026 года в консерватории Torrent под Валенсией. Исполнена версия в переложении Кимберли Расс и редакции Криса Олки.",
+   "title_en": "The ‘Solo Etude’ for contrabass tuba: a recording from Valencia",
+   "summary_en": "Spain. Tuba player Pau García Salt and pianist Adolfo García Baraza recorded Blazhevich’s ‘Solo Etude’ in a single take on 29 October 2026 at the Conservatorio de Música de Torrent, Valencia. They play the version transcribed by Kimberly Russ and edited by Chris Olka.",
+   "instruments": [
+    "tuba"
+   ],
+   "kinds": [],
+   "score": 4.8,
+   "cluster": [],
+   "id": "2026-12-16-13"
   }
  ]
 }
