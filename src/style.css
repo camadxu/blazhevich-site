@@ -1,3 +1,10 @@
+.blz-cookie{position:fixed;inset:auto 0 0;z-index:9999;background:#faf4e6;color:#213449;border-top:1px solid #998764;padding:14px max(16px,calc((100% - 960px)/2));max-height:65vh;overflow:auto;font:17px/1.4 Georgia,serif}
+.blz-cookie[hidden],.blz-options[hidden]{display:none}
+.blz-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.blz-actions button,.blz-edit{font:inherit;color:inherit;background:transparent;cursor:pointer;border:1px solid;padding:7px 11px}
+.blz-actions button:hover{background:#213449;color:#faf4e6}
+.blz-edit{border:0;padding:0;text-decoration:underline}
+.blz-options{margin-top:10px}.blz-options summary{cursor:pointer;text-decoration:underline}
 /* Hallmark · page · genre: editorial · theme: custom (cream empire, by request) · job: find a score, then read the life · hero: Settled, name left, the signed 1903 photograph in a mat right · nav: wordmark left, links right (decided) · footer: one line (decided) · surface: tinted paper · signature: the 1903 photograph with his own signature · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V3 · weakest: V, cream paper and a serif were pinned by the owner; the page earns its look from the signed photograph and a catalogue ruled like a library card index instead of tiles */
 /* Hallmark · waive 65 · the owner asked for cream classical · paper and serif stay, the accent moved off clay to empire blue */
