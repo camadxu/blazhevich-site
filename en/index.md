@@ -262,6 +262,14 @@ Iowa, USA. For the 2026 All-State auditions the state’s school music associati
 
 tuba
 
+Social Sciences Research JournalAugust 22, 2023
+
+### [How difficult are Blazhevich’s tuba studies? A closer look at Volume I](https://socialsciencesresearchjournal.com/index.php/ssrj/article/view/154)
+
+Of the 42 studies in Volume I, only No. 4 was rated at level two on the International Tuba Euphonium Association’s five-level scale. Most fell at levels three and four. The assessment covered range, dexterity, rhythm, tempo and compositional techniques. Three experts independently rated ten randomly selected studies to check consistency.
+
+tuba
+
 [Full issue and archive](https://blazhevich.tech/en/news/)
 
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)

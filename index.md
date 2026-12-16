@@ -294,6 +294,16 @@ IHSMA16 декабря 2026
 
 туба
 
+Social Sciences Research Journal22 августа 2023
+
+### [Насколько трудны «70 этюдов» Блажевича для тубы? Исследование первого тома](https://socialsciencesresearchjournal.com/index.php/ssrj/article/view/154)
+
+Examination of the Difficulty Levels of Vladislav Blazhevich's 70 Studies for Bb Flat Tuba Vol.I Method
+
+Из 42 этюдов первого тома только № 4 попал на вторую ступень пятибалльной шкалы Международной ассоциации тубистов и исполнителей на эуфониуме (ITEA). Большинство этюдов отнесли к третьей и четвёртой ступеням. При оценке учитывали диапазон, подвижность, ритм, темп и особенности письма. Для проверки три эксперта независимо оценили десять случайно выбранных этюдов.
+
+туба
+
 [Весь выпуск и архив](https://blazhevich.tech/news/)[RSS](https://blazhevich.tech/feed.xml)
 
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)
