@@ -2,8 +2,8 @@
  "release": "2026-12-16",
  "generated_at": "2026-12-16T06:20:17Z",
  "counts": {
-  "fetched": 12,
-  "kept": 10,
+  "fetched": 13,
+  "kept": 11,
   "dropped_dupes": 0
  },
  "items": [
@@ -211,6 +211,25 @@
    "score": 3,
    "cluster": [],
    "id": "2026-12-16-10"
+  },
+  {
+   "title": "Examination of the Difficulty Levels of Vladislav Blazhevich's 70 Studies for Bb Flat Tuba Vol.I Method",
+   "title_ru": "Насколько трудны «70 этюдов» Блажевича для тубы? Исследование первого тома",
+   "url": "https://socialsciencesresearchjournal.com/index.php/ssrj/article/view/154",
+   "source": "Social Sciences Research Journal",
+   "source_en": "Social Sciences Research Journal",
+   "lang": "en",
+   "published": "2023-08-22",
+   "summary": "Из 42 этюдов первого тома только № 4 попал на вторую ступень пятибалльной шкалы Международной ассоциации тубистов и исполнителей на эуфониуме (ITEA). Большинство этюдов отнесли к третьей и четвёртой ступеням. При оценке учитывали диапазон, подвижность, ритм, темп и особенности письма. Для проверки три эксперта независимо оценили десять случайно выбранных этюдов.",
+   "title_en": "How difficult are Blazhevich’s tuba studies? A closer look at Volume I",
+   "summary_en": "Of the 42 studies in Volume I, only No. 4 was rated at level two on the International Tuba Euphonium Association’s five-level scale. Most fell at levels three and four. The assessment covered range, dexterity, rhythm, tempo and compositional techniques. Three experts independently rated ten randomly selected studies to check consistency.",
+   "instruments": [
+    "tuba"
+   ],
+   "kinds": [],
+   "score": 3,
+   "cluster": [],
+   "id": "2026-12-16-11"
   }
  ]
 }
