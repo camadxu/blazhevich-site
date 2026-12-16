@@ -176,4 +176,84 @@ The Moscow and St. Petersburg schools developed side by side, and Jacob Raichman
 
 [The full section: the school and its lineage →](https://blazhevich.tech/en/schools.html)
 
+## Feed
+
+Brass news · issue of December 16, 2026
+
+Competitions, appointments, premieres and recordings: what happened among trombonists, trumpeters, horn and tuba players. Every item links to its primary source.
+
+Laskey MouthpiecesDecember 7, 2026
+
+### [How to prepare Blazhevich’s Etude No. 23: the second tuba piece at the TMEA 2027 audition](https://www.youtube.com/watch?v=l8gQqMZIYqE)
+
+At 0:23 Cutts shows how to divide the 6/4 bar into two groups of three beats. At 1:03 — which notes to slur and which to start with a separate attack.
+
+tuba
+
+European Gramophone · Christian LindbergAugust 6, 2024
+
+### [Blazhevich. Duet No. 1, first movement](https://www.youtube.com/watch?v=ogQiTLUgTqI)
+
+Christian Lindberg and Joseph Alessi play the first movement of the duet. The recording lasts barely a minute and a half. Try following each part on its own.
+
+trombone
+
+HAO GUOJanuary 18, 2023
+
+### [Blazhevich. Concerto No. 2 for trombone](https://www.youtube.com/watch?v=-5f5isB_45k)
+
+A recording from Hao Guo’s video archive. Duration — 7 minutes 22 seconds.
+
+trombone
+
+Alexander BurdissApril 1, 2020
+
+### [Play along: Blazhevich’s Concert Duet No. 4 for two trombones](https://www.youtube.com/watch?v=cFV9o7uTJZ8)
+
+A link to the score in the IMSLP library is in the video description.
+
+trombone
+
+YouTubeNovember 28, 2026
+
+### [Stalin’s Route: Blazhevich’s march played by the wind orchestra of the Moscow Institute of Culture](https://www.youtube.com/watch?v=H7HZhmpbroY)
+
+Russia. The Concert Wind Orchestra of the Moscow State Institute of Culture under Vyacheslav Khudyakov plays the 1937 march written in honour of Chkalov’s flight over the North Pole to America. The video description gives the story of the march; the recording was made at an anniversary concert dedicated to Blazhevich and provided by the Moscow Conservatory. The orchestra’s artistic director is Pavel Deliy.
+
+brass band
+
+Apple Music · European GramophoneMay 21, 2026
+
+### [Lindberg and Liarmakopoulos record Duet No. 19](https://music.apple.com/us/album/vladislav-blazhevich-trombone-duet-no-19-single/1895656815)
+
+The single came out on 21 May 2026 on the European Gramophone label. It is a new duo from Blazhevich’s Concert Duets: in February 2025 Lindberg had already released Volume I of the duets with Joseph Alessi, Ian Bousfield, Kelton Koch and Adam Hanna.
+
+trombonealbum
+
+T. A. Dokshitser Children’s Music SchoolDecember 10, 2026
+
+### [Concerto No. 4 for tuba at the Moscow Dokshitser Competition](https://dokschitser.music.mos.ru/activity/competitions/school/naimenovanie-konkursa/)
+
+Moscow, Russia. On 10–12 December the fifth open brass competition took place at the Dokshitser Children’s Music School (the school’s page says it ran to 13 December). The tuba programme sets the first movement of Blazhevich’s Concerto No. 4 and a piece of the player’s choice.
+
+tubacompetition
+
+Apple Music · Ridder RecordsFebruary 7, 2026
+
+### [Daniel Ridder records six Blazhevich etudes for tuba](https://music.apple.com/us/album/blazhevich-neue-et%C3%BCden-f%C3%BCr-bass-und-kontrabasstuba-ep/1874955251)
+
+Six etudes — Nos. 1, 17, 28, 35, 38 and 40 — were recorded by tuba player Daniel Ridder; the EP came out on 7 February 2026 on his label, Ridder Records. The collection they are taken from is not named in the description.
+
+tubaalbum
+
+From the Blazhevich archiveJanuary 17, 2011
+
+### [Concerto No. 7 played by Anton Masloboev: a recording for Blazhevich’s 130th anniversary](https://www.youtube.com/watch?v=bgpUtg1Fg7I)
+
+Moscow, Russia. On 17 January 2011 a concert marking the 130th anniversary of Blazhevich’s birth took place at the Central House of Art Workers. Anton Masloboev (Moscow Conservatory) played Concerto No. 7 for trombone and piano; the piano part was played by Maria Dzhemesyuk.
+
+trombone
+
+[Full issue and archive](https://blazhevich.tech/en/news/)
+
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)
