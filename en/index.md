@@ -222,6 +222,14 @@ Russia. The Concert Wind Orchestra of the Moscow State Institute of Culture unde
 
 brass band
 
+YouTube · Central Military Band of the Russian Ministry of DefenceMarch 29, 2026
+
+### [Stalin’s Route in the Conservatory Great Hall: the Central Military Band](https://www.youtube.com/watch?v=CH9FJAjFQjU)
+
+Moscow, Russia. On 23 February 2026 the Central Military Band of the Russian Ministry of Defence under Captain Vladelen Babichev played Blazhevich’s 1937 march in the Great Hall of the Moscow Conservatory. The recording was posted on 29 March and has close to four thousand views.
+
+brass band
+
 Apple Music · European GramophoneMay 21, 2026
 
 ### [Lindberg and Liarmakopoulos record Duet No. 19](https://music.apple.com/us/album/vladislav-blazhevich-trombone-duet-no-19-single/1895656815)
@@ -229,6 +237,14 @@ Apple Music · European GramophoneMay 21, 2026
 The single came out on 21 May 2026 on the European Gramophone label. It is a new duo from Blazhevich’s Concert Duets: in February 2025 Lindberg had already released Volume I of the duets with Joseph Alessi, Ian Bousfield, Kelton Koch and Adam Hanna.
 
 trombonealbum
+
+YouTubeNovember 20, 2026
+
+### [The ‘Solo Etude’ for contrabass tuba: a recording from Valencia](https://www.youtube.com/watch?v=uSdZhZu65ng)
+
+Spain. Tuba player Pau García Salt and pianist Adolfo García Baraza recorded Blazhevich’s ‘Solo Etude’ in a single take on 29 October 2026 at the Conservatorio de Música de Torrent, Valencia. They play the version transcribed by Kimberly Russ and edited by Chris Olka.
+
+tuba
 
 T. A. Dokshitser Children’s Music SchoolDecember 10, 2026
 
