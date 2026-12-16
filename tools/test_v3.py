@@ -108,7 +108,9 @@ for pg,img in [('works.html','og-works.jpg'),('moscow.html','og-moscow.jpg'),('u
 _sm=(ROOT/'site'/'sitemap.xml').read_text()
 _urls=re.findall(r'<loc>([^<]+)</loc>',_sm)
 _news=[p for p in (ROOT/'data'/'news').glob('*.json') if p.stem[:4].isdigit()]
-assert len(_urls)==22+(1 if _news else 0)+len(_news) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
+_news_en=[p for p in _news if any(x.get('title_en') and x.get('summary_en') for x in json.loads(p.read_text(encoding='utf-8')).get('items',[]))]   # выпуск с английским зеркалом
+# английское зеркало ленты: индекс и по адресу на переводённый выпуск
+assert len(_urls)==22+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
 assert 'biography.html' not in _sm
 # hreflang в sitemap повторяет языковые пары из <head> тех же страниц (ru, en, x-default)
 _dom=os.environ.get('BLZ_DOMAIN','https://blazhevich.tech').rstrip('/')
