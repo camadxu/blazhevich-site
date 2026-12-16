@@ -844,6 +844,8 @@ def page(lang, title, desc, path, prefix, body, fonts, footer):
             '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
             + head(title, desc, path, lang, prefix, fonts)
             + f'\n<link rel="stylesheet" href="{prefix}assets/{CSS_FILE}">\n</head>\n<body>\n{body}{footer}<script>\n{JS}</script>\n</body>\n</html>\n')
+    if footer:
+        html = html.replace('</head>', f'<script defer src="{prefix}assets/privacy.js"></script>\n</head>')
     return asset_urls(html)
 
 
