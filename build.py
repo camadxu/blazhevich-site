@@ -694,7 +694,8 @@ def load_news_en(issues):
     """Английская лента: только позиции с готовым переводом (title_en и summary_en); выпуск без них в зеркало не идёт."""
     out = []
     for s in issues:
-        items = [dict(i, title=i['title_en']) for i in s['items'] if i.get('title_en') and i.get('summary_en')]
+        items = [dict(i, title=i['title_en'], url=i.get('url_en') or i['url'])   # url_en — английская страница своего раздела, если заметка ведёт на русскую
+                for i in s['items'] if i.get('title_en') and i.get('summary_en')]
         if items:
             out.append({'release': s['release'], 'items': items})
     return out
