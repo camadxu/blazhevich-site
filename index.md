@@ -284,6 +284,16 @@ Blazhevich: Neue Etüden für Bass- und Kontrabasstuba - EP
 
 тромбон
 
+IHSMA16 декабря 2026
+
+### [Айова: два этюда Блажевича для тубы на отборе в оркестр All-State](https://ihsma.org/wp-content/uploads/2026/07/2026-All-State-Wind-and-Percussion-Etudes.pdf)
+
+2026 All-State Woodwind and Brass Etudes
+
+США, Айова. Ассоциация школьной музыки штата (IHSMA) включила в программу отбора в оркестр All-State 2026 года для тубы этюды № 14 и № 30 из первого тома «70 этюдов» Блажевича в издании Robert King. Тромбонистам в том же списке задан Воксман.
+
+туба
+
 [Весь выпуск и архив](https://blazhevich.tech/news/)[RSS](https://blazhevich.tech/feed.xml)
 
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)

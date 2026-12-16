@@ -254,6 +254,14 @@ Moscow, Russia. On 17 January 2011 a concert marking the 130th anniversary of Bl
 
 trombone
 
+IHSMADecember 16, 2026
+
+### [Iowa: two Blazhevich etudes for tuba at the All-State audition](https://ihsma.org/wp-content/uploads/2026/07/2026-All-State-Wind-and-Percussion-Etudes.pdf)
+
+Iowa, USA. For the 2026 All-State auditions the state’s school music association (IHSMA) sets etudes Nos. 14 and 30 from volume one of Blazhevich’s 70 Studies for tuba, in the Robert King edition. Trombonists on the same list are set Voxman.
+
+tuba
+
 [Full issue and archive](https://blazhevich.tech/en/news/)
 
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)
