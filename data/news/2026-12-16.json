@@ -3,7 +3,7 @@
  "generated_at": "2026-12-16T06:20:17Z",
  "counts": {
   "fetched": 12,
-  "kept": 9,
+  "kept": 10,
   "dropped_dupes": 0
  },
  "items": [
@@ -192,6 +192,25 @@
    "score": 3.5,
    "cluster": [],
    "id": "2026-12-16-09"
+  },
+  {
+   "title": "2026 All-State Woodwind and Brass Etudes",
+   "title_ru": "Айова: два этюда Блажевича для тубы на отборе в оркестр All-State",
+   "url": "https://ihsma.org/wp-content/uploads/2026/07/2026-All-State-Wind-and-Percussion-Etudes.pdf",
+   "source": "IHSMA",
+   "source_en": "IHSMA",
+   "lang": "en",
+   "published": "2026-12-16",
+   "summary": "США, Айова. Ассоциация школьной музыки штата (IHSMA) включила в программу отбора в оркестр All-State 2026 года для тубы этюды № 14 и № 30 из первого тома «70 этюдов» Блажевича в издании Robert King. Тромбонистам в том же списке задан Воксман.",
+   "title_en": "Iowa: two Blazhevich etudes for tuba at the All-State audition",
+   "summary_en": "Iowa, USA. For the 2026 All-State auditions the state’s school music association (IHSMA) sets etudes Nos. 14 and 30 from volume one of Blazhevich’s 70 Studies for tuba, in the Robert King edition. Trombonists on the same list are set Voxman.",
+   "instruments": [
+    "tuba"
+   ],
+   "kinds": [],
+   "score": 3,
+   "cluster": [],
+   "id": "2026-12-16-10"
   }
  ]
 }
