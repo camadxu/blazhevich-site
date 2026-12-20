@@ -123,6 +123,18 @@ for p in (ROOT/'data'/'news').glob('20??-??-??.json'):
  translated=[x for x in rows if (x.get('title_ru') or '').strip() or (x.get('lang','ru')=='ru' and x.get('title'))]
  if translated: _news.append(p)
  if any((x.get('title_en') or '').strip() and (x.get('summary_en') or '').strip() for x in translated): _news_en.append(p)
+# На каждой главной доступны все заметки своей версии, в порядке выпусков, а не только свежий номер.
+def news_links(page):
+ panel=page.split('id="news"',1)[1].split('</section>',1)[0]
+ return re.findall(r'<h3[^>]*><a href="([^"]+)"',panel)
+for prefix,issues in [('',_news),('en/',_news_en)]:
+ if not issues: continue
+ root=ROOT/'site'/prefix
+ home=(root/'index.html').read_text(encoding='utf-8')
+ links=[]
+ for issue in sorted(issues,reverse=True):
+  links.extend(news_links((root/'news'/(issue.stem+'.html')).read_text(encoding='utf-8')))
+ assert links and news_links(home)==links and 'data-agent-limit' not in home, prefix+'index.html: на главной нужна вся лента'
 # английское зеркало ленты: индекс и по адресу на переводённый выпуск
 assert len(_urls)==22+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
 assert 'biography.html' not in _sm
