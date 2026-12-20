@@ -15,7 +15,7 @@ us-schools.html и английские зеркала всех страниц �
 страницей (нужна только для предпросмотра в Claude, на сервер не загружается; шрифты берёт с Google Fonts).
 """
 import argparse, atexit, datetime, hashlib, html, json, pathlib, re, shutil, time
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 from scores import score_selection
 
 ROOT = pathlib.Path(__file__).parent
@@ -690,7 +690,12 @@ def load_news():
     for f in sorted(NEWS_DIR.glob('[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json'), reverse=True)[:NEWS_ARCHIVE]:
         d = json.loads(f.read_text(encoding='utf-8'))
         datetime.date.fromisoformat(f.stem)
-        items = [i for i in d.get('items', []) if i.get('title') and _weburl(i.get('url')) and i.get('published')]
+        items = []
+        for i in d.get('items', []):
+            # Оригинал остаётся в data/news. Для карточки, метаданных и RSS выбираем один заголовок.
+            title = i.get('title_ru') or (i.get('title') if i.get('lang', 'ru') == 'ru' else '')
+            if title and title.strip() and _weburl(i.get('url')) and i.get('published'):
+                items.append(dict(i, title=title.strip()))
         items.sort(key=lambda i: i['published'], reverse=True)          # свежие выше…
         items.sort(key=lambda i: float(i.get('score', 0)), reverse=True)   # …но главный порядок — по оценке (сортировка устойчивая)
         if items:
@@ -701,8 +706,16 @@ def load_news_en(issues):
     """Английская лента: только позиции с готовым переводом (title_en и summary_en); выпуск без них в зеркало не идёт."""
     out = []
     for s in issues:
-        items = [dict(i, title=i['title_en'], url=i.get('url_en') or i['url'])   # url_en — английская страница своего раздела, если заметка ведёт на русскую
-                for i in s['items'] if i.get('title_en') and i.get('summary_en')]
+        items = []
+        for i in s['items']:
+            title, summary = (i.get('title_en') or '').strip(), (i.get('summary_en') or '').strip()
+            if not title or not summary:
+                continue
+            url = i['url_en'] if _weburl(i.get('url_en')) else i['url']
+            source = i.get('source_en') or i.get('source') or ''
+            if not source or re.search('[А-Яа-яЁё]', source):
+                source = urlsplit(url).hostname or 'Source'
+            items.append(dict(i, title=title, summary=summary, source=source, url=url))
         if items:
             out.append({'release': s['release'], 'items': items})
     return out
@@ -711,48 +724,29 @@ def news_card(i, lang='ru'):
     ru = lang == 'ru'
     instr, kind = (NEWS_INSTR, NEWS_KIND) if ru else (NEWS_INSTR_EN, NEWS_KIND_EN)
     tags = [instr[t] for t in i.get('instruments', []) if t in instr] + [kind[t] for t in i.get('kinds', []) if t in kind]
-    if not ru:
-        return (f'<li class="news-item" data-agent-instruments="{_esc(" ".join(i.get("instruments", [])))}">'
-                f'<p class="news-meta"><span class="news-source">{_esc(i.get("source_en") or i.get("source", ""))}</span>'
-                f'<time datetime="{_esc(i["published"])}">{en_date(i["published"])}</time></p>'
-                f'<h3><a href="{_esc(i["url"])}" rel="noopener">{_esc(i["title_en"])}</a></h3>'
-                f'<p class="news-sum">{_esc(i["summary_en"])}</p>'
-                + (f'<p class="news-tags">{"".join(f"<span>{t}</span>" for t in tags)}</p>' if tags else '') + '</li>')
+    date = ru_date if ru else en_date
     ilang = i.get('lang', 'ru')
-    lang = '' if ilang == 'ru' else f' lang="{_esc(ilang)}"'
-    # Решение владельца 15.12.2026: иностранные заголовки переводятся — перевод живёт в поле title_ru рядом
-    # с оригиналом. Карточка показывает русский заголовок, оригинал — строкой ниже (.news-head/.news-orig).
-    # Для ещё не переведённых действует честная пометка; формулировка — как для читателя:
-    # «заголовок источника, en» выглядело незаполненным шаблоном (решение владельца 07.12.2026).
-    tru = i.get('title_ru')
-    if tru:
-        head = (f'<div class="news-head"><h3><a href="{_esc(i["url"])}" rel="noopener">{_esc(tru)}</a></h3>'
-                f'<p class="news-orig"{lang}>{_esc(i["title"])}</p></div>')
-        mark = ''
-    else:
-        on_lang = {'en': 'английском', 'de': 'немецком', 'fr': 'французском', 'nl': 'нидерландском'}.get(ilang) \
-            or f'языке оригинала ({_esc(ilang)})'
-        mark = '' if ilang == 'ru' else f'<span class="news-lang">заголовок на {on_lang}</span>'
-        head = f'<h3{lang}><a href="{_esc(i["url"])}" rel="noopener">{_esc(i["title"])}</a></h3>'
     more = ''.join(f'<a href="{_esc(c["url"])}" rel="noopener">{_esc(c.get("source", "ещё источник"))}</a>'
-                   for c in i.get('cluster', []) if _weburl(c.get('url')))
+                   for c in i.get('cluster', []) if ru and _weburl(c.get('url')))
     # Решение владельца 15.12.2026: иностранные статьи переводятся полностью — перевод живёт в
     # body_ru (список абзацев) и показывается в карточке с указанием источника оригинала.
     body_ru = i.get('body_ru') or []
-    if body_ru:
+    if ru and body_ru:
         from_lang = {'en': 'с английского', 'de': 'с немецкого', 'fr': 'с французского',
                      'nl': 'с нидерландского'}.get(ilang) or f'с языка оригинала ({_esc(ilang)})'
         paras = ''.join(f'<p>{_esc(p)}</p>' for p in body_ru)
         orig = f'<a href="{_esc(i["url"])}" rel="noopener">{_esc(i.get("source") or i["title"])}</a>'
         body_html = (f'<div class="news-body" lang="ru">{paras}'
                      f'<p class="news-trans">Перевод {from_lang} — blazhevich.tech · оригинал: {orig}</p></div>')
+        if i.get('summary'):
+            body_html = f'<details class="news-text"><summary>Читать перевод</summary>{body_html}</details>'
     else:
         body_html = ''
     return (f'<li class="news-item" data-agent-instruments="{_esc(" ".join(i.get("instruments", [])))}">'
-            f'<p class="news-meta"><span class="news-source">{_esc(i.get("source", ""))}</span><time datetime="{_esc(i["published"])}">{ru_date(i["published"])}</time>{mark}</p>'
-            + head
-            + body_html
+            f'<p class="news-meta"><span class="news-source">{_esc(i.get("source", ""))}</span><time datetime="{_esc(i["published"])}">{date(i["published"])}</time></p>'
+            f'<h3><a href="{_esc(i["url"])}" rel="noopener">{_esc(i["title"])}</a></h3>'
             + (f'<p class="news-sum">{_esc(i["summary"])}</p>' if i.get('summary') else '')
+            + body_html
             + (f'<p class="news-tags">{"".join(f"<span>{t}</span>" for t in tags)}</p>' if tags else '')
             + (f'<p class="news-more">Об этом же: {more}</p>' if more else '') + '</li>')
 
@@ -762,7 +756,8 @@ def news_chips(items, lang='ru'):
     have = [k for k in names if any(k in i.get('instruments', []) for i in items)]
     if len(have) < 2:
         return ''
-    return ('<p class="news-chips" data-agent-chips hidden><button type="button" data-agent-filter="" aria-pressed="true">Все</button>'
+    all_label = 'Все' if lang == 'ru' else 'All'
+    return (f'<p class="news-chips" data-agent-chips hidden><button type="button" data-agent-filter="" aria-pressed="true">{all_label}</button>'
             + ''.join(f'<button type="button" data-agent-filter="{k}" aria-pressed="false">{names[k]}</button>' for k in have) + '</p>')
 
 def news_panel(issue, lang='ru'):
@@ -772,7 +767,7 @@ def news_panel(issue, lang='ru'):
                 '  <div class="section-head"><h2 id="news-title">Feed</h2>'
                 f'<div class="eyebrow">Brass news · issue of <time datetime="{issue["release"]}">{en_date(issue["release"])}</time></div>'
                 '<p>Competitions, appointments, premieres and recordings: what happened among trombonists, trumpeters, horn and tuba players. Every item links to its primary source.</p></div>\n'
-                + news_chips(issue['items'], 'en').replace('>Все</button>', '>All</button>')
+                + news_chips(issue['items'], 'en')
                 + f'<ol class="news-list" data-agent-list data-agent-release="{issue["release"]}" data-agent-limit="{NEWS_PANEL}">'
                 + ''.join(news_card(i, 'en') for i in issue['items']) + '</ol>\n'
                 '  <p class="news-foot"><a class="btn btn-ghost" href="news/">Full issue and archive</a></p>\n'
@@ -796,20 +791,20 @@ def news_page(issue, issues, permalink, lang='ru'):
         return ('<section id="news" class="block news-page"><div class="wrap">\n'
                 '  <div class="section-head"><a class="crumb" href="../index.html">← Home</a>'
                 f'<h1 class="page-title">Feed</h1><div class="eyebrow">Issue of <time datetime="{issue["release"]}">{en_date(issue["release"])}</time></div>'
-                '<p>Brass news digest. Items link to their primary source; a summary does not replace the original.</p></div>\n'
-                + news_chips(issue['items'], 'en').replace('>Все</button>', '>All</button>')
+                '<p>Brass news · <a href="#archive">Browse past issues</a></p></div>\n'
+                + news_chips(issue['items'], 'en')
                 + f'<ol class="news-list" data-agent-list data-agent-release="{issue["release"]}">' + ''.join(news_card(i, 'en') for i in issue['items']) + '</ol>\n'
-                + f'  <div class="news-archive"><h2>Archive by date</h2><ol>{arch}</ol></div>\n'
+                + f'  <div class="news-archive" id="archive"><h2>Archive by date</h2><ol>{arch}</ol></div>\n'
                 '</div></section>\n')
     arch = ''.join(f'<li><a href="{i["release"]}.html"{cur if permalink and i is issue else ""}>'
                    f'<time datetime="{i["release"]}">{ru_date(i["release"])}</time></a><span>{len(i["items"])}</span></li>' for i in issues)
     return ('<section id="news" class="block news-page"><div class="wrap">\n'
             '  <div class="section-head"><a class="crumb" href="../index.html">← Главная</a>'
             f'<h1 class="page-title">Лента</h1><div class="eyebrow">Выпуск от <time datetime="{issue["release"]}">{ru_date(issue["release"])}</time></div>'
-            '<p>Дайджест новостей медных духовых. Заметки ведут на первоисточники; пересказ не заменяет оригинал.</p></div>\n'
+            '<p>Новости медных духовых · <a href="#archive">Архив выпусков</a></p></div>\n'
             + news_chips(issue['items'])
             + f'<ol class="news-list" data-agent-list data-agent-release="{issue["release"]}">' + ''.join(news_card(i) for i in issue['items']) + '</ol>\n'
-            + f'  <div class="news-archive"><h2>Архив по дням</h2><ol>{arch}</ol><p class="note"><a href="../feed.xml">RSS-лента</a></p></div>\n'
+            + f'  <div class="news-archive" id="archive"><h2>Архив по дням</h2><ol>{arch}</ol><p class="note"><a href="../feed.xml">RSS-лента</a></p></div>\n'
             '</div></section>\n')
 
 def news_feed(issues):
@@ -820,9 +815,9 @@ def news_feed(issues):
     rfc = lambda iso: format_datetime(datetime.datetime.fromisoformat(iso + 'T00:00:00+00:00'))
     rows = [(i, s['release']) for s in issues for i in s['items']][:NEWS_FEED]
     items = ''.join(
-        f'  <item><title>{escape(i.get("title_ru") or i["title"])}</title><link>{escape(i["url"])}</link><guid isPermaLink="false">{escape(i.get("id") or i["url"])}</guid>'
+        f'  <item><title>{escape(i["title"])}</title><link>{escape(i["url"])}</link><guid isPermaLink="false">{escape(i.get("id") or i["url"])}</guid>'
         f'<pubDate>{rfc(i["published"])}</pubDate><source url="{escape(base)}/news/{rel}.html">{escape(i.get("source", ""))}</source>'
-        + (f'<description>{escape(i["summary"] or " ".join(i.get("body_ru") or []))}</description>'
+        + (f'<description>{escape(i.get("summary") or " ".join(i.get("body_ru") or []))}</description>'
            if (i.get('summary') or i.get('body_ru')) else '') + '</item>\n' for i, rel in rows)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
             f'  <title>Blazhevich — Лента: новости медных духовых</title>\n  <link>{base}/news/</link>\n'
@@ -832,7 +827,7 @@ def news_feed(issues):
 
 NEWS = load_news()
 NEWS_EN = load_news_en(NEWS)
-NEWS_EN_TWINS = {'news/', 'news/index.html'} | {f'news/{s["release"]}.html' for s in NEWS_EN}
+NEWS_EN_TWINS = {'news/', 'news/index.html'} | {f'news/{s["release"]}.html' for s in NEWS_EN} if NEWS_EN else set()
 
 # OG-картинки под страницы: файл делает tools/media/make_og.py, результат коммитится.
 # Страницы без своей картинки (витрина, лента) и EN-зеркала берут общую или картинку своей RU-страницы.
@@ -1031,7 +1026,12 @@ if NEWS:   # «Лента»: свежий выпуск с архивом, пос
         (OUT / f).write_text(page('ru', _esc(title), _esc(desc[:300]), f, '../', body,
                                   f'<link rel="stylesheet" href="../assets/{FONTS_FILE}">', news_footer))
     (OUT / 'feed.xml').write_text(news_feed(NEWS))
-    (OUT / 'news' / 'today.json').write_text(json.dumps(NEWS[0], ensure_ascii=False, separators=(',', ':')) + '\n')
+    # Снимок для читателя, без полей английского зеркала и исходных заголовков.
+    fields = ('id', 'title', 'url', 'source', 'published', 'summary', 'body_ru', 'instruments', 'kinds', 'score', 'cluster')
+    today = {'release': NEWS[0]['release'], 'items': [
+        {'lang': 'ru', **{k: i[k] for k in fields if k in i}} for i in NEWS[0]['items']
+    ]}
+    (OUT / 'news' / 'today.json').write_text(json.dumps(today, ensure_ascii=False, separators=(',', ':')) + '\n')
 
 for k, tgt in OLD_RU.items():   # старые адреса разделов одностраничника
     if f'{k}.html' in PAGES:    # настоящий раздел — не переадресация
@@ -1085,7 +1085,7 @@ if NEWS_EN:   # английское зеркало ленты: /en/news/ и п�
         permalink = n_ > 0
         f = f'en/news/{issue["release"]}.html' if permalink else 'en/news/index.html'
         title = (f'Feed: issue of {en_date(issue["release"])} — Blazhevich' if permalink else 'Feed — brass news — Blazhevich')
-        desc = f'Brass news, issue of {en_date(issue["release"])}: ' + '; '.join(i['title_en'] for i in issue['items'][:3])
+        desc = f'Brass news, issue of {en_date(issue["release"])}: ' + '; '.join(i['title'] for i in issue['items'][:3])
         ru_news = f'../../news/{issue["release"]}.html' if permalink else '../../news/'
         body = header(nav_news_en, f'<a class="lang" href="{ru_news}" hreflang="ru" lang="ru">RU</a>', '../index.html',
                       skip_text='Skip to content') + '<main id="main">\n' + news_page(issue, NEWS_EN, permalink, 'en') + '</main>\n'

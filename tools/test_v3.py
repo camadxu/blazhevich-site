@@ -117,8 +117,12 @@ for pg,img in [('works.html','og-works.jpg'),('moscow.html','og-moscow.jpg'),('u
 # sitemap: адреса считаются, а не зашиты — 22 основные страницы (включая контакты и условия), индекс ленты и по адресу на выпуск
 _sm=(ROOT/'site'/'sitemap.xml').read_text()
 _urls=re.findall(r'<loc>([^<]+)</loc>',_sm)
-_news=[p for p in (ROOT/'data'/'news').glob('*.json') if p.stem[:4].isdigit()]
-_news_en=[p for p in _news if any(x.get('title_en') and x.get('summary_en') for x in json.loads(p.read_text(encoding='utf-8')).get('items',[]))]   # выпуск с английским зеркалом
+_news=[]; _news_en=[]
+for p in (ROOT/'data'/'news').glob('20??-??-??.json'):
+ rows=json.loads(p.read_text(encoding='utf-8')).get('items',[])
+ translated=[x for x in rows if (x.get('title_ru') or '').strip() or (x.get('lang','ru')=='ru' and x.get('title'))]
+ if translated: _news.append(p)
+ if any((x.get('title_en') or '').strip() and (x.get('summary_en') or '').strip() for x in translated): _news_en.append(p)
 # английское зеркало ленты: индекс и по адресу на переводённый выпуск
 assert len(_urls)==22+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
 assert 'biography.html' not in _sm

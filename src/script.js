@@ -83,7 +83,8 @@
         li.classList.toggle('is-on',ok);li.classList.remove('is-last')});
       if(last)last.classList.add('is-last');
       let empty=list.querySelector('.news-empty');
-      if(!n&&!empty){empty=document.createElement('li');empty.className='news-empty';empty.textContent='В этом выпуске таких заметок нет.';list.append(empty)}
+      if(!n&&!empty){empty=document.createElement('li');empty.className='news-empty';
+        empty.textContent=document.documentElement.lang==='en'?'No matching items in this issue.':'В этом выпуске таких заметок нет.';list.append(empty)}
       if(empty)empty.hidden=n>0;
       list.setAttribute('data-agent-ready','')};
     if(chips){chips.hidden=false;chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.agentFilter;
