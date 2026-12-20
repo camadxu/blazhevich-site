@@ -1010,7 +1010,15 @@ body > footer{position:relative;margin-top:0;border-top:0;padding-top:calc(var(-
 .news-tags span{padding:0 var(--s-2);border:1px solid var(--rule);border-radius:var(--radius);font-size:var(--t-small);font-weight:600;color:var(--gold);white-space:nowrap}
 .news-more{font-size:var(--t-small);color:var(--muted)}
 .news-more a{margin-left:var(--s-2)}
-.news-panel .news-item:nth-child(n+6){display:none}          /* на главной — пять позиций; остальные в выпуске */
+.news-panel .section-head{margin-bottom:var(--s-4)}
+section.news-panel .news-chips{max-width:928px;margin-bottom:var(--s-2)}
+.news-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 var(--s-3);max-width:928px;margin-bottom:var(--s-2);font-size:var(--t-small);color:var(--muted)}
+.news-tools output{font-weight:600;font-variant-numeric:tabular-nums}
+.news-tools button{font:inherit;font-weight:600;min-height:40px;padding:0;border:0;background:none;color:var(--gold);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.news-tools button:hover{color:var(--ink)}
+@media screen{
+  .news-panel .news-list:not(.is-expanded){max-height:36rem;max-height:min(62svh,36rem);overflow-y:auto;scrollbar-color:var(--gold) var(--surface);scroll-padding-block:var(--s-4)}
+}
 .js .news-list[data-agent-ready] .news-item{display:none}
 .js .news-list[data-agent-ready] .news-item.is-on{display:grid}
 .news-empty{padding-block:var(--s-5);color:var(--muted)}
@@ -1028,7 +1036,7 @@ body > footer{position:relative;margin-top:0;border-top:0;padding-top:calc(var(-
   .news-item > *,.news-item .news-meta{grid-column:1;grid-row:auto}
   .news-item .news-meta{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-3);align-items:baseline}
 }
-@media print{.news-chips,.news-foot{display:none}.news-list{border:1px solid #c8b48d;border-image:none;box-shadow:none;background:none}.news-panel .news-item:nth-child(n+6){display:grid}}
+@media print{.news-chips,.news-foot,.news-tools{display:none}.news-list{border:1px solid #c8b48d;border-image:none;box-shadow:none;background:none}}
 
 /* База из реестра: вход на «Полку» внизу «Трудов» и ссылка на свой PDF в таблице концертов */
 .shelf-entry{display:flex;flex-wrap:wrap;gap:var(--s-4);align-items:center;justify-content:space-between;margin-top:var(--s-6);padding-top:var(--s-5);border-top:1px solid var(--line)}

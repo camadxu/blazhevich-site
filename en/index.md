@@ -178,9 +178,7 @@ The Moscow and St. Petersburg schools developed side by side, and Jacob Raichman
 
 ## Feed
 
-Brass news · issue of December 16, 2026
-
-Competitions, appointments, premieres and recordings: what happened among trombonists, trumpeters, horn and tuba players. Every item links to its primary source.
+Items: 28
 
 Laskey MouthpiecesDecember 7, 2026
 
@@ -286,6 +284,124 @@ Of the 42 studies in Volume I, only No. 4 was rated at level two on the Internat
 
 tuba
 
-[Full issue and archive](https://blazhevich.tech/en/news/)
+From the Blazhevich archiveDecember 15, 2026
+
+### [What scores was Rochut waiting for? A letter from Boston](https://blazhevich.tech/en/us-schools.html#rochut-1927)
+
+Rochut wanted to commission works from Blazhevich and send part of the scores to Paris. And what did he himself send to Moscow as a gift? Yakov Raichman wrote about it to Blazhevich on 10 November 1927.
+
+trombone
+
+From the Blazhevich archiveDecember 15, 2026
+
+### [Why the Ninth Concerto never came out in America](https://www.jayfriedman.net/blazhevich-destiny-of-works-in-the-west/)
+
+In 1926 Yakov Raichman brought the scores to Boston. Andrei Kharlamov suggests that Raichman considered study books more in demand than difficult concertos. The exact reason why he did not publish the Ninth is unknown.
+
+trombone
+
+From ITA materialsDecember 15, 2026
+
+### [Blazhevich’s Second Concerto in the final of the Gilberto Gagliardi Competition](https://trombone.net/competition/gilberto-gagliardi-tenor-trombone-competition/)
+
+In 2027 the finalists will play Blazhevich’s Second Concerto. For the preliminary round trombonists must record David Uber’s ‘Romance’ with live piano accompaniment.
+
+trombone
+
+Last Row MusicDecember 14, 2026
+
+### [Ombra: trumpet, tuba and piano](https://www.lastrowmusic.com/ombra-by-brookwood-trio/)
+
+On the Brookwood Trio’s album listen to Arthur Frackenpohl’s Sonata. In its three movements — Fast, Slowly and Lively — you can follow how the roles of trumpet and tuba change.
+
+trumpettuba
+
+Last Row MusicDecember 13, 2026
+
+### [Doug Beavers and his sextet: Another Sunrise](https://www.lastrowmusic.com/another-sunrise-by-doug-beavers/)
+
+Alongside Beavers’s trombone the ensemble features Michael Zilber’s tenor saxophone. The title track opens the album, and ‘Lullaby for a Sleepless Night’ closes it.
+
+trombone
+
+From the Blazhevich archiveDecember 13, 2026
+
+### [What scores did Yakov Raichman take to Boston?](https://blazhevich.tech/en/us-schools.html#usa)
+
+In 1926 Raichman took Blazhevich’s School, the 26 Sequences, the concert duets, the legato school and the Ninth Concerto. In Boston he taught students from the School, and then asked Blazhevich to send new material.
+
+trombone
+
+From the Blazhevich archiveDecember 13, 2026
+
+### [Duets Nos. 2, 8 and 38: listen to the second voice](https://blazhevich.tech/en/listen.html#listen)
+
+Kelton Koch and Adam Hanna recorded three duets by Blazhevich. Pick one and follow the second trombone: where does it support the melody, and where does it answer the first?
+
+trombone
+
+From the Blazhevich archiveDecember 13, 2026
+
+### [How to tell the two volumes of ‘70 Studies for Tuba’ apart](https://blazhevich.tech/en/works.html#shelf-tuba-studies-1)
+
+In the Robert King Music reprint both volumes run to 52 pages. Look at the letter at the end of the publisher’s number: 2002A is volume one, 2002B volume two. They sit side by side on the shelf.
+
+tuba
+
+Slipped DiscDecember 6, 2026
+
+### [Bolshoi principal horn Vasily Tarasov dies at 76](https://slippedisc.com/2026/12/bolshoi-principal-horn-dies-76/?utm_source=rss&utm_medium=rss&utm_campaign=bolshoi-principal-horn-dies-76)
+
+Vasily Tarasov, a soloist of the Bolshoi Theatre orchestra since 1972, died on 30 November at the age of 76. He was the most influential horn player in the Russian capital and remained open to any musical challenge.
+
+hornin memoriam
+
+UK Jazz NewsDecember 4, 2026
+
+### [Harben Kay — ‘Space for Dreaming’ at the Soundhouse Winter Festival](https://ukjazznews.com/harben-kay-space-for-dreaming-at-soundhouse-winter-festival/)
+
+Written for the Soundhouse Winter Festival for an unusual line-up: Kay’s tenor sax, Danielle Price’s tuba, Brodie Laird-Jarvie’s bass guitar and Steven Henderson’s drums, with Pippa Blundell (guitar, vocals) joining after the interval. The tuba was often in the foreground — from eerie harmonics to a unison with the saxophone in ‘Bright Warrior’.
+
+tubafestival
+
+UK Jazz NewsDecember 4, 2026
+
+### [Interview with trumpeter Pete Judge](https://ukjazznews.com/interview-with-pete-judge/)
+
+The Bristol trumpeter, a quarter of Get The Blessing, talks about his projects: the ambient duo Eyebrow, the chamber-like JOW with cellist James Gow, Three Cane Whale and his solo piano albums, with ‘Piano 4’ due in autumn 2027.
+
+trumpetalbum
+
+Last Row MusicNovember 25, 2026
+
+### [‘Transcend’ by Dave Douglas](https://www.lastrowmusic.com/transcend-by-dave-douglas/)
+
+Dave Douglas, trumpet. Label: Greenleaf Music. Released: 2026. With Tomeka Reid (cello), James Brandon Lewis (tenor sax), Rafiq Bhatia (guitar), Ian Chang (drums). Nine tracks, from ‘Come Sunday’ to the title track.
+
+HornMattersNovember 26, 2026
+
+### [Two single horns with piston valves](https://www.hornmatters.com/2026/11/two-piston-valve-singles/)
+
+A repairer’s bench notes on a pair of decommissioned US military single horns — a Conn and a King — bought separately and rebuilt. The piston-valve block gives an almost ideal air flow; the King plays the better of the two.
+
+horn
+
+Last Row MusicNovember 24, 2026
+
+### [Aubrey Foard joins the brass faculty of Rice University](https://www.lastrowmusic.com/aubrey-foard-joins-rice-university-brass-faculty/)
+
+Houston, Texas, 23 November 2026. The Shepherd School of Music appointed Baltimore Symphony principal tuba and Shepherd alumna Aubrey Foard professor of practice in tuba from autumn 2027. He takes over the tuba class from David Kirk, who has taught at Shepherd since 1982.
+
+brass band
+
+UK Jazz NewsNovember 18, 2026
+
+### [Noel Langley — ‘Syzygy’](https://ukjazznews.com/noel-langley-syzygy/)
+
+Noel Langley’s latest album ‘Syzygy’ is a captivating collection: solo pieces on many brass and ‘near-brass’ instruments, duets with pianist Alcyona Mick recorded live in Oxford, and pieces with other musicians. All of them share a meditative, almost mystical quality.
+
+brass bandalbum
+
+[Browse issues by date](https://blazhevich.tech/en/news/#archive)
 
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)
