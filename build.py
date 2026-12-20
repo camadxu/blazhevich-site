@@ -660,7 +660,7 @@ def jsonld(path, lang, url, title, desc):
 # Выпуски лежат в data/news/ГГГГ-ММ-ДД.json, их пишет tools/news_agent.py. Пока выпусков нет,
 # сборка ничего не добавляет: ни панели на главной, ни /news/, ни feed.xml.
 NEWS_DIR = pathlib.Path(a.news_dir) if a.news_dir else ROOT / 'data' / 'news'
-NEWS_MAX, NEWS_PANEL, NEWS_ARCHIVE, NEWS_FEED = 15, 5, 90, 50
+NEWS_MAX, NEWS_ARCHIVE, NEWS_FEED = 15, 90, 50
 NEWS_INSTR = {'trombone': 'тромбон', 'trumpet': 'труба', 'horn': 'валторна', 'tuba': 'туба', 'euphonium': 'эуфониум',
               'cornet': 'корнет', 'flugelhorn': 'флюгельгорн', 'brass-band': 'брасс-бэнд'}
 NEWS_KIND = {'competition': 'конкурс', 'vacancy': 'вакансия', 'premiere': 'премьера', 'appointment': 'назначение',
@@ -720,7 +720,7 @@ def load_news_en(issues):
             out.append({'release': s['release'], 'items': items})
     return out
 
-def news_card(i, lang='ru'):
+def news_card(i, lang='ru', *, compact=False):
     ru = lang == 'ru'
     instr, kind = (NEWS_INSTR, NEWS_KIND) if ru else (NEWS_INSTR_EN, NEWS_KIND_EN)
     tags = [instr[t] for t in i.get('instruments', []) if t in instr] + [kind[t] for t in i.get('kinds', []) if t in kind]
@@ -738,7 +738,7 @@ def news_card(i, lang='ru'):
         orig = f'<a href="{_esc(i["url"])}" rel="noopener">{_esc(i.get("source") or i["title"])}</a>'
         body_html = (f'<div class="news-body" lang="ru">{paras}'
                      f'<p class="news-trans">Перевод {from_lang} — blazhevich.tech · оригинал: {orig}</p></div>')
-        if i.get('summary'):
+        if compact or i.get('summary'):
             body_html = f'<details class="news-text"><summary>Читать перевод</summary>{body_html}</details>'
     else:
         body_html = ''
@@ -760,26 +760,25 @@ def news_chips(items, lang='ru'):
     return (f'<p class="news-chips" data-agent-chips hidden><button type="button" data-agent-filter="" aria-pressed="true">{all_label}</button>'
             + ''.join(f'<button type="button" data-agent-filter="{k}" aria-pressed="false">{names[k]}</button>' for k in have) + '</p>')
 
-def news_panel(issue, lang='ru'):
-    """Панель на главной: первые пять позиций свежего выпуска (остальные в разметке, скрыты — для фильтра)."""
-    if lang != 'ru':
-        return ('<section id="news" class="block news-panel" aria-labelledby="news-title"><div class="wrap">\n'
-                '  <div class="section-head"><h2 id="news-title">Feed</h2>'
-                f'<div class="eyebrow">Brass news · issue of <time datetime="{issue["release"]}">{en_date(issue["release"])}</time></div>'
-                '<p>Competitions, appointments, premieres and recordings: what happened among trombonists, trumpeters, horn and tuba players. Every item links to its primary source.</p></div>\n'
-                + news_chips(issue['items'], 'en')
-                + f'<ol class="news-list" data-agent-list data-agent-release="{issue["release"]}" data-agent-limit="{NEWS_PANEL}">'
-                + ''.join(news_card(i, 'en') for i in issue['items']) + '</ol>\n'
-                '  <p class="news-foot"><a class="btn btn-ghost" href="news/">Full issue and archive</a></p>\n'
-                '</div></section>\n')
+def news_panel(issues, lang='ru'):
+    """Вся лента на главной, от свежего выпуска к старым, без сетевой подгрузки."""
+    items = [item for issue in issues for item in issue['items']]
+    ru = lang == 'ru'
+    title = 'Лента' if ru else 'Feed'
+    label = 'Новости медных духовых' if ru else 'Brass news'
+    count = 'Заметок' if ru else 'Items'
+    expand, collapse = ('Развернуть ленту', 'Свернуть ленту') if ru else ('Expand feed', 'Collapse feed')
+    archive = 'Выпуски по датам' if ru else 'Browse issues by date'
+    rss = '<a href="feed.xml">RSS</a>' if ru else ''
     return ('<section id="news" class="block news-panel" aria-labelledby="news-title"><div class="wrap">\n'
-            '  <div class="section-head"><h2 id="news-title">Лента</h2>'
-            f'<div class="eyebrow">Новости медных духовых · выпуск от <time datetime="{issue["release"]}">{ru_date(issue["release"])}</time></div>'
-            '<p>Конкурсы, назначения, премьеры и записи: что произошло у тромбонистов, трубачей, валторнистов и тубистов. Каждая заметка ведёт на первоисточник.</p></div>\n'
-            + news_chips(issue['items'])
-            + f'<ol class="news-list" data-agent-list data-agent-release="{issue["release"]}" data-agent-limit="{NEWS_PANEL}">'
-            + ''.join(news_card(i) for i in issue['items']) + '</ol>\n'
-            '  <p class="news-foot"><a class="btn btn-ghost" href="news/">Весь выпуск и архив</a><a href="feed.xml">RSS</a></p>\n'
+            f'  <div class="section-head"><h2 id="news-title">{title}</h2></div>\n'
+            + news_chips(items, lang)
+            + f'<div class="news-tools"><span>{count}: <output data-agent-count>{len(items)}</output></span>'
+            f'<button type="button" data-agent-expand data-agent-collapse="{collapse}" aria-controls="news-stream" '
+            f'aria-expanded="false" hidden>{expand}</button></div>\n'
+            f'<ol class="news-list" id="news-stream" data-agent-list tabindex="0" aria-label="{label}">'
+            + ''.join(news_card(i, lang, compact=True) for i in items) + '</ol>\n'
+            f'  <p class="news-foot"><a href="news/#archive">{archive}</a>{rss}</p>\n'
             '</div></section>\n')
 
 def news_page(issue, issues, permalink, lang='ru'):
@@ -985,7 +984,7 @@ for f, (ss, title, desc) in PAGES.items():
         hero = sec('hero')
         # Шапка — banner-landmark перед main; CSS оставляет её fixed/sticky и показывает после hero.
         body = (hdr + '<main id="main">\n' + hero + bio_school('ru', sec('biography'), sec('schools'))
-                + (news_panel(NEWS[0]) if NEWS else '') + '</main>\n')
+                + (news_panel(NEWS) if NEWS else '') + '</main>\n')
         footer = FOOTER_RU()
     else:
         crumb = (par[1], f'{par[0]}.html') if par else ('Разделы', 'index.html')
@@ -1095,7 +1094,7 @@ hdr_en = header(nav_en, '<a class="lang" href="../index.html" hreflang="ru" lang
                 hero_page=True, skip_text='Skip to content')
 hero = en_secs['hero']
 body = (hdr_en + '<main id="main">\n' + hero + bio_school('en', en_secs['biography'], en_secs['schools'])
-        + (news_panel(NEWS_EN[0], 'en') if NEWS_EN else '') + '</main>\n')
+        + (news_panel(NEWS_EN, 'en') if NEWS_EN else '') + '</main>\n')
 (OUT / 'en' / 'index.html').write_text(page(
     'en', 'Vladislav Blazhevich — trombone',
     'Vladislav Blazhevich (1881–1942): biography, the 13 trombone concertos, Clef Studies and other method books, how his music reached America.',
