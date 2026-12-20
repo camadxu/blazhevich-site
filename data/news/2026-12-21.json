@@ -1,0 +1,120 @@
+{
+ "release": "2026-12-21",
+ "generated_at": "2026-12-20T23:26:51Z",
+ "counts": {
+  "fetched": 4,
+  "kept": 4,
+  "dropped_dupes": 0
+ },
+ "items": [
+  {
+   "title": "Study books for tenor / alto clefs",
+   "title_ru": "Как читать в разных ключах: «Секвенции» Блажевича",
+   "url": "https://trombonechat.com/viewtopic.php?t=44064#p298573",
+   "source": "NordicTrombone · TromboneChat",
+   "lang": "en",
+   "published": "2026-05-16",
+   "summary": "На форуме TromboneChat спросили, по каким нотам учиться читать в теноровом и альтовом ключах. Участник NordicTrombone предложил «Секвенции»: пока знакомая фраза поднимается всё выше, меняется ключ.",
+   "body_ru": [
+    "«Когда я учился читать в разных ключах, мне очень нравилось играть „Секвенции“ Блажевича. В каждой секвенции есть оборот, который идёт вверх по ступеням одной тональности. Где нужно, ключ меняется. Ноты можно найти на IMSLP. Сам я предпочитаю редакцию Малкахи»."
+   ],
+   "instruments": [
+    "trombone"
+   ],
+   "kinds": [],
+   "score": 6,
+   "cluster": [
+    {
+     "url": "https://clara.imslp.org/work/484249?imslpIndex=298930",
+     "source": "«Секвенции» на IMSLP"
+    }
+   ],
+   "id": "2026-12-21-01",
+   "title_en": "Reading across clef changes with Blazhevich’s Sequences",
+   "summary_en": "Asked which books to use for tenor and alto clef, TromboneChat contributor NordicTrombone recommends the Sequences. The same figure rises through the key, changing clefs as needed. The player prefers the Mulcahy edition."
+  },
+  {
+   "title": "International Trombone Week: April 4-11, 2027",
+   "title_ru": "Международная неделя тромбона пройдёт с 4 по 11 апреля 2027 года",
+   "url": "https://trombone.net/resources-events/international-trombone-week/",
+   "source": "International Trombone Association",
+   "lang": "en",
+   "published": "2026-12-18",
+   "summary": "В календарь можно внести и концерт класса, и общую разминку на длинных звуках по видеосвязи. Организаторы принимают заявки и на соседние даты в марте и мае.",
+   "body_ru": [
+    "Из приглашения Международной ассоциации тромбонистов (с сокращениями):",
+    "«Официальные даты на будущий год — с 4 по 11 апреля 2027 года. Не получается в эти дни? Ничего страшного! Мы рады включить в программу любой день апреля, а также ближайшие недели в марте и мае.",
+    "В прошлые годы проходили парады, прямые трансляции, мировые премьеры в концертных залах, семинары, концерты для соседей в гараже, выступления учеников, джазовые радиопередачи, видеоподборки, общие онлайн-разминки на длинных звуках и целые состязания в исполнении оперных фрагментов…»."
+   ],
+   "instruments": [
+    "trombone"
+   ],
+   "kinds": [],
+   "score": 5,
+   "cluster": [
+    {
+     "url": "https://trombone.net/submit-event/",
+     "source": "добавить событие в календарь"
+    }
+   ],
+   "id": "2026-12-21-02",
+   "title_en": "International Trombone Week returns on April 4–11, 2027",
+   "summary_en": "A student recital or an online long-tone warm-up can be part of International Trombone Week. The ITA calendar also welcomes events throughout April and in the adjacent weeks of March and May."
+  },
+  {
+   "title": "Blazhevich – The History of Selected Works",
+   "title_ru": "Две «Школы» Блажевича: в какой из них есть партия фортепиано?",
+   "url": "https://www.jayfriedman.net/blazhevich-the-history-of-selected-works/",
+   "source": "Андрей Харламов · Jay Friedman",
+   "lang": "en",
+   "published": "2009-01-10",
+   "summary": "В статье 2009 года Андрей Харламов объясняет, почему американские тромбонисты путают два учебника Блажевича. Один они знают под названием Clef Studies. Другой написан для начинающих, а фортепианное сопровождение помогает развивать слух.",
+   "body_ru": [
+    "Из раздела о двух «Школах»:",
+    "«На Западе тромбонисты не всегда знают, что у Блажевича два полных курса игры на тромбоне с очень похожими названиями. Первый, 1925 года, в США больше известен как Clef Studies, а в России как „Школа для тромбона в ключах“. Второй, 1936 года, известен как „Школа для раздвижного тромбона“.",
+    "Американские исследователи часто их путают: первоначально труд Блажевича 1925 года носил в точности то же название, под которым мы сегодня знаем его работу 1936 года, — „Школа для раздвижного тромбона“.",
+    "В 1936 году Блажевич представил свою школу для начинающих с фортепианным сопровождением, главным образом для развития слуха. Он дал ей то же название, что и в 1925 году, — „Школа для тромбона“. А прежнюю школу, написанную в разных ключах для более подготовленных учеников, переименовал в „Школу для тромбона в ключах“.",
+    "Готовя труд 1925 года к первому американскому изданию в 1948 году, Яков Райхман ещё раз изменил название на Clef Studies for Trombone, ещё дальше отойдя от первоначального заглавия 1925 года»."
+   ],
+   "instruments": [
+    "trombone"
+   ],
+   "kinds": [],
+   "score": 5,
+   "cluster": [],
+   "id": "2026-12-21-03",
+   "title_en": "Which of Blazhevich’s two trombone methods has a piano part?",
+   "summary_en": "In a 2009 article, Andrey Kharlamov explains why the titles cause confusion. He traces the American Clef Studies back to the 1925 method for more advanced players. The 1936 book uses piano accompaniment to train beginners’ ears.",
+   "source_en": "Andrey Kharlamov · Jay Friedman"
+  },
+  {
+   "title": "Big 12 Trombone Conference",
+   "title_ru": "Коичиро Ямамото и Брайан Хект выступят в Лаббоке",
+   "url": "https://trombone.net/event/21157/",
+   "source": "International Trombone Association",
+   "lang": "en",
+   "published": "2026-09-05",
+   "summary": "По предварительной программе конференции Big 12 в Техасском технологическом университете, 16 января 2027 года Ямамото даст мастер-класс, а вечером сыграет вместе с Хектом. На следующее утро мастер-класс проведёт Хект.",
+   "body_ru": [
+    "Из объявления Международной ассоциации тромбонистов:",
+    "«24-я ежегодная конференция тромбонистов Big 12 намечена на 15–17 января 2027 года. Главные гости конференции — Брайан Хект, тромбонист Далласского симфонического оркестра, и Коичиро Ямамото, первый тромбонист Сиэтлского симфонического оркестра»."
+   ],
+   "instruments": [
+    "trombone"
+   ],
+   "kinds": [],
+   "score": 4,
+   "cluster": [
+    {
+     "url": "https://www.depts.ttu.edu/music/community/conferences/big-12-trombone/",
+     "source": "предварительная программа Texas Tech University"
+    }
+   ],
+   "id": "2026-12-21-04",
+   "title_en": "Ko’ichiro Yamamoto and Brian Hecht to play in Lubbock",
+   "summary_en": "Texas Tech University’s preliminary schedule for the Big 12 Trombone Conference lists a masterclass with Ko’ichiro Yamamoto on January 16, 2027, followed by a joint recital with Brian Hecht that evening. Hecht leads a masterclass the next morning.",
+   "url_en": "https://www.depts.ttu.edu/music/community/conferences/big-12-trombone/",
+   "source_en": "Texas Tech University"
+  }
+ ]
+}
