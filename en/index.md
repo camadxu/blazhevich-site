@@ -178,7 +178,39 @@ The Moscow and St. Petersburg schools developed side by side, and Jacob Raichman
 
 ## Feed
 
-Items: 28
+Items: 32
+
+NordicTrombone · TromboneChatMay 16, 2026
+
+### [Reading across clef changes with Blazhevich’s Sequences](https://trombonechat.com/viewtopic.php?t=44064#p298573)
+
+Asked which books to use for tenor and alto clef, TromboneChat contributor NordicTrombone recommends the Sequences. The same figure rises through the key, changing clefs as needed. The player prefers the Mulcahy edition.
+
+trombone
+
+International Trombone AssociationDecember 18, 2026
+
+### [International Trombone Week returns on April 4–11, 2027](https://trombone.net/resources-events/international-trombone-week/)
+
+A student recital or an online long-tone warm-up can be part of International Trombone Week. The ITA calendar also welcomes events throughout April and in the adjacent weeks of March and May.
+
+trombone
+
+Andrey Kharlamov · Jay FriedmanJanuary 10, 2009
+
+### [Which of Blazhevich’s two trombone methods has a piano part?](https://www.jayfriedman.net/blazhevich-the-history-of-selected-works/)
+
+In a 2009 article, Andrey Kharlamov explains why the titles cause confusion. He traces the American Clef Studies back to the 1925 method for more advanced players. The 1936 book uses piano accompaniment to train beginners’ ears.
+
+trombone
+
+Texas Tech UniversitySeptember 5, 2026
+
+### [Ko’ichiro Yamamoto and Brian Hecht to play in Lubbock](https://www.depts.ttu.edu/music/community/conferences/big-12-trombone/)
+
+Texas Tech University’s preliminary schedule for the Big 12 Trombone Conference lists a masterclass with Ko’ichiro Yamamoto on January 16, 2027, followed by a joint recital with Brian Hecht that evening. Hecht leads a masterclass the next morning.
+
+trombone
 
 Laskey MouthpiecesDecember 7, 2026
 
