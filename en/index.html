@@ -29,7 +29,7 @@
 <link rel="preload" as="image" type="image/avif" imagesrcset="../assets/hero-home-960.avif 960w, ../assets/hero-home-1440.avif 1440w, ../assets/hero-home-2880.avif 2880w" imagesizes="(max-aspect-ratio: 2880/1568) 184vh, 100vw" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/cormorant-garamond-500-normal-latin.woff2" crossorigin>
 <link rel="stylesheet" href="../assets/fonts.783ff67929.css">
-<link rel="stylesheet" href="../assets/main.e2c5ad2456.css">
+<link rel="stylesheet" href="../assets/main.6242af05a7.css">
 <script defer src="../assets/privacy.js"></script>
 </head>
 <body>
@@ -270,7 +270,8 @@
         li.classList.toggle('is-on',ok);li.classList.remove('is-last')});
       if(last)last.classList.add('is-last');
       let empty=list.querySelector('.news-empty');
-      if(!n&&!empty){empty=document.createElement('li');empty.className='news-empty';empty.textContent='В этом выпуске таких заметок нет.';list.append(empty)}
+      if(!n&&!empty){empty=document.createElement('li');empty.className='news-empty';
+        empty.textContent=document.documentElement.lang==='en'?'No matching items in this issue.':'В этом выпуске таких заметок нет.';list.append(empty)}
       if(empty)empty.hidden=n>0;
       list.setAttribute('data-agent-ready','')};
     if(chips){chips.hidden=false;chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.agentFilter;
