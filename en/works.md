@@ -2,7 +2,111 @@
 
 <https://blazhevich.tech/en/works.html>
 
-[← Sections](https://blazhevich.tech/en/index.html)
+##
+
+## Methods & exercises
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/slide-trombone-school-1925-1.webp?v=8d5382bd)
+
+### Method for Slide Trombone
+
+Preface and instructions in Russian and German.
+
+Moscow, State Publishing House, Music Section, 1925 · 90 pp.
+
+[Title · 1](https://blazhevich.tech/assets/scores-78b6421ddb/slide-trombone-school-1925-1.webp?v=8d5382bd)[Music · 46](https://blazhevich.tech/assets/scores-78b6421ddb/slide-trombone-school-1925-46.webp?v=8d5382bd)
+
+[Open PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/sequences-3.webp?v=8d5382bd)
+
+### Sequences
+
+26 melodic exercises in different rhythms and clefs.
+
+Muzgiz, 1925 according to IMSLP · 31 pp.
+
+[Exercise 1 · 3](https://blazhevich.tech/assets/scores-78b6421ddb/sequences-3.webp?v=8d5382bd)[Title · 1](https://blazhevich.tech/assets/scores-78b6421ddb/sequences-1.webp?v=8d5382bd)
+
+[Open PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf)
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/trombone-school-45.webp?v=8d5382bd)
+
+### Trombone Method
+
+Archive scan without a title page. It opens with the preface.
+
+Edition undated · 88 pp.
+
+[Music · 45](https://blazhevich.tech/assets/scores-78b6421ddb/trombone-school-45.webp?v=8d5382bd)[Preface · 1](https://blazhevich.tech/assets/scores-78b6421ddb/trombone-school-1.webp?v=8d5382bd)
+
+[Open PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf)
+
+[Clef Studies: editions](https://blazhevich.tech/en/works.html#shelf-clef-studies)[Six studies with teaching notes](https://blazhevich.tech/en/listen.html#world-practice)
+
+## Concertos
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-26.webp?v=8d5382bd)
+
+### Concerto No. 2
+
+D-flat major. Trombone and piano.
+
+Muzgiz edition, 1933 · 31 pp.
+
+[Hao Guo · Concerto No. 2 on YouTube](https://www.youtube.com/watch?v=-5f5isB_45k)
+
+[Trombone · 26](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-26.webp?v=8d5382bd)[Piano · 2](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-2.webp?v=8d5382bd)[Title · 1](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-1.webp?v=8d5382bd)
+
+[Trombone part](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf#page=26)[Piano score](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf#page=2)Part in PDF: pp. 26–31
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-37.webp?v=8d5382bd)
+
+### Concerto No. 5
+
+E-flat major. Trombone, B-flat trumpet or bassoon with piano.
+
+Universal Edition and Muzsektor, 1930 · 41 pp.
+
+[Trombone · 37](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-37.webp?v=8d5382bd)[Piano · 2](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-2.webp?v=8d5382bd)[Title · 1](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-1.webp?v=8d5382bd)
+
+[Trombone part](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf#page=37)[Piano score](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf#page=2)Part in PDF: pp. 37–41
+
+[All 13 concertos](https://blazhevich.tech/en/works.html#concertos)[Caleb Lambert · Concertos Nos. 1–4](https://www.caleblambertlowbrass.com/blazhevich-recording-project)
+
+## Duets
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/concert-duets-3.webp?v=8d5382bd)
+
+### Concert Duets
+
+Two trombones. Both parts on the same page.
+
+New York, International Music Company, No. 1454 · 63 pp.
+
+[Brian Wilson · 38 duets on YouTube](https://youtube.com/playlist?list=PLoicqoIlTClY27_iZAIfgLDqiMCylSQuL)
+
+[Duet 1 · 3](https://blazhevich.tech/assets/scores-78b6421ddb/concert-duets-3.webp?v=8d5382bd)[Title · 2](https://blazhevich.tech/assets/scores-78b6421ddb/concert-duets-2.webp?v=8d5382bd)
+
+[Open PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
+
+[Other ensembles](https://blazhevich.tech/en/works.html#shelf-cat-ensembles)
+
+## Band
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/daily-collective-exercises-2.webp?v=8d5382bd)
+
+### Daily Ensemble Exercises
+
+Full score for wind band.
+
+Moscow: Muzyka, 1991 · 25 pp.
+
+[Score · 2](https://blazhevich.tech/assets/scores-78b6421ddb/daily-collective-exercises-2.webp?v=8d5382bd)[Title · 1](https://blazhevich.tech/assets/scores-78b6421ddb/daily-collective-exercises-1.webp?v=8d5382bd)
+
+[Open PDF](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf)
+
+[All sheet music files](https://blazhevich.tech/en/works.html#files)[Editions and rights](https://blazhevich.tech/en/shelf.html)
 
 ## Works
 
@@ -10,13 +114,13 @@ Compositions, schools and concertos
 
 A starting selection, not a complete catalogue. Blazhevich’s music is in the public domain (1881–1942): our own PDFs are published with their source named; everything else is given as links to libraries. His teaching legacy is briefly described on the [Moscow Conservatory brass department page](https://www.mosconsv.ru/ru/groups/11202) (in Russian).
 
-## Thirteen trombone concertos
+### Thirteen trombone concertos
 
 Solo repertoire
 
 Blazhevich wrote the thirteen concertos for his Conservatory students. He explained that he wanted to “show the trombone and all its technical and musical capabilities.” Many did not appear in his lifetime, and outside Russia they long remained hard to obtain.
 
-## How they are built
+### How they are built
 
 All the concertos are played without stops. The movements are linked by piano interludes. Blazhevich himself described them thus:
 
@@ -26,7 +130,7 @@ Vladislav Blazhevich on his concertos
 
 His model was Ferdinand David’s Concertino. In his class syllabus Blazhevich called it the most successful work for trombone. According to the researcher James Sparrow, no orchestral parts to the concertos are known; only piano ones exist.[[6]](https://blazhevich.tech/en/about.html#s6)
 
-## The road to the concertos
+### The road to the concertos
 
 Blazhevich built the road to the concertos step by step. First 20 miniatures with piano, for phrasing and the skill of playing with an accompanist; then concert pieces; only then the concertos themselves. His class syllabus survives as a manuscript in the Glinka Museum of Musical Culture. Besides etudes and concertos it included opera arias, orchestral excerpts and playing the bass trumpet.[[6]](https://blazhevich.tech/en/about.html#s6)
 
@@ -62,9 +166,9 @@ He had ten concert pieces (Friedman’s count) or five (Kharlamov’s). Only Con
 
 Keys and dates follow the English Wikipedia list of compositions; Kharlamov dates all recovered manuscripts to 1924 and Nos. 11–13 probably to the 1930s: the mid-1920s class syllabus does not yet list them. According to Lambert (2020), Concertos No. 1–10 are published. Lambert first recorded the first four concertos and Miniature No. 6 for open access; the recordings stream free on his site ([Recording project](https://www.caleblambertlowbrass.com/blazhevich-recording-project); see “Listen”).[[2]](https://blazhevich.tech/en/about.html#s2)[[3]](https://blazhevich.tech/en/about.html#s3)[[6]](https://blazhevich.tech/en/about.html#s6)
 
-## Schools
+### Schools
 
-### Trombone School
+#### Trombone School
 
 Method for trombone
 
@@ -72,7 +176,7 @@ A scan without a title page; it opens with a preface in Russian and German.
 
 [Open PDF · 88 pp.](https://blazhevich.tech/files/blazhevich-trombone-school.pdf)
 
-### School for the Slide Trombone
+#### School for the Slide Trombone
 
 Method for trombone
 
@@ -80,13 +184,13 @@ His method for beginners, with piano accompaniment.
 
 [Scan at the National Electronic Library (RSL)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
 
-### School of Legato Development
+#### School of Legato Development
 
 Method for trombone
 
 Dates of the editions differ between sources.
 
-### School for Trombone in Clefs (Clef Studies)
+#### School for Trombone in Clefs (Clef Studies)
 
 Method for trombone
 
@@ -94,7 +198,7 @@ His best-known work in the US. American editions: Raichman (Leeds, 1948), Ostran
 
 [History of the editions](https://www.jayfriedman.net/blazhevich-the-history-of-selected-works/)
 
-### Tuba School, Part 1
+#### Tuba School, Part 1
 
 Method for tuba
 
@@ -102,9 +206,9 @@ Score entry in the classON library. Access and terms of use are set by the libra
 
 [Score in the library (in Russian)](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf)
 
-## Studies and exercises
+### Studies and exercises
 
-### Sequences
+#### Sequences
 
 Exercises for trombone
 
@@ -112,7 +216,7 @@ Exercises for trombone
 
 [Open PDF · 31 pp.](https://blazhevich.tech/files/blazhevich-sequences.pdf)
 
-### Tuba School, Part 2, etudes pp. 29–47
+#### Tuba School, Part 2, etudes pp. 29–47
 
 Etudes for tuba
 
@@ -120,7 +224,7 @@ Page numbers follow the classON entry.
 
 [Score in the library (in Russian)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf)
 
-### Tuba School, Part 2, etudes pp. 48–66
+#### Tuba School, Part 2, etudes pp. 48–66
 
 Etudes for tuba
 
@@ -128,7 +232,7 @@ A continuation of the classON library listing.
 
 [Score in the library (in Russian)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf)
 
-### 70 Studies for Tuba — Volume I
+#### 70 Studies for Tuba — Volume I
 
 Etudes for tuba
 
@@ -136,7 +240,7 @@ Muzgiz, no year; reprinted by Robert King Music, No. 2002A (52 pages).
 
 [Scan on IMSLP](https://imslp.org/wiki/70_Tuba_Studies_%28Blazhevich,_Vladislav%29)
 
-### 70 Studies for Tuba — Volume II
+#### 70 Studies for Tuba — Volume II
 
 Etudes for tuba
 
@@ -144,7 +248,7 @@ Muzgiz, no year; reprinted by Robert King Music, No. 2002B (52 pages).
 
 [Scan on IMSLP](https://imslp.org/wiki/70_Tuba_Studies_%28Blazhevich,_Vladislav%29)
 
-### Concert Sketch No. 5
+#### Concert Sketch No. 5
 
 Concert piece
 
@@ -152,9 +256,9 @@ F minor. A scan from the China Conservatory of Music with no publisher data (3 p
 
 [Scan on IMSLP](https://imslp.org/wiki/Concert_Sketch_No.5_%28Blazhevich,_Vladislav%29)
 
-## Ensembles
+### Ensembles
 
-### Concert Duets
+#### Concert Duets
 
 Ensemble for two trombones
 
@@ -162,7 +266,7 @@ Ensemble for two trombones
 
 [Open PDF · 63 pp.](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
 
-### Three Studies for Trombone Quartet
+#### Three Studies for Trombone Quartet
 
 Arrangement
 
@@ -170,7 +274,7 @@ Karl Lyden draws on Clef Studies Nos. 54, 56 and 64. The publisher links to his 
 
 [Publisher](https://cherryclassics.com/products/blazhevich-three-etudes-for-trombone-quartet)
 
-### Concert Piece No. 5 for Solo Trombone and Concert Band
+#### Concert Piece No. 5 for Solo Trombone and Concert Band
 
 Arrangement
 
@@ -178,7 +282,7 @@ Coy’s concert band arrangement, distinct from Concerto No. 5.
 
 [Publisher](https://cherryclassics.com/collections/solos/products/blazhevich-concerto-piece-no-5-for-solo-trombone-wind-ensemble)
 
-### Concerto No. 2 for Solo Trombone and Wind Ensemble
+#### Concerto No. 2 for Solo Trombone and Wind Ensemble
 
 Arrangement
 
@@ -186,9 +290,9 @@ Castronovo’s arrangement replaces piano accompaniment with wind ensemble.
 
 [Publisher](https://cherryclassics.com/products/blazhevich-concerto-no-2-for-solo-trombone-concert-band)
 
-## Research
+### Research
 
-### Caleb Lambert — The Solo Trombone Works of Vladislav Blazhevich
+#### Caleb Lambert — The Solo Trombone Works of Vladislav Blazhevich
 
 Research
 
@@ -202,19 +306,19 @@ What else was published, where the file lives and what is protected — on a sep
 
 [Trombonist’s shelf](https://blazhevich.tech/en/shelf.html)
 
-## Blazhevich and Shostakovich. What the dates tell us
+### Blazhevich and Shostakovich. What the dates tell us
 
 [Andrey Kharlamov](https://jayfriedman.net/blazhevich-the-history-of-selected-works) reports that the manuscripts of Concertos Nos. 2 and 9 bear the composer’s date of 1924. [DSCH Publishers](https://shostakovich.ru/268ru) dates work on Shostakovich’s First Symphony to February 1924 – July 1925 and mentions an early autograph from 1923. The score calls for three trombones. These dates do not tell us when the parts were written.
 
 A solo trombone carries the concerto line; three orchestral trombones can form a chord. Try singing a phrase without the instrument to separate similarities of colour from those of melody. We have yet to locate an attributable statement by a musician explicitly comparing the two styles. Overlapping dates do not establish influence.
 
-### From score to recording
+#### From score to recording
 
 [Concerto No. 2 with piano, 1933 edition](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf) · [Other concertos: Lambert’s recordings of Nos. 1, 3 and 4](https://www.caleblambertlowbrass.com/blazhevich-recording-project) · [Wind ensemble arrangement](https://blazhevich.tech/en/shelf.html#shelf-concerto-two-winds).
 
 In the 1972–2013 US programmes surveyed by [Jay Daniel Roberts, pp. 27 and 32](https://keep.lib.asu.edu/items/154198), Concert Piece No. 5 was the most frequently performed Blazhevich solo. It is distinct from Concerto No. 5. [Concert band edition](https://blazhevich.tech/en/shelf.html#shelf-piece-five-band).
 
-### From study to quartet
+#### From study to quartet
 
 [Karl Lyden performs three studies](https://www.youtube.com/watch?v=4nLpGZLw2IE) · [Quartet music](https://blazhevich.tech/en/shelf.html#shelf-lyden-quartet). Follow the tune first, then listen to the other parts in its rests.
 
