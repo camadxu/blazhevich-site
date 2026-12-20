@@ -2,7 +2,111 @@
 
 <https://blazhevich.tech/works.html>
 
-[← Разделы](https://blazhevich.tech/index.html)
+##
+
+## Школы и упражнения
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/slide-trombone-school-1925-1.webp?v=8d5382bd)
+
+### Школа для раздвижного тромбона
+
+Предисловие и пояснения на русском и немецком языках.
+
+Москва, Музсектор Госиздата, 1925 · 90 с.
+
+[Титул · 1](https://blazhevich.tech/assets/scores-78b6421ddb/slide-trombone-school-1925-1.webp?v=8d5382bd)[Ноты · 46](https://blazhevich.tech/assets/scores-78b6421ddb/slide-trombone-school-1925-46.webp?v=8d5382bd)
+
+[Открыть PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/sequences-3.webp?v=8d5382bd)
+
+### Секвенции
+
+26 мелодических упражнений в разных ритмах и ключах.
+
+Музгиз, 1925 по каталогу IMSLP · 31 с.
+
+[Упражнение № 1 · 3](https://blazhevich.tech/assets/scores-78b6421ddb/sequences-3.webp?v=8d5382bd)[Титул · 1](https://blazhevich.tech/assets/scores-78b6421ddb/sequences-1.webp?v=8d5382bd)
+
+[Открыть PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf)
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/trombone-school-45.webp?v=8d5382bd)
+
+### Школа для тромбона
+
+Архивный скан без титульного листа. Начинается с предисловия.
+
+Год издания не указан · 88 с.
+
+[Ноты · 45](https://blazhevich.tech/assets/scores-78b6421ddb/trombone-school-45.webp?v=8d5382bd)[Предисловие · 1](https://blazhevich.tech/assets/scores-78b6421ddb/trombone-school-1.webp?v=8d5382bd)
+
+[Открыть PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf)
+
+[Школа в ключах: издания](https://blazhevich.tech/works.html#shelf-clef-studies)[Шесть этюдов с комментариями педагогов](https://blazhevich.tech/listen.html#world-practice)
+
+## Концерты
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-26.webp?v=8d5382bd)
+
+### Концерт № 2
+
+Ре-бемоль мажор. Для тромбона с фортепиано.
+
+Издание Музгиза, 1933 · 31 с.
+
+[Хао Го · Концерт № 2 на YouTube](https://www.youtube.com/watch?v=-5f5isB_45k)
+
+[Тромбон · 26](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-26.webp?v=8d5382bd)[Клавир · 2](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-2.webp?v=8d5382bd)[Титул · 1](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-1.webp?v=8d5382bd)
+
+[Партия тромбона](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf#page=26)[Клавир](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf#page=2)Партия в PDF: с. 26–31
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-37.webp?v=8d5382bd)
+
+### Концерт № 5
+
+Ми-бемоль мажор. Для тромбона, трубы in B или фагота с фортепиано.
+
+Издание Universal Edition и Музсектора, 1930 · 41 с.
+
+[Тромбон · 37](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-37.webp?v=8d5382bd)[Клавир · 2](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-2.webp?v=8d5382bd)[Титул · 1](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-1.webp?v=8d5382bd)
+
+[Партия тромбона](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf#page=37)[Клавир](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf#page=2)Партия в PDF: с. 37–41
+
+[Все 13 концертов](https://blazhevich.tech/works.html#concertos)[Калеб Ламберт · записи концертов № 1–4](https://www.caleblambertlowbrass.com/blazhevich-recording-project)
+
+## Дуэты
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/concert-duets-3.webp?v=8d5382bd)
+
+### Концертные дуэты
+
+Для двух тромбонов. Обе партии на одной странице.
+
+Нью-Йорк, International Music Company, № 1454 · 63 с.
+
+[Брайан Уилсон · 38 дуэтов на YouTube](https://youtube.com/playlist?list=PLoicqoIlTClY27_iZAIfgLDqiMCylSQuL)
+
+[Дуэт № 1 · 3](https://blazhevich.tech/assets/scores-78b6421ddb/concert-duets-3.webp?v=8d5382bd)[Титул · 2](https://blazhevich.tech/assets/scores-78b6421ddb/concert-duets-2.webp?v=8d5382bd)
+
+[Открыть PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
+
+[Другие ансамбли](https://blazhevich.tech/works.html#shelf-cat-ensembles)
+
+## Оркестр
+
+[ ](https://blazhevich.tech/assets/scores-78b6421ddb/daily-collective-exercises-2.webp?v=8d5382bd)
+
+### Ежедневные коллективные упражнения
+
+Партитура для духового оркестра.
+
+М.: Музыка, 1991 · 25 с.
+
+[Партитура · 2](https://blazhevich.tech/assets/scores-78b6421ddb/daily-collective-exercises-2.webp?v=8d5382bd)[Титул · 1](https://blazhevich.tech/assets/scores-78b6421ddb/daily-collective-exercises-1.webp?v=8d5382bd)
+
+[Открыть PDF](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf)
+
+[Все нотные файлы](https://blazhevich.tech/works.html#files)[Издания и права](https://blazhevich.tech/shelf.html)
 
 ## Труды
 
@@ -10,13 +114,13 @@
 
 Начальная подборка, а не полный каталог. Ноты Блажевича находятся в общественном достоянии (1881–1942): свои PDF выложены с указанием источника, остальное дано ссылками на библиотеки. Педагогическое наследие Блажевича кратко описано на [странице кафедры медных духовых Московской консерватории](https://www.mosconsv.ru/ru/groups/11202).
 
-## 13 концертов
+### 13 концертов
 
 Сольный репертуар
 
 Тринадцать концертов Блажевич писал для своих студентов в Московской консерватории. Сам он объяснял, что хотел «показать тромбон и все его технические и музыкальные возможности». Многие концерты при его жизни не вышли, а за пределами России их долго нельзя было достать.
 
-## Как они устроены
+### Как они устроены
 
 Все концерты играются без остановок. Части связаны фортепианными интерлюдиями. Сам Блажевич описывал их так:
 
@@ -26,7 +130,7 @@
 
 Образцом служил Концертино Фердинанда Давида. В учебной программе своего класса Блажевич называл его самым удачным произведением для тромбона. По словам исследователя Джеймса Спэрроу, оркестровых партий к концертам, насколько известно, нет, есть только фортепианные.[[6]](https://blazhevich.tech/about.html#s6)
 
-## Путь к концертам
+### Путь к концертам
 
 Блажевич выстраивал дорогу к концертам постепенно. Сначала 20 миниатюр с фортепиано для фразировки и навыков игры с аккомпаниатором, затем концертные пьесы и только потом сами концерты. Программа его класса сохранилась в рукописи в Музее музыкальной культуры имени Глинки. Кроме этюдов и концертов, в неё входили оперные арии, оркестровые отрывки и игра на басовой трубе.[[6]](https://blazhevich.tech/about.html#s6)
 
@@ -64,9 +168,9 @@
 
 Большинство концертов создано в 1920-х годах. Первые четыре записал Калеб Ламберт: [Проект записей](https://www.caleblambertlowbrass.com/blazhevich-recording-project).
 
-## Школы
+### Школы
 
-### Школа для тромбона
+#### Школа для тромбона
 
 Школа для тромбона
 
@@ -74,7 +178,7 @@
 
 [Открыть PDF · 88 стр.](https://blazhevich.tech/files/blazhevich-trombone-school.pdf)
 
-### Школа для раздвижного тромбона
+#### Школа для раздвижного тромбона
 
 Школа для тромбона
 
@@ -82,13 +186,13 @@
 
 [Скан в НЭБ (РГБ)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
 
-### Школа развития легато на цуг-тромбоне
+#### Школа развития легато на цуг-тромбоне
 
 Школа для тромбона
 
 Учебная работа из наследия Блажевича. Даты изданий требуют отдельного сопоставления.
 
-### Школа для тромбона в ключах (Clef Studies)
+#### Школа для тромбона в ключах (Clef Studies)
 
 Школа для тромбона
 
@@ -96,7 +200,7 @@
 
 [История изданий](https://www.jayfriedman.net/blazhevich-the-history-of-selected-works/)
 
-### Школа игры на тубе. Часть 1
+#### Школа игры на тубе. Часть 1
 
 Школа для тубы
 
@@ -104,9 +208,9 @@
 
 [Ноты в библиотеке](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf)
 
-## Этюды и упражнения
+### Этюды и упражнения
 
-### Секвенции для тромбона
+#### Секвенции для тромбона
 
 Упражнения для тромбона
 
@@ -114,7 +218,7 @@
 
 [Открыть PDF · 31 стр.](https://blazhevich.tech/files/blazhevich-sequences.pdf)
 
-### Школа игры на тубе. Часть 2, этюды с. 29–47
+#### Школа игры на тубе. Часть 2, этюды с. 29–47
 
 Этюды для тубы
 
@@ -122,7 +226,7 @@
 
 [Ноты в библиотеке](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf)
 
-### Школа игры на тубе. Часть 2, этюды с. 48–66
+#### Школа игры на тубе. Часть 2, этюды с. 48–66
 
 Этюды для тубы
 
@@ -130,7 +234,7 @@
 
 [Ноты в библиотеке](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf)
 
-### 70 этюдов для тубы — том I
+#### 70 этюдов для тубы — том I
 
 Этюды для тубы
 
@@ -138,7 +242,7 @@
 
 [Скан на IMSLP](https://imslp.org/wiki/70_Tuba_Studies_%28Blazhevich,_Vladislav%29)
 
-### 70 этюдов для тубы — том II
+#### 70 этюдов для тубы — том II
 
 Этюды для тубы
 
@@ -146,7 +250,7 @@
 
 [Скан на IMSLP](https://imslp.org/wiki/70_Tuba_Studies_%28Blazhevich,_Vladislav%29)
 
-### Концертная пьеса № 5
+#### Концертная пьеса № 5
 
 Концертная пьеса
 
@@ -154,9 +258,9 @@
 
 [Скан на IMSLP](https://imslp.org/wiki/Concert_Sketch_No.5_%28Blazhevich,_Vladislav%29)
 
-## Ансамбли
+### Ансамбли
 
-### Концертные дуэты
+#### Концертные дуэты
 
 Ансамбль для двух тромбонов
 
@@ -164,7 +268,7 @@
 
 [Открыть PDF · 63 стр.](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
 
-### Три этюда для квартета тромбонов
+#### Три этюда для квартета тромбонов
 
 Переложение
 
@@ -172,7 +276,7 @@
 
 [У издателя](https://cherryclassics.com/products/blazhevich-three-etudes-for-trombone-quartet)
 
-### Концертная пьеса № 5 с духовым оркестром
+#### Концертная пьеса № 5 с духовым оркестром
 
 Переложение
 
@@ -180,7 +284,7 @@
 
 [У издателя](https://cherryclassics.com/collections/solos/products/blazhevich-concerto-piece-no-5-for-solo-trombone-wind-ensemble)
 
-### Концерт № 2 для тромбона с духовым ансамблем
+#### Концерт № 2 для тромбона с духовым ансамблем
 
 Переложение
 
@@ -188,9 +292,9 @@
 
 [У издателя](https://cherryclassics.com/products/blazhevich-concerto-no-2-for-solo-trombone-concert-band)
 
-## Исследования
+### Исследования
 
-### Caleb Lambert — The Solo Trombone Works of Vladislav Blazhevich
+#### Caleb Lambert — The Solo Trombone Works of Vladislav Blazhevich
 
 Исследование
 
@@ -204,19 +308,19 @@
 
 [Полка тромбониста](https://blazhevich.tech/shelf.html)
 
-## Блажевич и Шостакович. Что известно о датах
+### Блажевич и Шостакович. Что известно о датах
 
 [Андрей Харламов](https://jayfriedman.net/blazhevich-the-history-of-selected-works) сообщает об авторской дате 1924 на рукописях концертов № 2 и 9. [Издательство DSCH](https://shostakovich.ru/268ru) датирует работу над Первой симфонией Шостаковича февралем 1924 — июлем 1925 года и упоминает ранний автограф 1923 года. В партитуре три тромбона. Когда именно были написаны их партии, эти даты не говорят.
 
 В концерте один тромбон ведёт сольную линию, в симфонии три инструмента могут составить аккорд. Сравнивая их звучание, попробуйте отделить сходство тембра от сходства мелодий: пропойте фразы без инструмента. Документированного высказывания музыканта, прямо сравнивающего стили двух авторов, мы пока не нашли. Совпадение дат не доказывает влияния.
 
-### От нот к записи
+#### От нот к записи
 
 [Концерт № 2 с фортепиано, издание 1933 года](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf) · [Другие концерты: записи Ламберта № 1, 3 и 4](https://www.caleblambertlowbrass.com/blazhevich-recording-project) · [Переложение для духового состава](https://blazhevich.tech/shelf.html#shelf-concerto-two-winds).
 
 В американских программах 1972–2013 годов, исследованных [Джеем Дэниелом Робертсом, с. 27 и 32](https://keep.lib.asu.edu/items/154198), среди сольных сочинений Блажевича чаще всего встречалась Концертная пьеса № 5. Это не Пятый концерт. [Издание для тромбона с духовым оркестром](https://blazhevich.tech/shelf.html#shelf-piece-five-band).
 
-### Как один этюд становится квартетом
+#### Как один этюд становится квартетом
 
 [Карл Лайден: запись трёх этюдов](https://www.youtube.com/watch?v=4nLpGZLw2IE) · [Ноты квартета](https://blazhevich.tech/shelf.html#shelf-lyden-quartet). Сначала следите за темой, затем за тем, что делают остальные голоса в паузах мелодии.
 
