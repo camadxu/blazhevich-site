@@ -21,7 +21,7 @@
 <meta name="twitter:image" content="../assets/og-works.jpg?v=8d5382bd">
 <meta name="twitter:image:alt" content="The Great Hall of the Moscow Conservatory, the site’s archival vignette">
 <link rel="stylesheet" href="../assets/fonts.783ff67929.css">
-<link rel="stylesheet" href="../assets/main.e2c5ad2456.css">
+<link rel="stylesheet" href="../assets/main.6242af05a7.css">
 <link rel="stylesheet" href="../assets/scores-78b6421ddb/scores.css">
 <script defer src="../assets/scores-78b6421ddb/viewer.js"></script>
 <script defer src="../assets/privacy.js"></script>
@@ -327,7 +327,8 @@
         li.classList.toggle('is-on',ok);li.classList.remove('is-last')});
       if(last)last.classList.add('is-last');
       let empty=list.querySelector('.news-empty');
-      if(!n&&!empty){empty=document.createElement('li');empty.className='news-empty';empty.textContent='В этом выпуске таких заметок нет.';list.append(empty)}
+      if(!n&&!empty){empty=document.createElement('li');empty.className='news-empty';
+        empty.textContent=document.documentElement.lang==='en'?'No matching items in this issue.':'В этом выпуске таких заметок нет.';list.append(empty)}
       if(empty)empty.hidden=n>0;
       list.setAttribute('data-agent-ready','')};
     if(chips){chips.hidden=false;chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.agentFilter;
