@@ -22,7 +22,7 @@
 <meta name="twitter:image:alt" content="Московская консерватория, 1940-е годы">
 <link rel="alternate" type="application/rss+xml" title="Blazhevich — Лента" href="feed.xml">
 <link rel="stylesheet" href="assets/fonts.783ff67929.css">
-<link rel="stylesheet" href="assets/main.6242af05a7.css">
+<link rel="stylesheet" href="assets/main.13f14ef7f1.css">
 <script defer src="assets/privacy.js"></script>
 </head>
 <body>
@@ -348,21 +348,33 @@
   if(fab&&menu&&menu.hidePopover){fab.setAttribute('aria-controls','menu');fab.setAttribute('aria-expanded','false');
     menu.addEventListener('toggle',e=>fab.setAttribute('aria-expanded',String(e.newState==='open')))}
 
-  /* «Лента»: фильтр по инструментам для выпуска, запечённого в страницу при сборке. */
+  /* На главной фильтруем всю ленту, на странице выпуска — только этот выпуск. */
   document.querySelectorAll('[data-agent-list]').forEach(list=>{
-    const chips=list.parentNode.querySelector('[data-agent-chips]'), limit=+list.dataset.agentLimit||Infinity;
+    const box=list.parentNode,chips=box.querySelector('[data-agent-chips]'),
+      count=box.querySelector('[data-agent-count]'),expand=box.querySelector('[data-agent-expand]');
+    if(expand){
+      const label=expand.textContent;
+      expand.hidden=false;
+      expand.addEventListener('click',()=>{
+        const open=list.classList.toggle('is-expanded');
+        expand.setAttribute('aria-expanded',String(open));
+        expand.textContent=open?expand.dataset.agentCollapse:label;
+        list.scrollTop=0;
+      });
+    }
     let filter='';
     const show=()=>{let n=0,last=null;list.querySelectorAll('.news-item').forEach(li=>{
-        const ok=(!filter||li.dataset.agentInstruments.split(' ').includes(filter))&&n<limit;if(ok){n++;last=li}
+        const ok=!filter||li.dataset.agentInstruments.split(' ').includes(filter);if(ok){n++;last=li}
         li.classList.toggle('is-on',ok);li.classList.remove('is-last')});
       if(last)last.classList.add('is-last');
+      if(count)count.textContent=String(n);
       let empty=list.querySelector('.news-empty');
       if(!n&&!empty){empty=document.createElement('li');empty.className='news-empty';
         empty.textContent=document.documentElement.lang==='en'?'No matching items in this issue.':'В этом выпуске таких заметок нет.';list.append(empty)}
       if(empty)empty.hidden=n>0;
       list.setAttribute('data-agent-ready','')};
     if(chips){chips.hidden=false;chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.agentFilter;
-      chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));show()})}
+      chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));show();list.scrollTop=0})}
     show();
   });
 
