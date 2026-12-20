@@ -76,10 +76,20 @@ for w in _wreg:
 assert {p.name for p in (ROOT/'files').iterdir() if p.is_file()}==_owned,'в files/ есть файл вне реестра'
 assert {p.name for p in (ROOT/'site'/'files').iterdir()}==_owned
 assert 'blazhevich-valse-de-concert-partitur.pdf' in _owned   # первая запись реестра остаётся
-# ручные списки «Скачать ноты» и «Другие ноты» убраны: файлы показываются блоком реестра
+# Подборка исполнителя открывает «Труды», не заменяя каталог и старые якоря.
+previews=json.loads((ROOT/'data/score-previews.json').read_text())
+for path in (ROOT/'site').rglob('*.html'):
+ s=path.read_text()
+ expected=path.relative_to(ROOT/'site').as_posix() in ('works.html','en/works.html')
+ assert ('/scores.css"' in s)==expected and ('/viewer.js"' in s)==expected,path
 for pg in ['works.html','en/works.html']:
  s=(ROOT/'site'/pg).read_text()
  assert 'id="files"' in s and 'id="catalog"' in s and 'id="concertos"' in s,pg
+ assert s.index('class="scores"') < s.index('id="works"'),pg
+ assert set(re.findall(r'<article id="score-([\w-]+)"',s))==set(previews),pg
+ for key,pick in previews.items():
+  for page,_,_ in pick['views']:
+   assert f'/{key}-{page}.webp' in s,(pg,key,page)
 assert not any(t in _w for t in ('Скачать ноты','Другие ноты')) and not any(t in (ROOT/'site'/'en'/'works.html').read_text() for t in ('Download scores','More scores'))
 # источник файла — строкой со ссылкой, RU и EN
 assert 'Источник файла' in _w and 'href="https://imslp.org/' in _w and 'File origin' in (ROOT/'site'/'en'/'works.html').read_text()
