@@ -16,6 +16,7 @@ us-schools.html и английские зеркала всех страниц �
 """
 import argparse, atexit, datetime, hashlib, html, json, pathlib, re, shutil, time
 from urllib.parse import quote
+from scores import score_selection
 
 ROOT = pathlib.Path(__file__).parent
 
@@ -32,6 +33,12 @@ if _sys.version_info >= (3, 10):
     pathlib.Path.write_text = _write_text_lf
 
 SRC = ROOT / 'src'
+# Свой набор статики: новый плакат не сбрасывает кэш изображений главной.
+_scores_hash = hashlib.sha256()
+for _file in sorted((SRC / 'scores').iterdir()):
+    if _file.is_file():
+        _scores_hash.update(_file.name.encode() + b'\0' + _file.read_bytes())
+SCORES_DIR = 'assets/scores-' + _scores_hash.hexdigest()[:10]
 ap = argparse.ArgumentParser()
 ap.add_argument('--release', action='store_true')
 ap.add_argument('--domain', default='')
@@ -899,6 +906,10 @@ def page(lang, title, desc, path, prefix, body, fonts, footer):
             '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
             + head(title, desc, path, lang, prefix, fonts)
             + f'\n<link rel="stylesheet" href="{prefix}assets/{CSS_FILE}">\n</head>\n<body>\n{body}{footer}<script>\n{JS}</script>\n</body>\n</html>\n')
+    if path in ('works.html', 'en/works.html'):
+        base = prefix + SCORES_DIR
+        html = html.replace('</head>', f'<link rel="stylesheet" href="{base}/scores.css">\n'
+                            f'<script defer src="{base}/viewer.js"></script>\n</head>')
     if footer:
         html = html.replace('</head>', f'<script defer src="{prefix}assets/privacy.js"></script>\n</head>')
     return asset_urls(html)
@@ -942,6 +953,7 @@ clean_out(PREVIOUS_OUT)
 atexit.register(clean_out, STAGE_ROOT)
 (OUT / 'en').mkdir(parents=True)
 shutil.copytree(ROOT / 'assets', OUT / 'assets')
+shutil.copytree(SRC / 'scores', OUT / SCORES_DIR)
 (OUT / 'assets' / CSS_FILE).write_text(CSS)
 (OUT / 'assets' / FONTS_FILE).write_text(FONTS_CSS)
 # статические файлы для прямых ссылок (ноты и т.п.): files/ → site/files/ как есть, без обработки
@@ -982,10 +994,14 @@ for f, (ss, title, desc) in PAGES.items():
         footer = FOOTER_RU()
     else:
         crumb = (par[1], f'{par[0]}.html') if par else ('Разделы', 'index.html')
+        if f == 'works.html':
+            content = score_selection('ru', WORKS_REGISTRY, FILES_BASE, SCORES_DIR) + ''.join(parts) + files_block('ru')
+        elif f == 'shelf.html':
+            content = inner(shelf_page('ru'), *crumb)
+        else:
+            content = inner(parts[0], *crumb) + ''.join(parts[1:])
         body = header(nav, f'<a class="lang" href="{en_href}" hreflang="en" lang="en">EN</a>', 'index.html') \
-            + '<main id="main">\n' + (inner(shelf_page('ru'), crumb[0], crumb[1]) if f == 'shelf.html'
-                                         else inner(parts[0], crumb[0], crumb[1]) + ''.join(parts[1:])) \
-            + (files_block('ru') if f == 'works.html' else '') \
+            + '<main id="main">\n' + content \
             + (pager(f[:-5], 'ru') if f in HUB_N else '') + '</main>\n'
         footer = FOOTER_RU()
     body = relink(body, f, id_page, OLD_RU)
@@ -1086,7 +1102,9 @@ body = (hdr_en + '<main id="main">\n' + hero + bio_school('en', en_secs['biograp
     'en/index.html', '../', en_words(relink(body, 'index.html', id_page_en, OLD_EN)), FONTS_EN, FOOTER_EN()))
 for f_, (ss_, title, desc) in EN_PAGES.items():   # страницы разделов
     body = (header(nav_en, f'<a class="lang" href="../{f_}" hreflang="ru" lang="ru">RU</a>', 'index.html', skip_text='Skip to content')
-            + '<main id="main">\n' + inner(en_secs[ss_[0]], 'Sections', 'index.html', '../')
+            + '<main id="main">\n' + (score_selection('en', WORKS_REGISTRY, FILES_BASE or '../', '../' + SCORES_DIR)
+                                        + en_secs[ss_[0]] if f_ == 'works.html'
+                                        else inner(en_secs[ss_[0]], 'Sections', 'index.html', '../'))
             + ''.join(en_secs[s_] for s_ in ss_[1:])
             + (files_block('en', '../') if f_ == 'works.html' else '')
             + pager(f_[:-5], 'en') + '</main>\n')
