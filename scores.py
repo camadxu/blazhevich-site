@@ -82,6 +82,7 @@ def score_selection(lang, registry, files_base, assets):
   <img alt="{title}" src="{assets}/press-{lang}-wide.webp" width="2880" height="648" fetchpriority="high">
 </picture></h1>
 <nav aria-label="{title}">{nav}</nav>
+<p class="access-note">{text('Страницы для просмотра открыты всем. Полные PDF — по коду из письма, без пароля.', 'Previews are open to everyone. To open the full PDFs, use a code sent by email. No password needed.')}</p>
 {sections}
 <dialog aria-labelledby="scan-title">
   <form method="dialog"><strong id="scan-title"></strong><button>{text('Закрыть', 'Close')}</button></form>
