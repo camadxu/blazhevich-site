@@ -4,9 +4,11 @@
 
 ##
 
+Страницы для просмотра открыты всем. Полные PDF — по коду из письма, без пароля.
+
 ## Школы и упражнения
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/slide-trombone-school-1925-1.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/slide-trombone-school-1925-1.webp?v=2d9c09fb)
 
 ### Школа для раздвижного тромбона
 
@@ -14,11 +16,11 @@
 
 Москва, Музсектор Госиздата, 1925 · 90 с.
 
-[Титул · 1](https://blazhevich.tech/assets/scores-78b6421ddb/slide-trombone-school-1925-1.webp?v=8d5382bd)[Ноты · 46](https://blazhevich.tech/assets/scores-78b6421ddb/slide-trombone-school-1925-46.webp?v=8d5382bd)
+[Титул · 1](https://blazhevich.tech/assets/scores-0fbdeaed26/slide-trombone-school-1925-1.webp?v=2d9c09fb)[Ноты · 46](https://blazhevich.tech/assets/scores-0fbdeaed26/slide-trombone-school-1925-46.webp?v=2d9c09fb)
 
-[Открыть PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
+[Открыть PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf.php)
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/sequences-3.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/sequences-3.webp?v=2d9c09fb)
 
 ### Секвенции
 
@@ -26,11 +28,11 @@
 
 Музгиз, 1925 по каталогу IMSLP · 31 с.
 
-[Упражнение № 1 · 3](https://blazhevich.tech/assets/scores-78b6421ddb/sequences-3.webp?v=8d5382bd)[Титул · 1](https://blazhevich.tech/assets/scores-78b6421ddb/sequences-1.webp?v=8d5382bd)
+[Упражнение № 1 · 3](https://blazhevich.tech/assets/scores-0fbdeaed26/sequences-3.webp?v=2d9c09fb)[Титул · 1](https://blazhevich.tech/assets/scores-0fbdeaed26/sequences-1.webp?v=2d9c09fb)
 
-[Открыть PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf)
+[Открыть PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf.php)
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/trombone-school-45.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/trombone-school-45.webp?v=2d9c09fb)
 
 ### Школа для тромбона
 
@@ -38,15 +40,15 @@
 
 Год издания не указан · 88 с.
 
-[Ноты · 45](https://blazhevich.tech/assets/scores-78b6421ddb/trombone-school-45.webp?v=8d5382bd)[Предисловие · 1](https://blazhevich.tech/assets/scores-78b6421ddb/trombone-school-1.webp?v=8d5382bd)
+[Ноты · 45](https://blazhevich.tech/assets/scores-0fbdeaed26/trombone-school-45.webp?v=2d9c09fb)[Предисловие · 1](https://blazhevich.tech/assets/scores-0fbdeaed26/trombone-school-1.webp?v=2d9c09fb)
 
-[Открыть PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf)
+[Открыть PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf.php)
 
 [Школа в ключах: издания](https://blazhevich.tech/works.html#shelf-clef-studies)[Шесть этюдов с комментариями педагогов](https://blazhevich.tech/listen.html#world-practice)
 
 ## Концерты
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-26.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-2-26.webp?v=2d9c09fb)
 
 ### Концерт № 2
 
@@ -56,11 +58,11 @@
 
 [Хао Го · Концерт № 2 на YouTube](https://www.youtube.com/watch?v=-5f5isB_45k)
 
-[Тромбон · 26](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-26.webp?v=8d5382bd)[Клавир · 2](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-2.webp?v=8d5382bd)[Титул · 1](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-1.webp?v=8d5382bd)
+[Тромбон · 26](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-2-26.webp?v=2d9c09fb)[Клавир · 2](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-2-2.webp?v=2d9c09fb)[Титул · 1](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-2-1.webp?v=2d9c09fb)
 
-[Партия тромбона](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf#page=26)[Клавир](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf#page=2)Партия в PDF: с. 26–31
+[Партия тромбона](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php#page=26)[Клавир](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php#page=2)Партия в PDF: с. 26–31
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-37.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-5-37.webp?v=2d9c09fb)
 
 ### Концерт № 5
 
@@ -68,15 +70,15 @@
 
 Издание Universal Edition и Музсектора, 1930 · 41 с.
 
-[Тромбон · 37](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-37.webp?v=8d5382bd)[Клавир · 2](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-2.webp?v=8d5382bd)[Титул · 1](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-1.webp?v=8d5382bd)
+[Тромбон · 37](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-5-37.webp?v=2d9c09fb)[Клавир · 2](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-5-2.webp?v=2d9c09fb)[Титул · 1](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-5-1.webp?v=2d9c09fb)
 
-[Партия тромбона](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf#page=37)[Клавир](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf#page=2)Партия в PDF: с. 37–41
+[Партия тромбона](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php#page=37)[Клавир](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php#page=2)Партия в PDF: с. 37–41
 
 [Все 13 концертов](https://blazhevich.tech/works.html#concertos)[Калеб Ламберт · записи концертов № 1–4](https://www.caleblambertlowbrass.com/blazhevich-recording-project)
 
 ## Дуэты
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/concert-duets-3.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/concert-duets-3.webp?v=2d9c09fb)
 
 ### Концертные дуэты
 
@@ -86,15 +88,15 @@
 
 [Брайан Уилсон · 38 дуэтов на YouTube](https://youtube.com/playlist?list=PLoicqoIlTClY27_iZAIfgLDqiMCylSQuL)
 
-[Дуэт № 1 · 3](https://blazhevich.tech/assets/scores-78b6421ddb/concert-duets-3.webp?v=8d5382bd)[Титул · 2](https://blazhevich.tech/assets/scores-78b6421ddb/concert-duets-2.webp?v=8d5382bd)
+[Дуэт № 1 · 3](https://blazhevich.tech/assets/scores-0fbdeaed26/concert-duets-3.webp?v=2d9c09fb)[Титул · 2](https://blazhevich.tech/assets/scores-0fbdeaed26/concert-duets-2.webp?v=2d9c09fb)
 
-[Открыть PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
+[Открыть PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php)
 
 [Другие ансамбли](https://blazhevich.tech/works.html#shelf-cat-ensembles)
 
 ## Оркестр
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/daily-collective-exercises-2.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/daily-collective-exercises-2.webp?v=2d9c09fb)
 
 ### Ежедневные коллективные упражнения
 
@@ -102,9 +104,9 @@
 
 М.: Музыка, 1991 · 25 с.
 
-[Партитура · 2](https://blazhevich.tech/assets/scores-78b6421ddb/daily-collective-exercises-2.webp?v=8d5382bd)[Титул · 1](https://blazhevich.tech/assets/scores-78b6421ddb/daily-collective-exercises-1.webp?v=8d5382bd)
+[Партитура · 2](https://blazhevich.tech/assets/scores-0fbdeaed26/daily-collective-exercises-2.webp?v=2d9c09fb)[Титул · 1](https://blazhevich.tech/assets/scores-0fbdeaed26/daily-collective-exercises-1.webp?v=2d9c09fb)
 
-[Открыть PDF](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf)
+[Открыть PDF](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf.php)
 
 [Все нотные файлы](https://blazhevich.tech/works.html#files)[Издания и права](https://blazhevich.tech/shelf.html)
 
@@ -140,13 +142,13 @@
 
 | 1 | Ми-бемоль мажор | 1923 | Опубликован только в Edition BIM. Тромбонист Бенни Слюшен получил копию рукописи в 1981 году в Москве, по Харламову, соглашения с семьёй не было. запись Ламберта
 
-| 2 | Ре-бемоль мажор | 1924 | Музгиз, 1933. В 1939 году вышел в Бостоне (Cundy-Bettoney) — одно из двух первых американских изданий Блажевича. IMC, 1950. запись Ламберта[PDF, 31 стр.](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf)
+| 2 | Ре-бемоль мажор | 1924 | Музгиз, 1933. В 1939 году вышел в Бостоне (Cundy-Bettoney) — одно из двух первых американских изданий Блажевича. IMC, 1950. запись Ламберта[PDF, 31 стр.](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php)
 
 | 3 | Ми-бемоль мажор | 1924 | Одно опубликованное издание. запись Ламберта
 
 | 4 | Си-бемоль мажор | 1924 | Одно опубликованное издание. запись Ламберта
 
-| 5 | Ми-бемоль мажор | 1924 | Музсектор Госиздата / Universal Edition, 1930; IMC, 1956. Часто был обязательной пьесой на конкурсах тромбонистов в Восточной Европе.[PDF, 41 стр.](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf)
+| 5 | Ми-бемоль мажор | 1924 | Музсектор Госиздата / Universal Edition, 1930; IMC, 1956. Часто был обязательной пьесой на конкурсах тромбонистов в Восточной Европе.[PDF, 41 стр.](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php)
 
 | 6 | Си-бемоль мажор | 1924 | —
 
@@ -176,7 +178,7 @@
 
 Скан без титульного листа; начинается предисловием на русском и немецком.
 
-[Открыть PDF · 88 стр.](https://blazhevich.tech/files/blazhevich-trombone-school.pdf)
+[Открыть PDF · 88 стр.](https://blazhevich.tech/files/blazhevich-trombone-school.pdf.php)
 
 #### Школа для раздвижного тромбона
 
@@ -184,7 +186,7 @@
 
 Работа с ключами и исполнительской техникой.
 
-[Скан в НЭБ (РГБ)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
+[Скан в НЭБ (РГБ)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf.php)
 
 #### Школа развития легато на цуг-тромбоне
 
@@ -206,7 +208,7 @@
 
 Карточка нотного материала в библиотеке classON. Условия доступа и использования определяет библиотека.
 
-[Ноты в библиотеке](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf)
+[Ноты в библиотеке](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf.php)
 
 ### Этюды и упражнения
 
@@ -216,7 +218,7 @@
 
 26 мелодических упражнений в различных ритмах и ключах. Издание Музгиза, 1925 (год по карточке IMSLP).
 
-[Открыть PDF · 31 стр.](https://blazhevich.tech/files/blazhevich-sequences.pdf)
+[Открыть PDF · 31 стр.](https://blazhevich.tech/files/blazhevich-sequences.pdf.php)
 
 #### Школа игры на тубе. Часть 2, этюды с. 29–47
 
@@ -224,7 +226,7 @@
 
 Нумерация страниц приведена по карточке classON.
 
-[Ноты в библиотеке](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf)
+[Ноты в библиотеке](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf.php)
 
 #### Школа игры на тубе. Часть 2, этюды с. 48–66
 
@@ -232,7 +234,7 @@
 
 Продолжение подборки библиотеки classON.
 
-[Ноты в библиотеке](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf)
+[Ноты в библиотеке](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf.php)
 
 #### 70 этюдов для тубы — том I
 
@@ -266,7 +268,7 @@
 
 38 дуэтов. Перепечатка International Music Company, № 1454 (63 страницы); по карточке IMSLP — перепечатка Музгиза.
 
-[Открыть PDF · 63 стр.](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
+[Открыть PDF · 63 стр.](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php)
 
 #### Три этюда для квартета тромбонов
 
@@ -316,7 +318,7 @@
 
 #### От нот к записи
 
-[Концерт № 2 с фортепиано, издание 1933 года](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf) · [Другие концерты: записи Ламберта № 1, 3 и 4](https://www.caleblambertlowbrass.com/blazhevich-recording-project) · [Переложение для духового состава](https://blazhevich.tech/shelf.html#shelf-concerto-two-winds).
+[Концерт № 2 с фортепиано, издание 1933 года](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php) · [Другие концерты: записи Ламберта № 1, 3 и 4](https://www.caleblambertlowbrass.com/blazhevich-recording-project) · [Переложение для духового состава](https://blazhevich.tech/shelf.html#shelf-concerto-two-winds).
 
 В американских программах 1972–2013 годов, исследованных [Джеем Дэниелом Робертсом, с. 27 и 32](https://keep.lib.asu.edu/items/154198), среди сольных сочинений Блажевича чаще всего встречалась Концертная пьеса № 5. Это не Пятый концерт. [Издание для тромбона с духовым оркестром](https://blazhevich.tech/shelf.html#shelf-piece-five-band).
 
@@ -328,7 +330,7 @@
 
 Локальная база нот и аудио
 
-Файлы хранятся в собственной базе проекта и отдаются напрямую; записи появляются здесь по мере наполнения реестра.
+Выберите PDF и введите код из письма. Повторно подтверждать почту для каждого файла не нужно.
 
 Вальс-концерт Концерт
 
@@ -340,7 +342,7 @@
 
 Источник файла: Файл из архива проекта
 
-[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-valse-de-concert-partitur.pdf)
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-valse-de-concert-partitur.pdf.php)
 
 Концерт № 2 Концерт 1933
 
@@ -350,7 +352,7 @@
 
 Источник файла: Скан издания 1933 года
 
-[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf)
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php)
 
 Концерт № 5 Концерт 1930
 
@@ -360,7 +362,7 @@ Universal Edition / Музсектор, 1930 (тромбон, труба in B и
 
 Источник файла: Скан издания 1930 года
 
-[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf)
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php)
 
 Секвенции: 26 мелодических упражнений Этюды 1925
 
@@ -372,7 +374,7 @@ Universal Edition / Музсектор, 1930 (тромбон, труба in B и
 
 Источник файла: Скан издания
 
-[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-sequences.pdf)
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-sequences.pdf.php)
 
 Школа для тромбона Школа
 
@@ -384,7 +386,7 @@ Universal Edition / Музсектор, 1930 (тромбон, труба in B и
 
 Источник файла: Скан без титульного листа (начинается предисловием на русском и немецком)
 
-[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-trombone-school.pdf)
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-trombone-school.pdf.php)
 
 Ежедневные коллективные упражнения для духового оркестра Этюды 1991
 
@@ -396,7 +398,7 @@ Universal Edition / Музсектор, 1930 (тромбон, труба in B и
 
 Источник файла: Копия из открытого раздела нот tubastas.ru
 
-[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf)
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf.php)
 
 Концертные дуэты для двух тромбонов Ансамбль
 
@@ -408,7 +410,7 @@ International Music Company, New York, № 1454; год не указан · 63 
 
 Источник файла: Скан издания (перепечатка издания Музгиза, по карточке IMSLP)
 
-[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php)
 
 Школа игры на тубе. Часть 1 Школа
 
@@ -420,7 +422,7 @@ International Music Company, New York, № 1454; год не указан · 63 
 
 Источник файла: Файл из открытой нотной библиотеки classON.ru
 
-[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf)
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf.php)
 
 Школа игры на тубе. Часть 1. Клавир Школа
 
@@ -432,7 +434,7 @@ International Music Company, New York, № 1454; год не указан · 63 
 
 Источник файла: Файл из открытой нотной библиотеки classON.ru
 
-[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1-klavir.pdf)
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1-klavir.pdf.php)
 
 Школа игры на тубе. Часть 1. Партия тубы Школа
 
@@ -444,7 +446,7 @@ International Music Company, New York, № 1454; год не указан · 63 
 
 Источник файла: Файл из открытой нотной библиотеки classON.ru
 
-[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1-tuba-part.pdf)
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1-tuba-part.pdf.php)
 
 Школа игры на тубе. Часть 2. Этюды, стр. 29–47 Школа
 
@@ -456,7 +458,7 @@ International Music Company, New York, № 1454; год не указан · 63 
 
 Источник файла: Файл из открытой нотной библиотеки classON.ru
 
-[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf)
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf.php)
 
 Школа игры на тубе. Часть 2. Этюды, стр. 48–66 Школа
 
@@ -468,7 +470,7 @@ International Music Company, New York, № 1454; год не указан · 63 
 
 Источник файла: Файл из открытой нотной библиотеки classON.ru
 
-[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf)
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf.php)
 
 Школа для раздвижного тромбона Школа 1925
 
@@ -480,6 +482,6 @@ International Music Company, New York, № 1454; год не указан · 63 
 
 Источник файла: Файл из открытого зеркала blagovest.net; оригинальный скан — РГБ
 
-[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
+[Партитура (PDF)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf.php)
 
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)

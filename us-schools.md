@@ -88,13 +88,13 @@
 
 Мост для Блажевича. В 1948 году Райхман издал школу Блажевича в ключах под названием «Clef Studies for Trombone». Его архив, переданный семьёй в Бостонский университет, по сообщению Харламова, частично погиб при протечке.[[3]](https://blazhevich.tech/about.html#s3)[[4]](https://blazhevich.tech/about.html#s4)
 
-[Яков Райхман, портрет из круглой рамки](https://blazhevich.tech/assets/raichman-portrait.webp?v=8d5382bd)Яков Райхман — «ныне первый тромбонист Бостонского симфонического оркестра», снимок из статьи Дугласа Йео о низкой меди этого оркестра (ITA Journal, осень 1986). Фото из открытого источника: yeodoug.com.
+[Яков Райхман, портрет из круглой рамки](https://blazhevich.tech/assets/raichman-portrait.webp?v=2d9c09fb)Яков Райхман — «ныне первый тромбонист Бостонского симфонического оркестра», снимок из статьи Дугласа Йео о низкой меди этого оркестра (ITA Journal, осень 1986). Фото из открытого источника: yeodoug.com.
 
-[Тромбонная группа Бостонского симфонического оркестра, 1928 год](https://blazhevich.tech/assets/bso-trombones-1928.webp?v=8d5382bd)Тромбонная группа Бостонского симфонического оркестра, 1928 год. В группе — Яков Райхман (Jacob Raichman), Люсьен Хансотт (Lucien Hansotte), Лерой Кенфилд (Leroy Kenfield). Скан ITA Journal, осень 1986, источник yeodoug.com.
+[Тромбонная группа Бостонского симфонического оркестра, 1928 год](https://blazhevich.tech/assets/bso-trombones-1928.webp?v=2d9c09fb)Тромбонная группа Бостонского симфонического оркестра, 1928 год. В группе — Яков Райхман (Jacob Raichman), Люсьен Хансотт (Lucien Hansotte), Лерой Кенфилд (Leroy Kenfield). Скан ITA Journal, осень 1986, источник yeodoug.com.
 
-[Дональд Хансбергер в 1950-е годы, оркестр морской пехоты США](https://blazhevich.tech/assets/hunsberger-usmc.webp?v=8d5382bd)Дональд Хансбергер (1929–2023) — тромбонист «The President’s Own» и многолетний руководитель духового ансамбля Истменовской школы; в 1965 году редактировал «Clef Studies» для MCA Music. Фотография 1950-х годов, Wikimedia Commons.
+[Дональд Хансбергер в 1950-е годы, оркестр морской пехоты США](https://blazhevich.tech/assets/hunsberger-usmc.webp?v=2d9c09fb)Дональд Хансбергер (1929–2023) — тромбонист «The President’s Own» и многолетний руководитель духового ансамбля Истменовской школы; в 1965 году редактировал «Clef Studies» для MCA Music. Фотография 1950-х годов, Wikimedia Commons.
 
-[Брэд Эдвардс с тромбоном](https://blazhevich.tech/assets/edwards-trombone.webp?v=8d5382bd)Брэд Эдвардс — ныне профессор Университета штата Аризона (Arizona State University); автор сборника «Introductory Studies in Tenor & Alto Clef» (2002) с подзаголовком «Before Blazhevich», готовящего к «Clef Studies». Фото из открытого источника: asubones.org.
+[Брэд Эдвардс с тромбоном](https://blazhevich.tech/assets/edwards-trombone.webp?v=2d9c09fb)Брэд Эдвардс — ныне профессор Университета штата Аризона (Arizona State University); автор сборника «Introductory Studies in Tenor & Alto Clef» (2002) с подзаголовком «Before Blazhevich», готовящего к «Clef Studies». Фото из открытого источника: asubones.org.
 
 ## Каких нот ждал Рошю? Письмо из Бостона
 

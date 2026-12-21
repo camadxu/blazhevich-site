@@ -30,6 +30,7 @@ body .blz-cookie,body .blz-cookie button{font-family:var(--body)}
 .scores article{display:grid;grid-template-columns:clamp(98px,8.8vw,138px) minmax(0,1fr) auto;gap:clamp(22px,2.55vw,45px);padding:25px 0;align-items:center;border-bottom:1px solid #999}
 .scores h3{font:600 clamp(23px,2.06vw,34px)/1.14 var(--body);letter-spacing:-.03em;overflow-wrap:anywhere}
 .scores p{margin-top:7px;max-width:60ch}
+.scores .access-note{margin:0;max-width:none;padding:12px var(--pad);background:var(--band)}
 .scores .edition,.score-actions small{color:#444;font-size:15px}
 .scores .scan{display:block;position:relative;border:1px solid #888;background:#fff}
 .scan img{width:100%;height:auto;max-height:202px;display:block;object-fit:contain}
