@@ -158,7 +158,15 @@ if htaccess.exists():
         errors.append('.deploy/htaccess: script-src в CSP разрешает любой инлайн-скрипт')
     for f in sorted(SITE.rglob('*')):
         if f.suffix not in ('.html', '.php'): continue
-        text = f.read_text(encoding='utf-8')
+        if f.name.endswith('.pdf.php'):
+            # После __halt_compiler(); идут бинарные данные, не PHP и не HTML.
+            with f.open('rb') as stream:
+                header, marker, payload = stream.read(512).partition(b'__halt_compiler();')
+            if not marker or not payload.startswith(b'%PDF-'):
+                errors.append(f'{f.name}: нет границы PHP/PDF')
+            text = header.decode('utf-8')
+        else:
+            text = f.read_text(encoding='utf-8')
         for m in re.finditer(r'<script\b([^>]*)>(.*?)</script>', text, re.S | re.I):   # JSON-LD не исполняется — CSP его не касается
             if re.search(r'\bsrc\s*=', m.group(1)) or (re.search(r'type="([^"]*)"', m.group(1)) or [None, 'text/javascript'])[1] not in ('', 'module', 'text/javascript', 'application/javascript'):
                 continue

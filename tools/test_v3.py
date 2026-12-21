@@ -74,7 +74,7 @@ for w in _wreg:
   assert w.get('source_url')=='' or w['source_url'].startswith('http'),w['id']
   assert w.get('source_title'),(w['id'],'нет источника')
 assert {p.name for p in (ROOT/'files').iterdir() if p.is_file()}==_owned,'в files/ есть файл вне реестра'
-assert {p.name for p in (ROOT/'site'/'files').iterdir()}==_owned
+assert {p.name for p in (ROOT/'site'/'files').iterdir()}=={fn+'.php' for fn in _owned}|{'access.php'}
 assert 'blazhevich-valse-de-concert-partitur.pdf' in _owned   # первая запись реестра остаётся
 # Подборка исполнителя открывает «Труды», не заменяя каталог и старые якоря.
 previews=json.loads((ROOT/'data/score-previews.json').read_text())
@@ -85,6 +85,8 @@ for path in (ROOT/'site').rglob('*.html'):
 for pg in ['works.html','en/works.html']:
  s=(ROOT/'site'/pg).read_text()
  assert 'id="files"' in s and 'id="catalog"' in s and 'id="concertos"' in s,pg
+ for fn in _owned:
+  assert 'files/'+fn+'.php'+('?lang=en' if pg.startswith('en/') else '') in s,(pg,fn)
  assert s.index('class="scores"') < s.index('id="works"'),pg
  assert set(re.findall(r'<article id="score-([\w-]+)"',s))==set(previews),pg
  for key,pick in previews.items():
@@ -95,7 +97,7 @@ assert not any(t in _w for t in ('Скачать ноты','Другие нот�
 assert 'Источник файла' in _w and 'href="https://imslp.org/' in _w and 'File origin' in (ROOT/'site'/'en'/'works.html').read_text()
 # ссылки на свои PDF стоят в строках концертов № 2 и № 5 таблицы
 for n,fn in ((2,'blazhevich-concerto-2-piano-1933.pdf'),(5,'blazhevich-concerto-5-piano-1930.pdf')):
- row=re.search(r'<tr><td>%d</td>.*?</tr>'%n,_w,re.S).group(0);assert 'files/'+fn in row,('концерт',n)
+ row=re.search(r'<tr><td>%d</td>.*?</tr>'%n,_w,re.S);assert row and 'files/'+fn+'.php' in row[0],('концерт',n)
 # «Полка тромбониста»: страница из data/shelf.json на обоих языках, вход с «Трудов», в sitemap
 _shelf=json.loads((ROOT/'data'/'shelf.json').read_text(encoding='utf-8'))
 for pg,label in (('shelf.html','Полка тромбониста'),('en/shelf.html','Trombonist’s shelf')):

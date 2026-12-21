@@ -406,10 +406,10 @@ def files_block(lang, prefix=''):
     ru = lang == 'ru'
     e = lambda t: html.escape(str(t), quote=True)
     T = (('Файлы для скачивания', 'Локальная база нот и аудио',
-          'Файлы хранятся в собственной базе проекта и отдаются напрямую; записи появляются здесь по мере наполнения реестра.',
+          'Выберите PDF и введите код из письма. Повторно подтверждать почту для каждого файла не нужно.',
           'Партитура (PDF)', 'Аудио', 'Источник файла', 'Источник') if ru else
          ('Downloads', 'The local score and audio base',
-          'The files live in the project’s own base and are served directly; entries appear here as the registry grows.',
+          'Choose a PDF and enter the code emailed to you. You won’t need a separate code for each file.',
           'Score (PDF)', 'Audio', 'File origin', 'Source'))
     items = ''
     for w in rows:
@@ -485,14 +485,14 @@ def shelf_page(lang, prefix=''):
         title, eye = 'Полка тромбониста', 'Что издано и где лежит'
         lead = ('Блажевич умер в 1942 году, его музыка — общественное достояние. Свои файлы лежат на сайте, '
                 'для каждого назван источник; остальное — ссылками на библиотеки и издателей. '
-                'Переложения других авторов отмечены собственным статусом.')
+                'Переложения других авторов отмечены собственным статусом. Для PDF на этом сайте нужен код из письма.')
         heads = ('Что', 'Издание', 'Статус', 'Где взять')
         own, own_rights, ext, label = 'Файлы на сайте', 'Файл на сайте, общественное достояние', 'По ссылкам', 'Открыть PDF'
     else:
         title, eye = 'Trombonist’s shelf', 'What was published and where it lives'
         lead = ('Blazhevich died in 1942 and his music is in the public domain. Our own files are hosted here, '
                 'each with its source named; everything else is given as links to libraries and publishers. '
-                'Arrangements by other authors carry their own status.')
+                'Arrangements by other authors carry their own status. PDFs on this site require a code sent by email.')
         heads = ('What', 'Edition', 'Status', 'Where to get it')
         own, own_rights, ext, label = 'Files on this site', 'File on this site, public domain', 'By link', 'Open PDF'
 
@@ -892,6 +892,10 @@ def head(title, desc, path, lang, prefix, fonts):
     return '\n'.join(m)
 
 def page(lang, title, desc, path, prefix, body, fonts, footer):
+    # Включая старые ручные ссылки. Оставляем #page= после параметра языка.
+    suffix = '.php?lang=en' if lang == 'en' else '.php'
+    body = re.sub(r'(href="(?:\.\./)*files/[a-zA-Z0-9_-]+\.pdf)(?=["#])',
+                  lambda match: match[1] + suffix, body)
     if lang == 'ru':
         body, footer = typo(body), typo(footer)
     body = heading_levels(body)
@@ -950,11 +954,19 @@ shutil.copytree(ROOT / 'assets', OUT / 'assets')
 shutil.copytree(SRC / 'scores', OUT / SCORES_DIR)
 (OUT / 'assets' / CSS_FILE).write_text(CSS)
 (OUT / 'assets' / FONTS_FILE).write_text(FONTS_CSS)
-# статические файлы для прямых ссылок (ноты и т.п.): files/ → site/files/ как есть, без обработки
-if (ROOT / 'files').is_dir():
-    shutil.copytree(ROOT / 'files', OUT / 'files')
-# закрытая библиотека (решение владельца 27.11.2026, docs/LIBRARY.md): единственный PHP-файл
-# сайта уезжает в сборку как есть; файлы и список доступа лежат вне репозитория и public_html
+# Не оставляем рядом открытый PDF. PHP не разбирает байты после __halt_compiler().
+# Путь и смещение задаёт сам файл, а не параметры запроса.
+(OUT / 'files').mkdir()
+shutil.copy2(SRC / 'access.php', OUT / 'files' / 'access.php')
+score_header = (b"<?php require __DIR__ . '/access.php'; "
+                b"send_score(__FILE__, __COMPILER_HALT_OFFSET__); __halt_compiler();")
+for source in (ROOT / 'files').iterdir():
+    if not source.is_file() or not re.fullmatch(r'[a-zA-Z0-9_-]+\.pdf', source.name):
+        raise SystemExit(f'Неизвестный формат в files/: {source.name}')
+    with (OUT / 'files' / (source.name + '.php')).open('wb') as dest, source.open('rb') as pdf:
+        dest.write(score_header)
+        shutil.copyfileobj(pdf, dest)
+# Закрытая библиотека независима от доступа к нотам из «Трудов».
 if (ROOT / 'src' / 'library' / 'index.php').is_file():
     (OUT / 'library').mkdir()
     shutil.copy2(ROOT / 'src' / 'library' / 'index.php', OUT / 'library' / 'index.php')
