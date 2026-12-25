@@ -15,7 +15,7 @@ for root in (site, site / 'en'):
     assert payload
     graph = json.loads(payload[1])['@graph']
     assert any(n.get('email') == mail and n['@type'] == 'ContactPoint' for n in graph)
-    for name in ('index', 'works', 'listen', 'schools', 'about', 'contact', 'terms'):
+    for name in ('index', 'works', 'listen', 'schools', 'about', 'contact', 'terms', 'support', 'services'):
         file = root / (name + '.md')
         assert file.is_file(), file
         text = file.read_text(encoding='utf-8')

@@ -18,4 +18,6 @@ INFO = {
 
 
 def footer_links(lang):
-    return ' · '.join([f'<a href="{name}">{data[0]}</a>' for name, data in INFO[lang].items()] + [MAIL])
+    support = 'Поддержать проект' if lang == 'ru' else 'Support the project'
+    return ' · '.join([f'<a href="{name}">{data[0]}</a>' for name, data in INFO[lang].items()]
+                      + [f'<a href="support.html">{support}</a>', MAIL])

@@ -115,6 +115,10 @@ PAGES = {  # файл: (секции, заголовок, описание)
                    'Что издано у Блажевича, где лежат ноты в открытом доступе и что охраняется: свои PDF с источником и ссылки на библиотеки.'),
     'memoirs.html': (['memoirs'], 'Мемуары и интервью — Blazhevich',
                      'Мемуары, интервью и очерки медников: трудности, подготовка губ, занятия, звук; Блажевич, Щербинин и Московская школа. Тексты с разбором, PDF и переводами.'),
+    'support.html': (['support'], 'Поддержать проект — Blazhevich',
+                     'Добровольные пожертвования на развитие сайта о Блажевиче: цель сбора, на что идут деньги и адреса в криптовалюте.'),
+    'services.html': (['services'], 'Оркестровка по заказу — Blazhevich',
+                      'Переложения и аранжировки по заказу для тромбонного хора, ансамбля меди и духового оркестра: партитура и партии.'),
     'us-schools.html': (['us-schools'], 'Американские школы тромбона — Blazhevich',
                         'Истмен и Ремингтон, Чикаго и Джейкобс, Curtis и Алесси, Northwestern: как устроены американские тромбоновые школы и чем они похожи на московскую и ленинградскую.'),
 }
@@ -130,10 +134,12 @@ NAV_RU = [(i, t) for i, t, _ in HUB_RU]
 from archive_info import EMAIL, MAIL, INFO, footer_links
 
 EN_TWINS = {*INFO['ru'], 'works.html', 'listen.html', 'schools.html', 'about.html', 'shelf.html',
-            'moscow.html', 'leningrad.html', 'us-schools.html', 'memoirs.html'}
+            'moscow.html', 'leningrad.html', 'us-schools.html', 'memoirs.html', 'support.html', 'services.html'}
 # досье-подстраницы: крошка ведёт на родительский раздел, в меню подсвечен он же
 PARENT_RU = {f: ('schools', 'Школа и традиция') for f in ('moscow.html', 'leningrad.html', 'us-schools.html')}
 PARENT_RU['shelf.html'] = ('works', 'Труды')   # «Полка» — вход с «Трудов», в меню её нет
+PARENT_RU['support.html'] = PARENT_RU['services.html'] = ('about', 'О проекте')   # пожертвования и услуги — вход с «О проекте»
+PROJECT_PAGES = ('support.html', 'services.html')   # страницы о сайте и его авторе, не о Блажевиче: без его карточки в разметке
 # английские досье: src/en/<имя>.html → en/<имя>.html (заголовок, описание)
 EN_DOSSIERS = {
     'moscow.html': ('The Moscow trombone school — Blazhevich',
@@ -410,10 +416,13 @@ def files_block(lang, prefix=''):
     e = lambda t: html.escape(str(t), quote=True)
     T = (('Файлы для скачивания', 'Локальная база нот и аудио',
           'Выберите PDF и введите код из письма. Повторно подтверждать почту для каждого файла не нужно.',
-          'Партитура (PDF)', 'Аудио', 'Источник файла', 'Источник') if ru else
+          'Партитура (PDF)', 'Аудио', 'Источник файла', 'Источник',
+          'Все файлы бесплатны. Если они пригодились —', 'поддержать проект', 'нужна музыка для своего состава — оркестровка по заказу') if ru else
          ('Downloads', 'The local score and audio base',
           'Choose a PDF and enter the code emailed to you. You won’t need a separate code for each file.',
-          'Score (PDF)', 'Audio', 'File origin', 'Source'))
+          'Score (PDF)', 'Audio', 'File origin', 'Source',
+          'Every file is free. If they were useful —', 'support the project',
+          'need music for your own players — arranging on request'))
     items = ''
     for w in rows:
         kind = WORK_TYPE.get(w.get('type'), ('', ''))[0 if ru else 1]
@@ -440,6 +449,7 @@ def files_block(lang, prefix=''):
     return ('<section id="files" class="block files-block" aria-labelledby="files-title"><div class="wrap">\n'
             f'  <div class="section-head"><h2 id="files-title">{T[0]}</h2><div class="eyebrow">{T[1]}</div><p>{T[2]}</p></div>\n'
             f'  <ul class="files-list">\n{items}  </ul>\n'
+            f'  <p class="files-support">{T[7]} <a href="support.html">{T[8]}</a> · <a href="services.html">{T[9]}</a>.</p>\n'
             '</div></section>\n')
 
 def shelves_block(lang, prefix=''):
@@ -527,6 +537,186 @@ def shelf_page(lang, prefix=''):
             f'  <div class="section-head"><h2>{title}</h2><div class="eyebrow">{eye}</div><p>{lead}</p></div>\n'
             f'  <h3>{own}</h3>\n' + table(rows) + f'  <h3>{ext}</h3>\n' + table(xrows) + '</div></section>\n')
 
+# ---------------- Поддержать проект и оркестровка по заказу (25.12.2026): страницы из data/ ----------------
+from wallet_address import CHAINS as COIN_CHAINS, check as wallet_check
+
+DONATE_PATH = ROOT / 'data' / 'donate.json'
+SERVICES_PATH = ROOT / 'data' / 'services.json'
+DONATE = json.loads(DONATE_PATH.read_text(encoding='utf-8')) if DONATE_PATH.exists() else None
+SERVICES = json.loads(SERVICES_PATH.read_text(encoding='utf-8')) if SERVICES_PATH.exists() else None
+EXPLORER = {'btc': 'https://mempool.space/address/', 'tron': 'https://tronscan.org/#/address/',
+            'eth': 'https://etherscan.io/address/', 'ton': 'https://tonviewer.com/'}   # история поступлений открыта каждому
+
+
+def _bilingual(row, fields, where):
+    """У текстовых полей записи должны быть оба языка: английская страница не показывает русский текст."""
+    for key in fields:
+        if not str(row.get(key) or '').strip() or not str(row.get(key + '_en') or '').strip():
+            raise SystemExit(f'{where}: пусто или нет {key} / {key}_en')
+
+
+def validate_donate(d):
+    """Страница принимает деньги: неверная запись останавливает сборку, а не выходит на сайт.
+    Адрес проверяется форматом и контрольной суммой (wallet_address.py): перевод по опечатанному адресу не вернуть."""
+    where = 'data/donate.json'
+    if not isinstance(d, dict):
+        raise SystemExit(f'{where}: ожидается объект')
+    try:
+        datetime.date.fromisoformat(d['updated'])
+        goal, raised = float(d['goal']['amount']), float(d['collected']['amount'])
+        datetime.date.fromisoformat(d['collected']['asof'])
+    except (KeyError, TypeError, ValueError):
+        raise SystemExit(f'{where}: нужны updated и collected.asof (даты ГГГГ-ММ-ДД), goal.amount и collected.amount (числа)')
+    if not goal > 0 or raised < 0:
+        raise SystemExit(f'{where}: цель сбора больше нуля, собранное — не отрицательное число')
+    if not re.fullmatch(r'[A-Z]{3,8}', str(d['goal'].get('currency', ''))):
+        raise SystemExit(f'{where}: goal.currency — код валюты заглавными буквами, например USDT')
+    if not isinstance(d.get('published'), bool):
+        raise SystemExit(f'{where}: published — true (реквизиты подтверждены) или false')
+    _bilingual(d, ('lead', 'warning'), where)
+    if not isinstance(d.get('coins'), list) or not d['coins']:
+        raise SystemExit(f'{where}: coins — непустой список')
+    ids = set()
+    for coin in d['coins']:
+        at = f'{where}: монета {coin.get("id")!r}' if isinstance(coin, dict) else f'{where}: запись coins'
+        if not isinstance(coin, dict):
+            raise SystemExit(f'{at}: ожидается объект')
+        if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', str(coin.get('id') or '')) or coin['id'] in ids:
+            raise SystemExit(f'{at}: id из латиницы и цифр с дефисами, без повторов')
+        ids.add(coin['id'])
+        if coin.get('chain') not in COIN_CHAINS:
+            raise SystemExit(f'{at}: chain — одна из {", ".join(COIN_CHAINS)}')
+        problem = wallet_check(coin['chain'], coin.get('address'))
+        if problem:
+            raise SystemExit(f'{at}: {problem}')
+        _bilingual(coin, ('name', 'network'), at)
+        if coin.get('qr') and not (ROOT / coin['qr']).is_file():
+            raise SystemExit(f'{at}: нет файла QR {coin["qr"]} (его делает tools/make_donate_qr.py)')
+    items = d.get('items', [])
+    if not isinstance(items, list) or not all(isinstance(it, dict) for it in items):
+        raise SystemExit(f'{where}: items — список статей сметы')
+    for item in items:
+        at = f'{where}: статья сметы {item.get("id")!r}'
+        _bilingual(item, ('title',), at)
+        if item.get('note') or item.get('note_en'):
+            _bilingual(item, ('note',), at)
+        if item.get('amount') is not None:
+            try:
+                float(item['amount'])
+            except (TypeError, ValueError):
+                raise SystemExit(f'{at}: amount — число в валюте цели')
+
+
+def validate_services(s):
+    """Страница услуги: текст без одного из языков останавливает сборку."""
+    where = 'data/services.json'
+    for key in ('lead', 'price', 'provider', 'disclaimer', 'order_subject'):
+        _bilingual(s, (key,), where)
+    for key, fields in (('kinds', ('title', 'text')), ('steps', ('title', 'text')),
+                        ('sources', ('text',)), ('deliverables', ('text',))):
+        if not isinstance(s.get(key), list) or not s[key]:
+            raise SystemExit(f'{where}: {key} — непустой список')
+        for row in s[key]:
+            _bilingual(row, fields, f'{where}: {key}')
+    for key in ('order_lines', 'order_lines_en'):
+        if not isinstance(s.get(key), list) or not s[key]:
+            raise SystemExit(f'{where}: {key} — непустой список строк письма')
+
+
+validate_donate(DONATE)
+validate_services(SERVICES)
+
+def _amount(value, ru):
+    """Сумма без лишних нулей: 300; по-русски 1 500,5, по-английски 1,500.5."""
+    text = f'{value:,.2f}'.rstrip('0').rstrip('.')
+    return text.replace(',', ' ').replace('.', ',') if ru else text
+
+def donate_page(lang, prefix=''):
+    """«Поддержать проект»: цель, смета и адреса в криптовалюте — из data/donate.json. Цифры вносятся вручную,
+    QR — свои файлы, чужих виджетов и скриптов нет (CSP их закрывает, сайт полностью статичен)."""
+    ru = lang == 'ru'
+    e = lambda x: html.escape(str(x), quote=True)
+    pick = lambda row, k: row[k] if ru else row[k + '_en']
+    d = DONATE
+    if ru:
+        title, eye = 'Поддержать проект', 'Сбор на развитие сайта'
+        fund_h, spend_h, coin_h = 'Как идёт сбор', 'На что идут деньги', 'Криптовалюта'
+        raised_w, of_w = 'Собрано', 'из'
+        updated = 'Цифры вносятся вручную по данным кошельков; обновлено'
+        draft = 'Черновик: адреса и цифры на этой странице ещё не подтверждены — не использовать для перевода.'
+        qr_alt, copy_w, explorer_w = 'QR-код с адресом', 'Копировать адрес', 'Поступления в обозревателе цепочки'
+    else:
+        title, eye = 'Support the project', 'Fund for the site’s development'
+        fund_h, spend_h, coin_h = 'How the fund stands', 'What the money pays for', 'Cryptocurrency'
+        raised_w, of_w = 'Raised', 'of'
+        updated = 'The figures are entered by hand from the wallet records; last update'
+        draft = 'Draft: the addresses and figures on this page are not confirmed yet — do not use them to send money.'
+        qr_alt, copy_w, explorer_w = 'QR code for the address', 'Copy address', 'Incoming transfers in the block explorer'
+    unit = d['goal']['currency']
+    goal, raised = _amount(d['goal']['amount'], ru), _amount(d['collected']['amount'], ru)
+    summary = f'{raised_w} {raised} {of_w} {goal} {unit}'
+    when = ru_date(d['collected']['asof']) if ru else en_date(d['collected']['asof'])
+    items = ''.join(
+        f'      <li><b>{e(pick(it, "title"))}</b>'
+        + (f' <span>{e(_amount(it["amount"], ru))} {unit}</span>' if it.get('amount') is not None else '')
+        + (f'<p>{e(pick(it, "note"))}</p>' if it.get('note') else '') + '</li>\n'
+        for it in d.get('items', []))
+    coins = ''
+    for c in d['coins']:
+        addr, explorer = c['address'], EXPLORER.get(c['chain'])
+        coins += (f'      <li class="coin" id="coin-{e(c["id"])}"><h3>{e(pick(c, "name"))}</h3><p class="coin-net">{e(pick(c, "network"))}</p>\n'
+                  + (f'        <img class="coin-qr" src="{prefix}{e(c["qr"])}" alt="{qr_alt} {e(pick(c, "name"))}: {e(addr)}" '
+                     'width="168" height="168" loading="lazy" decoding="async">\n' if c.get('qr') else '')
+                  + f'        <p class="coin-addr"><code>{e(addr)}</code></p>\n'
+                    f'        <p class="coin-actions"><button type="button" class="copy" data-copy="{e(addr)}" aria-live="polite">{copy_w}</button></p>\n'
+                  + (f'        <p class="coin-links"><a href="{explorer}{e(addr)}">{explorer_w}</a></p>\n' if explorer else '')
+                  + '      </li>\n')
+    return ('<section id="support" class="block project-page"><div class="wrap">\n  <div class="staff" aria-hidden="true"></div>\n'
+            f'  <div class="section-head"><h2>{title}</h2><div class="eyebrow">{eye}</div><p>{e(pick(d, "lead"))}</p></div>\n'
+            + (f'  <p class="draft-note">{draft}</p>\n' if not d['published'] else '')
+            + '  <div class="fund">\n'
+              f'    <h2>{fund_h}</h2>\n    <p class="fund-sum">{raised_w} <b>{raised}</b> {of_w} {goal} {unit}</p>\n'
+              f'    <progress class="fund-bar" value="{min(d["collected"]["amount"], d["goal"]["amount"]):g}" '
+              f'max="{d["goal"]["amount"]:g}">{summary}</progress>\n'
+              f'    <p class="note">{updated}: {when}.</p>\n  </div>\n'
+            + f'  <div class="fund-items">\n    <h2>{spend_h}</h2>\n    <ul>\n{items}    </ul>\n  </div>\n'
+            + f'  <div class="coins-wrap">\n    <h2>{coin_h}</h2>\n    <p>{e(pick(d, "warning"))}</p>\n'
+              f'    <ul class="coins">\n{coins}    </ul>\n  </div>\n'
+            '</div></section>\n')
+
+def services_page(lang, prefix=''):
+    """«Оркестровка по заказу»: переложения и аранжировки для медных и духового оркестра — из data/services.json.
+    Заявка — письмом на адрес проекта; приёма оплаты на сайте нет."""
+    ru = lang == 'ru'
+    e = lambda x: html.escape(str(x), quote=True)
+    pick = lambda row, k: row[k] if ru else row[k + '_en']
+    s = SERVICES
+    if ru:
+        title, eye = 'Оркестровка по заказу', 'Переложения и аранжировки для медных и духового оркестра'
+        kinds_h, send_h, get_h = 'Что можно заказать', 'Что прислать', 'Что вы получите'
+        order_h, price_h, about_h = 'Как заказать', 'Стоимость', 'Об этой странице'
+        write, or_w = 'Написать о заказе', 'или письмо в свободной форме:'
+    else:
+        title, eye = 'Arranging on request', 'Transcriptions and arrangements for brass and wind band'
+        kinds_h, send_h, get_h = 'What you can order', 'What to send', 'What you receive'
+        order_h, price_h, about_h = 'How to order', 'Cost', 'About this page'
+        write, or_w = 'Write about an order', 'or a message in your own words:'
+    letter = '\n'.join(pick(s, 'order_lines'))
+    mail = f'mailto:{EMAIL}?subject={quote(pick(s, "order_subject"))}&body={quote(letter)}'
+    kinds = ''.join(f'      <div class="svc"><h3>{e(pick(k, "title"))}</h3><p>{e(pick(k, "text"))}</p></div>\n' for k in s['kinds'])
+    bullets = lambda rows: ''.join(f'      <li>{e(pick(x, "text"))}</li>\n' for x in rows)
+    steps = ''.join(f'      <li><h3>{e(pick(st, "title"))}</h3><p>{e(pick(st, "text"))}</p></li>\n' for st in s['steps'])
+    return ('<section id="services" class="block project-page"><div class="wrap">\n  <div class="staff" aria-hidden="true"></div>\n'
+            f'  <div class="section-head"><h2>{title}</h2><div class="eyebrow">{eye}</div><p>{e(pick(s, "lead"))}</p></div>\n'
+            f'  <h2>{kinds_h}</h2>\n  <div class="svc-grid">\n{kinds}  </div>\n'
+            f'  <div class="svc-cols">\n    <div>\n      <h2>{send_h}</h2>\n      <ul class="svc-list">\n{bullets(s["sources"])}      </ul>\n    </div>\n'
+            f'    <div>\n      <h2>{get_h}</h2>\n      <ul class="svc-list">\n{bullets(s["deliverables"])}      </ul>\n    </div>\n  </div>\n'
+            f'  <h2>{order_h}</h2>\n  <ol class="steps" role="list">\n{steps}  </ol>\n'
+            f'  <div class="order">\n    <p><a class="btn btn-brass" href="{e(mail)}">{write}</a></p>\n    <p class="note">{or_w} {MAIL}</p>\n  </div>\n'
+            f'  <h2>{price_h}</h2>\n  <p>{e(pick(s, "price"))}</p>\n'
+            f'  <h2>{about_h}</h2>\n  <p>{e(pick(s, "provider"))} {e(pick(s, "disclaimer"))}</p>\n'
+            '</div></section>\n')
+
 def stub(target, title, lang):
     """Старый адрес раздела → раздел общей страницы."""
     return ('<!doctype html>\n'
@@ -599,6 +789,10 @@ CRUMBS = {  # страница: цепочка «хлебных крошек» (
     'en/moscow.html': [('Home', 'en/'), ('The school and its lineage', 'en/schools.html'), ('The Moscow trombone school', 'en/moscow.html')],
     'en/leningrad.html': [('Home', 'en/'), ('The school and its lineage', 'en/schools.html'), ('The Leningrad trombone school', 'en/leningrad.html')],
     'en/us-schools.html': [('Home', 'en/'), ('The school and its lineage', 'en/schools.html'), ('American trombone schools', 'en/us-schools.html')],
+    'support.html': [('Главная', ''), ('О проекте', 'about.html'), ('Поддержать проект', 'support.html')],
+    'en/support.html': [('Home', 'en/'), ('About', 'en/about.html'), ('Support the project', 'en/support.html')],
+    'services.html': [('Главная', ''), ('О проекте', 'about.html'), ('Оркестровка по заказу', 'services.html')],
+    'en/services.html': [('Home', 'en/'), ('About', 'en/about.html'), ('Arranging on request', 'en/services.html')],
 }
 
 def jsonld(path, lang, url, title, desc):
@@ -618,8 +812,8 @@ def jsonld(path, lang, url, title, desc):
     wp = {'@type': kind, '@id': f'{url}#page', 'url': url, 'name': title, 'description': desc,
           'inLanguage': lang, 'isPartOf': {'@id': f'{DOM}/#website'}}
     g = [wp]
-    # страницы ленты и отдельных текстов «Мемуаров» — не о Блажевиче: его карточка в их разметке лишняя
-    if not name.startswith(('news/', 'memoirs/')) and name not in INFO[lang]:
+    # страницы ленты, текстов «Мемуаров», пожертвований и услуг — не о Блажевиче: его карточка в их разметке лишняя
+    if not name.startswith(('news/', 'memoirs/')) and name not in INFO[lang] and name not in PROJECT_PAGES:
         wp['about'] = {'@id': person['@id']}
         g.append(person)
     if name == 'index.html':
@@ -1062,6 +1256,8 @@ OG = {
     'moscow.html':     ('og-moscow.jpg', 'Большой зал Московской консерватории', 'The Great Hall of the Moscow Conservatory'),
     'leningrad.html':  ('og-leningrad.jpg', 'Здание Петербургской консерватории на Театральной площади', 'The St. Petersburg Conservatory on Theatre Square'),
     'us-schools.html': ('og-us-schools.jpg', 'Истменская школа музыки в Рочестере', 'The Eastman School of Music in Rochester'),
+    'support.html':    ('og-about.jpg', 'Большой театр, 1905 год', 'The Bolshoi Theatre, 1905'),
+    'services.html':   ('og-about.jpg', 'Большой театр, 1905 год', 'The Bolshoi Theatre, 1905'),
 }
 
 def head(title, desc, path, lang, prefix, fonts):
@@ -1196,7 +1392,7 @@ if (ROOT / 'src' / 'library' / 'index.php').is_file():
     (OUT / 'library').mkdir()
     shutil.copy2(ROOT / 'src' / 'library' / 'index.php', OUT / 'library' / 'index.php')
 
-DATA_PAGES = ('shelf.html', 'memoirs.html')   # собираются из данных, исходника в src/ у них нет
+DATA_PAGES = ('shelf.html', 'memoirs.html', 'support.html', 'services.html')   # собираются из данных, исходника в src/ у них нет
 # карта «id → (страница, главная секция страницы)»
 id_page = {}
 for f, (ss, _, _) in PAGES.items():
@@ -1232,6 +1428,8 @@ for f, (ss, title, desc) in PAGES.items():
             content = inner(shelf_page('ru'), *crumb)
         elif f == 'memoirs.html':
             content = inner(memoirs_hub('ru'), *crumb)
+        elif f in PROJECT_PAGES:
+            content = inner((donate_page if f == 'support.html' else services_page)('ru'), *crumb)
         else:
             content = inner(parts[0], *crumb) + ''.join(parts[1:])
         body = header(nav, f'<a class="lang" href="{en_href}" hreflang="en" lang="en">EN</a>', 'index.html') \
@@ -1388,12 +1586,24 @@ for entry in MEMOIRS:
         + memoir_pager(entry, 'en', '../../') + '</main>\n'
     (OUT / f).write_text(page('en', _esc(f'{d["title"]} — Memoirs — Blazhevich'), _esc(d['lead'][:300]), f, '../../', en_words(body),
                               f'<link rel="stylesheet" href="../../assets/{FONTS_FILE}">', memoirs_footer_en))
-body = (header(nav_en.replace('<a href="works.html">', '<a href="works.html" class="active" aria-current="true">', 1),
-               '<a class="lang" href="../shelf.html" hreflang="ru" lang="ru">RU</a>', 'index.html', skip_text='Skip to content')
-        + '<main id="main">\n' + inner(shelf_page('en', '../'), 'Works', 'works.html', '../') + '</main>\n')
-(OUT / 'en' / 'shelf.html').write_text(page('en', 'Trombonist’s shelf — Blazhevich',
-    'What Blazhevich published, where the scores are in open access and what is protected: our own PDFs with their sources and links to libraries.',
-    'en/shelf.html', '../', en_words(body), FONTS_EN, FOOTER_EN()))
+EN_DATA_PAGES = {   # файл en/<имя>: (заголовок, описание, подпись крошки, родительский раздел — он подсвечен в меню)
+    'shelf.html': ('Trombonist’s shelf — Blazhevich',
+                   'What Blazhevich published, where the scores are in open access and what is protected: our own PDFs with their sources and links to libraries.',
+                   'Works', 'works.html'),
+    'support.html': ('Support the project — Blazhevich',
+                     'Voluntary donations towards the Blazhevich site: what the fund is for, how it stands and where to send cryptocurrency.',
+                     'About', 'about.html'),
+    'services.html': ('Arranging on request — Blazhevich',
+                      'Transcriptions and arrangements on request for trombone choir, brass ensemble and wind band: score and parts.',
+                      'About', 'about.html'),
+}
+for f, (title, desc, crumb, parent) in EN_DATA_PAGES.items():   # английские зеркала страниц из данных
+    body = (header(nav_en.replace(f'<a href="{parent}">', f'<a href="{parent}" class="active" aria-current="true">', 1),
+                   f'<a class="lang" href="../{f}" hreflang="ru" lang="ru">RU</a>', 'index.html', skip_text='Skip to content')
+            + '<main id="main">\n'
+            + inner({'shelf.html': shelf_page, 'support.html': donate_page, 'services.html': services_page}[f]('en', '../'), crumb, parent, '../')
+            + '</main>\n')
+    (OUT / 'en' / f).write_text(page('en', title, desc, f'en/{f}', '../', en_words(body), FONTS_EN, FOOTER_EN()))
 for k, tgt in OLD_EN.items():   # старые адреса английских разделов
     if f'{k}.html' in EN_PAGES:
         continue
@@ -1427,7 +1637,7 @@ export(OUT, DOM or 'https://blazhevich.tech', EN_TWINS)
 
 if a.release:
     today = datetime.date.fromisoformat(a.lastmod).isoformat() if a.lastmod else datetime.date.today().isoformat()
-    urls = [''] + [f for f in PAGES if f != 'index.html'] + ['en/', 'en/shelf.html', 'en/memoirs.html'] + [f'en/{f}' for f in (*EN_PAGES, *EN_DOSSIERS)]
+    urls = [''] + [f for f in PAGES if f != 'index.html'] + ['en/', *('en/' + f for f in EN_DATA_PAGES), 'en/memoirs.html'] + [f'en/{f}' for f in (*EN_PAGES, *EN_DOSSIERS)]
     urls += [f'{p}memoirs/{e["id"]}.html' for e in MEMOIRS for p in ('', 'en/')]   # страницы текстов «Мемуаров», оба языка
     urls += [prefix + name for prefix in ('', 'en/') for name in INFO['ru']]
     def sitemap_url(u, lastmod):

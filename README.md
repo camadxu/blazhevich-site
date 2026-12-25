@@ -24,10 +24,12 @@ blazhevich-site/
 │   │                    досье moscow, leningrad, us-schools
 │   └── en/*.html        английские: page.html (каркас витрин), досье moscow, leningrad, us-schools
 ├── assets/              изображения, шрифты (woff2), fonts.css, og-*.jpg
-├── data/                реестр трудов works.json и «Полка» shelf.json (схема — works.md); выпуски «Ленты» data/news/
+├── data/                реестр трудов works.json и «Полка» shelf.json (схема — works.md); выпуски «Ленты» data/news/;
+│                        пожертвования donate.json и услуги services.json (схема — support.md)
 ├── files/               исходные PDF из реестра, не каталог для прямой публикации
+├── wallet_address.py    проверка публичных адресов кошельков для страницы пожертвований
 ├── tools/               проверки (check_site, test_v3, test_maintenance), генераторы
-│                        изображений (scenes/, media/, photo_tone), news_agent.py
+│                        изображений (scenes/, media/, photo_tone), QR-кодов (make_donate_qr.py), news_agent.py
 ├── docs/                документация и исследования: DEPLOY, PLAN, LIBRARY, TROMBONIST-PHOTOS,
 │                        docs/research/ — ресёрши (Ленинград, «Блажевич в мире», источники ленты)
 ├── .deploy/htaccess     шаблон .htaccess для деплой-веток (404, 503-режим, 301, кэш, заголовки)
@@ -39,7 +41,9 @@ blazhevich-site/
 Страницы: `index.html` — витрина (первый экран, вступление, биография полосой,
 полоса «Школа и традиция», лента);
 `works.html`, `listen.html`, `schools.html`, `about.html` — разделы;
-`moscow.html`, `leningrad.html`, `us-schools.html` — досье «Школа и традиция».
+`moscow.html`, `leningrad.html`, `us-schools.html` — досье «Школа и традиция»;
+`support.html` («Поддержать проект»: пожертвования криптовалютой) и `services.html` («Оркестровка по заказу»)
+— страницы из данных, в меню не входят, вход с «О проекте», подвала и «Трудов».
 Английские зеркала — `en/…`. Старые адреса (`scores.html`, `concertos.html`, `usa.html`,
 `biography.html`, а также `en/scores`, `en/concertos`, `en/usa`) — переадресации.
 

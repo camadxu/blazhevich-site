@@ -1,0 +1,120 @@
+{
+ "lead": "Музыка для вашего состава: тромбонный хор, ансамбль меди, духовой оркестр. От клавира, партитуры или нотного файла — до партитуры и партий, готовых к печати.",
+ "lead_en": "Music set for your players: trombone choir, brass ensemble or wind band. From a piano score, full score or notation file to a score and parts ready to print.",
+ "kinds": [
+  {
+   "id": "trombone-choir",
+   "title": "Тромбонный хор",
+   "title_en": "Trombone choir",
+   "text": "Переложения для тромбонов — с тубой или без неё: от малого состава до полного хора.",
+   "text_en": "Arrangements for trombones, with or without tuba, from a small group to a full choir."
+  },
+  {
+   "id": "brass-ensemble",
+   "title": "Ансамбль меди",
+   "title_en": "Brass ensemble",
+   "text": "Трубы, валторны, тромбоны и туба: от квартета до большого состава медных.",
+   "text_en": "Trumpets, horns, trombones and tuba, from a quartet to a large brass group."
+  },
+  {
+   "id": "wind-band",
+   "title": "Духовой оркестр",
+   "title_en": "Wind band",
+   "text": "Оркестровка для духового оркестра: раскладка по группам, дубляжи и равновесие между голосами.",
+   "text_en": "Scoring for wind band: writing by sections, doubling and balance between the parts."
+  },
+  {
+   "id": "reset",
+   "title": "Переложение для другого состава",
+   "title_en": "Reset for another line-up",
+   "text": "Готовые ноты для иного состава инструментов или иной сложности исполнения.",
+   "text_en": "Existing music reset for a different set of instruments or a different level of difficulty."
+  }
+ ],
+ "sources": [
+  {
+   "text": "Исходник: клавир, партитура, партии или нотный файл (MusicXML, MuseScore); подойдёт и скан в PDF.",
+   "text_en": "The source: piano score, full score, parts or a notation file (MusicXML, MuseScore); a PDF scan works too."
+  },
+  {
+   "text": "Состав исполнителей: инструменты и их число, солисты, любительский или учебный коллектив.",
+   "text_en": "The players: instruments and how many, any soloists, whether amateur or student group."
+  },
+  {
+   "text": "Назначение: концерт, экзамен, урок, парад или богослужение.",
+   "text_en": "The occasion: a concert, an exam, a lesson, a march or a service."
+  },
+  {
+   "text": "Срок и пожелания: тональность, диапазоны, трудные места, что менять нельзя.",
+   "text_en": "Deadline and wishes: key, ranges, awkward passages, what must stay as it is."
+  }
+ ],
+ "deliverables": [
+  {
+   "text": "Партитура и партии в PDF, готовые к печати.",
+   "text_en": "Score and parts as PDF files, ready to print."
+  },
+  {
+   "text": "Нотный файл (MusicXML или MuseScore) — для дальнейших правок своими силами.",
+   "text_en": "A notation file (MusicXML or MuseScore) for your own further edits."
+  },
+  {
+   "text": "Пояснение решений: что изменено относительно исходника и почему.",
+   "text_en": "A note on the choices: what differs from the source and why."
+  }
+ ],
+ "steps": [
+  {
+   "title": "Письмо с исходником",
+   "title_en": "A message with the source",
+   "text": "Пришлите ноты и опишите состав. Если нот нет, достаточно записи или подробного описания.",
+   "text_en": "Send the music and describe the line-up. If there are no notes, a recording or a detailed description will do."
+  },
+  {
+   "title": "Оценка",
+   "title_en": "Estimate",
+   "text": "После изучения исходника приходит ответ: выполнимо ли, в какой срок и сколько это стоит.",
+   "text_en": "After the source has been read, you get a reply: whether it can be done, by when, and what it costs."
+  },
+  {
+   "title": "Согласование",
+   "title_en": "Agreement",
+   "text": "Цена, сроки, объём правок и порядок оплаты закрепляются письмом до начала работы.",
+   "text_en": "Price, deadlines, the scope of revisions and payment are fixed by email before work starts."
+  },
+  {
+   "title": "Готовые ноты",
+   "title_en": "The finished music",
+   "text": "Файлы приходят письмом; после просмотра вносятся правки в согласованном объёме.",
+   "text_en": "The files arrive by email; after you look through them, the agreed revisions are made."
+  }
+ ],
+ "price": "Единого прайса нет: цена зависит от объёма музыки, состава и срочности и называется после изучения исходника. Порядок оплаты согласовывается письмом; принимается и криптовалюта.",
+ "price_en": "There is no fixed price list: the cost depends on the length of the music, the line-up and the deadline, and is quoted after the source has been read. Payment is agreed by email; cryptocurrency is accepted.",
+ "provider": "Заказы выполняет автор сайта.",
+ "provider_en": "Orders are carried out by the site’s author.",
+ "disclaimer": "Переложения по заказу — частная услуга, отдельная от наследия Владислава Блажевича: его ноты и все материалы сайта бесплатны и остаются открытыми.",
+ "disclaimer_en": "Arranging on request is a private service, separate from the legacy of Vladislav Blazhevich: his scores and everything else on this site are free and stay open.",
+ "order_subject": "Заказ на переложение — blazhevich.tech",
+ "order_subject_en": "Arrangement request — blazhevich.tech",
+ "order_lines": [
+  "Здравствуйте! Хочу обсудить переложение.",
+  "",
+  "Исходник (клавир, партитура, PDF или нотный файл):",
+  "Состав (инструменты и число исполнителей):",
+  "Назначение и срок:",
+  "Пожелания:",
+  "",
+  "Имя и контакт:"
+ ],
+ "order_lines_en": [
+  "Hello, I would like to discuss an arrangement.",
+  "",
+  "Source (piano score, full score, PDF or notation file):",
+  "Line-up (instruments and number of players):",
+  "Occasion and deadline:",
+  "Wishes:",
+  "",
+  "Name and contact:"
+ ]
+}

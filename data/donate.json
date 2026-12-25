@@ -1,0 +1,78 @@
+{
+ "published": false,
+ "updated": "2026-12-25",
+ "goal": {
+  "amount": 500,
+  "currency": "USDT"
+ },
+ "collected": {
+  "amount": 0,
+  "asof": "2026-12-25"
+ },
+ "lead": "Сайт о Блажевиче — независимый проект: ноты, записи, тексты и архивы бесплатны и открыты всем. Развивать его дальше — сканировать, переводить, пополнять базу — помогают добровольные пожертвования.",
+ "lead_en": "This site about Blazhevich is an independent project: the scores, recordings, texts and archives are free and open to everyone. Voluntary donations help it grow — scanning, translation and a growing score base.",
+ "warning": "Перевод в криптовалюте нельзя отменить: сверьте адрес и сеть. Каждую монету отправляйте только в той сети, которая названа рядом с адресом. Пожертвование ничего не открывает — всё содержимое сайта доступно и без него.",
+ "warning_en": "A cryptocurrency transfer cannot be reversed: check the address and the network. Send each coin only on the network named with its address. A donation unlocks nothing — everything on this site is available without it.",
+ "items": [
+  {
+   "id": "domain",
+   "title": "Домен blazhevich.tech",
+   "title_en": "The blazhevich.tech domain",
+   "note": "Продление имени сайта, чтобы страницы и ноты не пропали по адресу, на который уже ссылаются.",
+   "note_en": "Keeping the site’s name renewed, so the pages and scores stay at the address people already cite."
+  },
+  {
+   "id": "archives",
+   "title": "Архивные материалы",
+   "title_en": "Archive materials",
+   "note": "Приобретение сканов изданий, книг и записей, которых нет в открытом доступе, — для публикации с указанием источника.",
+   "note_en": "Buying scans of editions, books and recordings that are not freely available, for publication with the source named."
+  },
+  {
+   "id": "translations",
+   "title": "Переводы и вычитка",
+   "title_en": "Translation and editing",
+   "note": "Вычитка английской версии и переводов, чтобы сайт одинаково точно читался на обоих языках.",
+   "note_en": "Editing the English version and the translations, so the site reads equally accurately in both languages."
+  },
+  {
+   "id": "tools",
+   "title": "Инструменты для сайта",
+   "title_en": "Tools for the site",
+   "note": "Программы для сверки нот, распознавания сканов и проверки сборки перед публикацией.",
+   "note_en": "Software for checking scores, reading scans and testing the build before publication."
+  }
+ ],
+ "coins": [
+  {
+   "id": "btc",
+   "chain": "btc",
+   "name": "Bitcoin",
+   "name_en": "Bitcoin",
+   "network": "сеть Bitcoin (BTC)",
+   "network_en": "Bitcoin network (BTC)",
+   "address": "1BitcoinEaterAddressDontSendf59kuE",
+   "qr": "assets/donate/btc.svg"
+  },
+  {
+   "id": "usdt",
+   "chain": "tron",
+   "name": "USDT",
+   "name_en": "USDT",
+   "network": "сеть Tron (TRC-20)",
+   "network_en": "Tron network (TRC-20)",
+   "address": "T9yD14Nj9j7xAB4dbGeiX9h8unkKHxuWwb",
+   "qr": "assets/donate/usdt.svg"
+  },
+  {
+   "id": "eth",
+   "chain": "eth",
+   "name": "Ethereum",
+   "name_en": "Ethereum",
+   "network": "сеть Ethereum (ERC-20)",
+   "network_en": "Ethereum network (ERC-20)",
+   "address": "0x000000000000000000000000000000000000dEaD",
+   "qr": "assets/donate/eth.svg"
+  }
+ ]
+}
