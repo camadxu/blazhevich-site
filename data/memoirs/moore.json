@@ -1,0 +1,146 @@
+{
+ "id": "moore",
+ "kind": "biography",
+ "lang": "en",
+ "year": "2017",
+ "orig": {
+  "file": "moore.pdf",
+  "pages": 18
+ },
+ "tr": {
+  "file": "moore-ru.pdf",
+  "pages": 25,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "https://www.yeodoug.com/articles/Yeo_ITAJ_July_2017_Russell_Moore.pdf",
+   "label": {
+    "ru": "www.yeodoug.com",
+    "en": "www.yeodoug.com"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Рассел Мур: от резервации Гила-Ривер до оркестра Луи Армстронга",
+  "short": "Рассел Мур",
+  "author": "Дуглас Йео; ITA Journal",
+  "subject": "Рассел «Большой Вождь» Мур",
+  "lead": "Очерк Дугласа Йео о джазовом тромбонисте Расселе Муре, индейце-пима из резервации Гила-Ривер: путь через бэнды Хэмптона, Селестина и Сиссля к оркестру и All Stars Армстронга, амбушюр после травмы лица, Париж-1949 с Беше и Паркером и пластинка Hello Dolly!, сделавшая Мура знаменитым заново.",
+  "about": [
+   "Очерк Дугласа Йео в журнале ITA Journal посвящён джазовому тромбонисту Расселу Муру, индейцу-пима из резервации Гила-Ривер в Аризоне. Рамка — 1964 год: тромбонист Армстронга Трамми Янг выбился из сил на изнурительных гастролях и ушёл из All Stars, Мур занял его кресло за две недели, и возглас Армстронга в его соло на пластинке Hello Dolly! сделал Мура знаменитым заново. Дальше биография от рождения в деревне Гила-Кроссинг в 1912 году: труба в Индейской школе Финикса, переезд после смерти отца к дяде-учителю музыки в Блю-Айленд под Чикаго, Армстронг, услышанный с тротуара у танцзала Савой, тромбон в старшей школе Тусона, где в оркестре не было вакансий на другие инструменты, и Индейский институт Шермана, который Мур окончил в 1933 году как его восходящий джазмен года.",
+   "Главная линия — путь через бэнды Лайонела Хэмптона, Оскара Селестина, Эрни Филдса, Харлана Леонарда и Нобла Сиссля в большой оркестр Армстронга, где Мур с января 1945 по июль 1947 года вёл группу тромбонов, а затем к Сидне Беше: тот нанял его не задумываясь, выстроил с ним его импровизационный стиль и привёз на Международный джазовый фестиваль в Париже 1949 года, где имя Мура стояло в программе под Беше и Чарли Паркером и над Майлзом Дэвисом. Отдельная тема — идентичность: единственный неафроамериканец в бэнд-залах эпохи Джима Кроу, драка на Юге и репутация в Гарлеме, стереотипные перья на французских обложках пластинок 1953 года против гордости пима, гастроли по индейским общинам с посланиями молодёжи.",
+   "Вторая половина текста — разбор эволюции игры Мура по записям: от выстроенного соло в Stardust 1945 года к стилю с Беше, вантузу и дудл-штриху с гроулом, вершине формы с бэндом Мусташа в Париже 1953 года, записям All Stars 1964 года и поздним пластинкам 1973 и 1978 годов. Текст ценен оценками современников — Курта Дитриха, Джона Чилтона, Ральфа Бертона, Монти Истера, — деталями быта биг-бэндов и статусом первого крупного джазового тромбониста-индейца."
+  ],
+  "experience": {
+   "difficulties": [
+    "Травма нерва на лице от игры в футбол в институте Шермана заставила Мура выработать амбушюр с игрой правой стороной рта; характерная постановка осталась с ним на всю карьеру и ничуть не мешала игре. В 1929 году он ушёл в Чикаго без денег и перспектив и вернулся к дяде; тот купил племяннику билет в Аризону с напутствием учиться — так появились Тусон, тромбон и диплом 1933 года. Место в бэнде Оскара Селестина в Монро он добыл, карауля у клуба с футляром, пока бэндлидер не заметил его и не пригласил играть; штатный тромбонист, по словам Мура, просто как-то исчез.",
+    "Единственный неафроамериканец в бэнд-залах эпохи Джима Кроу, Мур сталкивался с расовыми предубеждениями вплотную: на Юге, в антракте, белые военные призвали его к ответу за то, что он играет с чернокожими; дело кончилось дракой и тюрьмой, залог внёс Армстронг. Репутация осталась на всю жизнь: в Гарлеме его принимали как королевскую особу — человека, который дрался на Юге за чернокожих.",
+    "На Парижском фестивале 1949 года Чарли Паркер боялся выйти после Беше и был близок к слезам за кулисами; Мур уговаривал его из бара под залом, и Паркер вышел и сыграл великолепно. Вес — в разных источниках от 250 до 400 фунтов — осложнял разъезды: когда бэнд Беше летел на концерт самолётом, Мур предпочёл поезд. К концу жизни добавились диабет и слепота по медицинским показаниям, в поздние годы он часто играл сидя. В октябре 1981 года в Англии он заболел, попал в больницу и пропустил несколько концертов программы «Чудесный мир Луи Армстронга» — это была его последняя заграничная поездка."
+   ],
+   "lips": [
+    "Амбушюр Мура — правая сторона рта после травмы нерва на лице; трубач Генри Ред Аллен, сам ставивший мундштук не по центру амбушюра, ставил его в один ряд с Оскаром Селестином: оба играют только сбоку рта — и выходит совсем неплохо. Губные трели были частью его техники: Джон Чилтон отмечал напор и захватывающие губные трели и хорошее слияние с Беше на гармонических пассажах; в соло Stardust 1945 года вставлялись дудл-штрих и губные трели. Между сольными фразами у Мура была привычка быстро смачивать губы языком."
+   ],
+   "sound": [
+    "Беше сразу принял звук Мура: сказал, что нравится его звук, и обещал, пока играет сам, давать ему его ноты. Курт Дитрих описывает приятный округлый звук, который Мур не боялся наделять некоторой остротой, и энергичную манеру; рецензент Сэм Эбботт — верхний регистр до си-бемоля двумя октавами выше среднего до. В Париже 1953 года верхний регистр, доходящий до f2, назван лёгким и волнующим, а соло в «Когда святые маршируют» — вобравшим всё великолепие техники продвинутого этюда Парижской консерватории; в Fidgety Feet 1952 года отмечены колоссальная изобретательность в быстром темпе и, возможно, лучшая в его жизни верхушка диапазона. Фирменные приёмы — вантуз и озорной дудл-штрих с гроулом, который практически невозможно описать или воспроизвести; дерзкая манера Мура дополняла полную мощи игру Армстронга."
+   ],
+   "school": [
+    "Музыкальная школа Мура сложилась из индейских школ и семьи. В 1923 году он выучился играть на трубе в Индейской школе Финикса; после смерти отца в 1924 году попал к дяде Уильяму Т. Муру, учителю музыки и руководителю оркестра в Блю-Айленде, который научил братьев фортепиано, басу, валторне, эуфониуму и ударным; на фортепиано Мур преуспел порядочно. Тромбон он освоил в старшей школе Тусона в 1929 году, а в Индейском институте Шермана играл в школьном оркестре на старом тромбоне Элмера Миллера, аккомпанировал певцам в школе и церкви, играл с мексиканскими бэндами на танцах и окончил институт в 1933 году как его восходящий джазмен года.",
+    "Джазовые школы текст разводит через Париж 1949 года, где сошлись представители хот-джаза и новой кул-школы: Мур остался верен своему стилю, уважая выбравших иную дорогу, и говорил, что Фэтс Наварро и Джей Джей Джонсон просто стояли рядом и слушали, как он играет, — теперь есть две разные дороги, его и их. Молодёжи в резервациях он всегда призывал оставаться в школе, гордиться племенным наследием и видеть возможности будущего; в послании студентам 1959 года — знания через учёбу и подготовку к жизни упражнением в выученном, гармония в жизни, как и в музыке, приносит счастье; в программе концерта на ярмарке 1967 года — музыка как способ выразить себя и познакомиться с другими одарёнными людьми, живыми и умершими, и знание хорошим джазовым музыкантом музыки и сердца Баха, Бетховена, Моцарта, Хиндемита, Шопена и Сибелиуса. Партнёр 1930-х Монти Истер вспоминал, что всё, что Мур говорил об игре, было ободрением и конструктивной критикой."
+   ],
+   "orchestra": [
+    "В All Stars Мур пришёл в январе 1964 года: Трамми Янг выбился из сил на изнурительных гастролях и ушёл после концерта в Пуэрто-Рико в день Нового года, а басист Арвелл Шоу — тот самый, чью кандидатуру Мур когда-то сам рекомендовал Армстронгу, — позвонил и предложил взять Вождя. Пластинка Hello Dolly! с возгласом Армстронга в соло Мура с 13 июня тринадцать недель держалась на первом месте альбомного чарта; за год с All Stars были Шоу Майка Дугласа, Шоу Эда Салливана, Bell Telephone Hour и турне на Гавайи, Фиджи, в Новую Зеландию, Австралию, Индию, Европу, Исландию, Японию, Пуэрто-Рико и на Виргинские острова.",
+    "После All Stars Мур вернулся к Лестеру Лэнину и его Society Orchestra — Лэнин поднял жалованье, чтобы вернуть его; впереди были балы Кеннеди 1961 года, Джонсона 1965-го и Никсона 1969-го, свадьба Чарльза и Дианы 1981 года, Виллидж Вэнгард и Galvanized Jazz Band. Италия с Фрэнком Синатрой в 1953 году запомнилась иначе: Синатра в итальянском турне был так себе, самый большой приём Мур получал в Милане и Риме, где, пока тот пел сладкие песенки, разносил зал со «Святыми»."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Игра в футбол в институте Шермана обернулась для Мура травмой нерва на лице; тогда он и выработал свой характерный амбушюр, играя правой стороной рта",
+    "who": "Йео о Муре",
+    "where": "перевод, стр. 3"
+   },
+   {
+    "text": "Ничего страшного, мне нравится твой звук. Пока я играю, я буду давать тебе твои ноты",
+    "who": "Сидне Беше — Муру",
+    "where": "перевод, стр. 6"
+   },
+   {
+    "text": "Слушай, Чарли, у тебя своё дело, играй своё. Для этого тебя и наняли",
+    "who": "Мур — Чарли Паркеру в Париже",
+    "where": "перевод, стр. 7"
+   },
+   {
+    "text": "Музыка — не просто способ заработать на жизнь; это способ выразить себя и способ познакомиться с другими одарёнными людьми, живыми и умершими",
+    "who": "Мур, послание 1967 года",
+    "where": "перевод, стр. 14"
+   }
+  ],
+  "points": {
+   "difficulties": "караулил у клуба с футляром, пока бэндлидер Селестин его не заметил, а в Париже-1949 уговорил не решавшегося выйти после Беше Паркера — и тот сыграл",
+   "lips": "после травмы нерва на лице играл правой стороной рта, а между сольными фразами быстро смачивал губы языком",
+   "sound": "выводил верхний регистр до f2, играл с вантузом и дудл-штрихом с гроулом и дерзкой манерой дополнял полную мощи игру Армстронга",
+   "school": "выучился на трубе в Индейской школе Финикса и на тромбоне в Тусоне, а дядя-учитель музыки научил его фортепиано, басу, валторне, эуфониуму и ударным"
+  }
+ },
+ "en": {
+  "title": "Russell Moore: from the Gila River reservation to Louis Armstrong's orchestra",
+  "short": "Russell Moore",
+  "author": "Douglas Yeo; ITA Journal",
+  "subject": "Russell \"Big Chief\" Moore",
+  "lead": "Douglas Yeo's appreciation of jazz trombonist Russell Moore, a Pima from the Gila River reservation: from the Hampton and Sissle bands to Armstrong's orchestra and All Stars, an embouchure built after a face injury, and the Hello Dolly! album that made him famous again.",
+  "about": [
+   "Douglas Yeo's appreciation in the ITA Journal is devoted to jazz trombonist Russell Moore, a Pima Indian from the Gila River reservation in Arizona. The frame is 1964: Armstrong's trombonist Trummy Young played himself out on exhausting tours and left the All Stars, Moore took his chair within two weeks, and Armstrong's shout behind his solo on Hello Dolly! made Moore famous again. The biography runs from his birth in the village of Gila Crossing in 1912 to trumpet at the Phoenix Indian School, an uncle-music teacher in Blue Island near Chicago, Armstrong heard from the sidewalk by the Savoy ballroom, trombone at Tucson High School, where the band had no openings on other instruments, and Sherman Institute, which Moore left in 1933 as its up and coming jazz man of the year.",
+   "The main line runs through the bands of Hampton, Celestin, Fields, Leonard and Sissle into Armstrong's big band, where Moore led the trombone section from January 1945 to July 1947, and then to Sidney Bechet, who hired him without even thinking, shaped his improvising style and took him to the Paris festival of 1949, where Moore's name stood under Bechet and Charlie Parker and above Miles Davis. A separate theme is identity: the only non-African American in the band stands of the Jim Crow era, a fight in the South and a reputation in Harlem, the feathered stereotypes of French record covers of 1953 against Pima pride, and tours of Indian communities with messages to the young.",
+   "The second half follows the evolution of Moore's playing through recordings: from the built solo on Stardust in 1945 to the Bechet style, plunger and doodle-tonguing with a growl, the peak form of Paris 1953 with Moustache's band, the All Stars recordings of 1964 and the late albums of 1973 and 1978, with the verdicts of contemporaries — Kurt Dietrich, John Chilton, Ralph Berton, Monty Easter — and Moore's standing as the first major Native American jazz trombonist."
+  ],
+  "experience": {
+   "difficulties": [
+    "A football injury to a nerve in Moore's face at Sherman Institute made him develop an embouchure playing out of the right side of his mouth; the placement stayed with him for his whole career and was no impediment. In 1929 he went to Chicago without money or prospects and returned to his uncle, who bought him a ticket to Arizona with an exhortation to study — hence Tucson, the trombone and the diploma of 1933. He won the chair in Oscar Celestin's band in Monroe by waiting outside the club with his case until the bandleader noticed him and invited him to play; the regular trombonist, in Moore's words, just sort of disappeared.",
+    "As the only non-African American in the band stands of the Jim Crow era, Moore ran into racial prejudice head on: in the South, during intermission, white servicemen took him to task for playing with black musicians; it ended in a fight and jail, and Armstrong put up the bail. The reputation stayed for life: in Harlem he was received like royalty, as a man who had fought in the South for black people.",
+    "At the 1949 Paris festival Charlie Parker was afraid to follow Bechet and was close to tears backstage; Moore coaxed him from a bar under the hall, and Parker went out and played magnificently. His weight — between 250 and 400 pounds by various accounts — complicated travel: when Bechet's band flew to a concert, Moore preferred the train. Diabetes and blindness by medical indications came towards the end of his life, and in his late years he often played seated. In October 1981 he fell ill in England, entered a hospital and missed several concerts of the Wonderful World of Louis Armstrong program — his last trip abroad."
+   ],
+   "lips": [
+    "Moore's embouchure was the right side of the mouth after a nerve injury to his face; trumpeter Henry Red Allen, who also placed his mouthpiece off the center of his own embouchure, put him alongside Oscar Celestin: both could only play from the side of the mouth — and did pretty well at that. Lip trills were part of his technique: John Chilton noted his force and gripping lip trills, and how well he blended with Bechet on harmonic passages; the 1945 Stardust solo inserted doodle-tonguing and lip trills. Between solo phrases he had a habit of quickly moistening his lips with his tongue."
+   ],
+   "sound": [
+    "Bechet accepted Moore's sound at once: he liked his tone and promised, while he himself was playing, to give Moore his notes. Kurt Dietrich describes a pleasant round tone that Moore was not afraid to give some edge, and an energetic manner; reviewer Sam Abbott noted an upper register reaching a B-flat two octaves above middle C. In Paris in 1953 his high range up to f2 was called effortless and exciting, and his solo on When the Saints Go Marching In was said to hold all the superb technique of an advanced Paris Conservatoire etude; in Fidgety Feet of 1952 the text notes tremendous creativity at a brisk tempo and perhaps the finest high range of his life. His signature devices were the plunger and a humorous doodle-tongue with a growl, virtually impossible to describe or duplicate; his bold manner complemented Armstrong's full-powered playing."
+   ],
+   "school": [
+    "Moore's musical schooling came out of Indian schools and his family. In 1923 he learned to play trumpet at the Phoenix Indian School; after his father's death in 1924 he landed with his uncle William T. Moore, a music teacher and bandleader in Blue Island, who taught the brothers piano, bass, horn, euphonium and drums; at the piano Moore did fairly well. He took up the trombone at Tucson High School in 1929, and at Sherman Institute he played Elmer Miller's old trombone in the school band, accompanied singers at school and church, played in Mexican bands at dances and graduated in 1933 as the school's up and coming jazz man of the year.",
+    "The text sets the jazz schools against each other through Paris 1949, where the hot school and the new cool school met: Moore stayed true to his own style, respecting those who chose a different road, and said that Fats Navarro and J.J. Johnson simply stood next to him and listened while he played — now there are two different roads, his and theirs. To young people in the reservations he always urged staying in school, pride in tribal heritage and seeing the possibilities of the future; a 1959 message to students offered knowledge through study and preparation for life by practicing what had been learned, with harmony in life, as in music, bringing happiness; a 1967 concert program message set music as a way to express oneself and to meet other talented people, living and dead, and the knowledge of the music and heart of Bach and Beethoven, Mozart and Hindemith, Chopin and Sibelius that a good jazz musician has. His partner of the 1930s, Monty Easter, recalled that everything Russell said about playing was encouragement, constructive criticism."
+   ],
+   "orchestra": [
+    "Moore joined the All Stars in January 1964: Trummy Young had played himself out on exhausting tours and left after the Puerto Rico concert on New Year's Day, and bassist Arvell Shaw — the very man whose candidacy Moore had once recommended to Armstrong — called and suggested they get the Chief. The Hello Dolly! album, with Armstrong's shout behind Moore's solo, held the number-one spot on the album chart for thirteen weeks from June 13; his year with the All Stars brought the Mike Douglas Show, the Ed Sullivan Show, the Bell Telephone Hour and tours to Hawaii, Fiji, New Zealand, Australia, India, Europe, Iceland, Japan, Puerto Rico and the Virgin Islands.",
+    "After the All Stars Moore returned to Lester Lanin and his Society Orchestra — Lanin raised his salary to get him back; ahead lay the Kennedy ball of 1961, Johnson's of 1965 and Nixon's of 1969, the wedding of Charles and Diana in 1981, the Village Vanguard and the Galvanized Jazz Band. Italy with Frank Sinatra in 1953 he remembered differently: Sinatra in their Italian tour was so-so, and Moore drew his biggest receptions in Milan and Rome, breaking up the joint with the Saints while Sinatra sang sweet songs."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Playing football at Sherman Institute resulted in a nerve injury to Moore’s face; he then developed his distinctive embouchure where he played out of the right side of his mouth",
+    "who": "Douglas Yeo on Moore",
+    "where": "original, p. 6"
+   },
+   {
+    "text": "That’s all right, I like your tone. While I’m playing, I’ll give you your notes",
+    "who": "Sidney Bechet to Moore",
+    "where": "original, p. 8"
+   },
+   {
+    "text": "Now, Charlie, you have your own thing, you play your thing. That’s what you’re contracted to do",
+    "who": "Moore to Charlie Parker in Paris",
+    "where": "original, p. 8"
+   },
+   {
+    "text": "Music is more than just a means of earning a living; it is a means of expressing one’s self and a means of becoming acquainted with other talented people, living and dead",
+    "who": "Moore, message of 1967",
+    "where": "original, p. 13"
+   }
+  ],
+  "points": {
+   "difficulties": "waited outside a club with his case until bandleader Papa Celestin noticed him, and in Paris in 1949 coaxed a tearful Charlie Parker on stage after Bechet",
+   "lips": "played out of the right side of his mouth after a nerve injury to his face and quickly moistened his lips with his tongue between solo phrases",
+   "sound": "took his high range up to f2 and played plunger and doodle-tonguing with a growl, his bold manner complementing Armstrong's full-powered playing",
+   "school": "learned trumpet at the Phoenix Indian School and trombone in Tucson, while his uncle, a music teacher, taught him piano, bass, horn, euphonium and drums"
+  }
+ }
+}

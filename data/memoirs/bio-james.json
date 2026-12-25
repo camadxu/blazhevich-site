@@ -1,0 +1,114 @@
+{
+ "id": "bio-james",
+ "kind": "biography",
+ "lang": "en",
+ "year": "",
+ "orig": {
+  "file": "bio-james.pdf",
+  "pages": 2
+ },
+ "tr": {
+  "file": "bio-james-ru.pdf",
+  "pages": 1,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "https://windsongpress.com/brass%20players/horn/James.pdf",
+   "label": {
+    "ru": "windsongpress.com",
+    "en": "windsongpress.com"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Айфор Джеймс: от корнета в брасс-бэнде до кафедры во Фрайбурге",
+  "short": "Айфор Джеймс",
+  "author": "Международное общество валторнистов",
+  "subject": "Айфор Джеймс",
+  "lead": "Биография валторниста Айфора Джеймса от Международного общества валторнистов: корнет с четырёх лет, валторна с 1951-го и учёба у Обри Брейна, первые пульты Лондона и ансамбль Филипа Джонса, а главное — педагогика: более шестидесяти выпускников и свыше двадцати концертмейстеров групп валторн.",
+  "about": [
+   "Краткая биография Айфора Джеймса от Международного общества валторнистов — три абзаца фактов и финальная автоцитата. Джеймс родился в 1931 году в Карлайле в музыкальной семье: отец — первоклассный корнетист, мать — знаменитая сопрано. В четыре года он начал играть на корнете в брасс-бэнде, три года спустя стал профессионалом, часто игравшим на трубе в театре, служил помощником органиста собора в Карлайле и только в 1951 году взялся за валторну: частные занятия, затем Королевская академия музыки у Обри Брейна.",
+   "Карьера: оркестр Галле и Королевский Ливерпульский филармонический, концерты, сольные программы, камерная музыка и радиотрансляции; затем Лондон — первые пульты во многих оркестрах и известных камерных составах, профессура Королевской академии, первый пульт Английского камерного оркестра и место валторниста в ансамбле медных Филипа Джонса, с которым он объездил весь мир и записал не меньше тридцати пластинок. Профессор валторны Королевского Северного колледжа в Манчестере, он ушёл от Филипа Джонса и из Северного колледжа ради профессуры в Государственной высшей школе музыки во Фрайбурге.",
+   "Главный итог текста — педагогический: один из самых успешных педагогов мира вывел в профессию более шестидесяти человек, среди них несколько действующих солистов и более двадцати концертмейстеров групп валторн. Композиторы писали для него и посвящали ему сочинения; сам он автор пьес для валторны и многих других составов. Завершает биографию формула самоопределения героя: он играл на валторне, потому что не умел петь, — умей он петь, не играл бы."
+  ],
+  "experience": {
+   "school": [
+    "Джеймс взялся за валторну в 1951 году, после службы помощником органиста собора в Карлайле: занимался частным образом, а затем в Королевской академии музыки у Обри Брейна. Он преподавал валторну в Королевской академии музыки в Лондоне, в Королевском Северном колледже в Манчестере и в Государственной высшей школе музыки во Фрайбурге, ради которой ушёл от Филипа Джонса и из Северного колледжа. Он один из самых успешных педагогов мира: вывел в профессию более шестидесяти человек, среди них несколько действующих солистов и более двадцати концертмейстеров групп валторн."
+   ],
+   "orchestra": [
+    "Начало карьеры — оркестр Галле и Королевский Ливерпульский филармонический оркестр; кроме оркестровой работы были концерты, сольные программы, камерная музыка и радиотрансляции. Затем Лондон: первые пульты во многих оркестрах и множестве известных камерных коллективов, первый пульт Английского камерного оркестра и место валторниста в всемирно известном ансамбле медных Филипа Джонса. С этим коллективом он объездил весь мир и записал не меньше тридцати пластинок. Оркестров, в которых он играл, по словам биографа, не перечесть — как и стран, где он гастролировал."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "В четыре года он начал играть на корнете в брасс-бэнде.",
+    "who": "биограф о Джеймсе",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Он занимался частным образом, а затем в Королевской академии музыки у Обри Брейна.",
+    "who": "биограф о занятиях с Брейном",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "вывел в профессию более шестидесяти человек, среди них несколько музыкантов, ведущих сейчас сольную карьеру, и более двадцати концертмейстеров групп валторн.",
+    "who": "биограф о Джеймсе-педагоге",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Я играю на валторне, потому что не умею петь. Если бы я умел петь, я бы не играл на валторне",
+    "who": "Айфор Джеймс о себе",
+    "where": "перевод, стр. 1"
+   }
+  ],
+  "points": {
+   "school": "вывел в профессию более шестидесяти валторнистов, среди них свыше двадцати концертмейстеров групп, и преподавал в Лондоне, Манчестере и Фрайбурге"
+  }
+ },
+ "en": {
+  "title": "Ifor James: from cornet in a brass band to a chair in Freiburg",
+  "short": "Ifor James",
+  "author": "International Horn Society",
+  "subject": "Ifor James",
+  "lead": "The International Horn Society's biography of Ifor James: cornet at four, the horn from 1951 and studies with Aubrey Brain, London principal chairs and the Philip Jones Brass Ensemble, and above all teaching: more than sixty graduates and over twenty principal horns.",
+  "about": [
+   "A short biography of Ifor James by the International Horn Society — three paragraphs of facts and a final self-quotation. James was born in 1931 in Carlisle into a musical family: his father was a top cornet player, his mother a famous soprano. At the age of four he began playing cornet in a brass band, three years later he became a professional, frequently playing trumpet in the theatre, served as assistant cathedral organist in Carlisle, and only in 1951 took up the horn: private lessons, then the Royal Academy of Music under Aubrey Brain.",
+   "The career: the Halle Orchestra and the Royal Liverpool Philharmonic Orchestra, concertos, recitals, chamber music and broadcasts; then London — principal chairs in many orchestras and well known chamber groups, a professorship at the Royal Academy, the principal chair of the English Chamber Orchestra and the horn chair in the Philip Jones Brass Ensemble, with which he toured the world and made no fewer than thirty recordings. A professor of horn at the Royal Northern College in Manchester, he left Philip Jones and the college for a professorship at the Staatliche Hochschule für Musik in Freiburg.",
+   "The main outcome of the text is pedagogical: one of the world's most successful teachers put more than sixty people into the profession, among them several active soloists and over twenty principal horns. Composers wrote for him and dedicated works to him; he is himself the author of pieces for the horn and many other combinations. The biography closes with the hero's formula of self-definition: he played the horn because he could not sing — if he could sing, he would not play it."
+  ],
+  "experience": {
+   "school": [
+    "James took up the horn in 1951, after serving as assistant cathedral organist in Carlisle: he studied privately and then at the Royal Academy of Music under Aubrey Brain. He taught horn at the Royal Academy of Music in London, at the Royal Northern College in Manchester and at the Staatliche Hochschule für Musik in Freiburg, for which he left Philip Jones and the Northern College. He is one of the world's most successful teachers: he put more than sixty people into the profession, among them several active soloists and over twenty principal horns."
+   ],
+   "orchestra": [
+    "His career began with the Halle Orchestra and the Royal Liverpool Philharmonic Orchestra; beyond orchestral work there were concertos, recitals, chamber music and broadcasts. Then London: principal chairs in many orchestras and numerous well known chamber groups, the principal chair of the English Chamber Orchestra and the horn chair in the world famous Philip Jones Brass Ensemble. With this group he toured the world and made no fewer than thirty recordings. The orchestras he played in are, in the biographer's words, too numerous to name, as are the countries he toured."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "At the age of 4 years he began playing cornet in a Brass Band",
+    "who": "the biographer on James",
+    "where": "original, p. 1"
+   },
+   {
+    "text": "He studied privately and then at the Royal Academy of Music under Aubrey Brain",
+    "who": "the biographer on James's studies",
+    "where": "original, p. 1"
+   },
+   {
+    "text": "He is one of the world’s most successful teachers, having put over 60 people into the profession, among them several who are now following solo careers and over 20 principal horns",
+    "who": "the biographer on James as a teacher",
+    "where": "original, p. 1"
+   },
+   {
+    "text": "I play the horn because I can't sing. If I could sing, I would not play the horn",
+    "who": "Ifor James on himself",
+    "where": "original, p. 1"
+   }
+  ],
+  "points": {
+   "school": "put more than sixty horn players into the profession, over twenty of them principal horns, and taught in London, Manchester and Freiburg"
+  }
+ }
+}

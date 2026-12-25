@@ -1086,3 +1086,42 @@ section.news-panel .news-chips{max-width:928px;margin-bottom:var(--s-2)}
 .study-scroll table{width:100%;border-collapse:collapse;overflow-wrap:normal}
 .study-scroll td,.study-scroll th{text-align:start;vertical-align:top;padding:.45em;border-bottom:1px solid}
 .study-text[id]{scroll-margin-top:6rem}
+
+/* «Мемуары и интервью» (раздел из data/memoirs): на витрине — темы опыта и каталог текстов, на странице текста — разбор.
+   Бумага, гарнитуры и цвета сайта; сетки повторяют карточки досье и строки ленты. */
+.memoirs-hub > .wrap > h2,.memoir-page > .wrap > h2{max-width:var(--measure);margin:var(--s-8) 0 var(--s-5);scroll-margin-top:var(--s-9)}
+.memoir-toc ol{grid-template-rows:repeat(3,auto)}   /* шесть пунктов: три строки по два */
+.memoir-themes{display:grid;gap:var(--s-6)}
+.memoir-theme{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:var(--s-4) var(--s-7);padding-block:var(--s-6);border-top:1px solid var(--line);scroll-margin-top:var(--s-9)}
+.memoir-theme > h3,.memoir-theme > p{grid-column:1}
+.memoir-theme > h3{font-size:var(--t-title-m)}
+.memoir-theme > p{color:var(--muted);font-size:17px;line-height:1.6}
+.memoir-points{grid-column:2;grid-row:1 / span 6;display:grid;gap:var(--s-3);align-content:start;margin:0;padding:0;list-style:none}
+.memoir-points li{padding-left:var(--s-4);border-left:2px solid var(--rule);font-size:16px;line-height:1.55}
+.memoir-points a{font-weight:600;color:var(--ink);text-decoration-color:var(--rule)}
+.memoir-points a:hover{color:var(--accent);text-decoration-thickness:2px}
+.memoir-more{grid-column:1 / -1}
+.memoir-more > summary{width:fit-content;cursor:pointer;color:var(--accent);font-weight:600;font-size:17px}
+.memoir-more > summary:hover,.memoir-more > summary:focus-visible{text-decoration:underline}
+.memoir-more > .memoir-points{grid-column:auto;grid-row:auto;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-3) var(--s-6);margin-top:var(--s-4)}
+.memoir-count{margin-bottom:var(--s-6)}
+.memoir-groups{display:grid;gap:var(--s-8)}
+.memoir-group > h3{margin-bottom:var(--s-2)}
+.memoir-group > p{max-width:var(--measure);margin-bottom:var(--s-4);color:var(--muted)}
+.memoir-index{margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
+.memoir-row{display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);gap:var(--s-1) var(--s-6);padding-block:var(--s-4);border-bottom:1px solid var(--line);min-width:0;overflow-wrap:anywhere}
+.memoir-row h4{grid-column:1;margin:0;font:600 21px/1.2 var(--display);color:var(--ink);text-wrap:balance}
+.memoir-row h4 a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:var(--rule)}
+.memoir-row h4 a:hover{color:var(--accent);text-decoration-thickness:2px}
+.memoir-row .memoir-meta{grid-column:2;font-size:var(--t-small);color:var(--gold)}
+.memoir-row > p:last-child{grid-column:2;color:var(--muted);font-size:16px;line-height:1.55}
+.memoir-rights{max-width:var(--measure);margin-top:var(--s-7)}
+.memoir-page .memoir-meta{font-size:var(--t-small);color:var(--gold)}
+.memoir-text{display:grid;gap:var(--s-3);max-width:70ch}
+.memoir-text p,.memoir-facts p{font-size:17px;line-height:1.65}
+.memoir-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-5)}
+.memoir-facts > div{display:grid;gap:var(--s-3);align-content:start;min-width:0;padding:var(--s-5);border:1px solid var(--line);border-left:3px solid var(--rule);border-radius:var(--radius);background:color-mix(in srgb,var(--surface) 60%,transparent) var(--grain);scroll-margin-top:var(--s-9)}
+.memoir-facts h3{font-size:var(--t-title-s)}
+.memoir-page .quote{max-width:var(--measure);margin-block:var(--s-2) var(--s-5)}
+@media(max-width:820px){.memoir-theme{grid-template-columns:minmax(0,1fr)}.memoir-theme > *{grid-column:1}.memoir-points{grid-row:auto}.memoir-more > .memoir-points{grid-template-columns:minmax(0,1fr)}.memoir-facts{grid-template-columns:minmax(0,1fr)}.memoir-row{grid-template-columns:minmax(0,1fr)}.memoir-row h4,.memoir-row .memoir-meta,.memoir-row > p:last-child{grid-column:1}}
+@media(max-width:620px){.memoir-toc ol{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}}

@@ -1,0 +1,155 @@
+{
+ "id": "brown",
+ "kind": "biography",
+ "lang": "en",
+ "year": "2019",
+ "orig": {
+  "file": "brown.pdf",
+  "pages": 20
+ },
+ "tr": {
+  "file": "brown-ru.pdf",
+  "pages": 19,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "https://www.yeodoug.com/articles/Yeo_ITAJ_July_2019_Keith_Brown_tribute.pdf",
+   "label": {
+    "ru": "www.yeodoug.com",
+    "en": "www.yeodoug.com"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Кит Браун: тромбон Метрополитен-оперы, Университет Индианы и книги Брауна",
+  "short": "Кит Браун",
+  "author": "Дуглас Йео (ITA Journal, июль 2019)",
+  "subject": "Кит (Вернон) Браун",
+  "lead": "Посвящение Дугласа Йео тромбонисту Киту Брауну — солисту Метрополитен-оперы, профессору Индианы и составителю десяти томов оркестровых фрагментов, по которым поколения американских медников готовились к прослушиваниям.",
+  "about": [
+   "Очерк-посвящение Дугласа Йео памяти Кита Брауна (1933–2018), умершего 9 мая 2018 года от болезни Паркинсона, открывается сценой студенческой жизни: еженедельный звонок собирает четверых тромбонистов и тубиста, которые открывают книги Брауна — десять томов оркестровых фрагментов для тромбона и тубы (1964–1970) плюс том фрагментов Штрауса — и играют, представляя перед собой Шолти, Бернстайна, Орманди или Озаву. Для поколений оркестровых тромбонистов США Браун был именем на обложках: издания 1963–2001 годов — более восьмидесяти, от этюдов Коппраша, Блюме, Сламы, Вернера и Стефановского до сонаты Спеера, Эквале Брукнера и соло от Генделя и Баха до Рахманинова; до интернета и IMSLP его тома фрагментов оставались главным учебником прослушиваний.",
+   "Дальше — биография полимата. Оркестрант: второй тромбон Индианаполиса, заместитель концертмейстера Филадельфийского оркестра 1959–1962 годов под управлением Орманди, первый тромбон Метрополитен-оперы 1962–1965 годов — место выиграно на прослушивании 5 апреля 1962 года единогласно, в двадцать девять лет. Солист с концертами 1957, 1967 и 1970 годов; камерный музыкант — Нью-Йоркский квинтет медных с 1958 года, Аспенский квинтет с Фаркашем и Филлипсом, Мальборо 1971–1973, Общество камерной музыки Линкольн-центра 1969–1988, записи Октета под Стравинским; дирижёр — Темпл, Мейн-лайн симфонический, Блумингтонский симфонический, Камерата, Музыкальная академия Запада; педагог — Университет Индианы 1971–1997, наставник молодёжных оркестров Испании и Венесуэлы, первый американский тромбонист с сольными концертами и мастер-классами в Пекине и Шанхае (1982 и 1988); и человек спорта — софтбольные команды Филадельфии и Мет, статьи в Sports Illustrated.",
+   "Текст ценен тремя вещами. Во-первых, живой моделью домашних занятий: еженедельная проработка оркестровых фрагментов вчетвером — прототип подготовки к прослушиваниям. Во-вторых, примером прослушивания, где решение выносится единогласно, и рекомендательным письмом композитора Ингольфа Даля. В-третьих, портретом педагогики: спорт как язык музыки, домашняя база у двери кабинета и привычка заниматься раньше студентов. Школа здесь американская — Марстеллер и Университет Южной Калифорнии, дирижёры от Райнера и Орманди до Бернстайна и Шолти."
+  ],
+  "experience": {
+   "difficulties": [
+    "Армия прервала учёбу в Университете Южной Калифорнии: с 1953 по 1956 год Браун играл в 179-м армейском оркестре на форте Карсон и первым тромбоном Колорадо-Спрингсского симфонического, уволился сержантом 7 мая 1956 года и вернулся к занятиям; окончил УСК с отличием и за два с половиной месяца до выпуска получил телеграмму Индианаполисского симфонического о месте второго тромбона. Ставку пришлось выторговывать: предложенные девяносто долларов в неделю на 22-недельный сезон он счёл низкими и торговался жёстко — за себя и жену, контрабасистку; подписал контракты на сто и восемьдесят пять долларов, а вне сезона подрабатывал в школах.",
+    "Прослушивание в Метрополитен-оперу 5 апреля 1962 года — образец решающего тура: финал против Гленна Додсона и Роберта Биддлкома перед комиссией из трёх дирижёров и двух тромбонистов группы; после второго тура голоса единогласно отдали место Киту Брауну, Додсон остался вторым, Биддлком третьим — в 29 лет Браун стал первым тромбоном Мет. Рекомендательное письмо в Индианаполис без всяких оговорок написал композитор Ингольф Даль. Издание десяти томов фрагментов, по словам Йео, вышло с таким множеством ошибок, что Браун был в ярости: финальной вычитки он не видел до поступления в продажу, исправления издателю передать не дали, его собственные экземпляры были испещрены красным карандашом — а книги всё равно стали стандартом.",
+    "В 1967 году Кёртис предложил Брауну профессуру, но из-за полной занятости в Темпле пришлось отказаться — он писал Цимбалисту, что это его единственное сожаление. Последней трудностью стала болезнь Паркинсона: симптомы заметила Кэрол Филлипс, жена Харви Филлипса, умершего от той же болезни; Браун оставался ясен умом, принимал студентов на 83-й и 84-й дни рождения, для него играли тромбонные коллективы Индианы, и скончался он спокойно, в хосписе."
+   ],
+   "lips": [
+    "Начало связано с губами и мундштуком прямо: в пять лет Браун был барабан-мейджором ритм-оркестра начальной школы и брал уроки фортепиано, а через два года семья купила у руководителя городского школьного оркестра подержанный тромбон King, и в семь лет его губы впервые зажужжали в мундштуке."
+   ],
+   "practice": [
+    "Домашний ритуал будущих оркестрантов: еженедельный звонок-приглашение с перечислением нужных томов, сбор в аудитории MA-004 четверых тромбонистов и тубиста, книги Брауна на пюпитрах и воображаемый Шолти, Бернстайн, Орманди или Озава за пультом. Играли любимое, потом играли снова и ещё раз; у группы выработался тайный язык из пары слов для каждого фрагмента, а после фрагментов шли соло друг другу — Болеро, Tuba mirum, Хари Янош.",
+    "Собственная дисциплина: уроки Брауна всегда стояли рано утром, и Мигель Ривера вспоминает, что сколь бы рано он ни просыпался, Браун уже занимался в кабинете раньше него. На редактированных Брауном Баховских виолончельных сюитах стоит его рукой дата 12 апреля 1974 года — помета о сроке, к которому движение нужно было подготовить к уроку. Спорт служил моделью занятий: бейсбол, по Брауну, про терпение и стратегию, отдых при постоянной концентрации и затем исполнение на пиковом уровне короткими рывками."
+   ],
+   "sound": [
+    "Рецензия на сольный концерт 1967 года в Филадельфиа инкуайрер: игра тромбониста — чудо технического совершенства, в медленных эпизодах полнозвучность, легато и динамическая выразительность, быстрые разделы — поразительная гладкость. Стивен Фиссел о сольной пластинке Golden Crest 1971 года: в игре была элегантность, никогда не кричащая и не вымученная, Браун по-настоящему умел лепить линию. Единство звука, техники и музыкальной мысли в дуэтах с Марстеллером на концерте 1957 года доходило до того, что невозможно разобрать, кто играл какую партию.",
+    "Запись Сонатины Боззы с Нью-Йоркским квинтетом медных 1959 года и сегодня, шестьдесят лет спустя, остаётся одной из самых уважаемых интерпретаций; Генри Чарльз Смит III называет Брауна одним из лучших тромбонистов, которых он когда-либо слышал. Играл Браун под управлением Леонарда Бернстайна, Юджина Орманди, Фрица Райнера, Шарля Мюнша, Пьера Монтё, Георга Шолти, Карла Бёма и Ойгена Йохума."
+   ],
+   "school": [
+    "Школа здесь американская: учитель — Роберт Марстеллер, концертмейстер тромбонов Лос-Анджелесского филармонического и Голливуд-боул, класс УСК со стипендией 300 долларов. Браун вспоминал его внушительным педагогом, весьма требовательным и при этом вдумчивым — отцом вдали от дома, тренером по теннису, советником по учёбе и сердечным делам и учителем музыки, тромбона и жизни. Дирижирование в УСК вёл композитор Ингольф Даль. Героями студенческой среды были Фридман и Кризафулли, Кляйнхаммер и Джейкобс, Острандер и Новотны, Додсон и Стюарт, Харпер и Торчински — имена из квинтетов и оркестров, на которые равнялись.",
+    "Педагогика Брауна строилась на спорте и доверии. Приём мяча с низкого отскока он сравнивал с исполнением Болеро и после нерешительного начала требовал играть по мячу и не давать мячу играть тобой — по воспоминанию Стивена Ланге, он просто знал, что сказать, чтобы достучаться до него. У двери кабинета была домашняя база: каждый студент обязан ступить на неё, входя и выходя, — метафора безопасности и защищённости. Формула совершенно честно обозначала начало важного разговора, двери были всегда открыты, а к Брауну, по словам Ланге, можно было подойти с любой проблемой — личной, учебной, с деканатом. Уходя в 1997 году, он услышал от Харви Филлипса, что остаётся артистом и педагогом, преданным совершенству во всякой музыкальной деятельности и дисциплине.",
+    "В Индиане Браун с 1971 года вёл дирижирование, современный камерный ансамбль, курс духовой литературы и тромбон, рядом с ван Ханеем и Беверсдорфом, позже с Андерсоном и М. Ди Стюартом. Из его класса вышли тромбонисты Бостонского симфонического Тоби Офт, Стивен Ланге и Дуглас Йео, бас-тромбонист Сиэтла Стивен Фиссел, тромбонист Атлантского симфонического Натан Згонц. В 1982 и 1988 годах он стал первым американским тромбонистом с сольными концертами и мастер-классами в консерваториях Пекина и Шанхая и был избран почётным профессором; в 1984–1994 годах наставлял Молодёжный национальный оркестр Испании и долго работал с Венесуэльским симфоническим и молодёжным оркестром имени Симона Боливара."
+   ],
+   "orchestra": [
+    "Индианаполис и Казальс: место второго тромбона, затем телеграмма скрипача Александра Шнайдера — концертмейстер тромбонов оркестра фестиваля Казальса в Пуэрто-Рико за триста долларов в неделю; Браун играл там двадцать два сезона подряд, и фотография, где Казальс дирижирует им, висела в кабинете в Индиане. В Филадельфии 1959–1962 годов — десятки пластинок Columbia и группа со Смитом, Коулом, Харпером и Торчински; с концертмейстером Аншелом Брусиловым Браун учредил софтбольную команду оркестра и одержал победу 22:1 над Янгстаунским симфоническим.",
+    "В Метрополитен-опере 1962–1965 годов Браун добился оплаты формы и инвентаря и трижды получал переходящий кубок Энтони Блисса и Рудольфа Бинга — человеку оркестра, который сделал больше всех для организации вне сцены; при уходе ему вручили кубок выдающемуся спортсмену и замечательному коллеге, а Sports Illustrated писал о нём дважды. Камерная жизнь: Нью-Йоркский квинтет медных с 1958 года, Аспен с Фаркашем и Филлипсом, Мальборо, где тромбонистов звали нечасто и использовали главным образом в репертуаре XX века, Общество камерной музыки Линкольн-центра с 1969 по 1988 год.",
+    "Последняя сцена очерка — Танглвуд 2011 года: Браун в первом ряду слушает Loco Хигдон и Шестую симфонию Чайковского в исполнении трёх своих учеников из группы тромбонов Бостонского симфонического, а наутро говорит только о том, как гордится каждым. Умер 9 мая 2018 года, празднование жизни прошло 28 октября в Блумингтоне; очерк завершается признанием автора в том, что Браун изменил их жизни."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Мы садились в аудитории MA-004, или в любой свободной, в ряд и представляли, что перед нами стоит Шолти, или Бернстайн, или Орманди, или Озава — и дирижирует",
+    "who": "Йео о занятиях с книгами Брауна",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Играй по мячу, не дай мячу играть тобой!",
+    "who": "Браун — студенту Ланге",
+    "where": "перевод, стр. 8"
+   },
+   {
+    "text": "Игра тромбониста была чудом технического совершенства. В медленных эпизодах были полнозвучность, легато и динамическая выразительность, быстрые же разделы отличались поразительной гладкостью",
+    "who": "Сэмюэл Зингер, Филадельфиа инкуайрер",
+    "where": "перевод, стр. 10"
+   },
+   {
+    "text": "Он был в ярости, что книги вышли с таким множеством ошибок и что он не увидел финальной вычитки до поступления в продажу",
+    "who": "Йео о Брауне и книгах Брауна",
+    "where": "перевод, стр. 9"
+   }
+  ],
+  "points": {
+   "difficulties": "выиграл прослушивание в Мет 5 апреля 1962 года единогласно, против Додсона и Биддлкома, перед комиссией из трёх дирижёров и двух тромбонистов",
+   "practice": "собирал друзей по книгам Брауна в аудитории MA-004 под воображаемым Шолти или Орманди и занимался в кабинете раньше любого студента",
+   "sound": "получил в рецензии 1967 года вердикт чуда технического совершенства, а запись Сонатины Боззы шестьдесят лет спустя осталась эталоном",
+   "school": "сравнивал приём мяча с низкого отскока с Болеро и держал домашнюю базу у двери кабинета, на которую обязан был ступить каждый студент"
+  }
+ },
+ "en": {
+  "title": "Keith Brown: Met Opera trombone, Indiana University, and the Brown books",
+  "short": "Keith Brown",
+  "author": "Douglas Yeo (ITA Journal, July 2019)",
+  "subject": "Keith (Vernon) Brown",
+  "lead": "Douglas Yeo's tribute to Keith Brown — Met Opera solo trombonist, Indiana University professor and compiler of the ten volumes of orchestral excerpts by which generations of American brass players prepared for auditions.",
+  "about": [
+   "Douglas Yeo's tribute essay to Keith Brown (1933–2018), who died on May 9, 2018 of Parkinson's disease, opens with a scene from student life: a weekly phone call gathers four trombonists and a tubist who open the Brown books — ten volumes of orchestral excerpts for trombone and tuba (1964–1970) plus a volume of Strauss excerpts — and play as if Solti, Bernstein, Ormandy or Ozawa were conducting. For generations of American orchestral trombonists Brown was the name on the covers: editions from 1963 to 2001, more than eighty, from the études of Kopprasch, Blume, Slama, Werner and Stephanovsky to the Speer sonatas, the Bruckner Equale and solos from Handel and Bach to Rachmaninoff; before the internet and IMSLP his excerpt volumes were the main textbook for auditions.",
+   "Then comes the biography of a polymath: orchestral player (second trombone in Indianapolis, associate principal of the Philadelphia Orchestra 1959–1962 under Ormandy, first trombone of the Metropolitan Opera 1962–1965, the chair won unanimously at an audition on April 5, 1962, at twenty-nine), soloist (recitals in 1957, 1967 and 1970), chamber musician (New York Brass Quintet from 1958, the Aspen quintet with Farkas and Phillips, Marlboro 1971–1973, the Chamber Music Society of Lincoln Center 1969–1988, Octet recordings under Stravinsky), conductor (Temple, the Main Line Symphony, the Bloomington Symphony, Camerata, the Music Academy of the West), teacher (Indiana University 1971–1997, mentor of youth orchestras in Spain and Venezuela, the first American trombonist with recitals and master classes in Beijing and Shanghai in 1982 and 1988) and sportsman (softball teams of Philadelphia and the Met, articles in Sports Illustrated).",
+   "The text is valuable for three things: a living model of home practice — the weekly excerpt sessions as a prototype of audition preparation; an audition decided unanimously, backed by Ingolf Dahl's recommendation letter; and a portrait of Brown's pedagogy — sport as the language of music, the home base at the office door, the habit of practicing before his students arrived. The school here is American — Marsteller and the University of Southern California, conductors from Reiner and Ormandy to Bernstein and Solti."
+  ],
+  "experience": {
+   "difficulties": [
+    "Army service interrupted his studies at the University of Southern California: from 1953 to 1956 Brown played in the 179th Army band at Fort Carson and first trombone of the Colorado Springs Symphony, was discharged a sergeant on May 7, 1956, returned, graduated with honors and, two and a half months before graduation, received a telegram from the Indianapolis Symphony offering the second trombone chair. The salary had to be bargained hard — for himself and his wife, a contrabassist; he signed contracts at a hundred and eighty-five dollars a week and worked in schools in the off-season.",
+    "The Met Opera audition of April 5, 1962 was a model of a decisive final: against Glenn Dodson and Robert Biddlecome before a panel of three conductors and two trombonists of the section; after a second round of playing the vote went unanimously to Keith Brown, with Dodson placed second and Biddlecome third. He was furious, Douglas Yeo writes, that the books were published with so many mistakes and that he did not see a final proof before they went up for sale; his own copies were marked in red pencil, yet the books became the standard. In 1967 Curtis offered him a faculty position, but full-time work at Temple forced him to decline. The last difficulty was Parkinson's disease — the symptoms noticed by Carol Phillips, wife of Harvey Phillips, who died of the same illness; Brown remained clear-minded, received students on his 83rd and 84th birthdays, and died peacefully in hospice."
+   ],
+   "lips": [
+    "The start is directly about lips and mouthpiece: at five Brown was the drum major of his elementary school rhythm orchestra and took piano lessons, and two years later the family bought a used King trombone from the director of the town's school orchestra; at seven his lips buzzed for the first time in the mouthpiece."
+   ],
+   "practice": [
+    "The home ritual of future orchestral players: a weekly phone call listing the volumes needed, a meeting of four trombonists and a tubist in Room MA-004, the Brown books on the stands and an imagined Solti, Bernstein, Ormandy or Ozawa on the podium. They played their favorites, then played them again and again; the group developed a two-word secret language for every excerpt, and after the excerpts came solos for each other — Bolero, Tuba mirum, Hary Janos. His own discipline: Brown's lessons always stood early in the morning, and Miguel Rivera recalls that however early he woke up, Brown was already in his studio practicing earlier than him. On the Bach Cello Suites edited by Brown stands a date in his hand, April 12, 1974 — a note of the deadline by which a movement had to be prepared for a lesson. Sport served as the model: baseball, for Brown, was about patience and strategy, resting while concentrating, and then performing at a peak level for short bursts."
+   ],
+   "sound": [
+    "A 1967 review in the Philadelphia Inquirer: the trombonist's playing was a marvel of technical perfection, with sonority, legato and dynamic expression in slow passages and remarkably smooth fast sections. Stephen Fissel on the 1971 Golden Crest solo record: such elegance in his playing, never garish or forced, he really knew how to shape a line. In the duets with Marsteller at the 1957 recital the unity of sound, technique and musical thought was such that one could not tell who played which part. The 1959 recording of Bozza's Sonatina with the New York Brass Quintet remains, sixty years later, one of the most respected interpretations; Henry Charles Smith III calls Brown one of the best trombonists he ever heard. Brown played under Leonard Bernstein, Eugene Ormandy, Fritz Reiner, Charles Munch, Pierre Monteux, Georg Solti, Karl Böhm and Eugen Jochum."
+   ],
+   "school": [
+    "The school here is American: the teacher was Robert Marsteller, principal trombone of the Los Angeles Philharmonic and the Hollywood Bowl, in a USC class held on a 300-dollar scholarship. Brown remembered him as an imposing, very demanding and thoughtful teacher — a father away from home, a tennis coach, an adviser on studies and matters of the heart, and a teacher of music, trombone and life. Conducting was taught by the composer Ingolf Dahl, who wrote the recommendation letter to Indianapolis. Brown's own pedagogy was built on sport and trust: he compared fielding a ground ball to playing Bolero and demanded after a tentative start that one play the ball and not let the ball play you; a home base stood at the office door, which every student had to step on coming in and going out; his perfectly-honestly formula announced that something important was coming, and, in Lange's words, one could bring him any problem — personal, academic, with the registrar. At his 1997 retirement Harvey Phillips said Brown remained an artist and teacher devoted to excellence in every musical activity and discipline.",
+    "At Indiana from 1971 Brown taught conducting, a contemporary chamber ensemble, a course in wind literature and trombone, alongside van Haney and Beversdorf, later Anderson and M. Dee Stewart. His class produced Boston Symphony trombonists Toby Oft, Stephen Lange and Douglas Yeo, Seattle bass trombonist Stephen Fissel and Atlanta Symphony trombonist Nathan Zgonc. In 1982 and 1988 he became the first American trombonist to give recitals and master classes at the conservatories of Beijing and Shanghai and was made an honorary professor; from 1984 to 1994 he mentored Spain's National Youth Orchestra and worked for years with the Venezuela Symphony and the Simón Bolívar youth orchestra."
+   ],
+   "orchestra": [
+    "Indianapolis and Casals: the second trombone chair, then a telegram from the violinist Alexander Schneider — principal trombone of the Casals Festival orchestra in Puerto Rico at three hundred dollars a week; Brown played there twenty-two seasons in a row, and a photograph of Casals conducting him hung in his Indiana office. In Philadelphia in 1959–1962 — dozens of Columbia records and a section with Smith, Cole, Harper and Torchinsky; with concertmaster Anshel Brusilov Brown founded the orchestra's softball team and won 22:1 over the Youngstown Symphony.",
+    "At the Metropolitan Opera in 1962–1965 Brown secured payment for uniforms and equipment and three times received the rotating Anthony Bliss and Rudolf Bing cup for the orchestra person who did the most for the organization off stage; on leaving he was given a cup for an outstanding athlete and wonderful colleague, and Sports Illustrated wrote about him twice. Chamber life: the New York Brass Quintet from 1958, Aspen with Farkas and Phillips, Marlboro — where trombonists were called infrequently and used mainly in twentieth-century repertoire — and the Chamber Music Society of Lincoln Center from 1969 to 1988. The essay's last scene is Tanglewood 2011: Brown in the front row listening to Higdon's Loco and Tchaikovsky's Sixth played by three of his students in the Boston Symphony trombone section, and the next morning speaking only of his pride in each of them."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "We sat in Room MA-004, or any room that was available, all in a row, imagining that Solti, or Bernstein, or Ormandy, or Ozawa was standing in front of us, conducting",
+    "who": "Douglas Yeo on practicing from the Brown books",
+    "where": "original, p. 4"
+   },
+   {
+    "text": "The trombonist’s playing was a marvel of technical perfection. There were sonority, legato and dynamic expression in slow passages, while fast sections were remarkably smooth.",
+    "who": "Samuel L. Singer, Philadelphia Inquirer",
+    "where": "original, p. 12"
+   },
+   {
+    "text": "Play the ball, don’t let the ball play you!",
+    "who": "Keith Brown to Stephen Lange",
+    "where": "original, p. 11"
+   },
+   {
+    "text": "He was furious that the books were published with so many mistakes and that he did not see a final proof before they went up for sale",
+    "who": "Douglas Yeo on Keith Brown",
+    "where": "original, p. 12"
+   }
+  ],
+  "points": {
+   "difficulties": "won the 1962 Met Opera audition unanimously, against Dodson and Biddlecome, before a panel of three conductors and two trombonists",
+   "practice": "gathered friends around the Brown books in Room MA-004 under an imagined Solti or Ormandy and practiced in his studio before any student woke",
+   "sound": "was called a marvel of technical perfection in 1967, and his Bozza Sonatina recording still stood as a model sixty years later",
+   "school": "compared fielding a ground ball to playing Bolero and kept a home base at his office door where every student had to step"
+  }
+ }
+}

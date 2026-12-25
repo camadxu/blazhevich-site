@@ -1,0 +1,128 @@
+{
+ "id": "bio-damm",
+ "kind": "biography",
+ "lang": "en",
+ "year": "",
+ "orig": {
+  "file": "bio-damm.pdf",
+  "pages": 2
+ },
+ "tr": {
+  "file": "bio-damm-ru.pdf",
+  "pages": 2,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "https://windsongpress.com/brass%20players/horn/Damm.pdf",
+   "label": {
+    "ru": "windsongpress.com",
+    "en": "windsongpress.com"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Петер Дамм: первая валторна Дрезденской капеллы и быт музыканта ГДР",
+  "short": "Петер Дамм",
+  "author": "Международное общество валторнистов",
+  "subject": "Петер Дамм",
+  "lead": "Биография валторниста Петера Дамма от Международного общества валторнистов: первая валторна Дрезденской капеллы 1969–2002, совмещение соло и оркестра, быт музыканта ГДР — невыезды и обязательный перевод валюты — и педагогика: заниматься разумно, семинар в Веймаре как мост Востока и Запада.",
+  "about": [
+   "Биография Петера Дамма от Международного общества валторнистов перемежает факты цитатами из интервью героя журналу The Horn Call в ноябре 1994 года. Дамма описывали словом легендарный: он известен и исключительными способностями исполнителя, и редакциями основных сочинений валторнового репертуара; среди записей высоко ценятся записи Штрауса с Дрезденской государственной капеллой. Дамм родился в 1937 году в Мейнингене в Тюрингии; в одиннадцать лет начались уроки скрипки, в четырнадцать он перешёл на валторну, занимаясь в Мейнингене с Францем Наубером, а после короткого ученичества в лесном хозяйстве изучал валторну у Карла Бихлига в Высшей школе музыки в Веймаре (1951–1957).",
+   "Оркестровая лестница вела через Геру, где в 1957 году он стал солистом оркестра городских театров, и Лейпциг с Гевандхаус-оркестром, куда он пришёл первой валторной в 1959-м, в Дрезден: с 1969 года Дамм — первая валторна Дрезденской государственной капеллы, при уходе на пенсию в 2002 году оркестр сделал его почётным членом. Соло он совмещал с оркестровой работой, выступая в Европе, Японии, Южной Америке и США.",
+   "Конкурсная молодость отмечена серебряной медалью Международного конкурса в Москве 1957 года, второй премией конкурса ARD в Мюнхене 1960-го и первой премией Пражской весны 1962-го. Из интервью 1994 года — подробности быта музыканта ГДР: невыдача выездных разрешений и обязательный перевод валюты. Карьера завершилась в 2007 году на Международном симпозиуме валторнистов в Ла-Шо-де-Фоне после 56 лет — с девизом заканчивай карьеру, пока о ней ещё сожалеют."
+  ],
+  "experience": {
+   "difficulties": [
+    "Все концерты на Западе были возможны только по инициативе внешних приглашений, и Дамма не всегда выпускали из страны. Он вспоминал, что у музыканта большого оркестра свободы было чуть больше: пока после перехода в Дрезден он мог договориться с другими валторнистами о свободном времени, он мог принять большинство предложений и выезжать. Позже он выяснил, что два года подряд агентство просто сообщало всем, что он недоступен.",
+    "Другая проблема — обязательный перевод части заработка в восточногерманскую валюту: денег почти не оставалось. Дамм иногда предпочитал поесть в супермаркете, а не в ресторане, и купить ноты. Наконец он пошёл в Министерство культуры в Берлине и объяснил, что покупать музыку необходимо для пополнения репертуара, — и ему согласились снизить обязательную сумму на десять процентов. После объединения страны быт изменился: теперь, если он решит что-то сделать, он просто садится в машину и едет — без разрешений и заявлений."
+   ],
+   "school": [
+    "Дамм начал музыкальное образование с уроков скрипки в одиннадцать лет, в четырнадцать перешёл на валторну, занимаясь в Мейнингене с Францем Наубером, а после короткого ученичества в лесном хозяйстве изучал валторну у Карла Бихлига в Высшей школе музыки в Веймаре (1951–1957). Конкурсы связывают его молодость с тремя сценами: Международный конкурс в Москве 1957 года — серебряная медаль, конкурс ARD в Мюнхене 1960 года — вторая премия, Пражская весна 1962 года — первая премия.",
+    "До 2007 года Дамм был почётным профессором валторны Дрезденской высшей школы музыки имени Карла Марии фон Вебера и постоянным приглашённым профессором по всему миру; он признавался, что любит работать с молодыми, особенно когда они хотят учиться, и требовал не просто заниматься, а заниматься разумно. Много лет он работал на Международном музыкальном семинаре в Веймаре, где его целью было сблизить Восток и Запад; после объединения Германии он прекратил эту работу, почувствовав, что цель достигнута. С 1986 года он президент Международного конкурса духовых инструментов в Маркнойкирхене."
+   ],
+   "orchestra": [
+    "Соло Дамм совмещал с оркестровой работой и говорил, что он из тех, кто чувствует себя лучше всего под давлением, и никогда не хотел уходить из оркестра: для него оркестр — очень хороший критик, на репетициях коллеги делают замечания друг другу, и только так оркестр или ансамбль может удерживать высокий уровень качества. Опыт обеих дисциплин, по его словам, добавляет что-то особое каждой: он знает, когда нужно играть как солист, а когда — отступить назад и слиться с оркестром.",
+    "Оркестровая карьера началась в 1957 году солистом оркестра городских театров Геры; в 1959-м он стал первой валторной Гевандхаус-оркестра в Лейпциге, в 1969-м — первой валторной Дрезденской государственной капеллы, где играл до пенсии 2002 года и получил звание почётного члена. Он выступал как солист в Европе, Японии, Южной Америке и США, исполнил Концерт Штрауса op. 11 более 150 раз, записал около тридцати сольных произведений на фирме Eterna; записи моцартовских концертов с Невиллом Марринером — итог десятилетий исследований. Последнее сольное выступление — симпозиум валторнистов в Ла-Шо-де-Фоне в 2007 году, после 56 лет карьеры."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "я из тех, кто чувствует себя лучше всего под давлением",
+    "who": "Дамм о себе",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Все мои концерты на Западе были возможны только по инициативе внешних приглашений, и меня не всегда выпускали из страны!",
+    "who": "Дамм о поездках из ГДР",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Важно не просто заниматься, а заниматься разумно.",
+    "who": "Дамм — о занятиях",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Я знаю, когда мне нужно играть как солист, а когда — отступить назад и слиться с оркестром",
+    "who": "Дамм о солисте и оркестре",
+    "where": "перевод, стр. 1"
+   }
+  ],
+  "points": {
+   "difficulties": "два года подряд агентство всем сообщало, что он недоступен, а от обязательного перевода валюты добился скидки в десять процентов",
+   "school": "работал на семинаре в Веймаре, чтобы сблизить Восток и Запад, и советовал не просто заниматься, а заниматься разумно"
+  }
+ },
+ "en": {
+  "title": "Peter Damm: principal horn of the Dresden Staatskapelle and a GDR musician's daily life",
+  "short": "Peter Damm",
+  "author": "International Horn Society",
+  "subject": "Peter Damm",
+  "lead": "The International Horn Society's biography of Peter Damm: principal horn of the Dresden Staatskapelle 1969–2002, balancing solo and orchestral playing, the daily life of a GDR musician, and the Weimar seminar as a bridge between East and West.",
+  "about": [
+   "The International Horn Society's biography of Peter Damm interleaves facts with quotations from his interview in The Horn Call of November 1994. Damm has been described as legendary: he is known both for his exceptional abilities as a player and for his editions of the standard works of the horn repertoire; among his recordings, those of Strauss with the Dresden Staatskapelle are held in high regard. Damm was born in 1937 in Meiningen, Thuringia; violin lessons began at eleven, he moved to the horn at fourteen, studying with Franz Nauber in Meiningen, and after a short period as a forestry apprentice he studied horn with Karl Biehlig at the Hochschule für Musik in Weimar (1951–1957).",
+   "The orchestral ladder led through Gera, where in 1957 he became solo hornist of the orchestra of the city theaters, and Leipzig with the Gewandhaus Orchestra, which he joined as principal horn in 1959, to Dresden: from 1969 Damm was principal horn of the Dresden Staatskapelle, and on his retirement in 2002 the orchestra made him an honorary member. He balanced a solo career with the orchestral job, performing in Europe, Japan, South America and the United States.",
+   "His competition youth is marked by a silver medal at the International Competition in Moscow in 1957, second prize at the ARD competition in Munich in 1960 and first prize at the Prague Spring in 1962. From the 1994 interview come the details of a GDR musician's daily life: travel permits refused and mandatory currency transfer. His career closed in 2007 at the International Horn Symposium in La Chaux-de-Fonds after 56 years — with the motto: finish your career as long as people still regret it."
+  ],
+  "experience": {
+   "difficulties": [
+    "All the concerts in the West were possible only through the initiative of outside invitations, and Damm was not always allowed to leave the country. He recalled that a player in one of the big orchestras had a bit more freedom: as long as, after moving to Dresden, he could arrange with the other horn players to have the time off, he could accept most offers and travel. He found out much later that for two years the agency had simply told everyone that he was not available.",
+    "Another problem was the mandatory transfer of part of one's earnings into East German currency: little money was left over. Damm would sometimes rather eat in a supermarket than in a restaurant, and buy music instead. Finally he went to the Ministry of Culture in Berlin and explained that buying music was necessary to build up the repertoire — and they agreed to reduce the mandatory amount by ten percent. After reunification daily life changed: now, if he decides he wants to do something, he simply gets in his car and goes, without permissions and applications."
+   ],
+   "school": [
+    "Damm began his musical education with violin lessons at eleven, moved to the horn at fourteen, studying with Franz Nauber in Meiningen, and after a short period as a forestry apprentice studied horn with Karl Biehlig at the Hochschule für Musik in Weimar (1951–1957). Competitions tie his youth to three stages: the International Competition in Moscow in 1957 — silver medal, the ARD competition in Munich in 1960 — second prize, the Prague Spring of 1962 — first prize.",
+    "Until 2007 Damm was honorary horn professor at the Carl Maria von Weber Conservatory in Dresden and a frequent guest professor all over the world; he admitted that he enjoyed working with young people, especially when they were interested in learning, and demanded not just to practice, but to practice intelligently. For many years he worked at the International Music Seminar in Weimar, where his goal was to bring the East and the West together; after German reunification he stopped working there, feeling he had achieved his goal. Since 1986 he has been president of the International Competition for Wind Instruments in Markneukirchen."
+   ],
+   "orchestra": [
+    "Damm balanced solo playing with the orchestral job and said he was the type of person who feels his best under pressure and never wanted to leave the orchestra: for him the orchestra is a very good critic — at rehearsals colleagues make comments to each other, and it is only in this manner that an orchestra or a group can maintain a high standard of quality. The experience of both disciplines, in his words, brings something extra to each: he knows when he has to play as a soloist and when he has to move back and blend in with the orchestra.",
+    "The orchestral career began in 1957 as solo hornist of the orchestra of the city theaters of Gera; in 1959 he became principal horn of the Gewandhaus Orchestra in Leipzig, in 1969 principal horn of the Dresden Staatskapelle, where he played until his retirement in 2002 and was made an honorary member. He appeared as a soloist in Europe, Japan, South America and the United States, played the Strauss Concerto op. 11 in over 150 performances, and recorded some thirty solo works on the Eterna label; his recordings of the Mozart concertos with Neville Marriner are the result of decades of research. His last solo performance was at the horn symposium in La Chaux-de-Fonds in 2007, after 56 years of career."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "I'm the type of person who feels his best when he is under pressure",
+    "who": "Damm on himself",
+    "where": "original, p. 1"
+   },
+   {
+    "text": "All the concerts that I did in the West were through the initiative of outside invitations, and I wasn't always allowed to leave the country!",
+    "who": "Damm on travel from the GDR",
+    "where": "original, p. 2"
+   },
+   {
+    "text": "It is important not just to practice, but to practice intelligently",
+    "who": "Damm on practice",
+    "where": "original, p. 2"
+   },
+   {
+    "text": "I know when I have to play as a soloist and when I have to move back and blend in with the orchestra",
+    "who": "Damm on soloist and orchestra",
+    "where": "original, p. 1"
+   }
+  ],
+  "points": {
+   "difficulties": "for two years the agency simply told everyone he was not available, and he won a ten percent reduction of the mandatory currency transfer",
+   "school": "worked at the Weimar seminar to bring the East and the West together and advised not just to practice, but to practice intelligently"
+  }
+ }
+}

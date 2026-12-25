@@ -4,7 +4,7 @@
   python3 tools/check_site.py путь/к/site
 
 Что проверяется:
-  • все страницы на месте: витрина, пять разделов, три досье — на обоих языках;
+  • все страницы на месте: витрина, шесть разделов, три досье, страницы текстов «Мемуаров» — на обоих языках;
   • каждая внутренняя ссылка (href/src/srcset и url() во внешних CSS) ведёт на существующий файл,
     а ссылка с #якорем — на существующий id в целевой странице;
   • нет повторяющихся id на странице, у каждой страницы ровно один <h1>;
@@ -30,10 +30,14 @@ from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree
 
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent.parent / 'site').resolve()
-# Сайт — витрина index.html, пять разделов и три досье на каждом языке; старые адреса — переадресации
-HUB = ['works.html', 'listen.html', 'schools.html', 'about.html']
+# Сайт — витрина index.html, шесть разделов и три досье на каждом языке; старые адреса — переадресации
+HUB = ['works.html', 'listen.html', 'schools.html', 'memoirs.html', 'about.html']
 PAGES = ['index.html', *HUB, 'moscow.html', 'leningrad.html', 'us-schools.html',
          'en/index.html', *[f'en/{p}' for p in HUB], 'en/moscow.html', 'en/leningrad.html', 'en/us-schools.html']
+# страницы текстов «Мемуаров» — по записям data/memoirs/<id>.json (index.json — свод раздела, не текст)
+MEMOIR_DATA = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'memoirs'
+MEMOIR_IDS = sorted(p.stem for p in MEMOIR_DATA.glob('*.json') if p.stem != 'index') if MEMOIR_DATA.is_dir() else []
+PAGES += [f'{pre}memoirs/{i}.html' for pre in ('', 'en/') for i in MEMOIR_IDS]
 # старый адрес → (страница, обязательный якорь; '?' = якорь optional, пока глава переносится)
 STUBS = (('scores.html', 'works.html', ''), ('concertos.html', 'works.html', 'concertos'), ('usa.html', 'us-schools.html', '?'),
          ('biography.html', 'index.html', 'biography'))

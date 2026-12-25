@@ -1,0 +1,162 @@
+{
+ "id": "russo",
+ "kind": "interview",
+ "lang": "en",
+ "year": "",
+ "orig": {
+  "file": "russo.pdf",
+  "pages": 6
+ },
+ "tr": {
+  "file": "russo-ru.pdf",
+  "pages": 7,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "https://windsongpress.com/jacobs/written/Russo%20-%20Taped%20Interview%20With%20Arnold%20Jacobs.pdf",
+   "label": {
+    "ru": "windsongpress.com",
+    "en": "windsongpress.com"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Арнольд Джейкобс: мы играем песней — радио-интервью Билла Руссо",
+  "short": "Арнольд Джейкобс",
+  "author": "Билл Руссо, радио WFMT",
+  "subject": "Арнольд Джейкобс",
+  "lead": "Радио-интервью композитора Билла Руссо с тубистом Чикагского симфонического: дыхание в литрах, губы как голосовые связки, седьмой черепной нерв и главное правило метода — мы играем песней, а не сегментированными тканями.",
+  "about": [
+   "Композитор Билл Руссо берёт у тубиста Чикагского симфонического Арнольда Джейкобса радио-интервью для станции WFMT — беседа начинается уже в ходе записи, и это самое последовательное изложение научной стороны его метода. Туба описана как физический резонатор: дыханием заставляют вибрировать губы, и, настроенные на частоты инструмента, они заставляют его резонировать, усиливать и окрашивать звук; от мундштука до раструба набегает усиление порядка двадцати децибел. Дыхание меряется литрами и скоростями потока, а преподавание выглядит как терапия, возвращающая музыканту естественную функцию дыхания.",
+   "Начало положила история давних лет: в начале сороковых, на втором году в ЧСО, врач сказал Джейкобсу, что в его жизни всё всегда музыка, и потребовал хобби. Гольфу помешала проблема с ногой, вместо него он занялся биологией: семейный врач, женщина-доктор, подобрала ему тома по анатомии и физиологии и вела первые штудии. Увлечение осталось с ним по сей день, а наблюдения стали рабочим инструментом преподавания: пневмографы вокруг грудной клетки и спирометрическая аппаратура делают дыхание зримым, но никогда не заменяют изучения звука и фразы.",
+   "Ядро метода — перенос доминанты в мозг. У медника губы действуют как голосовые связки: чтобы посылать инструменту частоты, нужно петь в голове, пока играешь, а седьмой черепной нерв передаёт мысль о звуке от мозга к губам, как в речи — мы говорим в инструмент. Управление находится в мозге, на уровне, который Джейкобс называет компьютерным: машине заказывают продукты, а не работу отдельных деталей, и медник никогда не играет сегментированными тканями — он играет песней, а ветер остаётся топливом.",
+   "Вторая половина — числа и живые сцены. Скорость потока тубы — от семи литров в минуту в предельном пианиссимо до ста двадцати-ста сорока при фортиссимо; собственная средняя фраза — две-пять секунд, при тихой игре до семнадцати-двадцати. Ученику из Мюнхена Джейкобс возвращает моторную функцию шариком дыхания на клапане, дома разбирает на тубе сопрановое соло из Мадам Баттерфляй, ставит в пример Майлза Дэвиса, у которого послание важнее техники, и описывает медную группу ЧСО как семью, где соседи по пульту дышат без слов."
+  ],
+  "experience": {
+   "difficulties": [
+    "Трудность, по его рассказу, была в образе жизни: врач, к которому он ходил в начале сороковых, сказал, что всё в жизни всегда музыка, и потребовал хобби. Гольфу помешала проблема с ногой, и вместо него он выбрал биологию; семейный врач подобрала тома по анатомии и физиологии и повела первые занятия. Увлечение не кончилось: изучение строения и функций человека остаётся с ним хобби по сей день, и на втором году в ЧСО оно вошло в преподавание — сначала просто как очевидность, когда он видел, что кто-то вредит собственному потоку воздуха.",
+    "Ученик из Мюнхена пришёл с немалыми проблемами в игре. Диагностика, по словам Джейкобса, делается очень быстро; дальше — не ремонт машины с заменой деталей, а старт с мозга человека, с его мотивации. Шарик, который надо удерживать потоком дыхания на определённом уровне на клапане, создаёт вызов и привлекает внимание: в это время ученик не может задавать вопросы собственному устройству, самоанализ отключается, и его разворачивают психологически к моторной функции — к тому, что нужно для музыки.",
+    "Собственный вызов — предельно короткие фразы тубы: очень часто он может играть только две-три секунды и должен вновь вдохнуть, при довольно громкой игре — одну секунду. Фразирование становится внутриинструментальным вызовом: при тихой игре длина растёт, иногда до семнадцати-двадцати секунд; у учеников с вдвое большей ёмкостью лёгких длина соответственно больше. Возможность длинных фраз есть — вопрос в том, чтобы принять вызов интерпретации."
+   ],
+   "lips": [
+    "Инструмент в его описании — большой резонатор: дыханием заставляют вибрировать губы, и, если те настроены на частоты, на которые инструмент отзывается, он резонирует, усиливает и окрашивает звук. Подача звука в мундштук даёт усиление порядка двадцати децибел к моменту выхода из раструба; большие тубы из-за этого порой берут меньше дыхания, чем малые, — они лучшие усилители.",
+    "Туба требует, вероятно, наибольших количеств воздуха в семье: расход — от семи литров в минуту в предельном пианиссимо до ста двадцати-ста сорока при фортиссимо, тогда как средний человек имеет четыре-пять литров ёмкости лёгких. Поэтому он помогает людям найти естественное ограничение. Образ меры — топливный бак: кто опорожняется до половины и играет к пустому, борется с последней четвертью, где воздух извлекать очень трудно; играть лучше от трёх четвертей до одной, оставляя половину бака ближе к полной, — тогда замена воздуха свободнее и нет признаков напряжения и лёгочного сбоя.",
+    "Давление и количество Джейкобс разводит: туба берёт втрое большее количество воздуха, чем труба, но лишь треть давления, — резкие выбросы давления включают рефлекс смыкания в горле, напряжение в области языка и шейные проблемы. У него было сколько угодно музыкантов, применяющих эту форму: воздух выходит под высоким давлением, но большого количества использовать не удаётся. У деревянщиков всё наоборот: гобой — почти статическое давление; Рэй Стилл с ёмкостью чуть больше пяти литров и потоком около пяти литров в минуту может держать ноту минуту, а с небольшой гипервентиляцией играть огромные фразы на одном дыхании, чему Джейкобс завидует: сам он при тихой игре дотягивает до семнадцати-двадцати секунд."
+   ],
+   "practice": [
+    "Дома он разбирает вокальные шедевры: сопрановое соло из Мадам Баттерфляй, которое нравится ему как музыка, — на тубе, не для публики. Возможно, понадобится три дыхания там, где певец делает одно, но вызов интерпретации, изучения стилей и фразировки он всё равно принимает — ради собственного развития и музыкального роста учеников.",
+    "Слушание он поощряет — прекрасных музыкантов в их области; разница между слушанием и производством большая: те, кто слушает, слышат фразу, а те, кто играет, должны научиться её производить — выстроить по ходу, как в речи из отдельных слов, так в музыке из отдельных нот; публика услышит фразу, которую надо структурировать на ходу."
+   ],
+   "sound": [
+    "Главный звуковой принцип — доминанта песни: мы имеем дело с явлением звука, а не просто ветра, и не можем отдать доминанту ветру — только тому, что инструмент собирается дать в виде песни. Сам инструмент — просто кусок латуни без мозгов; изучение великих вокалистов — одно из самых полезных занятий для духовика, хотя физика не переносится: на меди нельзя держать нёбо открытым, иначе воздух пошёл бы через нос; переносятся психологические приложения.",
+    "Эталон артиста для него — Майлз Дэвис: рассказывает чудесную историю своей игрой на трубе и наверняка не величайший трубач, но послание налицо, и винить его не за что; звукоизвлечение могло бы быть и здоровее, но в таком человеке стараются сохранить артистизм и добавить умений — как арсенал инструментов."
+   ],
+   "school": [
+    "Преподавание он строит как терапию естественной функции: работая над дыханием, делают это вдали от музыки, нормализуя функцию человека как индивида, и держат психодинамику музыки нетронутой. Медник устроен как певец: губы — голосовые связки, пение в голове, седьмой черепной нерв, передающий мысль о звуке к губам, как в речи. Управление — в мозге, на компьютерном уровне: заказывают продукты, а не работу тканей, и никогда не играют сегментированными тканями — играют песней. Ученикам, которые сами преподают, он читает краткий курс строения и функций.",
+    "С привычками он не борется: у ученика ничего не отменяется — к работе добавляются новые инструменты, новые измерения; само дело исправления старого вместо добавления нового ему не нравится. Он просто меняет мотивацию и позволяет ученику развиваться так, как, по его словам, будет правильно. С инструментом в руках самоанализ не допускается: музыкант должен быть артистом и рассказывать историю; на механику оставляют десять-двадцать процентов интеллектуальных способностей, восемьдесят-девяносто — на послание."
+   ],
+   "orchestra": [
+    "Медная группа ЧСО описана как семья: он в оркестре тридцать три года, идёт уже тридцать четвёртый; состав менялся мало, большинство играют очень долго. Эдди Кляйнхаммер, сосед по пульту, дышит с ним без слов — вместе и с одинаковой длиной фразы; обмен не требует слов, они слышат друг друга всё время. Как супруги со временем учатся мыслям друг друга, по его наблюдению, так происходит и в оркестровой группе."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Мы никогда не играем сегментированными тканями — диафрагмами, губами и разными сегментированными частями наших тканей. Мы играем песней.",
+    "who": "Джейкобс",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Седьмой черепной нерв передаёт мысль о звуке из мозга к губам — совсем как в речи. Я имею в виду: мы говорим в инструмент.",
+    "who": "Джейкобс",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Мы используем втрое большее количество, чем трубач, но лишь треть давления.",
+    "who": "Джейкобс",
+    "where": "перевод, стр. 3"
+   },
+   {
+    "text": "Эдди Кляйнхаммер, мой сосед по пульту: ни слова не говоря, мы дышим вместе, одинаковую длину фразы.",
+    "who": "Джейкобс о Кляйнхаммере",
+    "where": "перевод, стр. 6"
+   }
+  ],
+  "points": {
+   "difficulties": "по требованию врача завёл вместо гольфа биологию — из этого хобби вырос его метод преподавания",
+   "lips": "меряет дыхание литрами: туба расходует до 120–140 литров в минуту в фортиссимо и до семи в пианиссимо, а давление у трубача втрое больше",
+   "practice": "дома разбирает на тубе сопрановое соло из Мадам Баттерфляй: три дыхания там, где певец делает одно, — ради стилей и фразировки",
+   "sound": "отдаёт доминанту не ветру, а песне: у Майлза Дэвиса техника не величайшая, но послание налицо, и это главное",
+   "school": "работает над дыханием вдали от музыки и не отменяет у ученика ничего — меняет мотивацию и добавляет новые инструменты к работе"
+  }
+ },
+ "en": {
+  "title": "Arnold Jacobs: we play by song — a radio interview by Bill Russo",
+  "short": "Arnold Jacobs",
+  "author": "Bill Russo, WFMT radio",
+  "subject": "Arnold Jacobs",
+  "lead": "A radio interview by composer Bill Russo with the Chicago Symphony's tuba player: breathing in liters, the lips as vocal chords, the seventh cranial nerve and the method's main rule — we play by song, not by segmented tissue.",
+  "about": [
+   "Composer Bill Russo interviews the Chicago Symphony's tuba player Arnold Jacobs for WFMT radio — the talk is already in progress when the transcript begins, and it is the most consistent exposition of the scientific side of his method. The tuba is described as a physical resonator: breath makes the lips vibrate, and when they are tuned to the frequencies the instrument responds to, it resonates, amplifies and colors the sound; by the bell, an amplification on the order of twenty decibels has accumulated. Breathing is measured in liters and flow rates, and teaching looks like therapy returning to the musician the natural function of respiration.",
+   "It began decades earlier: in the early forties, in his second year with the CSO, a doctor told Jacobs that everything in his life was always music and demanded a hobby. A leg problem ruled out golf, and he took up biology instead: the family physician, a little lady doctor, picked out volumes of anatomy and physiology and guided his first studies. The fascination has stayed with him ever since, and the observations became a working tool of teaching: pneumographs strapped around the chest and spirometric equipment make breathing visible, though they never substitute for the study of sound and phrase.",
+   "The core of the method is moving the dominance into the brain. For a brass player the lips act as vocal chords: to send the instrument frequencies one must sing in the head while playing, and the seventh cranial nerve transmits the thought of sound from the brain to the lips just as in speech — we speak into the horn. The controls sit in the brain, at the level Jacobs calls the computer level: a machine is ordered products, not the work of individual parts, and a brass player never plays by segmented tissue — he plays by song, with wind as the fuel.",
+   "The second half is numbers and live scenes. The tuba's flow rate runs from seven liters a minute in extreme pianissimo to a hundred twenty, a hundred forty at fortissimo; his own average phrase is two to five seconds, up to seventeen or twenty when soft. With a student from Munich he restores motor function with a ball of breath on a valve, at home he works through the soprano solo from Madama Butterfly on the tuba, he holds up Miles Davis, whose message matters more than technique, and describes the CSO brass as a family whose desk partners breathe without words."
+  ],
+  "experience": {
+   "difficulties": [
+    "The difficulty, in his telling, was a way of life: the doctor he visited in the early forties said that everything in his life was always music and demanded a hobby. Golf was blocked by a leg problem, and he chose biology instead; the family physician picked out volumes of anatomy and physiology and led his first studies. The pursuit never ended: the study of human structure and function remains his hobby to this day, and in his second year with the CSO it entered his teaching — at first simply as an obviousness, whenever he saw someone harming his own air flow.",
+    "A student from Munich came with considerable problems in playing. The diagnostics, in Jacobs's words, are done very quickly; then — not the repair of a machine with parts replaced, but a start from the person's brain, from his motivation. A ball to be held by a flow of breath at a certain level on a valve sets a challenge and attracts attention: while at it, the student cannot ask questions of his own structure, self-analysis switches off, and he is turned psychologically toward motor function — toward what music-making requires.",
+    "His own challenge is the tuba's extremely short phrases: very often he can play only two or three seconds and must rebreath, sometimes one second in fairly loud playing. Phrasing becomes a challenge inside the instrument: when he plays softer, the length grows, sometimes to seventeen, twenty seconds; students with twice his lung capacity hold proportionally longer. The potential for long phrases is there — the question is accepting the challenge of interpretation."
+   ],
+   "lips": [
+    "The instrument in his description is a big resonator: breath makes the lips vibrate, and when they happen to be tuned to the frequencies the horn can respond to, the instrument resonates, amplifies and colors the sound. Putting a sound into the mouthpiece yields amplification on the order of twenty decibels by the time the sound leaves the bell; some larger tubas for that reason take less breath than smaller ones — they are greater amplifiers.",
+    "The tuba requires probably the largest quantities of air in the family: the flow runs from seven liters a minute in extreme pianissimo to a hundred twenty, a hundred forty at fortissimo, while the average person has a lung capacity of four to five liters. So he tries to help people find the natural limitation. His image of measure is a fuel tank: one who empties to half and plays toward empty fights the last quarter, where the air gets very hard to extract; it is better to play from three-quarters down to one quarter, keeping the half-tank located towards full — then the air replacement is freer, without signs of strain or the physical evidence of pulmonary malfunction.",
+    "Pressure and quantity he keeps apart: the tuba takes three times the quantity of the trumpet player but only one-third of the pressure — sharp bursts of pressure trigger the closure reflex in the throat, tension in the tongue area and neck problems, and he has had plenty of musicians applying that form: the air comes out under high pressure but much of it cannot be used. With woodwinds it is the reverse: the oboe is almost a static breath pressure; Ray Still, with a capacity slightly over five liters and a flow of about five liters a minute, can hold a note for a full minute, and with a little hyperventilation play enormous phrases on a single breath — which makes Jacobs jealous: softly, he himself reaches seventeen, twenty seconds."
+   ],
+   "practice": [
+    "At home he works through vocal masterpieces: the soprano solo from Madama Butterfly, which he likes as music, on the tuba, not for the public. He may need three breaths where the singer takes one, but he still accepts the challenge of interpretation, the study of styles and phrasing — for his own development and the musical growth of his students.",
+    "Listening he encourages — fine musicians in their particular field; the difference between listening and producing is large: those who listen hear a phrase, those who play have to learn to produce it — to construct it on the go, as in speech out of individual words, so in music out of individual notes; the audience will hear the phrase, and it has to be structured as one goes."
+   ],
+   "sound": [
+    "The main sound principle is the dominance of song: we are dealing with the phenomenon of sound, not simply of wind, and cannot give the dominance to wind — only to what the instrument is going to deliver in the way of song. The instrument itself is just a piece of brass without brains; the study of the great vocalists is one of the most helpful pursuits for a wind player, though the physics does not carry over: on a brass instrument the palate cannot be held open, or the air would go out through the nose; what transfers are the psychological applications.",
+    "His model of the artist is Miles Davis: he tells a wonderful story with his trumpet playing and is certainly not the greatest trumpet player, but his message is there, and Jacobs would not fault him in any way; the tone production could be healthier, but in such a person one tries to keep the artistry and add abilities — like an arsenal of tools."
+   ],
+   "school": [
+    "He builds teaching as therapy of a natural function: working on this subject is done away from music, normalizing the function of the person as an individual in respiration, while the psychodynamics of music stays untouched. A brass player is built like a singer: the lips as vocal chords, singing in the head, the seventh cranial nerve transmitting the thought of sound to the lips as in speech. The controls are in the brain, at the computer level: products are ordered, not the work of tissues, and one never plays by segmented tissue — one plays by song. Students who teach themselves get a short course in structure and function from him.",
+    "He does not fight old habits: nothing is undone in a student — new tools are added to his work, new dimensions; the business of correcting the old instead of adding the new he dislikes. He simply changes the motivation and permits the student to develop in a manner he knows will be right. With the instrument in hand self-analysis is not permitted: the musician must be the artist, telling a story; ten, twenty percent of the intellectual capacities may go to the mechanics, eighty or ninety to the message."
+   ],
+   "orchestra": [
+    "The CSO brass is described as a family: he has been in the orchestra thirty-three years and is on his thirty-fourth; the roster has changed little, most players have been there a good long time. Eddie Kleinhammer, his partner alongside, breathes with him without a word — together and with the same length of phrase; the exchange needs no words, they hear each other all the time. As a husband and wife gradually learn how each other thinks, he observes, so it goes in the orchestral group."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "We never play by segmented tissue, such as diaphragms and lips and various segmented parts of our tissues. We play by song.",
+    "who": "Arnold Jacobs",
+    "where": "original, p. 2"
+   },
+   {
+    "text": "The seventh cranial nerve transmits the thought of sound in the brain to the lips just as we speak. I mean, we speak into the horn.",
+    "who": "Arnold Jacobs",
+    "where": "original, p. 2"
+   },
+   {
+    "text": "We use three times the quantity of the trumpet player, but only one-third of the pressure.",
+    "who": "Arnold Jacobs",
+    "where": "original, p. 3"
+   },
+   {
+    "text": "Eddie Kleinhammer, my partner alongside, without ever saying anything, we breath together, the same length of phrase",
+    "who": "Arnold Jacobs on Eddie Kleinhammer",
+    "where": "original, p. 6"
+   }
+  ],
+  "points": {
+   "difficulties": "took up biology instead of golf on his doctor's demand — and out of that hobby grew his method of teaching",
+   "lips": "measures breathing in liters: the tuba spends up to 120–140 liters a minute at fortissimo and as few as seven at pianissimo, while the trumpeter's pressure is three times higher",
+   "practice": "works through the soprano solo of Madama Butterfly on the tuba at home: three breaths where the singer takes one, for the sake of styles and phrasing",
+   "sound": "gives the dominance not to wind but to song: Miles Davis's technique is not the greatest, he says, but the message is there — and that is what counts",
+   "school": "works on breathing away from music and undoes nothing in a student — changes the motivation and adds new tools to his work"
+  }
+ }
+}

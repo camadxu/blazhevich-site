@@ -1,0 +1,142 @@
+{
+ "id": "bio-bell",
+ "kind": "biography",
+ "lang": "en",
+ "year": "1999",
+ "orig": {
+  "file": "bio-bell.pdf",
+  "pages": 5
+ },
+ "tr": {
+  "file": "bio-bell-ru.pdf",
+  "pages": 5,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "https://windsongpress.com/brass%20players/tuba/Bell.pdf",
+   "label": {
+    "ru": "windsongpress.com",
+    "en": "windsongpress.com"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Уильям Белл: биография тубиста — от Сузы и Тосканини до Индианского университета",
+  "short": "Уильям Белл",
+  "author": "Харви Г. Филлипс",
+  "subject": "Уильям Белл",
+  "lead": "Биография тубиста Уильяма Белла (1902–1971), написанная его учеником и преемником в Индиане Харви Филлипсом: детский духовой оркестр в Айове, первая туба у Сузы без прослушивания, Цинциннати, оркестр NBC и Тосканини, Нью-Йоркская филармония и почти полвека педагогики.",
+  "about": [
+   "Биографию тубиста Уильяма Джона Белла (родился в день Рождества 1902 года в Крестоне, Айова; умер 7 августа 1971 года) его ученик Харви Филлипс написал как открытый текст «всем, кого это касается» — в ответ на многочисленные запросы о Белле. Путь Белла вбирает всю американскую духовую традицию: с десяти лет — туба в детском духовом оркестре Фэрфилда, которым руководил местный бакалейщик с некоторой музыкальной выучкой; в четырнадцать — гастроли с профессиональными оркестрами У. У. Нортона; в пятнадцать — полная музыкальная стипендия Университета Северной Дакоты; первая туба «Million Dollar Band» полковника Бахмана; в 1921 году Джон Филип Суза без всякого прослушивания позвал восемнадцатилетнего Белла на пульт первой тубы своего оркестра. Рядом в оркестре Сузы играл пикколист Мередит Уилсон, будущий автор «The Music Man», — они стали близкими друзьями.",
+   "Дальше — три оркестровые столицы. Весной 1924 года на прослушивании у Фрица Райнера Белл за одну ночь выучил наизусть тубовые партии «Ein Faust Overture» и «Die Meistersinger Overture» на одолженной тубе и был принят после одной пьесы; с 1924 по 1937 год он первая туба Цинциннатского симфонического, преподаватель консерватории и первая туба радиового оркестра Armco Фрэнка Саймона, а в межсезонья — оркестр Голдмана и духовой оркестр Асбери-Парка. В 1937 году он среди избранных Тосканини музыкантов нового оркестра NBC — по преданию, третий после концертмейстера и первого гобоя; на репетиции Тосканини пять раз останавливал трёхтактовое унисонное соло туб и контрабасов из той же «Ein Faust Overture», пока не признался, что игра прекрасна, и не попросил повторить только для него. С 1943 года — первая туба Нью-Йоркской филармонии; под управлением Стоковского — «Tubby the Tuba» и исполнение с пением «When Yuba Plays the Rhumba on the Tuba»; в 1955-м — американская премьера Концерта для басовой тубы Воан-Уильямса.",
+   "Вторая линия биографии — педагогика: с 1924 года преподавание в Цинциннатской консерватории, где Белл скоро утвердился как выдающийся педагог тубы и низких медных; частная студия в доме 119 по Западной 121-й улице с непрерывным потоком студентов со всего мира и из Джульярдской и Манхэттенской школ музыки; с 1961 года по приглашению декана Уилфреда Бейна — Университет Индианы, где он притягивал одних из самых выдающихся и многообещающих студентов Америки. По Филлипсу, практически каждый тубист XX века пользуется уроками, профессиональным авторитетом и личностью Белла. Белл умер 7 августа 1971 года, вскоре после ухода на покой; память живёт в движении: стипендия его имени, траурный концерт с премьерами заказанных сочинений, симпозиум 1973 года и концерты MERRY TUBACHRISTMAS, идущие с 1974 года более чем в 150 городах и собирающие от 300 до 500 и более исполнителей. Преемником Белла в Индиане стал сам Филлипс, а в 1994 году туда вошёл Дэниел Перантони, в 1960-е ездивший к Филлипсу на частные занятия, — родословная влияния Белла продолжается в новом столетии."
+  ],
+  "experience": {
+   "difficulties": [
+    "Главный эпизод преодоления — прослушивание весны 1924 года. От друга-музыканта Белл узнал, что Фриц Райнер проводит в городе прослушивания для Цинциннатского симфонического, и под рукой не оказалось ни своей тубы, ни выученных партий. Он немедленно одолжил тубу CC — предпочтительный для оркестровой игры инструмент — и просидел всю ночь, заучивая наизусть тубовые партии «Ein Faust Overture» и «Die Meistersinger Overture» из списка Райнера. Наутро ему велели играть «Ein Faust Overture», и после одного этого фрагмента Райнер принял его в оркестр: другую музыку на прослушивании играть не понадобилось.",
+    "Вторая история — репетиция в NBC: увертюра начинается трёхтактовым унисонным соло туб и контрабасов, и после вступления Тосканини остановил оркестр. После ещё четырёх просьб повторить пассаж Белл уже не мог понять, что же не так, но терпеливо повторял. Тосканини почувствовал его смущение, посмотрел в сторону тубиста — глаза у дирижёра видели плохо — улыбнулся и попросил сыграть ещё раз, только для него; такая похвала была для Тосканини большой редкостью, и его открытое восхищение Беллом произвело впечатление на весь оркестр."
+   ],
+   "practice": [
+    "Описанный в тексте способ подготовки — заучивание партий наизусть. Готовясь к прослушиванию 1924 года, Белл за одну ночь выучил тубовые партии двух увертюр из списка Райнера, играя на одолженной тубе CC, предпочтительном для оркестровой игры инструменте. Ночная работа окупилась с избытком: после одного фрагмента «Ein Faust Overture» Райнер принял его в оркестр, не слушая ничего больше."
+   ],
+   "sound": [
+    "О звуке Белла текст говорит через реакции слушателей. Его назначение на пульт первой тубы «Million Dollar Band» впечатлило всех слышавших его игру, а слава выросла ещё в оркестре Сузы и не подвела ни у Райнера, ни у Тосканини. Вершина — история с унисонным соло: пять раз остановив игру, Тосканини в конце сказал, что всё в порядке, назвал игру прекрасной и попросил повторить только для него. Филлипс добавляет к этому голос: у Белла был чудесный бас-баритон, и по качеству и стилю он мог соперничать с профессиональными певцами, что часто и делал."
+   ],
+   "school": [
+    "Школа Белла — американская духово-оркестровая: в начале века каждый значительный город имел собственный духовой оркестр из взрослых и подающих надежды юных музыкантов; оркестры собирали преданных поклонников и служили аудиторией для гастрольных капельмейстеров — Суза, Богумир Крил, Артур Прайор, Патрик Конвей, Джузеппе Креаторе; цирковые капельмейстеры Барнхаус, Ричардс, Кинг, Джуэл и Эванс были героями для городских оркестрантов; оркестр Голдмана в Нью-Йорке держала на плаву семья Гуггенхаймов, построившая раковину в Центральном парке. Личность юного Белла, по Филлипсу, много выиграла от огромной гордости жителей Айовы за своих земляков-оркестрантов.",
+    "Сам Белл как педагог: с 1924 года преподавал в Цинциннатской консерватории музыки и скоро утвердился как выдающийся педагог тубы и низких медных; работая в филармонии, держал частную студию в доме 119 по Западной 121-й улице, где учил непрерывный поток студентов со всего мира и из Джульярдской и Манхэттенской школ музыки; с 1961 года — Университет Индианы, куда его звал декан Уилфред Бейн и где он притягивал одних из самых выдающихся и многообещающих студентов Америки. Преемником Белла в Индиане стал Филлипс, учредивший стипендию его памяти; в 1994 году в Индиану вошёл Дэниел Перантони, в 1960-е ездивший к Филлипсу на частные занятия, и родословная влияния Белла продолжается в новом столетии."
+   ],
+   "orchestra": [
+    "Служба в оркестрах: с 1921 года — первая туба у Сузы, принят без прослушивания; рядом играл пикколист Мередит Уилсон, ставший близким другом. С 1924 по 1937 год — Цинциннатский симфонический и еженедельные радиопередачи оркестра Armco под управлением Фрэнка Саймона, в межсезонья 1926–1937 — оркестр Голдмана и Муниципальный духовой оркестр Асбери-Парка. В 1937 году — оркестр NBC, собранный Тосканини из величайших музыкантов мира: по преданию, Белл стал третьим избранным — после концертмейстера Миши Мишакова и первого гобоя Филипа Джиньятти — и получил статус «первого вызова» для свободных записей и радиотрансляций.",
+    "С 1943 года — первая туба Нью-Йоркского филармонического оркестра: Белл наконец принял давнее приглашение бывшего коллеги по оркестру Сузы, менеджера филармонии Мориса фон Праага. Под управлением Стоковского он исполнял и рассказывал «Tubby the Tuba» Клейнсингера и пел «When Yuba Plays the Rhumba on the Tuba» в специальной аранжировке. Любовь к духовым оркестрам он сохранил на всю жизнь: Асбери-Парк и другие оркестры Нью-Йорка оставались его любимой внеоркестровой работой."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Джон Филип Суза без всякого прослушивания призвал восемнадцатилетнего Уильяма Дж. Белла принять пульт первой тубы в оркестре Суза.",
+    "who": "Филлипс",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Райнер принял его в Цинциннатский симфонический оркестр: играть на прослушивании другую музыку Беллу не понадобилось.",
+    "who": "Филлипс о прослушивании 1924 года",
+    "where": "перевод, стр. 2"
+   },
+   {
+    "text": "Нет, нет, всё в порядке. Это так прекрасно — сыграйте ещё раз, только для меня",
+    "who": "Тосканини — Беллу",
+    "where": "перевод, стр. 2"
+   },
+   {
+    "text": "Поистине практически каждый тубист XX века (и будущие поколения) продолжает пользоваться уроками, профессиональным авторитетом и личностью Уильяма Дж. Белла.",
+    "who": "Филлипс о влиянии Белла",
+    "where": "перевод, стр. 3"
+   }
+  ],
+  "points": {
+   "difficulties": "выучил за ночь наизусть две незнакомые партии из списка Райнера на одолженной тубе CC и был принят в Цинциннатский симфонический после одной пьесы",
+   "practice": "готовился к решающему прослушиванию 1924 года ночь напролёт, заучивая тубовые партии «Ein Faust Overture» и «Die Meistersinger Overture»",
+   "sound": "удостоился редкой для Тосканини открытой похвалы: унисонное соло туб и контрабасов дирижёр попросил сыграть ещё раз — только для него",
+   "school": "начал в детском духовом оркестре под руководством бакалейщика, а стал педагогом с частной студией на Манхэттене и кафедрой в Университете Индианы"
+  }
+ },
+ "en": {
+  "title": "William Bell: a tuba biography — from Sousa and Toscanini to Indiana University",
+  "short": "William Bell",
+  "author": "Harvey Phillips",
+  "subject": "William Bell",
+  "lead": "Harvey Phillips's biography of tubist William Bell (1902–1971): a boys band in Iowa, principal tuba for Sousa without an audition, Cincinnati, the NBC Symphony under Toscanini, the New York Philharmonic and nearly half a century of teaching.",
+  "about": [
+   "Harvey Phillips, Bell's student and successor at Indiana University, wrote this biography of tubist William John Bell (born Christmas Day 1902 in Creston, Iowa; died August 7, 1971) as an open text to whom it may concern, in response to numerous inquiries about Bell. Bell's path takes in the whole American band tradition: tuba from about age ten in the boys band of Fairfield, Iowa, led by a local grocer with some musical training; touring with W. W. Norton's professional bands at fourteen; a full music scholarship at the University of North Dakota at fifteen; principal tuba of Colonel Bachman's Million Dollar Band; and, in 1921, a summons from John Philip Sousa himself — without audition — to the chair of principal tuba, with the young piccolo player Meredith Wilson, later of The Music Man, as a close friend.",
+   "Three orchestral capitals follow. In the spring of 1924, at Fritz Reiner's audition in Cincinnati, Bell memorized the tuba parts of Ein Faust Overture and Die Meistersinger Overture overnight on a borrowed tuba and was engaged after a single piece; from 1924 to 1937 he was principal tuba of the Cincinnati Symphony, a teacher at the conservatory and first tuba of Frank Simon's Armco Band on the radio, with off-seasons in the Goldman Band and the Asbury Park Municipal Band. In 1937 he joined the new NBC Symphony assembled by Toscanini — by legend the third musician selected; at a rehearsal Toscanini stopped the three-measure unison soli for tubas and contrabasses from the same overture five times, only to confess that the playing was beautiful and ask to hear it again, just for him. From 1943 he was principal tuba of the New York Philharmonic; under Stokowski he performed and narrated Tubby the Tuba and sang When Yuba Plays the Rhumba on the Tuba, and in 1955 he gave the American premiere of Vaughan Williams's Concerto for Bass Tuba.",
+   "The second thread is teaching: from 1924 at the Cincinnati Conservatory, where Bell soon established himself as an outstanding teacher of tuba and low brass; a private studio at 119 West 121st Street with a steady stream of students from around the world and from the Juilliard and Manhattan Schools of Music; and, from 1961, Indiana University, where he attracted some of America's most outstanding and promising students. Virtually every tubist of the twentieth century, by Phillips's account, keeps benefiting from Bell's teachings, stature and persona. He died on August 7, 1971, soon after retiring; his memory lives in the William Bell Memorial Scholarship, a memorial concert of commissioned premieres, the 1973 symposium and the MERRY TUBACHRISTMAS concerts held since 1974 in over 150 cities with 300 to 500 or more players — with Phillips, then Daniel Perantoni in 1994, carrying the lineage of Bell's influence into another century."
+  ],
+  "experience": {
+   "difficulties": [
+    "The episode of overcoming is the spring 1924 audition: told by a musician friend that Fritz Reiner was auditioning players for the Cincinnati Symphony, Bell had neither his own tuba nor the prepared parts. He promptly borrowed a CC tuba, the instrument of preference for orchestral playing, and stayed up all night memorizing the tuba parts to Ein Faust Overture and Die Meistersinger Overture from Reiner's list. The next day he was asked to play the Faust Overture, and on that one excerpt Reiner engaged him for the orchestra. The second story is an NBC rehearsal: after Toscanini stopped the opening three-measure unison soli for tubas and contrabasses five times, Bell was at a loss as to what could be wrong but kept repeating patiently, until the conductor sensed his concern, smiled and asked to hear it once more, just for him — praise very unusual for Toscanini that impressed the whole orchestra."
+   ],
+   "practice": [
+    "The method of preparation shown in the text is memorizing parts by heart: for the 1924 audition Bell learned the tuba parts of two overtures on Reiner's list in a single night, playing on a borrowed CC tuba. The overnight work paid off: after one excerpt of the Faust Overture Reiner engaged him without hearing anything else."
+   ],
+   "sound": [
+    "The text speaks of Bell's sound through listeners' reactions. His appointment to the chair of principal tuba in Bachman's Million Dollar Band impressed all who heard him perform, and the fame that grew in the Sousa Band held up with Reiner and with Toscanini alike. At an NBC rehearsal Toscanini, after stopping the unison soli five times, said there was nothing wrong, called the playing beautiful and asked to hear it once more just for him. Phillips adds Bell's voice: he had a wonderful bass-baritone and could match professional singers in quality and style, which he often did."
+   ],
+   "school": [
+    "Bell's school is the American town-band world: in the early part of the century every town of consequence had its own band of adults and accomplished younger musicians, and the touring bandmasters — Sousa, Bohumir Kryl, Arthur Pryor, Patrick Conway, Giuseppe Creatore — played to the audiences those bands raised; circus bandmasters were heroes to town bandsmen, and the Goldman Band in New York was sustained by the Guggenheim family, which built the band shell in Central Park. Young Bell's persona, by Phillips's account, benefited greatly from the enormous pride Iowa's citizens took in their native bandsmen.",
+    "As a teacher Bell soon established himself at the Cincinnati Conservatory of Music, kept a private studio at 119 West 121st Street with a steady stream of students from around the world and from the Juilliard and Manhattan Schools, and from 1961 taught at Indiana University, where he attracted some of America's most outstanding and promising students. Phillips, who followed him there and established the memorial scholarship, and Daniel Perantoni, who joined in 1994, carry the lineage of Bell's influence into another century."
+   ],
+   "orchestra": [
+    "Bell held principal tuba chairs across American musical life: the Sousa Band from 1921, accepted without audition; the Cincinnati Symphony from 1924 to 1937, with weekly radio broadcasts of Frank Simon's Armco Band and off-seasons in the Goldman Band and the Asbury Park Municipal Band; the NBC Symphony from 1937, where, as legend has it, he was the third musician selected by Toscanini and became first call for freelance recordings and broadcasts; and the New York Philharmonic from 1943, on the long-standing invitation of his former Sousa colleague, orchestra manager Maurice Von Praag. Under Stokowski he performed and narrated Kleinsinger's Tubby the Tuba and sang When Yuba Plays the Rhumba on the Tuba in a special arrangement. His love for playing in bands continued throughout his life, with Asbury Park and other New York bands as his favorite extra-curricular work."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "The music world was astounded when John Philip Sousa summoned, without audition, 18 year old William J. Bell to accept the position of principal tuba in The Sousa Band.",
+    "who": "Harvey Phillips",
+    "where": "original, p. 2"
+   },
+   {
+    "text": "On hearing Bell's performance of this one excerpt, Reiner engaged him for the Cincinnati Symphony Orchestra; there was no need for Bell to play other music in the audition.",
+    "who": "Harvey Phillips on the 1924 audition",
+    "where": "original, p. 3"
+   },
+   {
+    "text": "No, No, there is nothing wrong. It is so beautiful, please play it once more, just for me.",
+    "who": "Toscanini to Bell",
+    "where": "original, p. 3"
+   },
+   {
+    "text": "Indeed, virtually every tubist of the twentieth century (and fixture generations) continue to benefit from the teachings, professional stature and persona of William J. Bell.",
+    "who": "Harvey Phillips on Bell's legacy",
+    "where": "original, p. 4"
+   }
+  ],
+  "points": {
+   "difficulties": "memorized two unfamiliar Reiner audition parts overnight on a borrowed CC tuba and was taken into the Cincinnati Symphony after a single piece",
+   "practice": "prepared for the decisive 1924 audition by staying up all night memorizing the tuba parts to Ein Faust Overture and Die Meistersinger Overture",
+   "sound": "earned praise rare for Toscanini: the conductor asked to hear the unison tuba-and-bass soli once more, just for him",
+   "school": "started in a boys band led by a local grocer and became a teacher with a private Manhattan studio and a chair at Indiana University"
+  }
+ }
+}
