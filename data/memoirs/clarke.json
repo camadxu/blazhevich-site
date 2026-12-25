@@ -1,0 +1,166 @@
+{
+ "id": "clarke",
+ "kind": "memoirs",
+ "lang": "en",
+ "year": "1892",
+ "orig": {
+  "file": "clarke.pdf",
+  "pages": 83
+ },
+ "tr": {
+  "file": "clarke-ru.pdf",
+  "pages": 104,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "https://brasshistory.net/vhClarke.pdf",
+   "label": {
+    "ru": "brasshistory.net",
+    "en": "brasshistory.net"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Герберт Л. Кларк: путь корнетиста-самоучки к оркестру Гилмора",
+  "short": "Герберт Л. Кларк",
+  "author": "",
+  "subject": "",
+  "lead": "Автобиография корнетиста Герберта Л. Кларка: от запрета отца и игры втайне на старых инструментах с чердака до места солиста у Гилмора в 1892 году — с подробным отчётом самоучки о губах, дыхании, занятиях и выносливости.",
+  "about": [
+   "Автобиография Герберта Л. Кларка (1867–1945), корнетного солиста оркестров Гилмора и Сузы, — переиздание его журнальной серии очерков. Кларк ведёт рассказ от первого лица: рождение в Уоберне (Массачусетс), детство в Дейтоне, где отец начал учить четверых сыновей на скрипках, Торонто с полковым оркестром «Королевские собственные стрелки», Индианаполис, Рочестер и наконец Нью-Йорк. Повествование обрывается февралём 1892 года — прослушиванием в доме Патрика Сарсфилда Гилмора и местом корнетного солиста в двадцать четыре года; в конце дан синопсис карьеры: тысячи исполненных соло, 473 концерта за сезон, четырнадцать стран и всемирные выставки от Чикаго 1893 года до Сан-Франциско 1915-го.",
+   "Главное в тексте — метод самоучки. Отец запретил медные инструменты, брат не давал свой корнет, регулярных уроков не было: всё добыто слушанием — Роджерс, Бент, Леви, певцы, включая Аделину Патти, — экспериментом над собственным амбушюром и жёстким самоконтролем. Ключевые узлы пути: тайная игра на офиклеиде и корнопеане с чердака; вступление мальчиком в полковой оркестр, чтобы получить корнет от правительства; урок холодного парада с сорванной кожей губ; болезнь лёгких и назначенное врачом лечение тихой игрой на альт-горне по десять минут в день; открытие после полугода сравнений с игрой Уолтера Роджерса — губы вибрируют свободно, если давление мундштука ослабить.",
+   "Вторая ценность текста — подробная физиология труда медника: усталые губы, вред сильного давления мундштука, тихая практика, дыхание, зеркало, отдых между подходами и правило не злоупотреблять губами. Выносливость выстраивалась через одиннадцатое упражнение Арбана в одно дыхание — шесть недель работы с метрономом, — через церковные гимны по четыре куплета без остановки и через артикуляционные упражнения при ходьбе, по слогу на каждый шаг. Отдельно стоит педагогика изнутри: исправление малейшей ошибки как главный принцип и требование полного совершенства в элементарной работе.",
+   "Третья линия — взгляд на школы и портреты корнетистов эпохи. Каждая изданная школа, по Кларку, лишь описание личного способа её автора: прекрасные авторы противоречат друг другу, и каждый игрок должен рассуждать с собой, не беря текст слишком буквально. Рядом — Леви, самый мощный и блестящий солист эпохи; Бент с самым естественным и музыкальным звуком из слышанных Кларком; Роджерс с совершенной техникой без лицевых искривлений; собственная преподавательская работа с 1887 года — от класса корнетистов до штата Торонтской консерватории, где Кларк инструктор скрипки, альта, корнета и всех медных инструментов."
+  ],
+  "experience": {
+   "difficulties": [
+    "Первая трудность — запрет отца. Кларк играл втайне на старых инструментах с чердака; после них губы распухли и разболелись так, что он едва мог говорить, а брат Эд отверг его игру одним словом. Мать добилась разрешения под условием, что сын будет вести себя прилично и не запускать школьных занятий. Выходом стал полковой оркестр: в 1881 году Кларк вступил мальчиком в оркестр «Королевские собственные стрелки» — двенадцатым корнетистом из двенадцати, с корнетом Куртуа, выданным правительством, и тремя репетициями еженедельно.",
+    "Урок холодного парада: на первом уличном выступлении при двадцати градусах ниже нуля мундштук примерз к губам, и кожа на губах пошла с ним; несколько дней губы были порядочно больны. С тех пор правило на всю жизнь: играя на открытом воздухе в холодную погоду, держать мундштук тёплым и не давать ему охладеть, удерживая его во рту, когда не играешь. Второй удар — застой лёгких после футбола: пять месяцев без корнета, с одним отошедшим лёгким и другим, серьёзно поражённым. Врач разрешил лёгкую тихую игру на альт-горне — сперва по десять минут в день — и, по словам Кларка, приписал восстановлению здоровья именно её и прекратил лекарства.",
+    "Страх на публике. На первом публичном соло — корнетном конкурсе в Стритсвиле с «Вихрем» Леви — ноги тряслись так, что Кларк чуть не упал, губы распухли, рот пересох, язык отяжелел; он протащился сквозь пьесу и принёс оркестру кубок. Провал больничной пробы, где он не мог собрать ни мыслей, ни себя, дал принцип: держать ум на музыке, а не на публике. К конкурсу в Эвансвилле 1886 года Кларк был уже совсем не так нервен и взял первую премию. Перед прослушиванием у Гилмора — со ставкой победить или пропасть — он играл труднейшие соло и арию из «Роберта-дьявола», держа ум всецело на каждой ноте; всё же несколько дней после него лёгкие болели, губы саднили, а нервная система страдала."
+   ],
+   "lips": [
+    "Усталые губы, по Кларку, распухают и отказываются вибрировать и слушаться — отсюда его режим: десять минут игры за раз, затем несколько минут отдыха, чтобы кровь в губах снова текла нормально. Чередование коротких периодов отдыха с периодами игры держало губы свежими и податливыми и позволяло доканчивать дневное занятие с большей лёгкостью. Столь же твёрдо — запрет злоупотреблять губами и играть жёстко: Кларк всегда играл тихо, но уверенно, чтобы не повредить чувствительные нервы губ.",
+    "Амбушюр строился заново после болезни: Кларк начал с очень лёгких упражнений в среднем и нижнем регистрах. Слабый, неразвитый амбушюр не давал играть высокие звуки и держать их долго; полгода он сравнивал свою игру с игрой Роджерса, испытывал его постановку перед зеркалом и три недели не мог играть ни старым способом, ни новым, пока не нашёл причину — прежний сильный нажим мундштука останавливал вибрацию губ. Все предлагавшиеся способы — игру с мокрыми, сухими, вытянутыми трубочкой, расслабленными и жёсткими губами — он перебрал; рекламные мази и мундштуки с обещанием лёгкого верхнего до только ухудшали игру и были выброшены вместе со всем искусственным ради самой естественной для него манеры.",
+    "Постановка губ индивидуальна: у одних выступает верхняя челюсть, у других нижняя, губы бывают толстые и тонкие — а изданная школа даёт лишь одно объяснение. Отсюда контроль: постоянная игра перед зеркалом, чтобы замечать неподобающие лицевые искривления; низкие звуки, дававшиеся труднее всего, упражнялись с заботой не держать их слишком долго за раз; высокие ноты сперва не выдерживались часто. Дыхание выросло из больничной игры: полное дыхание при начале, глубокое и без напряжения — так, по Кларку, развился беспредельный контроль дыхания; в упражнениях грудь наполнялась совершенно воздухом перед началом, а на артикуляционной ходьбе он проходил тридцать два шага в одном дыхании."
+   ],
+   "practice": [
+    "Расписание зимы 1884/85 годов: корнет по утрам — один час на гаммы, один на слуры (лиги легато), один на язык и один на смешанную работу; днём — четыре часа альта. Этот режим Кларк держал всю зиму, вставая рано и работая от восьми утра до двенадцати полудня. Даже в театральный сезон он умудрялся вложить по крайней мере три часа хорошей, основательной практики каждый день, помимо другой работы. Ко всему — уроки гармонии у лучшего учителя Торонто, сперва по пять долларов, затем два урока в неделю в его студии в половине восьмого утра.",
+    "Поворот от страниц к совершенству произошёл через подсчёт ошибок. В юности Кларк играл по двадцать пять–тридцать страниц ежедневно, никогда не соображая, сделаны ли ошибки, — занимался часами, чтобы играть несовершенно. Час над первым этюдом «Характерных этюдов» Арбана показал сотню ошибок каждый раз; обнаружилось и дыхание по произволу — вдох среди фразы, выброшенные ноты, сломанный ритм, из-за которых метроном был невозможен. Лекарством стало одиннадцатое упражнение с метрономом на 120: целых шесть недель прошло, прежде чем оно вышло совершенно в одно дыхание и с лёгкостью исполнения; это занятие Кларк называет основанием своей выносливости.",
+    "Всё остальное строилось так же: школу Арбана он выучил на слух из занятий брата; транспонировку дал церковный обиход — игра в трёх–шести диезах и бемолях, пока не освоены почти все тональности, всегда на корнете си-бемоль тоном выше. Перед воскресной службой дома старались сыграть духовные гимны десять раз подряд без остановки, так что четыре стиха в церкви становились шуткой; партию для оркестра он брал домой, выучивал все ноты и переписывал на кварту выше. Язык тренировался на ходу: слог ту четыре раза на шаг, тройной язык ту-ту-ку, затем более решительный кук — этот способ занятия стал основанием правильного языка на всю жизнь. Занятием были и покупки всех изданных школ и соло, и слушание: соло великих корнетистов Кларк прослеживал мысленно почти нота в ноту, у певцов отмечал интерпретацию слов в соединении с музыкой."
+   ],
+   "sound": [
+    "Кредо Кларка: корнет — король всех духовых инструментов и при правильной игре самый блистательный и удовлетворительный из сольных инструментов. Эталоны — коллеги: Роджерс, играющий так легко и изящно, без всяких лицевых мускульных искривлений, что Кларк искал способ давать те высокие ноты без натуги; Леви, названный первопроходцем корнета и самым мощным и блестящим солистом эпохи; Бент с самым естественным и музыкальным звуком из когда-либо слышанных. Пение Аделины Патти помогло очистить звук и научило играть столь же мягко, как должна петь такая певица.",
+    "Мощь строилась из выносливости: Кларк был способен сыграть четыре стиха подряд различных гимнов без остановки, поддерживая мощный звук всё время, — сначала трудно, с практикой довольно легко; играя легко и внимательно первые два стиха, он доканчивал другие два без устали. Слабое место показал упрёк Уилла Мэнсона: Кларк играл каждую ноту, но лишь одним качеством звука, словно машина; попытка добавить яркости съедала воздух — губы выдыхались, и надлежащей кульминации не выходило. Тихая домашняя игра очистила звук до того, что сурдина в оркестре больше не понадобилась; занятие на альте, по Кларку, кормило корнетный звук."
+   ],
+   "school": [
+    "Уроков корнета у Кларка не было никогда: Роджерс объяснил, что не преподаёт, но готов помочь; главным наставником стал капельмейстер Джон Бэйли, которому Кларк отдаёт по крайней мере половину своего успеха — за ранние дни под его управлением и муштру над ариями в корнетных партиях изданных оперных фантазий. Учебная база — школа Арбана с «Характерными этюдами» в её задней части и все изданные школы и соло Америки и Европы, которые он скопил. Прирождённых корнетистов, по Кларку, не бывает: каждый сделан самим собой и должен по-настоящему работать.",
+    "Взгляд на школы: каждая изданная школа — лишь объяснение способа, которым её автор играл сам; прекрасные авторы противоречат друг другу в постановке мундштука, держании инструмента и языке. Кларк не винит школы — все они хороши во многих отношениях, — но советует каждому игроку рассуждать с самим собой и не брать текст слишком буквально, а найдя правильную для своих особенностей идею, выстраивать её медленно от основания. Собственная педагогика с 1887 года — класс корнетистов, инструктор скрипки в школе Тринити-колледжа, дирижёр оркестра заводов Тейлора, затем штат Торонтской консерватории; чем больше учеников, тем больше он выучивался сам, даже от них. Свою языковую гимнастику на ходу он предлагал ученикам, и немногие ею воспользовались; правило репетиций: ошибка — не преступление, преступление — сделать ту же ошибку дважды."
+   ],
+   "orchestra": [
+    "Полковой оркестр «Королевские собственные стрелки» — около шестидесяти–шестидесяти пяти добровольцев-любителей с тремя репетициями еженедельно; Кларку всегда было жаль, когда репетиция кончалась, а строгий Бэйли вызывал любого, игравшего немузыкально, даже в добровольческом составе. В Филармоническом обществе Торонто дирижёр Торрингтон требовал одинаково поставленного смычка у всего состава и считал внешность первым существенным условием хорошего оркестра. Этика пульта: предложив себя на третий пульт, Кларк отказался продвигаться за счёт вытесненного коллеги.",
+    "Быт профессии: союза, фиксирующего и управляющего ценами, в те дни не было; оркестр катка платил четырнадцать долларов в неделю за три часа непрерывной игры, концерт на Острове — доллар. Забастовка в театре Энглиша — дирекция заменяла скрипку и альт роялем, весь оркестр ушёл, дирижёр заполнил места учениками — научила Кларка, что заменён может быть любой, сколь бы хорош ни был, и он решил никогда не быть слишком самоуверенным. Тур со швейцарскими колокольчиками собрал величайшие толпы снаружи театра и много пустых мест внутри, а сезон принёс шесть долларов жалованья, которые пришлось одалживать у Джона Т. Браша. В Сент-Луисе в 1886 году в городе было по меньшей мере сто оркестров, а массовый концерт собрал тысячу или более музыкантов под управлением Гилмора."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Никто никогда не ободрял меня заниматься. Никто никогда не подталкивал меня вперёд. Никто никогда не учил меня, как играть.",
+    "who": "Кларк",
+    "where": "перевод, стр. 89"
+   },
+   {
+    "text": "Я употребил лишь немного давления мундштука на мои губы и так позволил им вибрировать естественно, вместо того чтобы нажимать на них с столь великой силой, что вся вибрация губ была остановлена и звук не выходил из корнета",
+    "who": "Кларк о давлении мундштука",
+    "where": "перевод, стр. 44"
+   },
+   {
+    "text": "Целых шесть недель прошло, прежде чем я мог сыграть одиннадцатое упражнение совершенно в одно дыхание и с лёгкостью исполнения.",
+    "who": "Кларк о выносливости",
+    "where": "перевод, стр. 73"
+   },
+   {
+    "text": "Помните, что каждая изданная школа корнета есть просто объяснение способа, которым её автор сам играл.",
+    "who": "Кларк об изданных школах",
+    "where": "перевод, стр. 45"
+   }
+  ],
+  "points": {
+   "difficulties": "на параде в двадцатиградусный мороз сорвал мундштуком кожу с губ и вывел правило держать мундштук тёплым во рту, а лёгочную болезнь лечил тихой игрой на альт-горне — от десяти минут в день",
+   "lips": "занимался по десять минут за раз и отдыхал, давая крови течь в губах нормально; нашёл, что губам нужен не нажим мундштука, а свободная вибрация; всегда играл перед зеркалом",
+   "practice": "шесть недель добивался безошибочного исполнения одиннадцатого упражнения Арбана в одно дыхание и называл это занятие основанием своей выносливости",
+   "sound": "держал мощный звук на выносливости — четыре куплета гимнов подряд без остановки — и учился у Роджерса играть высокие ноты без натуги и давления",
+   "school": "считал каждую изданную школу лишь описанием способа её автора и советовал игроку рассуждать самому, не беря текст слишком буквально"
+  }
+ },
+ "en": {
+  "title": "Herbert L. Clarke: a self-taught cornetist's road to Gilmore's band",
+  "short": "Herbert L. Clarke",
+  "author": "",
+  "subject": "",
+  "lead": "Cornetist Herbert L. Clarke's autobiography: from a father's ban and secret playing on old attic instruments to the solo seat with Gilmore in 1892, with a self-taught player's detailed account of lips, breath, practice and endurance.",
+  "about": [
+   "The autobiography of Herbert L. Clarke (1867–1945), cornet soloist of Gilmore's and Sousa's bands, a reissue of his magazine series. Clarke narrates in the first person: born in Woburn, Massachusetts; a childhood in Dayton, where his father began teaching his four sons the violin; Toronto with the Queen's Own Rifles regimental band; Indianapolis, Rochester and finally New York. The story stops in February 1892, at the audition in Patrick Sarsfield Gilmore's house and the cornet solo seat at twenty-four; a closing synopsis counts thousands of solos played, 473 concerts a season, fourteen countries and the world's fairs from Chicago 1893 to San Francisco 1915.",
+   "The heart of the text is a self-taught player's method. His father banned brass instruments, his brother would not lend his cornet, and there were no regular lessons: everything was won by listening — Rogers, Bent, Levy, singers including Adelina Patti — by experiment on his own embouchure and by strict self-control. The stations of the road: secret playing on an ophicleide and cornopean from the attic; joining a regimental band as a boy to obtain a government cornet; the cold parade lesson with skin torn off the lips; a lung illness treated, on the doctor's orders, with ten minutes a day of quiet alto horn; and, after half a year of comparisons with Walter Rogers's playing, the discovery that lips vibrate freely once mouthpiece pressure is eased.",
+   "A second value is the detailed physiology of a brass player's work: tired lips, the harm of heavy mouthpiece pressure, quiet practice, breathing, the mirror, rest between sets and the rule against abusing the lips. Endurance was built through the eleventh Arban exercise in one breath — six weeks of metronome work — through church hymns of four verses without a stop, and through articulation drills taken on the walk, one syllable per step. Teaching from within runs alongside: correcting the smallest error as the main principle, and complete perfection in elementary work.",
+   "A third line is Clarke's view of schools and his portraits of the era's cornetists. Every published method, in his account, is only a description of the way its author played; fine authors contradict one another, and each player must reason for himself instead of taking the text too literally. Beside this stand Levy, the most powerful and brilliant soloist of the era; Bent, with the most natural and musical tone Clarke had heard; Rogers, with flawless technique and no facial contortions; and Clarke's own teaching from 1887, from a cornet class to the Toronto Conservatory staff as instructor of violin, viola, cornet and all brass."
+  ],
+  "experience": {
+   "difficulties": [
+    "The first difficulty was the father's ban. Clarke played in secret on old instruments from the attic; his lips swelled and ached so that he could hardly speak, and his brother Ed rejected the effort outright. His mother secured permission on condition of decent behavior and no neglect of school work. The way out was the regimental band: in 1881 Clarke joined the Queen's Own Rifles as a boy, twelfth cornetist of twelve, with a Courtois cornet issued by the government and three rehearsals a week.",
+    "The cold parade lesson: at his first street appearance, at twenty degrees below zero, the mouthpiece froze to his lips and the skin came off with it; his lips were sore for days. The conclusion became a lifelong rule — outdoors in cold weather the mouthpiece must stay warm, held in the mouth when not playing. A second blow was lung congestion after football: five months without the cornet, one lung recovered and the other seriously affected. The doctor allowed quiet playing on the alto horn, from ten minutes a day, attributed the return of health to that light blowing and stopped the medicine.",
+    "Fear in public. At his first solo, the Streetsville contest playing Levy's Whirl, his legs shook so that he nearly fell, his lips swelled, his mouth dried, his tongue went heavy — he dragged himself through the piece and brought the band its cup. A failed hospital audition, where he could collect neither his thoughts nor himself, produced the principle of keeping the mind on the music and not on the public. By the Evansville contest of 1886 he was far less nervous and took first prize. Before the Gilmore audition, at stake win or perish, he played the hardest solos and an aria from Robert le diable with his mind wholly on every note — and still spent days paying with aching lungs, sore lips and a strained nervous system."
+   ],
+   "lips": [
+    "Tired lips, in Clarke's account, swell and refuse to vibrate and obey — hence his regimen: ten minutes of playing at a time, then several minutes of rest to let the blood in the lips flow normally again. Alternating short rests with playing kept the lips fresh and pliant and made it possible to finish the day's work more easily. Equally firm was the ban on abusing the lips and playing hard: Clarke always played quietly but firmly, to spare the sensitive nerves of his lips.",
+    "The embouchure was rebuilt after the illness, starting from very light exercises in the middle and low registers. A weak, undeveloped embouchure blocked high notes and any long hold on them; for half a year Clarke compared his playing with Rogers's and tried the Rogers placement before a mirror, spending three weeks unable to play either the old way or the new — until he found the cause: the former heavy pressure had been stopping the vibration of the lips. He ran through every recommended manner — wet lips, dry lips, puckered, relaxed, stiff — while advertised balms and mouthpieces promising an easy high C only set him back, and he discarded everything artificial for the manner most natural to him.",
+    "Embouchure is individual: some players have a protruding upper jaw, others a projecting lower one, lips run thick and thin — yet the published book gives only one explanation. Hence the controls: constant playing before a mirror to catch improper facial distortions; low notes, his hardest, practiced with care not to hold them too long at a stretch; high notes not sustained very often at first. Breathing grew out of the sickroom playing: a full breath at the start, then deep breathing without strain — from this, Clarke says, came an unlimited breath control; the chest was filled completely before each exercise, and on articulation walks he covered thirty-two paces in one breath."
+   ],
+   "practice": [
+    "The schedule of the 1884/85 winter: cornet in the morning — one hour of scales, one of slurs, one of tonguing, one of mixed work; four hours of viola in the daytime. Clarke kept this all winter, rising early and working from eight in the morning to noon. Even in theater season he managed at least three hours of solid practice every day on top of other work — plus harmony lessons with Toronto's best teacher, two a week in the teacher's studio at half past seven in the morning.",
+    "The turn from pages to perfection came through counting errors. As a young player Clarke ran through twenty-five or thirty pages daily, never checking whether mistakes were made — practicing for hours to play imperfectly. An hour on the first of Arban's Characteristic Studies showed a hundred mistakes each time; he also found he breathed whenever he pleased, dropping a note or two and breaking the rhythm, which made a metronome impossible. The cure was the eleventh exercise with the metronome at 120: fully six weeks passed before it came out perfectly in one breath and with ease, and Clarke calls this work the foundation of his endurance.",
+    "Everything else was built the same deliberate way. He learned Arban's whole method by ear from his brother's lessons; church playing gave transposition — keys with three to six sharps and flats until nearly every key was mastered, always on the B-flat cornet a tone higher. Before Sunday services he tried the hymns ten times in a row at home, so that four verses in church became a joke; he took orchestral parts home, learned every note and rewrote them a fourth higher. The tongue was trained on the walk — tu four times per step, triple tu-tu-ku, then the more decisive kuk — and this drill, he says, became the foundation of his correct tonguing. Buying every published method and a good stock of solos counted as practice too, and so did listening: he traced the great cornetists' solos almost note for note in his head and marked how singers fitted words to the music."
+   ],
+   "sound": [
+    "Clarke's credo: the cornet is the king of wind instruments and, properly played, the most brilliant and satisfying of all solo instruments. The standards were colleagues: Rogers, playing so easily and gracefully, without facial contortions, that Clarke looked for a way to produce those high notes without strain; Levy, named the pioneer of the cornet and the most powerful and brilliant soloist of the era; Bent, with the most natural and musical tone Clarke had ever heard. Adelina Patti's singing helped purify his tone and taught him to play as softly as such a singer must sing.",
+    "Power grew out of endurance: he could play four verses of different hymns in a row without stopping, keeping a powerful tone all the while — hard at first, fairly easy with practice; playing the first two verses lightly and attentively, he finished the other two untired. Drum-major Will Manson's reproach exposed the weak spot: Clarke played every note with a single quality of tone, like a machine; an attempt at brilliance ate up the air, the lips simply gave out and no proper climax followed. Quiet home playing cleaned the tone to the point that a mute was no longer needed in the orchestra; viola work, Clarke holds, fed the cornet tone."
+   ],
+   "school": [
+    "Clarke never took a cornet lesson: Rogers explained that he did not teach but would gladly help; the chief mentor was bandmaster John Bailey, to whom Clarke assigns at least half his success — the early days under his baton and the drilling of arias in the cornet parts of published operatic fantasies. The textbook base was Arban's method with its Characteristic Studies at the back, plus every published method and solo of America and Europe that he collected. There are no born cornetists, in his account: every player is made by himself and must really work.",
+    "His view of schools: every published cornet method is simply an explanation of the way its author played; fine authors contradict one another on mouthpiece placement, holding the instrument and tonguing. Clarke does not blame the schools — all are good in many ways — but urges each player to reason for himself, not take the text too literally and, having found the idea right for his own features, build it slowly from the foundation. His own teaching from 1887 ran from a cornet class and a violin instructorship at Trinity College school to the Toronto Conservatory staff; the more pupils he had, the more he learned, even from them. Few pupils took up his walking tonguing drill, and his rehearsal rule holds the crime to be not making an error but making the same error twice."
+   ],
+   "orchestra": [
+    "The Queen's Own Rifles band numbered about sixty to sixty-five amateur volunteers with three rehearsals a week; Clarke was always sorry when a rehearsal ended, and the strict Bailey called out anyone who played unmusically, even in a volunteer outfit. In the Toronto Philharmonic Society conductor Torrington required a bow held exactly alike by every player and rated appearance as the first essential of a good orchestra. Clarke asked for the third desk rather than advance at another player's expense.",
+    "The trade then had no union fixing or managing prices: the rink orchestra paid fourteen dollars a week for three hours of continuous playing, an Island concert a dollar. The strike at English's theater — the management replacing violin and viola with a piano, the whole orchestra walking out, the conductor filling the desks with his pupils — taught Clarke that anyone, however good, can be replaced, and he resolved never to be overconfident. A tour outfit with Swiss bells drew the greatest crowds outside the theater and many empty seats inside, the season bringing six dollars of salary borrowed from John T. Brush. In St. Louis in 1886 at least a hundred bands were in town, and a mass concert gathered a thousand or more musicians under Gilmore."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Nobody ever encouraged me to practice. Nobody ever pushed me ahead. Nobody ever taught me how to play.",
+    "who": "Clarke",
+    "where": "original, p. 72"
+   },
+   {
+    "text": "I had used only a little pressure of the mouthpiece on my lips and so allowed them to vibrate naturally, instead of pressing against them with so great force that all lip-vibration was stopped and tone would not come from the cornet.",
+    "who": "Clarke on mouthpiece pressure",
+    "where": "original, p. 37"
+   },
+   {
+    "text": "It was fully six weeks before I could play the eleventh exercise perfectly in one breath, and with ease of performance.",
+    "who": "Clarke on endurance",
+    "where": "original, p. 59"
+   },
+   {
+    "text": "Remember, that every cornet method published is simply an explanation of the way in which its author himself played.",
+    "who": "Clarke on published methods",
+    "where": "original, p. 38"
+   }
+  ],
+  "points": {
+   "difficulties": "kept his mouthpiece warm in his mouth after a parade at twenty below tore the skin off his lips, and treated a lung illness with ten minutes of quiet alto horn a day",
+   "lips": "practiced ten minutes at a time with rests to let blood flow back into his lips, dropped mouthpiece pressure to let them vibrate freely, and always played before a mirror",
+   "practice": "spent six weeks perfecting the eleventh Arban exercise in one breath and called that work the foundation of his endurance",
+   "sound": "built power on endurance — four verses of hymns in a row with a powerful tone — and learned from Rogers to play high notes without strain or pressure",
+   "school": "held every published method to be only a description of its author's own playing and told each player to reason for himself, not take the text too literally"
+  }
+ }
+}

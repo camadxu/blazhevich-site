@@ -2,8 +2,8 @@
 
 Статический сайт о тромбонисте и педагоге Владиславе Михайловиче Блажевиче (1881–1942).
 Многостраничный: русская и английская версии. Сборка — Python 3 (только стандартная библиотека), база данных и Node.js не нужны.
-Единственная исполняемая страница — закрытая библиотека `/library/`
-(`src/library/index.php`, PHP 7.4+, `docs/LIBRARY.md`); остальное — статические файлы.
+PHP нужен для PDF «Трудов» (`src/access.php`, код из письма) и независимой закрытой
+библиотеки `/library/` (`src/library/index.php`, `docs/LIBRARY.md`). Не публиковать на статическом сервере без PHP.
 
 Адрес сайта: **https://blazhevich.tech**. Тест: **https://test.blazhevich.tech**.
 
@@ -25,7 +25,7 @@ blazhevich-site/
 │   └── en/*.html        английские: page.html (каркас витрин), досье moscow, leningrad, us-schools
 ├── assets/              изображения, шрифты (woff2), fonts.css, og-*.jpg
 ├── data/                реестр трудов works.json и «Полка» shelf.json (схема — works.md); выпуски «Ленты» data/news/
-├── files/               ноты (PDF) прямых ссылок — только файлы из реестра
+├── files/               исходные PDF из реестра, не каталог для прямой публикации
 ├── tools/               проверки (check_site, test_v3, test_maintenance), генераторы
 │                        изображений (scenes/, media/, photo_tone), news_agent.py
 ├── docs/                документация и исследования: DEPLOY, PLAN, LIBRARY, TROMBONIST-PHOTOS,
@@ -58,6 +58,7 @@ python3 build.py                                                                
 python3 tools/check_site.py
 python3 tools/test_v3.py      # с теми же --release/--domain/--lastmod или через BLZ_DOMAIN/BLZ_LASTMOD
 python3 tools/test_maintenance.py
+python3 tools/test_score_access.py  # PHP_BIN или php в PATH; письма перехватываются локально
 ```
 
 Сборка детерминированна: повторный запуск с теми же аргументами даёт байт-в-байт тот же
@@ -72,6 +73,6 @@ python3 tools/test_maintenance.py
 
 CI сам собирает и проверяет сайт: push в `main` публикует ветку `deploy/test`
 (черновая сборка для test.blazhevich.tech), прод `deploy/prod` — только ручной
-workflow «ПРОДАКШЕН», который запускает владелец. Хостинг забирает артефакт-ветки
+workflow «ПРОДАКШЕН», который запускает владелец или агент по его прямой команде. Хостинг забирает артефакт-ветки
 сам по read-only deploy-ключу. Порядок подключения GitHub + Hostinger: `docs/DEPLOY.md`.
 Правила работы для агентов, запреты и история решений: `AGENTS.md`.

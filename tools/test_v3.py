@@ -13,7 +13,7 @@ class Cards(HTMLParser):
  def handle_endtag(self,t):
   if t=='article':self.current=None
 results=[]
-HUB=['works.html','listen.html','schools.html','about.html']  # биография — на витрине (index.html#biography)
+HUB=['works.html','listen.html','schools.html','memoirs.html','about.html']  # биография — на витрине (index.html#biography)
 for page in ['index.html','en/index.html']:
  s=(ROOT/'site'/page).read_text()
  # витрина: первый экран, биография во всю ширину + полоса «Школа и традиция»; карточек разделов и бокового меню больше нет
@@ -54,16 +54,20 @@ assert not list((ROOT/'files').glob('*.mp3')) and not list((ROOT/'site'/'files')
 assert 'https://music.yandex.ru/iframe/album/42318197' in (ROOT/'site'/'listen.html').read_text()
 assert 'https://www.caleblambertlowbrass.com/blazhevich-recording-project' in (ROOT/'site'/'en'/'listen.html').read_text()
 results.append({'own_audio':'removed by owner decision 2026-11-27'})
-# пейджер разделов: порядок пяти реальных страниц, без самоссылок
+# пейджер разделов: порядок шести реальных страниц, без самоссылок («Мемуары» — между «Школой» и «О проекте»)
 _w=(ROOT/'site'/'works.html').read_text();_a=(ROOT/'site'/'about.html').read_text()
 assert 'class="pager' in _w and 'href="listen.html"' in _w and 'rel="prev"' not in _w
-assert 'class="pager' in _a and 'href="schools.html"' in _a and 'rel="next"' not in _a
+assert 'class="pager' in _a and 'rel="prev" href="memoirs.html"' in _a and 'rel="next"' not in _a
 # биография — на витрине: пейджеры «Слушать» и «Школы» ведут на index.html#biography
 assert 'href="index.html#biography"' in (ROOT/'site'/'listen.html').read_text()
 assert 'href="index.html#biography"' in (ROOT/'site'/'schools.html').read_text()
+assert 'rel="next" href="memoirs.html"' in (ROOT/'site'/'schools.html').read_text()
+_m=(ROOT/'site'/'memoirs.html').read_text()
+assert 'rel="prev" href="schools.html"' in _m and 'rel="next" href="about.html"' in _m
 _es=(ROOT/'site'/'en'/'schools.html').read_text();_ea=(ROOT/'site'/'en'/'about.html').read_text()
-assert 'rel="next" href="about.html"' in _es and 'rel="next" href="schools.html"' not in _es
-assert 'rel="prev" href="schools.html"' in _ea and 'rel="next"' not in _ea
+assert 'rel="next" href="memoirs.html"' in _es and 'rel="next" href="about.html"' not in _es
+assert 'rel="prev" href="memoirs.html"' in _ea and 'rel="next"' not in _ea
+assert 'rel="prev" href="schools.html"' in (ROOT/'site'/'en'/'memoirs.html').read_text()
 # База = реестр data/works.json: в files/ лежат только файлы реестра, у каждого файла назван источник.
 _wreg=json.loads((ROOT/'data'/'works.json').read_text(encoding='utf-8'))
 _owned=set()
@@ -74,18 +78,30 @@ for w in _wreg:
   assert w.get('source_url')=='' or w['source_url'].startswith('http'),w['id']
   assert w.get('source_title'),(w['id'],'нет источника')
 assert {p.name for p in (ROOT/'files').iterdir() if p.is_file()}==_owned,'в files/ есть файл вне реестра'
-assert {p.name for p in (ROOT/'site'/'files').iterdir()}==_owned
+assert {p.name for p in (ROOT/'site'/'files').iterdir()}=={fn+'.php' for fn in _owned}|{'access.php'}
 assert 'blazhevich-valse-de-concert-partitur.pdf' in _owned   # первая запись реестра остаётся
-# ручные списки «Скачать ноты» и «Другие ноты» убраны: файлы показываются блоком реестра
+# Подборка исполнителя открывает «Труды», не заменяя каталог и старые якоря.
+previews=json.loads((ROOT/'data/score-previews.json').read_text())
+for path in (ROOT/'site').rglob('*.html'):
+ s=path.read_text()
+ expected=path.relative_to(ROOT/'site').as_posix() in ('works.html','en/works.html')
+ assert ('/scores.css"' in s)==expected and ('/viewer.js"' in s)==expected,path
 for pg in ['works.html','en/works.html']:
  s=(ROOT/'site'/pg).read_text()
  assert 'id="files"' in s and 'id="catalog"' in s and 'id="concertos"' in s,pg
+ for fn in _owned:
+  assert 'files/'+fn+'.php'+('?lang=en' if pg.startswith('en/') else '') in s,(pg,fn)
+ assert s.index('class="scores"') < s.index('id="works"'),pg
+ assert set(re.findall(r'<article id="score-([\w-]+)"',s))==set(previews),pg
+ for key,pick in previews.items():
+  for page,_,_ in pick['views']:
+   assert f'/{key}-{page}.webp' in s,(pg,key,page)
 assert not any(t in _w for t in ('Скачать ноты','Другие ноты')) and not any(t in (ROOT/'site'/'en'/'works.html').read_text() for t in ('Download scores','More scores'))
 # источник файла — строкой со ссылкой, RU и EN
 assert 'Источник файла' in _w and 'href="https://imslp.org/' in _w and 'File origin' in (ROOT/'site'/'en'/'works.html').read_text()
 # ссылки на свои PDF стоят в строках концертов № 2 и № 5 таблицы
 for n,fn in ((2,'blazhevich-concerto-2-piano-1933.pdf'),(5,'blazhevich-concerto-5-piano-1930.pdf')):
- row=re.search(r'<tr><td>%d</td>.*?</tr>'%n,_w,re.S).group(0);assert 'files/'+fn in row,('концерт',n)
+ row=re.search(r'<tr><td>%d</td>.*?</tr>'%n,_w,re.S);assert row and 'files/'+fn+'.php' in row[0],('концерт',n)
 # «Полка тромбониста»: страница из data/shelf.json на обоих языках, вход с «Трудов», в sitemap
 _shelf=json.loads((ROOT/'data'/'shelf.json').read_text(encoding='utf-8'))
 for pg,label in (('shelf.html','Полка тромбониста'),('en/shelf.html','Trombonist’s shelf')):
@@ -98,17 +114,48 @@ assert 'href="shelf.html"' in _w and 'href="shelf.html"' in (ROOT/'site'/'en'/'w
 # чужие файлы — только ссылками: их адреса есть на «Полке», файлов в сборке нет
 for u in ('https://imslp.org/wiki/70_Tuba_Studies_(Blazhevich,_Vladislav)','https://imslp.org/wiki/Concert_Duets_for_Trombone_(Blazhevich,_Vladislav)','https://imslp.org/wiki/Concert_Sketch_No.5_(Blazhevich,_Vladislav)'):
  assert u in (ROOT/'site'/'shelf.html').read_text(),u
+# «Мемуары и интервью»: раздел из data/memoirs — на обоих языках страница каждого текста, его PDF и ссылки с витрины
+_mids=sorted(p.stem for p in (ROOT/'data'/'memoirs').glob('*.json') if p.stem!='index')
+assert _mids,'data/memoirs: нет ни одной записи'
+for pre,up in (('', '../'),('en/','../../')):
+ _hub=(ROOT/'site'/pre/'memoirs.html').read_text()
+ assert 'rel="canonical"' in _hub and 'hreflang="en"' in _hub,pre+'memoirs.html'
+ for i in _mids:
+  _pg=(ROOT/'site'/pre/'memoirs'/(i+'.html')).read_text()
+  assert f'href="memoirs/{i}.html"' in _hub,pre+'memoirs.html: нет ссылки на текст '+i
+  assert 'hreflang="ru"' in _pg and 'hreflang="en"' in _pg and 'id="experience"' in _pg,pre+i
+  assert f'{up}memoirs/{i}.pdf"' in _pg and (ROOT/'site'/'memoirs'/(i+'.pdf')).is_file(),pre+i
+  assert f'{up}memoirs.html"' in _pg,pre+i+': нет возврата на раздел'
 # og:image с alt на всех индексируемых страницах; у разделов и досье — своя картинка семейства og-*.jpg
 for pg in ['index.html',*HUB,'moscow.html','leningrad.html','us-schools.html','en/index.html',*['en/'+p for p in HUB],'en/moscow.html','en/leningrad.html','en/us-schools.html']:
  _s=(ROOT/'site'/pg).read_text()
  assert 'property="og:image" content=' in _s and 'og:image:alt' in _s,pg
 for pg,img in [('works.html','og-works.jpg'),('moscow.html','og-moscow.jpg'),('us-schools.html','og-us-schools.jpg')]:
  for pre in ('','en/'):assert img in (ROOT/'site'/pre/pg).read_text(),pre+pg
-# sitemap: адреса считаются, а не зашиты — 22 основные страницы (включая контакты и условия), индекс ленты и по адресу на выпуск
+# sitemap: адреса считаются, а не зашиты — 22 основные страницы (включая контакты и условия), раздел «Мемуаров» на двух языках
+# и по адресу на текст, индекс ленты и по адресу на выпуск
 _sm=(ROOT/'site'/'sitemap.xml').read_text()
 _urls=re.findall(r'<loc>([^<]+)</loc>',_sm)
-_news=[p for p in (ROOT/'data'/'news').glob('*.json') if p.stem[:4].isdigit()]
-assert len(_urls)==22+(1 if _news else 0)+len(_news) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
+_news=[]; _news_en=[]
+for p in (ROOT/'data'/'news').glob('20??-??-??.json'):
+ rows=json.loads(p.read_text(encoding='utf-8')).get('items',[])
+ translated=[x for x in rows if (x.get('title_ru') or '').strip() or (x.get('lang','ru')=='ru' and x.get('title'))]
+ if translated: _news.append(p)
+ if any((x.get('title_en') or '').strip() and (x.get('summary_en') or '').strip() for x in translated): _news_en.append(p)
+# На каждой главной доступны все заметки своей версии, в порядке выпусков, а не только свежий номер.
+def news_links(page):
+ panel=page.split('id="news"',1)[1].split('</section>',1)[0]
+ return re.findall(r'<h3[^>]*><a href="([^"]+)"',panel)
+for prefix,issues in [('',_news),('en/',_news_en)]:
+ if not issues: continue
+ root=ROOT/'site'/prefix
+ home=(root/'index.html').read_text(encoding='utf-8')
+ links=[]
+ for issue in sorted(issues,reverse=True):
+  links.extend(news_links((root/'news'/(issue.stem+'.html')).read_text(encoding='utf-8')))
+ assert links and news_links(home)==links and 'data-agent-limit' not in home, prefix+'index.html: на главной нужна вся лента'
+# английское зеркало ленты: индекс и по адресу на переводённый выпуск
+assert len(_urls)==24+2*len(_mids)+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
 assert 'biography.html' not in _sm
 # hreflang в sitemap повторяет языковые пары из <head> тех же страниц (ru, en, x-default)
 _dom=os.environ.get('BLZ_DOMAIN','https://blazhevich.tech').rstrip('/')
@@ -139,7 +186,7 @@ for pre in ('','en/'):
 assert all('hreflang="ru"' in (ROOT/'site'/pg).read_text() for pg in ['en/moscow.html','en/leningrad.html'])
 assert 'autograph-1903' in (ROOT/'site'/'en'/'moscow.html').read_text() and 'autograph-1903' not in (ROOT/'site'/'en'/'leningrad.html').read_text()
 # п. 5.0 и 5.2–5.3 docs/PLAN.md: контейнеры страниц сбалансированы; JSON-LD и x-default есть на индексируемых страницах публичной сборки
-for pg in ['index.html',*HUB,'moscow.html','leningrad.html','us-schools.html','en/index.html',*['en/'+p for p in HUB],'en/moscow.html','en/leningrad.html','en/us-schools.html']:
+for pg in ['index.html',*HUB,'moscow.html','leningrad.html','us-schools.html','en/index.html',*['en/'+p for p in HUB],'en/moscow.html','en/leningrad.html','en/us-schools.html','memoirs/'+_mids[0]+'.html','en/memoirs/'+_mids[0]+'.html']:
  s=(ROOT/'site'/pg).read_text();assert s.count('<div')==s.count('</div>'),pg
  if 'rel="canonical"' in s:assert 'application/ld+json' in s and 'hreflang="x-default"' in s,pg
 # страница ошибки входит в сборку и ведёт на разделы многостраничника
@@ -149,5 +196,5 @@ def digest():return {str(p.relative_to(ROOT/'site')):hashlib.sha256(p.read_bytes
 # сразу после сборки с теми же параметрами (по умолчанию — параметры релиза v3).
 _lastmod=os.environ.get('BLZ_LASTMOD','2026-11-09');_domain=os.environ.get('BLZ_DOMAIN','https://blazhevich.tech')
 before=digest();subprocess.run([sys.executable,'build.py','--release','--domain',_domain,'--lastmod',_lastmod],cwd=ROOT,check=True);assert before==digest()
-report={'tests':results,'repeat_build_identical':True,'file_count':len(before),'content_pages':16,'error_page':True,'browser_test':'NOT RUN','live_publication':'NOT PERFORMED'}
+report={'tests':results,'repeat_build_identical':True,'file_count':len(before),'content_pages':18+2*len(_mids),'error_page':True,'browser_test':'NOT RUN','live_publication':'NOT PERFORMED'}
 (ROOT/'TEST-RESULTS.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False))

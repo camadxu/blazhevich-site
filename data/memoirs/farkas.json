@@ -1,0 +1,108 @@
+{
+ "id": "farkas",
+ "kind": "memoirs",
+ "lang": "en",
+ "year": "1991",
+ "orig": {
+  "file": "farkas.pdf",
+  "pages": 2
+ },
+ "tr": {
+  "file": "farkas-ru.pdf",
+  "pages": 2,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "https://windsongpress.com/jacobs/written/FARKAS%20-%20CSO%20oral%20history.pdf",
+   "label": {
+    "ru": "windsongpress.com",
+    "en": "windsongpress.com"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Филип Фаркас: год с Родзинским в Чикагском симфоническом",
+  "short": "Филип Фаркас",
+  "author": "Устная история Чикагского симфонического оркестра",
+  "subject": "Филип Фаркас",
+  "lead": "Валторнист Филип Фаркас о начале карьеры в Чикагском симфоническом и об одном сезоне с Артуром Родзинским: переезд в Аудиториум, сорванные концерты и раскол публики.",
+  "about": [
+   "Филип Фаркас, валторнист, рассказывает в устной истории Чикагского симфонического оркестра о начале своей карьеры: в 1936 году он пришёл в оркестр и играл до сезона 1940–41 годов, затем Артур Родзинский пригласил его первой валторной в Кливлендский оркестр, а когда сам встал за пульт Чикагского симфонического, добился возвращения Фаркаса. Тот играл в Чикаго до сезона 1960–61 годов, при Родзинском, Кубелике и Райнере, а затем ушёл в Университет Индианы полным профессором музыки.",
+   "Главное в тексте — один сезон с Родзинским, который Фаркас называет бешеным годом. После концертов Фаркас отвозил дирижёра домой: Родзинский не водил машину. В этих поездках он рассказывал о плане перевести оркестр из Оркестр-холла в отремонтированный Аудиториум, ставить там оперы и за счёт большего зала отменить часть еженедельных концертов. Фаркас, работавший раньше билетёром и знавший публику, возражал прямо: ложи в Оркестр-холле переходят в семьях из поколения в поколение, а акустика там для симфонических концертов и Моцарта лучше.",
+   "Вторая тема — падение Родзинского. Дирижёр получал репутацию человека, не являющегося на выездные концерты. В Грин-Бее, где контракт требовал его выхода, за пульт встал Тауно Ханникайнен, а менеджер объяснил отсутствие тяжёлым бурситом; наутро «Чикаго трибюн» напечатала снимок Родзинского с поднятым бокалом шампанского, сделанный в то самое время. Примерно через пятнадцать недель сезона дирижёру вручили уведомление. Финал — раскол публики, драки в зале, полицейские у проходов и прощальный поклон с маленьким сыном на руках."
+  ],
+  "experience": {
+   "difficulties": [
+    "Трудность — план Родзинского перевести оркестр в Аудиториум. Фаркас возражал ему в лицо, сначала о ложах, затем об акустике, и сказал, что дирижёр совершает большую ошибку. Возражения не подействовали: план осуществили, и, как предсказывал Фаркас, это вызвало большой шум.",
+    "Трудность для оркестра — срывы Родзинским выездных концертов. После истории в Грин-Бее сезон дирижёра сократили: уведомление он получил примерно через пятнадцать недель. Оркестр между тем продолжал играть, и, по Фаркасу, всё улучшалось: Родзинский хотел доказать свою музыкальную состоятельность, оркестранты — что могут делать с ним хорошую музыку."
+   ],
+   "orchestra": [
+    "Фаркас оценивает Родзинского двойственно: великий дирижёр, это признавала даже Клаудия Кэссиди, и в то же время очень спорная фигура. Акустику Оркестр-холла он ставит выше Аудиториума для симфонических концертов и небольших сочинений вроде Моцарта.",
+    "В последние недели сезона в зале вспыхивали драки: одни требовали оставить дирижёра, другие — уволить дирекцию. На концертах полицейские стояли у каждого коридора, в концах каждого прохода и в фойе. На прощальном концерте зал встал, а Родзинский вышел на последний поклон с маленьким сыном на руках."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Мистер Родзинский, на вашем месте я дважды подумал бы об этой идее!",
+    "who": "Фаркас — Родзинскому",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Родзинский стремился показать миру, что у него есть музыкальная состоятельность, а мы стремились доказать, что можем делать с ним хорошую музыку",
+    "who": "Фаркас",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Не увольняйте Родзинского, увольняйте дирекцию!",
+    "who": "крик из яруса, по словам Фаркаса",
+    "where": "перевод, стр. 1"
+   }
+  ],
+  "points": {
+   "difficulties": "возражал Родзинскому в лицо против переезда в Аудиториум и оказался прав: план осуществили, и он вызвал большой шум"
+  }
+ },
+ "en": {
+  "title": "Philip Farkas: a year with Rodzinski in the Chicago Symphony",
+  "short": "Philip Farkas",
+  "author": "Chicago Symphony Orchestra oral history",
+  "subject": "Philip Farkas",
+  "lead": "Horn player Philip Farkas on the start of his career in the Chicago Symphony and on one season with Arthur Rodzinski: the move to the Auditorium, missed concerts and a divided public.",
+  "about": [
+   "Horn player Philip Farkas recalls the start of his career in the Chicago Symphony Orchestra's oral history. He joined the orchestra in 1936 and stayed through the 1940–41 season; Arthur Rodzinski then invited him as first horn of the Cleveland Orchestra, and when Rodzinski became music director in Chicago he insisted that Farkas come back with him. Farkas stayed through the 1960–61 season, under Rodzinski, Kubelik and Reiner, and then left for Indiana University as a full professor of music.",
+   "The heart of the text is a single season with Rodzinski, which Farkas calls one hectic year. Farkas drove the conductor home after concerts, since Rodzinski did not drive, and on these trips heard his plans: to move the orchestra from Orchestra Hall to the newly remodelled Auditorium, to put on operas there and, with a larger house, to drop some of the weekly concerts. Farkas, who had worked as an usher and knew the concert-going public, objected to his face: the box seats were heirlooms passed down in families, and the acoustics of Orchestra Hall were better for symphony concerts and for Mozart.",
+   "The second theme is Rodzinski's fall. He was gaining a reputation for not showing up at out-of-town concerts. In Green Bay, where the contract required his appearance, Tauno Hannikainen took over while the manager cited a severe case of bursitis; the next morning the Chicago Tribune ran a picture of Rodzinski holding a glass of champagne on high, taken at the time of the concert. Notice came about fifteen weeks into the season. The season ended with a divided public, fights in the hall, policemen in the aisles and a last bow with the conductor's little son in his arms."
+  ],
+  "experience": {
+   "difficulties": [
+    "The difficulty was Rodzinski's plan to move the orchestra to the Auditorium. Farkas objected to his face, first over the box seats and then over the acoustics, and told him he was making a big mistake. It had no effect: the plan went ahead and, as Farkas had predicted, caused a great deal of furor.",
+    "For the orchestra the difficulty was Rodzinski's missed out-of-town concerts. After Green Bay his tenure was cut short, with notice about fifteen weeks into the season. The orchestra kept playing and, in Farkas's account, everything improved: Rodzinski wanted to show that he had what it took musically, the players that they could make good music with him."
+   ],
+   "orchestra": [
+    "Farkas's verdict on Rodzinski is double: a great conductor, as even Claudia Cassidy admitted, and a very controversial figure. He rates the acoustics of Orchestra Hall as much superior to the Auditorium for symphony concerts and for smaller works such as Mozart.",
+    "Fights broke out in the audience towards the end of the season: some demanded that the conductor stay, others that the management go. Policemen were stationed at each corridor, the ends of each aisle and out in the halls. At the last concert the audience rose to its feet, and Rodzinski took his last bow with his little son in his arms."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Mr. Rodzinski, if I were you I would think twice about that idea!",
+    "who": "Farkas to Rodzinski",
+    "where": "original, p. 1"
+   },
+   {
+    "text": "Rodzinski was out to show the world that he did have what it takes musically",
+    "who": "Farkas",
+    "where": "original, p. 2"
+   },
+   {
+    "text": "Don't fire Rodzinski, fire the Management!",
+    "who": "a shout from the balcony, as Farkas recalls",
+    "where": "original, p. 2"
+   }
+  ],
+  "points": {
+   "difficulties": "objected to Rodzinski's move to the Auditorium face to face and was proved right when the plan caused a great deal of furor"
+  }
+ }
+}

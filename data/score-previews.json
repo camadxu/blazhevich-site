@@ -1,0 +1,204 @@
+{
+  "slide-trombone-school-1925": {
+    "title": [
+      "Школа для раздвижного тромбона",
+      "Method for Slide Trombone"
+    ],
+    "description": [
+      "Предисловие и пояснения на русском и немецком языках.",
+      "Preface and instructions in Russian and German."
+    ],
+    "edition": [
+      "Москва, Музсектор Госиздата, 1925",
+      "Moscow, State Publishing House, Music Section, 1925"
+    ],
+    "views": [
+      [
+        1,
+        "Титул",
+        "Title"
+      ],
+      [
+        46,
+        "Ноты",
+        "Music"
+      ]
+    ]
+  },
+  "sequences": {
+    "title": [
+      "Секвенции",
+      "Sequences"
+    ],
+    "description": [
+      "26 мелодических упражнений в разных ритмах и ключах.",
+      "26 melodic exercises in different rhythms and clefs."
+    ],
+    "edition": [
+      "Музгиз, 1925 по каталогу IMSLP",
+      "Muzgiz, 1925 according to IMSLP"
+    ],
+    "views": [
+      [
+        3,
+        "Упражнение № 1",
+        "Exercise 1"
+      ],
+      [
+        1,
+        "Титул",
+        "Title"
+      ]
+    ]
+  },
+  "trombone-school": {
+    "title": [
+      "Школа для тромбона",
+      "Trombone Method"
+    ],
+    "description": [
+      "Архивный скан без титульного листа. Начинается с предисловия.",
+      "Archive scan without a title page. It opens with the preface."
+    ],
+    "edition": [
+      "Год издания не указан",
+      "Edition undated"
+    ],
+    "views": [
+      [
+        45,
+        "Ноты",
+        "Music"
+      ],
+      [
+        1,
+        "Предисловие",
+        "Preface"
+      ]
+    ]
+  },
+  "concerto-2": {
+    "title": [
+      "Концерт № 2",
+      "Concerto No. 2"
+    ],
+    "description": [
+      "Ре-бемоль мажор. Для тромбона с фортепиано.",
+      "D-flat major. Trombone and piano."
+    ],
+    "edition": [
+      "Издание Музгиза, 1933",
+      "Muzgiz edition, 1933"
+    ],
+    "views": [
+      [
+        26,
+        "Тромбон",
+        "Trombone"
+      ],
+      [
+        2,
+        "Клавир",
+        "Piano"
+      ],
+      [
+        1,
+        "Титул",
+        "Title"
+      ]
+    ],
+    "audio": [
+      "https://www.youtube.com/watch?v=-5f5isB_45k",
+      "Хао Го · Концерт № 2 на YouTube",
+      "Hao Guo · Concerto No. 2 on YouTube"
+    ]
+  },
+  "concerto-5": {
+    "title": [
+      "Концерт № 5",
+      "Concerto No. 5"
+    ],
+    "description": [
+      "Ми-бемоль мажор. Для тромбона, трубы in B или фагота с фортепиано.",
+      "E-flat major. Trombone, B-flat trumpet or bassoon with piano."
+    ],
+    "edition": [
+      "Издание Universal Edition и Музсектора, 1930",
+      "Universal Edition and Muzsektor, 1930"
+    ],
+    "views": [
+      [
+        37,
+        "Тромбон",
+        "Trombone"
+      ],
+      [
+        2,
+        "Клавир",
+        "Piano"
+      ],
+      [
+        1,
+        "Титул",
+        "Title"
+      ]
+    ]
+  },
+  "concert-duets": {
+    "title": [
+      "Концертные дуэты",
+      "Concert Duets"
+    ],
+    "description": [
+      "Для двух тромбонов. Обе партии на одной странице.",
+      "Two trombones. Both parts on the same page."
+    ],
+    "edition": [
+      "Нью-Йорк, International Music Company, № 1454",
+      "New York, International Music Company, No. 1454"
+    ],
+    "views": [
+      [
+        3,
+        "Дуэт № 1",
+        "Duet 1"
+      ],
+      [
+        2,
+        "Титул",
+        "Title"
+      ]
+    ],
+    "audio": [
+      "https://youtube.com/playlist?list=PLoicqoIlTClY27_iZAIfgLDqiMCylSQuL",
+      "Брайан Уилсон · 38 дуэтов на YouTube",
+      "Brian Wilson · 38 duets on YouTube"
+    ]
+  },
+  "daily-collective-exercises": {
+    "title": [
+      "Ежедневные коллективные упражнения",
+      "Daily Ensemble Exercises"
+    ],
+    "description": [
+      "Партитура для духового оркестра.",
+      "Full score for wind band."
+    ],
+    "edition": [
+      "М.: Музыка, 1991",
+      "Moscow: Muzyka, 1991"
+    ],
+    "views": [
+      [
+        2,
+        "Партитура",
+        "Score"
+      ],
+      [
+        1,
+        "Титул",
+        "Title"
+      ]
+    ]
+  }
+}

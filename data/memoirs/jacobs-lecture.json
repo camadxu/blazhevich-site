@@ -1,0 +1,162 @@
+{
+ "id": "jacobs-lecture",
+ "kind": "essay",
+ "lang": "en",
+ "year": "1995",
+ "orig": {
+  "file": "jacobs-lecture.pdf",
+  "pages": 10
+ },
+ "tr": {
+  "file": "jacobs-lecture-ru.pdf",
+  "pages": 10,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "https://windsongpress.com/jacobs/written/Arnold%20Jacobs%20Lecture%20at%20International%20Brassfest%20%20June%201%201995.pdf",
+   "label": {
+    "ru": "windsongpress.com",
+    "en": "windsongpress.com"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Арнольд Джейкобс: лекция «песня и воздух», Блумингтон, 1995",
+  "short": "Арнольд Джейкобс",
+  "author": "Лекция на Международном брасс-фестивале",
+  "subject": "Арнольд Джейкобс",
+  "lead": "Тубист Арнольд Джейкобс в восемьдесят лет — о формуле песня и воздух: губы как музыкальный мотор, воздух как топливо, занятия как программирование мозга — и о своём уходе из Чикагского симфонического из-за глаукомы.",
+  "about": [
+   "Лекция восьмидесятилетнего Арнольда Джейкобса, записанная на Международном брасс-фестивале в Блумингтоне 1 июня 1995 года. Первая часть автобиографична: тубист незадолго до того оставил Чикагский симфонический из-за глаукомы низкого давления, которую врачи распознали поздно, и продал свою тубу оркестру — теперь на ней играет Джин Покорни.",
+   "Ядро лекции — формула песня и воздух. Песня, по Джейкобсу, — около 85 процентов интеллектуального вклада в игру: то, что игрок хочет, чтобы услышала публика; воздух получает 15 процентов. Мозг он называет биокомпьютером: гаммы, интервалы и тренировочные построения при повторении закладывают условные рефлексы и постоянные нейронные пути, а во время игры к губам идут моторные послания — улица с односторонним движением от мозга. Учить поэтому надо результатом: трубач Фил Смит берёт трубу ученика и играет прекрасную гамму, а тот подражает путём проб и ошибок, не боясь промаха.",
+   "Воздух в лекции дан числами, демонстрациями и историей собственных исследований. Джейкобс учит различать давление и поток и прямо на сцене показывает с Брайаном Фредериксеном, как выдох давлением переходит в удушающий рефлекс: тот описывает своё ощущение как предчувствие смерти. Две самые большие проблемы за шестьдесят с лишним лет преподавания — язык и диафрагма; амбушюр почти никогда не виноват. О лёгких он узнал больше не из игры на тубе, а из изучения дефекации и родов: работают те же мышцы тазового давления, отсюда и понимание вреда давления при игре.",
+   "Свой путь объясняют две истории под конец. На прослушивании в Кёртисе пятнадцатилетнему Джейкобсу досталась увертюра Летучий голландец с высокой нотой: прочитав, что предел си-бемольной тубы — си-бемоль, он заявил, что выше сыграть не может; ему предложили попробовать, он промахнулся, повторил — и взял ноту. В школе, где верхние ноты давались трудно, он попросил педагога Филипа Донателли показать и заметил, как тот сдвинул мундштук вниз; смену амбушюра Джейкобс счёл недопустимой и вернулся к своему трубному амбушюру — уже на тубе, после чего верхние перестали быть проблемой. Для медных духовых это самый полный текст его метода."
+  ],
+  "experience": {
+   "difficulties": [
+    "Трудность — глаукома низкого давления, годы без диагноза: давление в глазах держалось в норме, врачи ничего не находили, а ноты тем временем старели и коричневели, и жена в ярусе сжалась в запятую между высокими людьми. Библиотекарша принесла партии, отпечатанные на бумаге с высоким контрастом, части приходилось всё увеличивать. Кончилось тем, что Джейкобс сказал сэру Георгу об уходе: он не видел больше ни ноты, ни жеста дирижёра. Тот хотел, чтобы он остался до 1991 года, до своей официальной отставки, но оркестровую работу пришлось оставить; сегодня Джейкобс очень по ней скучает.",
+    "Трудность — удушающий рефлекс от игры давлением. На лекции Джейкобс демонстрирует его на Брайане Фредериксене: сначала свободный выдох потоком, затем выдох давлением, переходящий в удушье, — и Фредериксен описывает своё ощущение как предчувствие смерти. В природе, по объяснению Джейкобса, этот рефлекс входит в тазовые усилия вроде родов, со смыканием в горле и напряжением языка; игроки переносят его на инструмент и тогда выдают воздух под большим давлением, но используют его совсем немного. Отсюда его требование различать давление воздуха и поток: где поток, всегда есть давление, но играть надо по ощущению потока, а не давления.",
+    "На прослушивании в Кёртисе, в пятнадцать лет, ему досталась увертюра Летучий голландец с высокой нотой в конце. Джейкобс читал, что предел си-бемольной тубы — си-бемоль, и сказал об этом комиссии; та засмеялась и предложила попробовать. Он промахнулся, по просьбе сыграл ещё раз — и взял ноту. Вторая история — из школы, где верхние ноты давались трудно: он попросил педагога Филипа Донателли показать, и на высокой ноте заметил, как тот сдвинул мундштук вниз. Смену амбушюра Джейкобс счёл недопустимой, вернулся к своему трубному амбушюру — уже на тубе — и с тех пор, по его словам, проблем с верхними не имел."
+   ],
+   "lips": [
+    "Амбушюр, по Джейкобсу, почти никогда не виноват, хотя приходят к нему именно с амбушюрными жалобами: чаще это реакция на невозможные условия, и стоит поменять причину — с амбушюром легко всё очищается. Причина — голод по воздуху: когда амбушюр держат на голодном пайке по объёму воздуха, давая всяческое давление, но не качество, он не может работать. Лечение простое: увеличить объём воздуха — не дуть сильнее, а дуть плотнее, гораздо более плотным качеством воздуха; у борющихся со звуком столб воздуха обычно слишком тонок.",
+    "Стабилизировать амбушюр Джейкобс отказывается в принципе: не мясо надо стабилизировать, а музыку, звук, результат, художественную форму. Правила задаются о звучании, а не о механике: пусть амбушюр путём проб и ошибок найдёт место, где вы звучите лучше всего. Зеркало — проверка результата, а не вида: когда звучишь великолепно, выглядишь обычно, и это хорошо. По его наблюдению, амбушюру уделяется слишком много внимания — виду и ощущениям, — тогда как страдает он прежде всего от того, что его лишают объёмов воздуха и музыкальных посланий. В студии он всегда проверяет миндалины и размер языка: теснота в рту мешает работать даже правильно устроенному аппарату.",
+    "Ощущения губ обманчивы: большая часть сопротивления, которое игрок принимает за губу, — это воздух, пытающийся пройти мимо языка, и в мозг он приходит распознанным как губа. Отсюда внимание к дыханию. Запас воздуха в лёгких должен быть довольно большим, и держаться надо подальше от слишком низкого запаса; важно не то, сколько воздуха в начале, а сколько осталось в конце фразы. Длина фразы не может быть одинаковой для всех: у миниатюрной женщины может быть три-четыре литра, у мужчин объём сильно разнится. Плечи при полном вдохе поднимаются естественно — намеренного поднимания Джейкобс требует избегать. Числа из его измерений: у трубачей, включая Адольфа Херсета из его оркестра, давление едва доходит до трёх фунтов, средний показатель — от половины до полутора; на его тубе — от одной-двух унций в предельно тихих звучаниях до примерно десяти унций максимум."
+   ],
+   "practice": [
+    "Занятия Джейкобс приравнивает к программированию мозга: упражнения на выработку навыков — гаммы, интервалы, тренировочные построения — при повторении усваиваются как условный рефлекс, с которым человек не рождается. Человеческой биологии требуются повторяющиеся манёвры, прежде чем это станет постоянным нейронным путём в мозге; дальше достаточно стимула — мысленного заказа, и рефлекс срабатывает без продумывания мускулатуры. Поэтому учитель показывает результат, а не движения: трубач Фил Смит может взять трубу ученика, даже его мундштук, и сыграть прекрасную гамму. Ученик подражает путём проб и ошибок, и ошибка — не беда, если в голове точное представление о том, что должна услышать публика.",
+    "Динамику он упражняет от звука, а не от усилия: исходная точка — самый красивый звук средней громкости, от него учатся играть всё тише, и для предельного пианиссимо упражняют диминуэндо; амплитуда вибрации при этом убывает, дыхание едва движется. Фортиссимо, напротив, зависит от более быстрого выдувания воздуха. Главное в этой работе — связать скорость воздуха с качеством тона и уносить качество звука в крайние динамики, чтобы громкое оставалось музыкой, а не просто громким звучанием."
+   ],
+   "sound": [
+    "Песня, по Джейкобсу, — около 85 процентов интеллектуального вклада в игру, основанного на том, что вы хотите, чтобы услышала публика; без публики в зале ориентир — прохожий в коридоре. Изучать поэтому надо эмоции в музыке, стилевые черты, художественную форму, и всегда исходить из продукта — из самого звучания. Для медников музыкальный мотор — вибрация губ, а воздух служит ему топливом: как автомобиль без двигателя не поедет, так губы не завибрируют без источника энергии. Сами инструменты — по его выражению, глупые куски латуни без мозгов: артист выбирает их лишь средством самовыражения.",
+    "Силу и общий язык медной группы он показывает измерениями. В совместном исследовании всей медной семьи, от трубы до тубы, выяснилось: везде, где два медника играли одну и ту же ноту энгармонически, использовались одинаковое давление воздуха и одинаковая скорость потока. Адольф Херсет на низком до тратил то же давление, что Джейкобс на высоком до тубы; Фаркаш на валторне показал то же. Дело не в инструменте, а в том, где находишься по высоте, а это возвращается к устройству амбушюра."
+   ],
+   "school": [
+    "Педагогика Джейкобса строится на заказе результата, а не на борьбе с ошибками. В голове, по его выражению, находится биокомпьютер: заказывают продукты — то, что должна услышать публика, а не работу мышц; моторный нерв — улица с односторонним движением от мозга к губам, и послания эти моторные, а не сенсорные. Ученик подражает образцу через пробы и ошибки, а играть должен как дарение — для отца, для матери, для школьных товарищей, для людей, которых хочется порадовать игрой. Профессия — музыка, а не инструмент: медники, по его словам, артисты и музыканты, а инструменты — лишь средство самовыражения. За шестьдесят с лишним лет преподавания две самые большие проблемы, какие он видел, — язык и диафрагма.",
+    "Вместо расслабления он предлагает минимальную мускулатуру, а точнее — нейронное торможение: при резкой смене выдоха на вдох мозг сам отключает мышцы, двигающие воздух наружу, и игроку остаётся лишь отдать приказ о том, что он хочет сделать с воздухом на губах. Против духового слова опора он возражает: это постоянное напряжение мышц, а в игре нужно чувство лёгкости даже в самой трудной работе. Собственная биология началась у него как любительское занятие с 1944 года и продолжается программой в Чикагском университете; о лёгких он узнал больше, изучая дефекацию и роды, — те же мышцы тазового давления."
+   ],
+   "orchestra": [
+    "Оркестровая жизнь у Джейкобса связана с Чикагским симфоническим. О годах в оркестре он вспоминает с удовольствием: приятно иметь работу, с которой просыпаешься утром с желанием идти, — и говорит, что сегодня очень по ней скучает. Глаукому он заметил на гастролях в Японии, за Пятой симфонией Малера, когда ноты на пульте стали выглядеть старыми и коричневатыми; библиотекарша вынесла партии на бумаге с высоким контрастом, но части всё равно приходилось увеличивать. После ухода он сидит в ярусе Оркестр-холла и чувствует, что принадлежит сцене, а не залу; туба осталась на сцене — проданная оркестру, она теперь в руках Джина Покорни. Его жена Гизелла — профессиональная танцовщица: он играл для её номеров, так они и познакомились. Историю о том, как трудно расстаться со сценой, он передаёт со слов музыканта из Миннеаполиса: отставной оркестрант на концерте при поклоне скрипичной группы невольно встал вместе с ней."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Что до меня, я никогда не стабилизирую амбушюр. Я никогда не стабилизирую мясо — я стабилизирую музыку, звук, результат, художественную форму.",
+    "who": "Джейкобс",
+    "where": "перевод, стр. 6"
+   },
+   {
+    "text": "Две самые большие проблемы, которые я видел за шестьдесят с лишним лет преподавания: первая — язык, вторая — диафрагма.",
+    "who": "Джейкобс",
+    "where": "перевод, стр. 5"
+   },
+   {
+    "text": "Для медников наш музыкальный мотор — вибрация губ. Очень важно делать свою музыку всегда на вибрирующих губах.",
+    "who": "Джейкобс",
+    "where": "перевод, стр. 3"
+   },
+   {
+    "text": "Для меня песня — это примерно 85 процентов сосредоточенности вашего интеллектуального вклада в игру на инструменте, основанной на том, что вы хотите, чтобы услышала публика.",
+    "who": "Джейкобс",
+    "where": "перевод, стр. 3"
+   }
+  ],
+  "points": {
+   "difficulties": "из-за глаукомы, годами ускользавшей от диагноза, ушёл из Чикагского симфонического, прямо сказав Шолти, что не видит ни нот, ни его жеста",
+   "lips": "почти никогда не винит амбушюр: его губит голод по объёму воздуха при избытке давления, а лечит более плотное, а не более сильное выдувание",
+   "practice": "приравнивает занятия к программированию мозга: гаммы и упражнения повторением становятся условными рефлексами и постоянными нейронными путями",
+   "sound": "отвёл песне 85 процентов интеллектуального вклада, воздуху 15; в совместном исследовании медники на одной ноте показывали одинаковое давление и поток",
+   "school": "за шестьдесят с лишним лет преподавания видел две главные проблемы учеников — язык и диафрагму, амбушюр же почти невиновен"
+  }
+ },
+ "en": {
+  "title": "Arnold Jacobs: the song and wind lecture, Bloomington, 1995",
+  "short": "Arnold Jacobs",
+  "author": "Lecture at the International Brassfest",
+  "subject": "Arnold Jacobs",
+  "lead": "Tuba player Arnold Jacobs at eighty on his formula of song and wind: the lips as a musical engine, air as fuel, practice as programming the brain — and on leaving the Chicago Symphony because of glaucoma.",
+  "about": [
+   "A lecture by Arnold Jacobs at eighty, recorded at the International Brassfest in Bloomington on June 1, 1995. The opening is autobiographical: the tuba player had just left the Chicago Symphony because of low-pressure glaucoma that doctors recognized late, and he sold his tuba to the orchestra, where Mr. Pokorny now plays it.",
+   "The core is his formula of song and wind. Song, to Jacobs, is about 85 percent of the intellectual input into playing — what you want the audience to hear; wind gets 15 percent. He calls the brain a biocomputer: scales, intervals and drill forms, repeated, are absorbed as conditioned reflexes and permanent neural pathways, and in playing the messages to the lips are motor — a one-way street from the brain. Teaching therefore shows the result: trumpeter Phil Smith picks up a student's trumpet and plays a beautiful scale, and the student imitates by trial and error.",
+   "Wind comes with numbers and demonstrations. Jacobs teaches players to tell air pressure from flow and demonstrates on Brian Frederiksen how a pressure blow turns into a choking reflex, which Frederiksen describes as feeling like dying. Over sixty-odd years of teaching the two biggest problems he has seen are the tongue and the diaphragm; the embouchure is almost never at fault. He learned more about the lungs from studying defecation and childbirth — the same pelvic-pressure muscles — than from the tuba.",
+   "Two closing stories explain his own path. At his Curtis audition at fifteen he was handed the Flying Dutchman overture with its high note, missed it, played it again and got it. At school, where high notes were hard, he asked his teacher Phillip Donatelli to demonstrate, saw him move the mouthpiece down on the high note, judged a shift of embouchure unacceptable and went back to his trumpet embouchure — on the tuba — after which the high register stopped being a problem. For brass players this is the fullest text of his method."
+  ],
+  "experience": {
+   "difficulties": [
+    "The difficulty was low-pressure glaucoma that went undiagnosed for years: the eye pressures were normal, the notes aged and browned, and his wife in the balcony shrank into a comma between tall people. The librarian brought parts printed on high-contrast paper, and the parts kept having to be enlarged. It ended with Jacobs telling Sir Georg he had to leave the orchestra: he could no longer see either the music or the conductor's beat. Sir Georg wanted him to stay until 1991, until his own official retirement, but the orchestral job had to go; today Jacobs misses it very much.",
+    "The difficulty was the choking reflex of playing by pressure. On stage Jacobs demonstrates it on Brian Frederiksen: first a free blow of wind, then a pressure blow turning into a choke — Frederiksen describes the feeling as one of dying. In nature, Jacobs explains, the reflex belongs to pelvic efforts such as childbirth, with closure in the throat and tension in the tongue; players carry it over to the instrument and then deliver air under high pressure while using very little of it. Hence his demand to tell pressure from flow: where there is flow there is always pressure, but one should play by the feel of flow.",
+    "At his Curtis Institute audition at fifteen he was handed the Flying Dutchman overture, which climbs to a high note. Having read that the top note of the B-flat tuba was B-flat, he told the committee he could not play it; they laughed and told him to try. He missed, played it again on request — and got the note. The second story comes from school, where high notes were difficult: he asked his teacher Phillip Donatelli to play the passage and noticed him move the mouthpiece down on the high note. Jacobs judged a shift of embouchure unacceptable, went back to his trumpet embouchure — on the tuba — and, by his account, had no problems with the high register after that."
+   ],
+   "lips": [
+    "The embouchure, in Jacobs's experience, is almost never guilty, even though people come to him precisely with embouchure complaints: usually it is reacting to impossible conditions, and once the cause changes the embouchure clears up easily. The cause is starvation for air: when the embouchure is kept on short rations of air volume, given all sorts of pressure but no quality, it cannot work. The remedy is simply to increase the volume of air — not blowing harder, but blowing thicker, with a much denser quality of air; in players struggling with tone the air column is usually just too thin.",
+    "He refuses to stabilize the embouchure on principle: it is not the meat to be stabilized but the music, sound, result and art form. Rules are set about sound, not mechanics: let the embouchure find, by trial and error, the place where you sound best. The mirror checks the result, not the look: when you sound great you look normal, and that is good. In his observation too much attention goes to the embouchure's appearance and feel, while it suffers mainly from being starved of air volumes and musical messages. In the studio he always checks the tonsils and the size of the tongue: crowding in the mouth keeps even a properly built apparatus from working.",
+    "The feel of the lips deceives: much of the resistance a player takes for lip is air trying to get past the tongue, and it reaches the brain recognized as lip. Hence the attention to breathing. The reserve of air in the lungs should be fairly large, and one should stay away from a supply too low; what matters is not how much air you have at the start but how much is left at the end of the phrase. Phrase length cannot be the same for everyone — a small woman may have three or four liters, and men's volumes vary widely. The shoulders rise naturally on a full breath; the deliberate raising of them is to be avoided. In his measurements, trumpeters including Adolph Herseth of his orchestra barely reach three pounds of pressure, the average being half to one and a half; on his tuba he goes from one to two ounces in the extreme softs to about ten ounces at maximum."
+   ],
+   "practice": [
+    "Jacobs likens practice to programming the brain: skill-building studies — scales, intervals, drill forms — are absorbed through repetition as a conditioned reflex a person is not born with. Human biology requires repetitive maneuvers before this becomes a permanent neural pathway in the brain; after that a stimulus, a mental order, sets the reflex off without thinking about musculature. That is why the teacher shows the result rather than the movements: trumpeter Phil Smith may pick up a student's trumpet, even his mouthpiece, and play a beautiful scale. The student imitates by trial and error, and a mistake is no big deal as long as the head holds a precise idea of what the audience is to hear.",
+    "Dynamics he exercises from sound, not effort: the starting point is the most beautiful mid-dynamic sound, from which one plays softer and softer, and for an extreme pianissimo one practices diminuendos, the amplitude of vibration decreasing until the breath barely moves. Fortissimo, conversely, depends on blowing air faster. The point of the work is to tie air speed to quality of tone and to carry the quality into the extremes, so that loud playing remains music rather than mere loudness."
+   ],
+   "sound": [
+    "Song, to Jacobs, is about 85 percent of the intellectual input into playing, based on what you want the audience to hear — or, with no audience in the hall, the person walking down the corridor. What is to be studied, then, is emotion in music, style characteristics, the art form, and one always starts from the product, the sound itself. For brass players the musical engine is the vibration of the lips, and air is its fuel: as a car will not move without an engine, the lips will not vibrate without a source of energy. The instruments themselves he calls stupid pieces of brass without brains — the medium an artist chooses for self-expression.",
+    "Power and the common measure of the brass family he shows through measurements. In a joint study covering the whole brass family, from trumpet down to tuba, it turned out that wherever two brass players played the same note enharmonically, they used the same air pressure and the same flow rate. Adolph Herseth on a low note spent the same pressure as Jacobs on a high one on the tuba, and Philip Farkas showed the same on the horn. It depended not on the instrument but on where one stood in pitch — which comes back to what your embouchure is like."
+   ],
+   "school": [
+    "Jacobs's pedagogy is built on ordering the result, not on fighting errors. In the head, as he puts it, sits a biocomputer: what is ordered are products — what the audience is to hear — not the work of muscles; the motor nerve is a one-way street from the brain to the lips, and the messages are motor, not sensory. A child should play as giving — for his father, his mother, his schoolmates, the people he wants to entertain. The profession is music, not the instrument: brass players, in his words, are artists and musicians, and the instruments are only a medium of self-expression. Over sixty-odd years of teaching, the two biggest problems he has seen are the tongue and the diaphragm.",
+    "Instead of relaxation he offers minimal musculature, or more precisely neural inhibition: on a sudden change from blowing to inhalation the brain itself switches off the muscles that move the air out, and the player only has to give the order of what he wants to do with the air on the lips. He objects to the brass word support: it means constant tensing of muscles, while in playing one wants a sense of ease even in the most difficult work. His own biology began as an amateur pursuit in 1944 and continues as a program at the University of Chicago; he learned more about the lungs by studying defecation and childbirth — the same pelvic-pressure muscles."
+   ],
+   "orchestra": [
+    "Jacobs's orchestral life belongs to the Chicago Symphony. He looks back on the orchestra years with great pleasure: it is nice to have a job you wake up in the morning wanting to go to — and he says he misses it very much today. He noticed the glaucoma on tour in Japan, during the Mahler Fifth, when the music began to look old and brown; the librarian brought parts on high-contrast paper, but the parts kept having to be enlarged. After leaving he sits in the balcony of Orchestra Hall and feels he belongs on the stage, not in the hall; the tuba stayed on the stage, sold to the orchestra, where it is now in Mr. Pokorny's hands. His wife Gizella was a professional dancer: he used to play her act, and that is how they met. He tells, from a Minneapolis musician, how hard it is to leave the stage: a retired player, watching a concert, rose to his feet together with the violin section taking its bow."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "To me, I never stabilize the embouchure. I never stabilize the meat, I stabilize the music, sound, result and art form.",
+    "who": "Arnold Jacobs",
+    "where": "original, p. 7"
+   },
+   {
+    "text": "The two biggest problems I have seen over the last sixty-odd years I have been teaching is 1) the tongue and 2) the diaphragm.",
+    "who": "Arnold Jacobs",
+    "where": "original, p. 6"
+   },
+   {
+    "text": "For brass players, our musical engine is the vibration of the lips. It is very important that you make your music always with the lips vibrating.",
+    "who": "Arnold Jacobs",
+    "where": "original, p. 4"
+   },
+   {
+    "text": "Song, to me, involves about 85 percent concentration of your intellectual input into playing your instruments based on what you want your audience to hear.",
+    "who": "Arnold Jacobs",
+    "where": "original, p. 4"
+   }
+  ],
+  "points": {
+   "difficulties": "left the Chicago Symphony after years of undiagnosed glaucoma, telling Sir Georg outright that he could no longer see the music or his beat",
+   "lips": "almost never blames the embouchure: it starves for air volume under excess pressure, and the cure is blowing thicker, not harder",
+   "practice": "likens practice to programming the brain: scales and drill forms become conditioned reflexes and permanent neural pathways through repetition",
+   "sound": "gives song 85 percent of the intellectual input and wind 15; in a joint study brass players on the same note showed identical pressure and flow",
+   "school": "over sixty-odd years of teaching saw two biggest problems in students — the tongue and the diaphragm, with the embouchure almost never guilty"
+  }
+ }
+}

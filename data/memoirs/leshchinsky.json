@@ -1,0 +1,103 @@
+{
+ "id": "leshchinsky",
+ "kind": "essay",
+ "lang": "ru",
+ "year": "2020-е",
+ "orig": {
+  "file": "leshchinsky.pdf",
+  "pages": 4
+ },
+ "sources": [
+  {
+   "url": "https://tuba.org.ru/firstpro.pdf",
+   "label": {
+    "ru": "tuba.org.ru",
+    "en": "tuba.org.ru"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Сергей Лещинский: первый тубист-педагог Московской консерватории, ассистент Блажевича",
+  "short": "Сергей Лещинский",
+  "author": "Алексей Левашкин",
+  "subject": "Сергей Лещинский",
+  "lead": "Очерк о Сергее Лещинском (1908–1942): первый тубист, ставший педагогом Московской консерватории, ученик Блажевича по классу тубы и с 1934 года его ассистент; ушёл в ополчение и погиб в плену.",
+  "about": [
+   "Короткий биографический очерк о Сергее Николаевиче Лещинском (1908–1942) — первом профессиональном тубисте, ставшем преподавателем тубы в Московской консерватории и училище при ней. Автор вернулся к своей давней работе и нашёл, что судьба Лещинского, погибшего на войне, теперь задокументирована поисковиками: появились документы о его пленении и гибели.",
+   "Текст собран из четырёх источников, которые автор сопоставляет: его собственная выписка о пути музыканта, страница преподавателей на сайте Московской консерватории, материалы Поисково-исторического форума и справка из книги И. Н. Парфёновой о Большом театре. Лещинский родился в 1908 году в Вязьме, в многодетной семье табельщика, начал учиться музыке в военных оркестрах и в шестнадцать лет сам руководил духовым оркестром в Вязьме. В 1926–1931 годах учился в консерватории в классе тубы у В. М. Блажевича, одновременно служил в Образцовом оркестре в Москве и с 1928 года работал в оркестре Радиокомитета. В 1933 году по конкурсу поступил в оркестр Большого театра, где работал до 1941 года.",
+   "В 1934 году Лещинский стал ассистентом Блажевича по классу тубы и первым педагогом-тубистом консерватории: вёл классы тубы на военно-дирижёрском факультете, преподавал и заведовал отделением духовых инструментов в училище при консерватории. Работу в оркестре радио он оставил, в том числе из-за начала преподавания. В июле 1941 года ушёл добровольцем в народное ополчение, 4 октября попал в плен и был казнён в лагере Замбров; умер в 1942 году. Очерк заканчивается краткой биографией самого Блажевича."
+  ],
+  "experience": {
+   "school": [
+    "Лещинский — прямое звено класса тубы Блажевича в Московской консерватории до войны. По справке из книги Парфёновой, он окончил консерваторию в 1931 году в классе В. М. Блажевича; по данным сайта консерватории, он обучался в классе Блажевича, а годы его работы — 1934–1941, ассистент профессора Блажевича.",
+    "Биография Блажевича в очерке дана по интернет-источникам: в 1900 году он поступил в Московскую консерваторию в класс тромбона Христофора Борка, окончил её в 1905 году и до 1928 года был солистом оркестра Большого театра; основал в консерватории военно-капельмейстерский класс, создал и возглавил Государственный духовой оркестр СССР (1937–1939), в 1930-е годы преподавал в Гнесинском училище. Автор оговаривает, что назвал Блажевича тубистом только потому, что тот играл на тубе — по случаю, не часто."
+   ],
+   "difficulties": [
+    "Война. В июле 1941 года Лещинский ушёл добровольцем в народное ополчение (по сайту консерватории — 5 июля, по данным форума — с 7 июля), служил в 24-м стрелковом полку 8-й Краснопресненской дивизии. 4 октября 1941 года попал в плен и был казнён в лагере Замбров (Замбрув, Польша).",
+    "Работа с архивами. Подтвердить работу Лещинского в оркестрах Большого театра и Радиокомитета автор долго не мог: повторные запросы в РГАЛИ в электронном виде оставались без ответа, и он опирается на свою давнюю выписку — если тогда было записано, что Лещинский там работал, значит, информацию он видел воочию. Подтверждение работы в Большом театре нашлось в книге Парфёновой."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "С 1926 по 1931 гг. учился в МГК, одновременно с 1926 по 1928 гг. служил в Образцовом оркестре РВС, в Москве, а с 1928 по 1934 гг. работал в БСО Радиокомитета.",
+    "who": "автор очерка",
+    "where": "оригинал, стр. 1"
+   },
+   {
+    "text": "Лещинский Сергей Николаевич Годы работы: 1934 – 1941. Ассистент профессора Блажевича В. М.",
+    "who": "сайт Московской консерватории, цитирует автор",
+    "where": "оригинал, стр. 2"
+   },
+   {
+    "text": "В 1931 окончил Московскую консерваторию (класс В. М. Блажевича). В Большом театре в 1933-41.",
+    "who": "справка из книги И. Н. Парфёновой",
+    "where": "оригинал, стр. 3"
+   }
+  ],
+  "points": {
+   "school": "первый педагог-тубист Московской консерватории: ученик Блажевича (1926–1931), с 1934 года его ассистент по классу тубы"
+  }
+ },
+ "en": {
+  "title": "Sergey Leshchinsky: the first tuba teacher of the Moscow Conservatory, Blazhevich’s assistant",
+  "short": "Sergey Leshchinsky",
+  "author": "Alexey Levashkin",
+  "subject": "Sergey Leshchinsky",
+  "lead": "An essay on Sergey Leshchinsky (1908–1942): the first tuba player to teach at the Moscow Conservatory, a tuba pupil of Blazhevich and from 1934 his assistant; he joined the militia and died in captivity.",
+  "about": [
+   "A short biographical essay on Sergey Leshchinsky (1908–1942), the first professional tuba player to teach tuba at the Moscow Conservatory and its college. The author returned to a work of his own from years ago and found that the fate of Leshchinsky, who died in the war, is now documented by search teams: records of his capture and death have come to light.",
+   "The text is assembled from four sources that the author compares: his own old notes on the musician’s path, the teachers’ page of the Moscow Conservatory website, material from a historical search forum, and a reference from I. N. Parfenova’s book on the Bolshoi Theatre. Leshchinsky was born in 1908 in Vyazma into the large family of a timekeeper, began his music in military bands and at sixteen conducted a brass band in Vyazma himself. From 1926 to 1931 he studied tuba in Blazhevich’s class at the Conservatory, while serving in the Model Orchestra in Moscow and, from 1928, playing in the Radio Committee orchestra. In 1933 he joined the Bolshoi Theatre orchestra by competition and stayed until 1941.",
+   "In 1934 Leshchinsky became Blazhevich’s assistant for the tuba class and the Conservatory’s first tuba teacher: he taught tuba classes at the military conductors’ faculty and taught and headed the wind department at the Conservatory’s college. He left the radio orchestra, among other reasons because he had begun to teach. In July 1941 he joined the people’s militia as a volunteer, was taken prisoner on 4 October and was executed in the Zambrow camp; he died in 1942. The essay closes with a short biography of Blazhevich himself."
+  ],
+  "experience": {
+   "school": [
+    "Leshchinsky is a direct link in Blazhevich’s tuba class at the Moscow Conservatory before the war. According to the reference from Parfenova’s book, he graduated from the Conservatory in 1931 in the class of V. M. Blazhevich; according to the Conservatory’s website, he studied in Blazhevich’s class, and his years of work there were 1934–1941 as assistant to Professor Blazhevich.",
+    "Blazhevich’s biography in the essay is given from internet sources: in 1900 he entered the Moscow Conservatory in Christoph Bork’s trombone class, graduated in 1905 and was soloist of the Bolshoi Theatre orchestra until 1928; he founded the Conservatory’s military bandmaster class, created and headed the USSR State Brass Band (1937–1939), and in the 1930s taught at the Gnessin college. The author notes that he called Blazhevich a tuba player only because he played the tuba — occasionally, not often."
+   ],
+   "difficulties": [
+    "The war. In July 1941 Leshchinsky joined the people’s militia as a volunteer (on 5 July according to the Conservatory’s website, from 7 July according to the forum), serving in the 24th rifle regiment of the 8th Krasnopresnenskaya division. On 4 October 1941 he was taken prisoner and executed in the Zambrow camp (Zambruw, Poland).",
+    "Work with archives. The author could not confirm for a long time that Leshchinsky had played in the Bolshoi Theatre and Radio Committee orchestras: repeated electronic requests to RGALI went unanswered, and he relies on his own old notes — if it was written down then that Leshchinsky worked there, it means he saw the information with his own eyes. Confirmation of his work at the Bolshoi Theatre was found in Parfenova’s book."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "From 1926 to 1931 he studied at the Moscow Conservatory, while from 1926 to 1928 serving in the Model Orchestra of the Revolutionary Military Council in Moscow, and from 1928 to 1934 working in the Radio Committee’s Bolshoi Symphony Orchestra.",
+    "who": "the author",
+    "where": ""
+   },
+   {
+    "text": "Leshchinsky, Sergey Nikolaevich. Years of work: 1934–1941. Assistant to Professor V. M. Blazhevich.",
+    "who": "Moscow Conservatory website, quoted by the author",
+    "where": ""
+   },
+   {
+    "text": "In 1931 he graduated from the Moscow Conservatory (class of V. M. Blazhevich). At the Bolshoi Theatre in 1933–41.",
+    "who": "a reference from I. N. Parfenova’s book",
+    "where": ""
+   }
+  ],
+  "points": {
+   "school": "the Moscow Conservatory’s first tuba teacher: Blazhevich’s pupil (1926–1931) and from 1934 his assistant for the tuba class"
+  }
+ }
+}

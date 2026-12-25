@@ -1,0 +1,101 @@
+{
+ "id": "martynov",
+ "kind": "interview",
+ "lang": "ru",
+ "year": "2026",
+ "orig": {
+  "file": "martynov.pdf",
+  "pages": 2
+ },
+ "sources": [
+  {
+   "url": "https://tvspb.ru/programs/stories/3755029",
+   "label": {
+    "ru": "tvspb.ru",
+    "en": "tvspb.ru"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Трубач Тимур Мартынов: фестиваль «Прокофьев — наш!» и Прокофьев изнутри Мариинского театра",
+  "short": "Тимур Мартынов",
+  "author": "Беседа в программе «Утро в Петербурге», 78-й канал",
+  "subject": "",
+  "lead": "Трубач Мариинского театра Тимур Мартынов — о фестивале «Прокофьев — наш!» к 135-летию композитора: концентрированное погружение, машина времени и Прокофьев, открывающийся оркестранту бесконечно.",
+  "about": [
+   "Текстовая версия телебеседы программы «Утро в Петербурге» 78-го канала, эфир 29 мая 2026 года; ведущие — Василий Киров и Мария Новикова-Охонская. Гость — трубач Тимур Мартынов, солист симфонического оркестра и брасс-ансамбля Мариинского театра. Повод разговора — фестиваль «Прокофьев — наш!», приуроченный к 135-летию со дня рождения композитора. В эпизоде участвовал и пианист Илья Папоян, но, как указывает примечание составителей текстовой версии, его монолог о Прокофьеве в текст не вошёл.",
+   "Мартынов объясняет название фестиваля: Прокофьев — наше культурное наследие, которое нужно ценить, и в таких фестивалях отдаётся дань прошлому, настоящему и будущему поколению. Уникальность мариинского формата он видит в концентрированном погружении: театр позволяет, не отвлекаясь ни на что иное, очутиться в музыкальном мире Прокофьева — подобно машине времени — и увидеть эволюцию композитора: как он мыслил, жил, менялся, трансформировался, как общался со слушателем.",
+   "Личная часть разговора — как оркестровый трубач узнавал Прокофьева. По-настоящему творчество композитора открылось Мартынову в стенах Мариинского театра, на цикле всех симфоний в рамках Пасхального фестиваля; какой это был год, он уже не помнит. Тот Прокофьев, которого он узнал тогда, сильно отличается от того, которого он ощущает сегодня на сцене, — некоторые вещи раскрылись по-новому, а путь музыканта он видит в том, чтобы всё больше узнавать и открывать композитора: это бесконечный процесс. Ценность текста — свидетельство оркестрового медника о диалоге с композиторским наследием театра и о фестивальной жизни Мариинки."
+  ],
+  "experience": {
+   "orchestra": [
+    "Фестиваль «Прокофьев — наш!» Мартынов описывает изнутри театральной жизни: уникальность мариинского формата — в возможности концентрированно погрузиться в мир Прокофьева, не отвлекаясь ни на что иное. Погружение сравнивается с машиной времени: можно очутиться в пространстве и музыкальном мире композитора того времени и увидеть его мышление и эволюцию — как он мыслил, жил, менялся, трансформировался, как общался со слушателем. Смысл таких фестивалей для него — общее понимание, что Прокофьев — культурное наследие, которое нужно ценить, и дань прошлому, настоящему и будущему поколению.",
+    "Своя история узнавания композитора связана с оркестровой работой: по-настоящему Мартынов начал узнавать Прокофьева именно в стенах Мариинского театра, на цикле всех его симфоний в рамках Пасхального фестиваля — какой это был год, он уже не помнит. Тот Прокофьев, которого он узнал тогда благодаря театру, сильно отличается от того, которого он ощущает сегодня на сцене; некоторые вещи раскрылись по-новому. Путь любого музыканта он видит в том, чтобы всё больше узнавать и открывать для себя композитора — это бесконечный процесс."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Я думаю, что это общее понимание того, что это наше культурное наследие, которое нужно ценить.",
+    "who": "Тимур Мартынов",
+    "where": "оригинал, стр. 1"
+   },
+   {
+    "text": "Подобно машине времени можно очутиться в его пространстве, в его музыкальном мире того времени",
+    "who": "Тимур Мартынов",
+    "where": "оригинал, стр. 1"
+   },
+   {
+    "text": "можно увидеть, как мыслил композитор, как он жил, как менялся, трансформировался, как общался со слушателем",
+    "who": "Тимур Мартынов",
+    "where": "оригинал, стр. 1"
+   },
+   {
+    "text": "Понастоящему я начал узнавать творчество Сергея Сергеевича именно в стенах Мариинского театра.",
+    "who": "Тимур Мартынов",
+    "where": "оригинал, стр. 2"
+   }
+  ],
+  "points": {}
+ },
+ "en": {
+  "title": "Trumpeter Timur Martynov: the Prokofiev Is Ours! festival and Prokofiev from inside the Mariinsky",
+  "short": "Timur Martynov",
+  "author": "A talk on the Morning in Petersburg program, Channel 78",
+  "subject": "",
+  "lead": "Mariinsky trumpeter Timur Martynov on the Prokofiev Is Ours! festival marking the composer's 135th birthday: concentrated immersion, a time machine, and a Prokofiev that keeps opening up to an orchestral player.",
+  "about": [
+   "A text version of a televised talk on the Morning in Petersburg program of Channel 78, broadcast on May 29, 2026; hosts Vasily Kirov and Maria Novikova-Okhonskaya. The guest is trumpeter Timur Martynov, soloist of the Mariinsky Theatre's symphony orchestra and brass ensemble. The occasion is the Prokofiev Is Ours! festival timed to the 135th anniversary of the composer's birth. Pianist Ilya Papoyan also took part in the episode, but, as the compilers' note states, his monologue on Prokofiev did not make it into the text version.",
+   "Martynov explains the festival's title: Prokofiev is our cultural heritage, which needs to be treasured, and festivals like this pay tribute to the past, the present and the future generation. He sees the uniqueness of the Mariinsky format in concentrated immersion: the theatre allows one, without distraction from anything else, to find oneself in Prokofiev's musical world — like a time machine — and to watch the composer's evolution: how he thought, lived, changed, transformed, how he communicated with the listener.",
+   "The personal part of the talk is how an orchestral trumpeter came to know Prokofiev. The composer's work truly opened up to Martynov within the walls of the Mariinsky Theatre, on the cycle of all his symphonies in the framework of the Easter festival; he no longer remembers which year it was. The Prokofiev he learned then differs greatly from the one he feels on stage today: some things revealed themselves in a new way, and he sees the path of any musician in learning and discovering the composer ever further — an endless process. The value of the text is a brass player's testimony to the dialogue with the theatre's composer heritage and the festival life of the Mariinsky."
+  ],
+  "experience": {
+   "orchestra": [
+    "Martynov describes the Prokofiev Is Ours! festival from inside theatrical life: the uniqueness of the Mariinsky format lies in the chance to immerse oneself in Prokofiev's world in a concentrated way, without distraction from anything else. The immersion is likened to a time machine: one can find oneself in the composer's space and musical world of that time and see his thinking and evolution — how he thought, lived, changed, transformed, how he communicated with the listener. The meaning of such festivals for him is a shared understanding that Prokofiev is cultural heritage to be treasured, a tribute to the past, present and future generation.",
+    "His own story of getting to know the composer is tied to orchestral work: Martynov truly began learning Prokofiev within the walls of the Mariinsky Theatre, on the cycle of all his symphonies in the framework of the Easter festival — he no longer remembers which year it was. The Prokofiev he learned then thanks to the theatre differs greatly from the one he feels on stage today; some things revealed themselves in a new way. The path of any musician, in his view, is to keep learning and discovering the composer for oneself — an endless process."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "I think this is a shared understanding that this is our cultural heritage, which we need to treasure.",
+    "who": "Timur Martynov",
+    "where": ""
+   },
+   {
+    "text": "Like a time machine, one can find oneself in his space, in his musical world of that time",
+    "who": "Timur Martynov",
+    "where": ""
+   },
+   {
+    "text": "you can see how the composer thought, how he lived, how he changed, transformed, how he communicated with the listener",
+    "who": "Timur Martynov",
+    "where": ""
+   },
+   {
+    "text": "I truly began to learn Sergei Sergeyevich's work within the walls of the Mariinsky Theatre.",
+    "who": "Timur Martynov",
+    "where": ""
+   }
+  ],
+  "points": {}
+ }
+}
