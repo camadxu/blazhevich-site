@@ -1,0 +1,168 @@
+{
+ "id": "pokorny",
+ "kind": "interview",
+ "lang": "en",
+ "year": "2002",
+ "orig": {
+  "file": "pokorny.pdf",
+  "pages": 14
+ },
+ "tr": {
+  "file": "pokorny-ru.pdf",
+  "pages": 15,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "http://www.bruceduffie.com/pokorny.html",
+   "label": {
+    "ru": "www.bruceduffie.com",
+    "en": "www.bruceduffie.com"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Джин Покорни: туба Чикагского симфонического — прослушивания, воздух и командная игра",
+  "short": "Джин Покорни",
+  "author": "Беседа Брюса Даффи",
+  "subject": "Джин Покорни",
+  "lead": "Концертмейстер группы туб Чикагского симфонического — о прослушиваниях и «Полёте валькирий», расходе воздуха в 140 литров в минуту, тубах York Джейкобса и правиле, что дирижёр всегда прав, даже когда он неправ.",
+  "about": [
+   "Беседа Брюса Даффи с Джином Покорни, концертмейстером группы туб Чикагского симфонического оркестра, записана 13 июня 2002 года в репетиционном классе за сценой Концертного зала. Покорни вырос в Лос-Анджелесе: начал с фортепиано и отцовской трубы, перешёл на саксофон, кларнет и затем на тубу, которая подошла ему как медный инструмент лучше трубы. Учителя — Роджер Бобо из Лос-Анджелесского филармонического и голливудский студийный тубист Томми Джонсон, построивший его, по словам собеседника, с нуля. Карьера — Юта, Сент-Луис, Лос-Анджелес; с 1989 года — Чикаго, с сезоном 92–93 обратно в Лос-Анджелесе, у своих медных корней, и возвращением в оркестр с настоящим огнём в животе.",
+   "Половина разговора — о прослушиваниях. Покорни был инициатором образовательной серии записей оркестровых фрагментов на лейбле Summit: идея принадлежала его семидесятилетнему студенту, отставному машинисту железной дороги Union Pacific, и, по словам Покорни, эти записи помогли поднять планку игры оркестровых прослушиваний. На прослушивании, говорит он, проверяют технику, звук и музыкантство. Его собственный номер — «Полёт валькирий»: он играл его на каждом прослушивании в каждый оркестр, куда пробовался, но пятнадцать лет не имел случая исполнить пьесу на сцене — до первой репетиции в Чикаго, на которую он принёс восемь дюжин пончиков и через две недели записал её с Баренбоймом.",
+   "Вторая половина — об инструменте, воздухе и командной игре. Оркестр купил тубы York Арнольда Джейкобса, чтобы оставить их в семье: на них записано всё, что Джейкобс сделал в оркестре с 1944 по 1988 год; под пьесу выбирается инструмент — F-туба для высокой тесситуры и соседства с деревянными, меньшая туба Червени под Дворжака с немецкими тромбонами. О воздухе: при громкой игре в нижнем регистре тубистов замеряли на расходе около 140 литров в минуту; вдох приходится маскировать; у самого Джейкобса к концу карьеры не было и полутора литров ёмкости, а звук, кажется, не прекращается никогда. Финал беседы — о назначении музыки, о том, как в 1960–70-е годы музыкальное образование вырезалось из государственных школ, и о «Сузе своими руками» в Маунт-Проспекте."
+  ],
+  "experience": {
+   "difficulties": [
+    "Первая трудность — сама труба: начиная на отцовской трубе, Покорни вдавливал мундштук в губы со слишком большой силой и использовал слишком большое давление воздуха. Отец расстроился и предложил взяться за что-то другое — саксофон, потом кларнет; когда со второй половины младшей средней школы понадобился тубист, давление на тубе само стало правильным, и всё пошло естественнее.",
+    "«Полёт валькирий»: фрагмент, который Покорни играл на каждом прослушивании в каждый оркестр, куда когда-либо пробовался, включая Израильский филармонический, не имел случая прозвучать в оркестре пятнадцать лет — за время в Юте, Сент-Луисе и Лос-Анджелесе пьеса ни разу не попадала в программы. Первый шанс пришёл с Чикаго: восемь дюжин пончиков на первую репетицию и запись с Баренбоймом две недели спустя.",
+    "Дыхательный предел: в соло Frère Jacques из Первой симфонии Малера последняя нота тянется около восемнадцати тактов — дольше, чем хватает воздуха. Вдохи маскируются под громкие tutti и вступления ударных; в камерном ансамбле о них договариваются заранее. История Честера Шмитца: на прослушивании у Эриха Лайнсдорфа он применил круговое дыхание и держал ноту Малера, казалось, бесконечно — дирижёр был совершенно поражён, и, по слухам, остальное прослушивание уже не имело значения."
+   ],
+   "lips": [
+    "Разница между трубой и тубой — в давлении: на тубе используется куда больший объём воздуха, и через себя пропускается гораздо больше воздуха с меньшим давлением; этому Покорни не учился сознательно — так оказалось естественнее.",
+    "Расход: если играть громко в нижнем регистре, тубистов замеряли на расходе около 140 литров воздуха в минуту. Отсюда оркестровая наука вдоха: маскировать дыхание или ждать большого вступления ударных или литавр; в мягкой игре вдох заметнее всего, и, по шутке Покорни, если он начинает синеть или ноги отрываются от земли, ансамбль вошёл в красную зону.",
+    "Ориентиры — старшие: у Джейкобса было едва больше трёх литров воздуха, а к концу карьеры не было и полутора, но звук, кажется, просто не прекращается — вдохи замаскированы так, что их не слышно. Круговое дыхание: Сэм Пилафиан, много лет игравший с Empire Brass, — просто мастер; у тебя три литра воздуха только в щеках; но если базовая техника в порядке — умение играть певучую фразу с нюансами и динамикой, — круговое дыхание лишь глазурь на торте."
+   ],
+   "practice": [
+    "Прослушивания требуют особой формы: нужно много усилий, чтобы довести игру до полностью готового состояния для суровых испытаний оркестрового прослушивания. Записи фрагментов, задуманные Покорни и записанные с участием музыкантов Summit Brass, духовых и струнных, по его словам, подняли планку этих испытаний.",
+    "Транскрипции как регулярная практика: слушать музыку, написанную для флейты или кларнета, и пытаться играть её на тубе, стараясь сделать транскрипцию звучащей лучше оригинальной версии. Ещё одна форма — тональные марафоны тубистов в университетах: все играют ре, кто как дольше, зрители приносят пиво и сэндвичи, и в конце остаётся один игрок."
+   ],
+   "sound": [
+    "Что проверяют на прослушивании: технику, звук и музыкантство; можно играть быстро и без усилий, но если звук неприятный или не сливается и не поддерживает группу тромбонов, это тревожный сигнал для комиссии. Многие фрагменты играются с тромбонами, где туба — низкий голос ансамбля, и нужно, чтобы внизу звучал один инструмент; несведённая пара туба — бас-тромбон, по описанию Покорни, — это рвущийся брезент поверх громкого мотора холодильника.",
+    "Оркестровая функция тубы: партия — не самое важное из происходящего; нужно закладывать фундамент для всего, что идёт наверху, что означает, по сути, производство ватт. Интонация: терцию аккорда держать немного ниже в согласии с чистой интонацией, квинту — немного выше; с тромбонами аккорды выстраиваются не по равномерно-темперированной гамме, а по среднетоновой. Хоральные эпизоды у Брамса для него — то, ради чего стоит цены билета.",
+    "Выбор инструмента под звук: основные — две тубы York, принадлежавшие Джейкобсу; оркестр купил их, чтобы оставить в семье, и на них записано всё сделанное Джейкобсом за 1944–1988 годы. F-туба — для высокой тесситуры и звучания, близкого к деревянным духам: тихое место из «Сна в летнюю ночь»; средняя часть «Тангейзера», где тромбоны замолкают и туба остаётся с низкими деревянными, почти как партия офиклеида. Под Дворжака с немецкими тромбонами — меньшая туба Червени, звучащая менее агрессивно."
+   ],
+   "school": [
+    "Учителя Покорни — Роджер Бобо из Лос-Анджелесского филармонического и Томми Джонсон, голливудский студийный тубист, который построил его, по его словам, с нуля и по-настоящему сказал и показал, что правильно и как поднять игру на должный уровень.",
+    "Линия Донателли — Джейкобс: Джейкобс представлял и популяризировал тип игры, данный ему его педагогом в Филадельфии Филипом Донателли, — стоял на плечах Донателли, чьи записи с Филадельфийским оркестром и Стоковским демонстрировали то репрезентативное звучание, которое Джейкобс передал столь многим другим тубистам. О самом Джейкобсе Покорни говорит, что тот, должно быть, был каким-то необыкновенным гением, когда появился на сцене.",
+    "Билл Белл вошёл в картину через некролог в журнале The Instrumentalist, прочитанный в первый год колледжа, и международный тубный симпозиум 1973 года в Индиане, где преподавал Харви Филлипс. Белл, по словам Покорни, сделал тубу музыкальным инструментом и воодушевил первое поколение серьёзных тубистов поставить профессию на дорогу уважения и прогресса. Уровень прежней эпохи был другим: выделялись единицы вроде Джейкобса, а тубистам обычно приходилось совмещать игру с контрабасом — так была определена, например, должность в Израильском филармоническом у Рудольфа Леви: немного тубы и немного контрабаса."
+   ],
+   "orchestra": [
+    "Командная игра: настоящее обучение происходит в окопах, теория отличается от практики; студентам предстоит осознать, что дирижёр всегда прав, даже когда он неправ. Быть независимым участником — высшее достижение; командная работа всегда побеждает победу отдельного человека, и быть независимым агентом в оркестре не работает. Иногда быть ощутимым — даже не услышанным — и есть понимание того, что значит быть хорошим оркестровым игроком.",
+    "Тромбонная группа Чикагского симфонического играет обычные инструменты Бах плюс комплект немецкого мастера Гериберта Гласля, чуть более конические; выбор делает концертмейстер Джей Фридман, чрезвычайно открытый к тому, что говорят другие; под ротационные трубы выходят немецкие тромбоны, и тогда под Дворжака Покорни берёт Червени. У Венского филармонического — свой набор очень особых, очень уникальных валторн.",
+    "Быт и сцена: в первые годы в оркестре приятель Чарли Вернон перед концертом сообщал, что Джейк сегодня в зале; знать об этом заранее Покорни не хотел и попросил больше ему этого не говорить. Соло тубы редкость; короткий эпизод из «Американца в Париже» Гершвина уникален качествами рубато и эспрессиво — играть нужно в джазовом стиле. Военные оркестры США на Клинике Среднего Запада дают предельный тубный звук, играемый октавами с абсолютно бесконечным запасом воздуха: каждый подхватывает каждого. На первом камерном концерте с тромбонистами двенадцать лет назад пришлось отказать двумстам людям у дверей бального зала."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Я вдавливал мундштук в губы со слишком большой силой и к тому же использовал слишком большое давление воздуха. Я просто начал не с той ноги.",
+    "who": "Покорни о начале на трубе",
+    "where": "перевод, стр. 4"
+   },
+   {
+    "text": "Технику, звук и музыкантство. Можно иметь великую способность играть быстро и без усилий, но если звук неприятный или не сливается и не поддерживает группу тромбонов, это будет тревожным сигналом для комиссии",
+    "who": "Покорни о прослушиваниях",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Если вы играете громко в нижнем регистре, тубистов замеряли на расходе около 140 литров воздуха в минуту!",
+    "who": "Покорни о расходе воздуха",
+    "where": "перевод, стр. 7"
+   },
+   {
+    "text": "Быть независимым участником — высшее достижение. Командная работа всегда побеждает победу отдельного человека в оркестре.",
+    "who": "Покорни",
+    "where": "перевод, стр. 6"
+   }
+  ],
+  "points": {
+   "difficulties": "пятнадцать лет играл «Полёт валькирий» только за экраном прослушиваний, а на первую репетицию в Чикаго принёс восемь дюжин пончиков",
+   "lips": "с трубы на тубу ушёл от избытка давления: туба пропускает куда больший объём воздуха с меньшим давлением, до 140 литров в минуту",
+   "practice": "запустил серию образовательных записей оркестровых фрагментов Summit — с идеи семидесятилетнего студента, отставного машиниста Union Pacific",
+   "sound": "закладывает фундамент под всё, что звучит над ним: производство ватт, терция чуть ниже, квинта чуть выше, аккорды с тромбонами по среднетоновой шкале",
+   "school": "учился у Роджера Бобо и Томми Джонсона, построившего его с нуля; линию Донателли — Джейкобс называет источником репрезентативного звука тубы"
+  }
+ },
+ "en": {
+  "title": "Gene Pokorny: the CSO tuba chair — auditions, air and teamwork",
+  "short": "Gene Pokorny",
+  "author": "A conversation with Bruce Duffie",
+  "subject": "Gene Pokorny",
+  "lead": "Principal tuba of the Chicago Symphony on auditions and the Ride of the Valkyries, 140 liters of air a minute, Arnold Jacobs's York tubas, and the rule that the conductor is always right, even when he is wrong.",
+  "about": [
+   "Bruce Duffie's conversation with Gene Pokorny, principal tuba of the Chicago Symphony Orchestra, was recorded on June 13, 2002 in a rehearsal room backstage at Orchestra Hall. Pokorny grew up in Los Angeles: he started on piano and his father's old trumpet, moved to saxophone, clarinet and then the tuba, which fitted him as a brass instrument better than the trumpet. His teachers were Roger Bobo of the Los Angeles Philharmonic and the Hollywood studio tubist Tommy Johnson, who built him from the ground up, in his words. The career: Utah, St. Louis, Los Angeles; from 1989 Chicago, with the 1992–93 season back in Los Angeles, among his brass roots, and a return to the orchestra with the real fire in the belly.",
+   "Half of the talk is about auditions. Pokorny initiated the educational series of orchestral excerpt recordings on the Summit label: the idea came from his seventy-year-old student, a retired Union Pacific railroad engineer, and these recordings, in Pokorny's words, helped raise the standards of orchestral audition playing. What an audition tests, he says, is technique, tone and musicianship. His own number was the Ride of the Valkyries: he played it at every audition for every orchestra he ever tried for, yet for fifteen years had no chance to perform the piece on stage — until the first Chicago rehearsal, for which he brought eight dozen donuts and which was followed two weeks later by a recording with Barenboim.",
+   "The other half is about the instrument, the air and playing as a team. The orchestra bought Arnold Jacobs's York tubas to keep them in the family: everything Jacobs did in the orchestra from 1944 through 1988 was recorded on them; the instrument is chosen for the piece — the F tuba for high tessitura and closeness to the woodwinds, the smaller Czerveny tuba for Dvořák with German trombones. On the air: playing loudly in the low register, tuba players have been measured at about 140 liters a minute; breaths have to be masked; Jacobs himself had less than a liter and a half of capacity by the end of his career, yet his sound seems never to stop. The talk ends with the purpose of music, the cutting of music education from public schools in the 1960s and 70s, and Do-It-Yourself Sousa in Mount Prospect."
+  ],
+  "experience": {
+   "difficulties": [
+    "The first difficulty was the trumpet itself: starting on his father's old trumpet, Pokorny pressed the mouthpiece into his lips with too much force and used too much air pressure. His upset father suggested taking up something else — saxophone, then clarinet; when a tuba player was needed in junior high, the pressure on the tuba came out right by itself and everything felt more natural.",
+    "The Ride of the Valkyries: the excerpt he played at every audition for every orchestra he ever tried for, including the Israel Philharmonic, went unplayed in an orchestra for fifteen years — through Utah, St. Louis and Los Angeles the piece never came up on the programs. The first chance came with Chicago: eight dozen donuts for the first rehearsal and a recording with Barenboim two weeks later.",
+    "The breath limit: in the Frère Jacques solo of Mahler's First Symphony the last note goes on for about eighteen bars, longer than a breath lasts. Breaths are masked under loud tuttis and percussion entries; in a chamber ensemble they are agreed on in advance. The story of Chester Schmitz: at his audition for Erich Leinsdorf he used circular breathing and held Mahler's note seemingly forever — the conductor was completely blown away, and by hearsay the rest of the audition no longer mattered."
+   ],
+   "lips": [
+    "The difference from the trumpet is pressure: the tuba uses a far greater volume of air, so a player moves much more air with less pressure — and Pokorny did not learn this consciously; it simply felt more natural.",
+    "Consumption: playing loudly in the low register, tuba players have been clocked at about 140 liters of air a minute. Hence the orchestral craft of the breath: mask it or wait for a big percussion or timpani entrance; in soft playing a breath is most noticeable, and by Pokorny's joke, if he starts turning blue or his feet lift off the ground, the ensemble is in the red zone.",
+    "The elders set the measure: Arnold Jacobs had barely more than three liters of air, and toward the end of his career less than a liter and a half, yet the sound just never seems to stop — his breaths were masked so well they cannot be heard. Circular breathing: Sam Pilafian, who played with Empire Brass for many years, is just a master of it, with three liters of air in the cheeks alone; but with the basic technique in place — playing a singing phrase with nuance and dynamics — circular breathing is just icing on the cake."
+   ],
+   "practice": [
+    "Auditions demand a special condition: it takes a lot of effort to get one's playing into fully finished shape for the rigors of an orchestral audition. The excerpt recordings Pokorny initiated, made with Summit Brass musicians, woodwind and string players, raised the standards of these trials, in his words.",
+    "Transcriptions as regular work: listening to music written for flute or clarinet and trying to play it on the tuba, always trying to make the transcription sound better than the original version. Another form is the university tubists' tone marathons: everybody plays a D as long as they can, the audience brings in beer and sandwiches, and one player is left at the end."
+   ],
+   "sound": [
+    "What an audition tests: technique, tone and musicianship; one may play quickly and effortlessly, but if the sound is unpleasant or fails to blend in and support the trombone section, it is a warning sign to the committee. Many excerpts are played with the trombones, the tuba the low voice of the ensemble that must sound like one instrument down there; an unmatched tuba and bass trombone, in Pokorny's description, is canvas being ripped over a loud refrigerator motor.",
+    "The orchestral job of the tuba: the part is not the most important thing going on, and the player lays the foundation for everything above — in essence, wattage production. Intonation: the third of the chord a little lower in agreement with just intonation, the fifth a little higher; with the trombones, chords are tuned not to a well-tempered scale but to a meantone scale. The Brahms chorale episodes are, for him, worth the price of admission.",
+    "Choosing the instrument for the sound: his mainstay is the two York tubas that belonged to Jacobs, bought by the orchestra to keep them in the family, on which everything Jacobs did from 1944 through 1988 was recorded. The F tuba serves high tessitura and a sound close to the woodwinds: the quiet place of A Midsummer Night's Dream; the middle of the Tannhäuser overture, where the trombones drop out and the tuba is left with the low woodwinds, is almost like an ophicleide part. For Dvořák with German trombones he takes the smaller, less aggressive-sounding Czerveny tuba."
+   ],
+   "school": [
+    "Pokorny's teachers were Roger Bobo of the Los Angeles Philharmonic and Tommy Johnson, the Hollywood studio tuba player who, in his words, basically built him from the ground up and really told and showed him what was right and how to get his playing up to the proper level.",
+    "The Donatelli–Jacobs line: Jacobs represented and popularized the type of playing handed to him by his teacher in Philadelphia, Philip Donatelli — he stood on the shoulders of Donatelli, whose recordings with the Philadelphia Orchestra and Stokowski demonstrated the representative sound Jacobs took to so many other tuba players. Of Jacobs himself Pokorny says he must have been some type of extraordinary genius when he came on the scene.",
+    "Bill Bell entered the picture through an obituary in The Instrumentalist, read in Pokorny's first year of college, and the 1973 international tuba symposium at Indiana University, where Harvey Phillips taught. Bell, in Pokorny's words, made the tuba into a musical instrument and encouraged the first generation of serious tubists onto a road of respect and progress. The level of the earlier era was different: standouts like Jacobs were rare, and tuba players generally had to double on string bass — as the Israel Philharmonic job held by Rudolf Levy was defined: some tuba and some string bass."
+   ],
+   "orchestra": [
+    "Teamwork: real learning happens in the trenches, theory differs from practice, and students have to realize that the conductor is always right, even when he is wrong. Being an independent participant is the highest attainment, teamwork always beats individual victory, and being an independent agent in an orchestra does not work. Sometimes just being felt, not even heard, is what being a good orchestra player means.",
+    "The CSO trombone section plays regular Bach trombones plus a set by the German maker Heribert Glassl, slightly more conical; the choice is made by principal Jay Friedman, extremely open to hearing what others say; under rotary trumpets the German trombones come out, and then for Dvořák Pokorny takes the Czerveny. The Vienna Philharmonic has its own set of very special, very unique horns.",
+    "Life on the job: early in his Chicago years his buddy Charlie Vernon would tell him before a concert that Jake was in the hall that night; Pokorny did not want to know such things in advance and asked never to be told again. Tuba solos are rare; the short episode from Gershwin's An American in Paris is unique in its rubato and espressivo qualities, to be played in a jazz style. The American military bands at the Midwest Clinic produce the ultimate tuba sound, played in octaves with absolutely endless supplies of air: everybody spotting everybody else. At the first chamber concert with the trombonists twelve years earlier, two hundred people had to be turned away from the ballroom doors."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "I was pressing the mouthpiece into my lips with too much force, and also using way too much air pressure. I just got off on the wrong foot.",
+    "who": "Pokorny on starting on the trumpet",
+    "where": "original, p. 4"
+   },
+   {
+    "text": "Technique, tone, and musicianship. One may have a great ability to play quickly and effortlessly, but if the sound is unpleasant or doesn't blend in and support the trombone section, then that will be a warning sign to the audition committee to steer clear of that player.",
+    "who": "Pokorny on auditions",
+    "where": "original, p. 2"
+   },
+   {
+    "text": "If you're playing loudly in the low register, tuba players have been clocked at going about 140 liters of air a minute!",
+    "who": "Pokorny on air use",
+    "where": "original, p. 7"
+   },
+   {
+    "text": "Teamwork always wins over the victory of an individual in an orchestra.",
+    "who": "Pokorny",
+    "where": "original, p. 6"
+   }
+  ],
+  "points": {
+   "difficulties": "played the Ride of the Valkyries at every audition for fifteen years without performing it in an orchestra, then brought eight dozen donuts to the first Chicago rehearsal",
+   "lips": "moved from trumpet to tuba to escape excess pressure: the tuba moves far more air with less pressure, up to 140 liters a minute",
+   "practice": "started the Summit series of orchestral excerpt recordings from an idea of his seventy-year-old student, a retired Union Pacific engineer",
+   "sound": "lays the foundation for everything sounding above him: wattage production, thirds a little lower, fifths a little higher, chords tuned to a meantone scale",
+   "school": "was built from the ground up by Tommy Johnson and counts the Donatelli–Jacobs line as the source of the tuba's representative sound"
+  }
+ }
+}

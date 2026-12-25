@@ -1,0 +1,127 @@
+{
+ "id": "volkov",
+ "kind": "interview",
+ "lang": "ru",
+ "year": "2020",
+ "orig": {
+  "file": "volkov.pdf",
+  "pages": 4
+ },
+ "sources": [
+  {
+   "url": "https://snob.ru/entry/198725",
+   "label": {
+    "ru": "snob.ru",
+    "en": "snob.ru"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Григорий Волков: из Московской консерватории — через Германию в Simple Music Ensemble",
+  "short": "Григорий Волков",
+  "author": "Интервью Анастасии Рыжковой, журнал Сноб",
+  "subject": "",
+  "lead": "Валторнист Григорий Волков — об учёбе в ЦМШ и Московской консерватории, трёх непройденных конкурсах к Нойнекер, муштре в Веймаре, продаже валторны и уроках Томаса Мюллера в Берне, после которых он создал Simple Music Ensemble.",
+  "about": [
+   "Интервью журнала Сноб (беседа Анастасии Рыжковой, октябрь 2020 года) с валторнистом Григорием Волковым, основателем Simple Music Ensemble. Валторна появилась в его жизни спонтанно: на отчётном концерте брата-пианиста его поразил квартет валторн, и родители поддержали решение заниматься этим инструментом. Дальше — музыкальная школа, частные уроки у педагога, который работал в Большом театре и преподавал в Центральной музыкальной школе при консерватории, окончание ЦМШ и Московская консерватория. Оркестровая карьера, однако, не увлекла: постоянная работа в оркестре Большого театра, Филармонии или РНО не вдохновляла, и он решил взять академический отпуск и уехать в Германию.",
+   "Германская часть — история настойчивости и срывов. Он учился в консерватории Ростока, разместившейся в средневековом монастыре, трижды поступал к берлинскому профессору Марии-Луизе Нойнекер при конкурсе больше 30 человек на место, каждый раз усложняя программу; по её совету перешёл в Майнц, к её ученице, затем к третьему профессору — солисту Мюнхенской филармонии Йоргу Брюкнеру в Веймаре — и сбежал через две недели из-за муштры: с восьми утра весь курс ежедневно делал одни и те же упражнения. В Майнце он увлёкся вином и подрабатывал в энотеках и антикафе; поездка в Москву за рабочей визой кончилась отказом, валторна была продана, работа — в винотеках Simple Wine и «Хлеб и вино». Выход нашёлся в Швейцарии: стипендия для творческих студентов из России (получена не в первый год), Берн, профессор Томас Мюллер, который дал ему жильё и работу в гараже с ретроавтомобилями; в Берне он провёл три года.",
+   "Вернувшись в Москву по личным причинам, он работал маркетологом в Yamaha, а с Анной Яновой из Камерного оркестра Тарусы собрал команду, которая стала Simple Music Ensemble: первый концерт в «Аптекарском огороде» задал направление — барокко и киномузыка, программы из Джокера, Интерстеллара, Черного зеркала и Молодого папы, концерт из «Властелина колец» на 13 человек на сцене. Аранжировки без готовых нот делает Виктор Мурашев; у коллектива — собственный лофт на 350 человек на Хлебозаводе и камерная «Гостиная #9» с концертами и дегустациями. Сквозной сюжет интервью — столкновение двух педагогических культур: немецкая школа готовит к конкурсу в оркестр, а у Берна Волков получил игру с удовольствием и внутреннюю свободу, с которой строит свой проект."
+  ],
+  "experience": {
+   "difficulties": [
+    "Конкурс к Нойнекер — больше 30 человек на место — Волков не прошёл: он остался в Германии, поступал трижды, каждый раз усложняя программу, пока профессор не заметила его и не посоветовала Майнц, к своей ученице. Третий профессор, Йорг Брюкнер из Мюнхенской филармонии в Веймаре, обернулся солдатской муштрой: с восьми утра каждый день весь курс делал одни и те же упражнения, и Волков ушёл из консерватории через две недели.",
+    "Отказ в рабочей визе застал его в Москве без вакансий в оркестрах: он продал валторну и стал работать в винотеках, в том числе Simple Wine и «Хлеб и вино». Выходом оказалось объявление о стипендии для творческих студентов из России — её присуждают не в первый год заявки, но в Берне профессор Томас Мюллер принял его, дал жильё и работу в гараже с ретроавтомобилями. По его словам, благодаря работе с Мюллером он раскрепостился, стал понимать, чего хочет, и обрёл внутреннюю свободу; страх ошибки на сцене сменился принципом живого концерта — если нужна идеальная музыка, можно включить студийную запись."
+   ],
+   "practice": [
+    "Детство, по его формулировке, потрачено на бесконечные занятия музыкой. В Германии, по его описанию, 90% времени уходит на технику и подготовку конкурсной программы, а веймарская система кончилась муштрой: с восьми утра одни и те же упражнения всем курсом, изо дня в день. Его формула: повторения с умом — да, а просто набор одинаковых упражнений для всех — нет, у всех индивидуальный исполнительский аппарат. Параллельно с основной учёбой он факультативно занимался с разными педагогами по всей Германии, а в Берне у Томаса Мюллера впервые играл с удовольствием и избавился от сурового академизма."
+   ],
+   "school": [
+    "Российская школа в интервью — факт биографии: ЦМШ при консерватории, где с ним занимался педагог из Большого театра, и Московская консерватория. Выбор направления он объясняет тем, что лучшее образование для игры на медных духовых дают в Германии, Австрии и Швейцарии. Немецкая линия — Нойнекер в Берлине, её ученица в Майнце, Брюкнер в Веймаре; цель преподавания по валторне в немецких консерваториях — поступление в оркестр, тогда как Волков хотел свободно играть на валторне, быть счастливым и заниматься творчеством. Европейскую систему он оценивает сравнением: там не заставляют посещать определённые предметы, создают комфортные условия для максимально эффективных занятий по интересам студента, а огромное разнообразие школ и методик даёт свободу выбора педагога — учиться не у одного, а у многих, абсолютная норма."
+   ],
+   "orchestra": [
+    "Играть в оркестре по расписанию и вступать в нужном месте по команде дирижёра ему не хотелось, а в большом оркестре у валторны, по его наблюдению, мало возможностей проявить индивидуальность. Ансамблевый опыт за границей — ансамбль валторн в Германии, духовой квинтет и трио натуральных валторн в Швейцарии. Свой коллектив он собрал вдвоём с Анной Яновой: репетиции, письмо в «Аптекарский огород» с предложением программы — так начался Simple Music Ensemble. В программах — киномузыка, как правило, без готовых нот: аранжировки по памяти делает Виктор Мурашев, человек с абсолютно уникальным даром; принцип коллектива — делать только то, что нравится, и только с тем, с кем хочется."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "В итоге я поступал к ней три раза, каждый раз усложняя программу",
+    "who": "Волков о конкурсе у Нойнекер",
+    "where": "оригинал, стр. 1"
+   },
+   {
+    "text": "Цель преподавания в консерваториях Германии по валторне — поступление в оркестр",
+    "who": "Волков",
+    "where": "оригинал, стр. 2"
+   },
+   {
+    "text": "У нас с детства вбивают, что, если ты взял не ту ноту, это катастрофа. Но если мне нужна идеальная музыка, я могу включить студийную запись",
+    "who": "Волков",
+    "where": "оригинал, стр. 2"
+   },
+   {
+    "text": "К тому же в большом оркестре у валторны мало возможностей проявить свою индивидуальность",
+    "who": "Волков",
+    "where": "оригинал, стр. 3"
+   }
+  ],
+  "points": {
+   "difficulties": "трижды поступал к профессору Нойнекер при конкурсе больше 30 человек на место, после отказа в рабочей визе продал валторну и работал в винотеках, пока не получил стипендию в Берне",
+   "practice": "сбежал из Веймара, где с восьми утра весь курс ежедневно делал одни и те же упражнения: повторения с умом поддерживает, а одинаковый набор упражнений для всех — нет",
+   "school": "сравнивал немецкую систему, где 90% времени уходит на технику и конкурсную программу, со свободой в Берне у Томаса Мюллера, который научил его игре с удовольствием"
+  }
+ },
+ "en": {
+  "title": "Grigory Volkov: from the Moscow Conservatory through Germany to Simple Music Ensemble",
+  "short": "Grigory Volkov",
+  "author": "Interview by Anastasia Ryzhkova, Snob magazine",
+  "subject": "",
+  "lead": "Horn player Grigory Volkov on studying at the Central Music School and the Moscow Conservatory, three failed auditions for Neunecker, the drill in Weimar, selling his horn, and Thomas Muller's lessons in Bern, after which he founded Simple Music Ensemble.",
+  "about": [
+   "An interview for Snob magazine (a conversation with Anastasia Ryzhkova, October 2020) with horn player Grigory Volkov, founder of Simple Music Ensemble. The horn entered his life spontaneously: at his brother-pianist's school recital he was struck by a horn quartet, and his parents supported the decision to take up the instrument. Then came a music school, private lessons with a teacher who played in the Bolshoi Theatre and taught at the Central Music School attached to the conservatory, graduation from the CMS and the Moscow Conservatory. An orchestral career, however, did not attract him: permanent work in the orchestra of the Bolshoi Theatre, the Philharmonic or the RNO did not inspire him, and he decided to take an academic leave and go to Germany.",
+   "The German part is a story of persistence and breakdowns. He studied at the conservatory of Rostock, housed in a medieval monastery, applied three times to the Berlin professor Maria-Luise Neunecker with a contest of over 30 applicants per place, making the program harder each time; on her advice he moved to Mainz, to her pupil, then to a third professor — Munich Philharmonic soloist Jorg Bruckner in Weimar — and ran away after two weeks because of drill: from eight in the morning the whole class did the same exercises every day. In Mainz he took up wine and worked part-time in wine shops and an anti-cafe; a trip to Moscow for a work visa ended in refusal, the horn was sold, and the job was in the wine shops Simple Wine and Khleb i vino. The way out was found in Switzerland: a scholarship for creative students from Russia (awarded not in the first year), Bern, professor Thomas Muller, who gave him housing and work in a garage with vintage cars; he spent three years in Bern.",
+   "Returning to Moscow for personal reasons, he worked as a marketer for Yamaha, and with Anna Yanova of the Tarusa Chamber Orchestra assembled the team that became Simple Music Ensemble: a first concert at the Aptekarsky Ogorod set the direction — baroque and film music, programs from Joker, Interstellar, Black Mirror and The New Pope, a Lord of the Rings concert with 13 players on stage. The arrangements, with no ready-made scores, are made by Viktor Murashev; the ensemble has its own 350-seat loft at Khlebozavod and a chamber Guest Room #9 with concerts and tastings. The through-line of the interview is the clash of two teaching cultures: the German school trains for orchestra auditions, while in Bern Volkov gained playing with pleasure and inner freedom, with which he builds his own project."
+  ],
+  "experience": {
+   "difficulties": [
+    "Volkov did not pass the audition for Neunecker — over 30 applicants per place: he stayed in Germany, applied three times, making the program more difficult each time, until the professor noticed him and recommended Mainz, to her own pupil. The third professor, Jorg Bruckner of the Munich Philharmonic in Weimar, turned out to be soldiers' drill: from eight in the morning the whole class did the same exercises every day, and Volkov left the conservatory after two weeks.",
+    "The refusal of a work visa caught him in Moscow with no orchestral vacancies: he sold his horn and went to work in wine shops, including Simple Wine and Khleb i vino. The way out was an announcement of a scholarship for creative students from Russia — it is granted not in the first year of application, but in Bern professor Thomas Muller took him in, giving housing and work in a garage with vintage cars. In his words, working with Muller freed him up, he began to understand what he wanted and found inner freedom; the fear of a mistake on stage gave way to the principle of the live concert — if he needs perfect music, he can turn on a studio recording."
+   ],
+   "practice": [
+    "His childhood, in his own formulation, was spent on endless practice of music. In Germany, by his description, 90% of the time goes to technique and preparing contest repertoire, and the Weimar system ended in drill: the same exercises for the whole class from eight in the morning, day after day. His formula: repetitions with sense — yes; a mere set of identical exercises for everyone — no, everyone has an individual performing apparatus. Alongside his main studies he took facultative lessons with different teachers across Germany, and in Bern with Thomas Muller he played with pleasure for the first time and shed the severe academism."
+   ],
+   "school": [
+    "The Russian school in the interview is a fact of biography: the Central Music School attached to the conservatory, where a Bolshoi Theatre player taught him, and the Moscow Conservatory. He explains his choice of direction by the claim that the best education for brass playing is given in Germany, Austria and Switzerland. The German line is Neunecker in Berlin, her pupil in Mainz, Bruckner in Weimar; the goal of horn teaching in German conservatories is winning an orchestra job, whereas Volkov wanted to play the horn freely, be happy and do creative work. He assesses the European system by comparison: there students are not forced to attend particular subjects, comfortable conditions are created for maximally effective study in the directions that interest a given student, and the enormous variety of schools and methods gives freedom to choose a teacher — studying not with one but with many is the absolute norm."
+   ],
+   "orchestra": [
+    "He never wanted to simply play in an orchestra by schedule and enter at the right place on the conductor's cue, and in a large orchestra, by his observation, the horn has few chances to show its individuality. His ensemble experience abroad: a horn ensemble in Germany, a wind quintet and a trio of natural horns in Switzerland. He assembled his own ensemble together with Anna Yanova: rehearsals, a letter to the Aptekarsky Ogorod proposing a program — that is how Simple Music Ensemble began. Its programs are film music, as a rule without ready-made scores: the arrangements are made from memory by Viktor Murashev, a man with an absolutely unique gift; the ensemble's principle is to do only what you like and only with those you want."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "In the end I applied to her three times, making the program more difficult each time",
+    "who": "Volkov on his auditions for Neunecker",
+    "where": ""
+   },
+   {
+    "text": "The goal of horn teaching in German conservatories is winning an orchestra job",
+    "who": "Volkov",
+    "where": ""
+   },
+   {
+    "text": "From childhood we are drilled that if you take a wrong note it is a catastrophe. But if I need perfect music, I can turn on a studio recording",
+    "who": "Volkov",
+    "where": ""
+   },
+   {
+    "text": "Besides, in a large orchestra the horn has few chances to show its individuality",
+    "who": "Volkov",
+    "where": ""
+   }
+  ],
+  "points": {
+   "difficulties": "applied three times to professor Neunecker with a contest of over 30 applicants per place, sold his horn after a visa refusal and worked in wine shops until he won a scholarship in Bern",
+   "practice": "ran away from Weimar, where from eight in the morning the whole class did the same exercises daily: he supports repetition with sense, not an identical set of exercises for everyone",
+   "school": "compared the German system, where 90% of time goes to technique and contest repertoire, with the freedom of Bern under Thomas Muller, who taught him to play with pleasure"
+  }
+ }
+}

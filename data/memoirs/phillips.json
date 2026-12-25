@@ -1,0 +1,162 @@
+{
+ "id": "phillips",
+ "kind": "interview",
+ "lang": "en",
+ "year": "1995",
+ "orig": {
+  "file": "phillips.pdf",
+  "pages": 22
+ },
+ "tr": {
+  "file": "phillips-ru.pdf",
+  "pages": 24,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "http://www.bruceduffie.com/phillips.html",
+   "label": {
+    "ru": "www.bruceduffie.com",
+    "en": "www.bruceduffie.com"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Харви Филлипс: возвышая тубу, поднимаем всю пирамиду — интервью Брюса Даффи",
+  "short": "Харви Филлипс",
+  "author": "Брюс Даффи",
+  "subject": "Харви Филлипс",
+  "lead": "Большое интервью с тубистом Харви Филлипсом: сын миссурийских фермеров и цирковой музыкант, заказавший более ста двадцати сочинений для тубы, учредитель T.U.B.A. и Тубакристмаса — о рынке тубистов 1940-х, амбушюре, занятиях и педагогике, в которой время делает великого артиста.",
+  "about": [
+   "Тубист Харви Филлипс беседует с Брюсом Даффи; запись сделана в Чикаго 24 апреля 1995 года. Собеседник называет его главной причиной ренессанса тубы: Филлипс заказал более ста двадцати сочинений, а всего его стараниями создано свыше шестисот; он учредил T.U.B.A., Тубакристмас и Октубафест, был членом-основателем Нью-Йоркского квинтета медных — первого профессионального квинтета — и многолетним профессором Университета Индианы. Биографическая канва: сын миссурийских фермеров, младший из десяти детей, сузафон в школе с 1942 года, цирковые оркестры до 1950-го, занятия у Уильяма Белла и четырёхлетняя стипендия в Джульярде, два года в армейском полевом оркестре, нью-йоркские оркестры, вице-президентство в Новоанглийской консерватории и Индиана после ухода Белла на пенсию.",
+   "Главное в разговоре — философия дела. Тубист-одиночка делал литературу: композиторам он ничего не навязывал, платил за сочинения из своего кармана и ни разу не был отвергнут; после задания Персикетти начал разыскивать аранжировщиков и заказывать музыку, и через два года около трети дохода шло от записи с тубой. Он же объяснял деканам, что факультетская туба превращает преподавателей меди в артистов в резиденции. О рынке тубистов его юности — история безвентильной древности, отсутствия американских профессиональных туб 1930–1950 годов и покупки инструмента до у вдов умерших тубистов.",
+   "Ядро текста — педагогические формулы Филлипса. Я учу выживанию, а музыка — часть его; музыкальность ограничена способностью слышать высоту, качество звука и краски, интонацию, ритм, слитность и баланс — так что это игра ушей. Талант не делает великого артиста — время делает; он видел менее одарённых, но преданных делу, превосходивших ленивых талантов. Первокурсникам он говорит, что самим фактом прихода в школу они взяли на себя обязательство жизни в музыке, и предостерегает от близорукости: студенты зубрят оркестровые фрагменты вместо того, чтобы заниматься музыкой.",
+   "Много в беседе бытовой конкретики: амбушюр держать в форме — борьба, и иным утром надо вставать очень рано ради часа занятий; Бах-сюиты на тубе и круговое дыхание; пение как основа звука — губа вместо голосовой связки; для американской истории инструмента — духовые оркестры первых тридцати лет века, студенческие модели, из-за которых детей обвиняли в отсутствии таланта, и книга Пистона, навредившая тубе среди композиторов. Для сайта это американский зеркальный аналог линии, где инструментальную школу строит педагог: у Филлипса это Белл — квинтет — Индиана."
+  ],
+  "experience": {
+   "difficulties": [
+    "Трудность — рынок. В 1940-е негде было купить профессиональную тубу: с 1930 по 1950 год ни один американский производитель не делал профессиональных туб, и с Беллом они следили в союзе музыкантов за смертями оркестровых тубистов, выжидая приличные тридцать секунд и звоня вдове, есть ли тубы; в 1949 году по счастливой случайности ему досталась туба 1920 года. Устроиться тоже было трудно: на каждой работе, где нужен был тубист, он уже был — как в автобусе, где все места заняты. Требование Белла на первом уроке — обзавестись тубой до для профессионального тубиста в Нью-Йорке — обернулось поездкой из цирка по телеграмме, жизнью в его студии и стипендией Джульярда.",
+    "Трудность — репертуар: из тубной музыки в те годы было почти одно тривиальное — Помпозное соло, Бомбасто, В пещере горного короля. После задания Персикетти заняться тубной музыкой самому он начал разыскивать аранжировщиков и заказывать сочинения; одной беседы с Манни Альбамом в клубе хватило, чтобы тот начал писать тубу во всё и нанимать Филлипса, а через два года около трети дохода шло от записи с тубой. Ни разу, по его словам, композитор его не отверг.",
+    "Трудность — Новоанглийская консерватория: в первый же рабочий день, изучив книги, он обнаружил, что школа на мели, без эндаумента и без сборов за всю столетнюю историю. Что делал: значки с надписью Спасите Новоанглийскую консерваторию, кампанию по сбору средств, четыре года ежедневных перелётов Нью-Йорк—Бостон с сохранением записей и концертов. Результат: собрано больше шести миллионов долларов, консерватория спасена от банкротства; попечитель Шервин Бэджер назвал вручённую ему почётную докторскую первым и последним случаем, когда степень дали подавшему в отставку."
+   ],
+   "lips": [
+    "Амбушюр в форме держать трудно: на вопрос, хватает ли времени заниматься и держать амбушюр в форме, он отвечает, что это борьба и за неё приходится сражаться, и иным утром вставать очень рано, чтобы успеть свой час-другой занятий до того, как навалится всё остальное. При переходе на эуфониум некоторые музыканты заказывают себе специальные мундштуки, чтобы не отказываться от привычных краёв: лишь более мелкая чашка — и диапазон со звуком сохраняются.",
+    "Пение как основа звука: у голоса вибрирует часть анатомии, у тубы и других медных то же — губа; мы просто заменяем губой голосовую связку, и когда написано кантабиле, мы именно это и делаем — поём. В Бах-сюитах для виолончели без кругового дыхания приходится слишком много пропускать и дышать слишком часто, так что учишься взять фразу, слегка замедлить её, а другую чуть протянуть — чтобы в обоих случаях хватило воздуха. Предельная усталость тоже описана: в маминой церкви он играл для прихожан все её любимые гимны, пока не сломался и больше не мог играть."
+   ],
+   "practice": [
+    "Занятия втискиваются в раннее утро — час-другой до того, как навалится всё остальное. К Карнеги-холлу 1975 года — пять сольных концертов за девять дней, тридцать девять сочинений и восемнадцать мировых премьер — он провёл шестьдесят семь часов репетиций; часть была в Бостоне, а часть начиналась в два часа ночи, потому что это было единственное время, когда можно было достать музыкантов. Большую часть времени он занимается с закрытыми глазами — разве что новое сочинение, которое надо изучить и выучить.",
+    "Против зубрёжки: студенты так отчаянно хотят карьеру в симфоническом оркестре, что уходят в класс и зубрят оркестровые фрагменты — они не идут в класс, чтобы заниматься музыкой. Метод ансамблевого слушания: остановить ансамбль и спросить тромбониста, что у валторны в следующем такте, — он в беде, если не может ответить; так это слушание — ты слышишь, ты слушаешь, ты усваиваешь, ты отвечаешь. Из Бах-сюит первые четыре особенно доступны, и первая часть каждой из них очень требовательна."
+   ],
+   "sound": [
+    "Туба для него — тёплое одеяло, великий и очень мелодичный звук; туба — фундамент всего звучания, и мы должны думать о себе так. Его формула: если туба — основание музыкальной пирамиды, то, возвышая тубу, мы поднимаем всю пирамиду. Против названия ум-па он возражает: на самом деле мы — ум, а валторны — па, и Быдинло из Картинок с выставки публика слушает как красивый валторновый звук. Туба до покрывает больше половины клавиатуры фортепиано по диапазону.",
+    "Тонкая работа с высотой: тончайшая поправка высоты — это не изменение высоты, а изменение краски — добавить в звук чуть больше верхов или чуть больше низов, чтобы повлиять на фразу. Оркестры сегодня переходят ко всё большим и большим тубам, потому что думают, что нужен больший звук; бас-тромбон вырос с раструба восемь-девять дюймов до шестнадцати. Большая часть игры в симфоническом оркестре — камерная музыка: в Первой симфонии Малера трио контрабаса, фагота и тубы сидит в двадцати пяти футах друг от друга и должно слиться."
+   ],
+   "school": [
+    "Учителем был Уильям Белл, туба Нью-Йоркского филармонического: у него в Джульярде было всего три студента; в 1961 году Белла пригласили профессором тубы в Университет Индианы — к тому времени там были Фаркаш, Старкер, Гингольд и Примроуз, — а в 1971-м его сменил Филлипс, по рекомендации Белла после его ухода на пенсию; к 1979 году Филлипс стал заслуженным профессором. В 1960 году во всех США было лишь одно место полной занятости для преподавателя тубы — Рекс Коннор в Кентукки; остальных учили у тромбонистов.",
+    "Педагогические формулы: я учу выживанию, а музыка — часть его; ни один музыкант не продвинется в музыке дальше своей способности слышать высоту, качество звука и краски, интонацию, ритм, слитность и баланс — это игра ушей. Талант не делает великого артиста — время делает; сколько бы таланта ни было, если его не применять, мог бы его и не иметь. Первокурсникам он говорит, что самим фактом прихода в школу они взяли на себя обязательство жизни в музыке; музыка — искусство делиться, и близоруких студентов он растить не хочет. Старшая гвардия в его рассказе — Огаст Хеллеберг, первый тубист Чикагского симфонического и концертмейстер туб оркестра Сузы, конструктор почти каждой американской тубы с 1900 года и до тридцатых, а также Фред Гейб, Фред Пфафф и Белл — исполин-музыкант."
+   ],
+   "orchestra": [
+    "Оркестровая и цирковая бытность: в цирке Ринглинг-Барнум-энд-Бейли под Мерлом Эвансом он научился играть множество видов музыки для сопровождения разных номеров, а в первый год посетил все штаты Союза. Первые тридцать лет века принадлежали духовому оркестру — оркестры Сузы, Прайора, Крила и Конвея, — но звук в кино 1928 года выбросил театральные оркестры на улицу, болезнь Сузы и крах 1929 года разрушили дело; по программе аренды родители могли снять трубу за пять центов в неделю, и иногда детей обвиняли в отсутствии таланта, когда дело было в инструменте.",
+    "О Чикаго он говорит, что сорок четыре года там были избалованы Арнольдом Джейкобсом, у которого есть великий ученик Джин Покорни; звёздами нового поколения он называет Покорни, Роджера Бобо, Дэна Пёрантони и Сэма Пилафиана. Камерная суть оркестра: большая часть игры в симфоническом оркестре — камерная музыка, а Блудный сын и Пятая симфония Прокофьева — самое близкое к концерту для тубы из всего, что тот написал. Художественная атмосфера, которую рождает великое исполнение великой музыки — Картинки с выставки или Концерт для оркестра Бартока у Чикагского, Кливлендского, Нью-Йоркского филармонического или Берлинского, — мощная сила."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Это борьба; за это приходится сражаться. Иные утра мне приходится вставать очень рано, чтобы успеть свой час-другой до того, как на меня навалится всё остальное.",
+    "who": "Филлипс об амбушюре и занятиях",
+    "where": "перевод, стр. 10"
+   },
+   {
+    "text": "Талант не делает великого артиста. Время делает великого артиста, и сколько бы у тебя ни было таланта, если ты его не применяешь, мог бы его и не иметь",
+    "who": "Филлипс",
+    "where": "перевод, стр. 10"
+   },
+   {
+    "text": "Мы выжидали приличные тридцать секунд и звонили вдове, есть ли тубы",
+    "who": "Филлипс о покупке тубы в 1940-е",
+    "where": "перевод, стр. 18"
+   },
+   {
+    "text": "Если вы хотите лучшую музыку для тубы, вы сами должны что-то с этим сделать!",
+    "who": "Персикетти — Филлипсу",
+    "where": "перевод, стр. 13"
+   }
+  ],
+  "points": {
+   "difficulties": "в 1940-е покупал тубу по звонкам вдовам умерших оркестровых тубистов: профессиональных американских туб с 1930 по 1950 год не делали, а все тубные места были заняты",
+   "lips": "держит амбушюр в форме ранними подъёмами — борьба за час-другой занятий, — а кантабиле на тубе поёт губой вместо голосовой связки",
+   "practice": "к пяти концертам в Карнеги-холле за девять дней провёл шестьдесят семь часов репетиций, часть — с двух часов ночи, когда только и можно было достать музыкантов",
+   "sound": "считает тубу фундаментом: возвышая её, поднимаем всю пирамиду; тончайшая поправка высоты — это изменение краски, а не высоты",
+   "school": "учит выживанию, а музыка — часть его; талант не делает великого артиста — время делает, если его применять"
+  }
+ },
+ "en": {
+  "title": "Harvey Phillips: elevating the tuba raises the whole pyramid — an interview by Bruce Duffie",
+  "short": "Harvey Phillips",
+  "author": "Bruce Duffie",
+  "subject": "Harvey Phillips",
+  "lead": "A long interview with tubist Harvey Phillips: a Missouri farm boy and circus musician who commissioned over 120 works for the tuba and founded T.U.B.A. and Tubachristmas — on the tuba market of the 1940s, the embouchure, practice and the pedagogy in which time makes the great artist.",
+  "about": [
+   "Tubist Harvey Phillips talks with Bruce Duffie; the recording was made in Chicago on April 24, 1995. The interviewer calls him the main reason for the tuba renaissance: Phillips commissioned over a hundred and twenty works, and more than six hundred were created through his efforts; he founded T.U.B.A., Tubachristmas and Octubafest, was a founding member of the New York Brass Quintet, the first professional quintet, and a longtime professor at Indiana University. The biographical frame: a Missouri farm boy, the youngest of ten children, a sousaphone at school from 1942, circus bands until 1950, studies with William Bell and a four-year Juilliard scholarship, two years in an Army field band, New York orchestras, the vice presidency at the New England Conservatory and Indiana after Bell retired.",
+   "The heart of the conversation is the philosophy of the cause. A lone tubist built the literature: he never imposed anything on composers, paid for commissions out of his own pocket and was never rebuffed; after Persichetti's charge he began seeking out arrangers and commissioning music, and within two years about a third of his income came from recording with the tuba. To deans he argued that a faculty tuba turns the brass teachers into artists-in-residence. Of the tuba market of his youth he tells the story of valveless antiquity, of the absence of American professional tubas from 1930 through 1950, and of buying a C tuba from the widows of orchestral tuba players.",
+   "The core of the text is Phillips's teaching formulas. I teach survival, and music is a part of it; musicianship is limited by the ability to hear pitch, quality of sound and color, intonation, rhythm, blend and balance — so it is an ears game. Talent does not make a great artist — time does; he has seen less gifted but committed players surpass lazy talents. He tells freshmen that by the very fact of coming to school they have taken on a commitment to a life in music, and he warns against myopia: students drill orchestral excerpts instead of practicing music.",
+   "There is much everyday detail: keeping the embouchure in shape is a struggle, with very early mornings for an hour of practice; the Bach suites on tuba and circular breathing; singing as the basis of sound — the lip in place of the vocal cord; for the history of the instrument — the band era of the century's first thirty years, student models because of which children were blamed for having no talent, and Walter Piston's book, which did the tuba harm among composers. For the site this is the American mirror of the line in which a pedagogue builds an instrumental school: for Phillips it is Bell — quintet — Indiana."
+  ],
+  "experience": {
+   "difficulties": [
+    "The difficulty was the market. In the 1940s there was nowhere to buy a professional tuba: from 1930 through 1950 no American manufacturer made professional tubas, and he and Bell watched the musicians' union for deaths of orchestral tuba players, waiting a decent thirty seconds and calling the widow to ask whether there were tubas; in 1949, by lucky chance, a 1920 instrument came his way. Finding work was hard too: every job that needed a tuba already had one — like getting on a bus where all the seats are taken. Bell's demand at the first lesson — that a professional tubist in New York must get himself a C tuba — turned into a trip from the circus on a telegram, life in Bell's studio and a Juilliard scholarship.",
+    "The difficulty was the repertoire: of tuba music there was almost nothing but the trite kind — Solo Pomposo, Bombasto, Hall of the Mountain King. After Persichetti's charge to do something about tuba music himself he began seeking out arrangers and commissioning works; a single conversation with Manny Albam at a club was enough for the arranger to start writing tuba into everything and hiring Phillips, and within two years about a third of his income came from recording with the tuba. Not once, in his words, was he rebuffed by a composer.",
+    "The difficulty was the New England Conservatory: on his first working day, studying the books, he found the school broke — no endowment, no fund drive in its hundred-year history. What he did: buttons reading Save the New England Conservatory, a fundraising campaign, four years of daily flights between New York and Boston while keeping his recording and concert schedule. The result: over six million dollars raised, the school saved from bankruptcy; trustee Sherwin Badger called the honorary doctorate conferred on him the first and last case of a degree given to someone who had resigned."
+   ],
+   "lips": [
+    "Keeping the embouchure in shape is hard: asked whether he finds time to practice and keep the embouchure in shape, he answers that it is a struggle he has to fight for, getting up very early some mornings to fit in his hour or two of practice before everything else falls in on him. When players move to the euphonium, some have special mouthpieces made so as not to give up the familiar rim: only a shallower cup — and the range and the sound are preserved.",
+    "Singing is the basis of sound: with the voice, a part of the anatomy vibrates; with the tuba and other brass it is the same — the lip. We simply substitute the lip for the vocal cord, and when it says cantabile, that is exactly what we do — we sing. In the Bach cello suites, without circular breathing one has to leave too much out and breathe too often, so one learns to take a phrase with a slight slowing and to stretch another a little — enough air in both instances. Extreme fatigue is described too: in his mother's church he played all her favorite hymns for the congregation until he broke down and could not play anymore."
+   ],
+   "practice": [
+    "Practice is squeezed into the early morning — an hour or two before everything else falls in. For Carnegie Hall in 1975 — five recitals in nine days, thirty-nine works and eighteen world premieres — he did sixty-seven hours of rehearsals; some were in Boston, and some started at two o'clock in the morning, because that was the only time he could get the players. He practices most of the time with his eyes closed — unless it is a new work that has to be studied and learned.",
+    "Against drilling: students want a symphony orchestra career so desperately that they go into a practice room and practice excerpts — they do not go in to practice music. His ensemble-listening method: stop the ensemble and ask the trombone player what the horn has in the next measure — he is in trouble if he cannot answer; that is listening — you hear, you listen, you assimilate, you respond. Of the Bach suites the first four are especially accessible, and the first movement of each is very demanding."
+   ],
+   "sound": [
+    "The tuba for him is a warm blanket, a great and very melodious sound; the tuba is the foundation of the whole sound, and we must think of ourselves that way. His formula: if the tuba is at the bottom of the musical pyramid, elevating the tuba raises the entire pyramid. To the word oom-pah he objects: we are really the ooms, the horns are the pahs, and the Bydlo from Pictures at an Exhibition is heard by audiences as a beautiful horn sound. The C tuba covers more than half the piano keyboard in range.",
+    "Fine work with pitch: the most subtle adjustment of pitch is not a change of pitch but a change of color — put a little more highs or a little more lows into the sound to influence the phrase. Orchestras today are going to larger and larger tubas because they think they need a bigger sound; the bass trombone has grown from an eight- or nine-inch bell to sixteen. Most of the playing in a symphony orchestra is chamber music: in the Mahler First the little trio of contrabass, bassoon and tuba sits twenty-five feet apart and has to blend."
+   ],
+   "school": [
+    "His teacher was William Bell, tuba of the New York Philharmonic: at Juilliard Bell had only three students; in 1961 he was invited to be professor of tuba at Indiana University — by then Farkas, Starker, Gingold and Primrose were on the faculty — and in 1971 Phillips succeeded him, on Bell's recommendation after his retirement; by 1979 Phillips was a distinguished professor. In 1960 there had been only one full-time teaching position for tuba in the entire United States — Rex Connor at Kentucky; everyone else studied with trombonists.",
+    "His teaching formulas: I teach survival, and music is a part of it; no musician advances in music beyond his ability to hear pitch, quality of sound and color, intonation, rhythm, blend and balance — it is an ears game. Talent does not make a great artist — time does; no matter how much talent you have, if you do not apply it, you might as well not have it. He tells freshmen that by the very fact of being there they have taken on a commitment to a life in music; music is a sharing art, and he does not want to raise myopic students. The old guard of his story is August Helleberg, the first tubist of the Chicago Symphony and principal tuba of the Sousa Band, designer of almost every American tuba from 1900 into the thirties, and also Fred Geib, Fred Pfaff and Bell, a giant musician."
+   ],
+   "orchestra": [
+    "His orchestral and circus life: in the Ringling Brothers and Barnum and Bailey Circus under Merle Evans he learned to play the many kinds of music accompanying the different acts, and in his first year visited every state in the Union. The first thirty years of the century belonged to the band — the Sousa, Pryor, Kryl and Conway Bands — but sound on film in 1928 threw the theater orchestras out on the street, Sousa's illness and the crash of 1929 ruined the business; under the rental program parents could rent a trumpet for a nickel a week, and sometimes children were blamed for having no talent when it was the instrument.",
+    "Of Chicago he says it was spoiled for forty-four years with Arnold Jacobs, who has a great disciple in Gene Pokorny; the stars of the new generation he names as Pokorny, Roger Bobo, Dan Parantoni and Sam Pilafian. The chamber essence of the orchestra: most of the playing in a symphony orchestra is chamber music, and Prokofiev's Prodigal Son and Fifth Symphony are the closest thing to a tuba concerto he ever wrote. The artistic atmosphere generated by a great performance of great music — Pictures at an Exhibition or the Bartok Concerto for Orchestra by the Chicago, Cleveland, New York or Berlin orchestras — is a powerful force."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "That's a struggle; I have to fight for that. I have to get up very early some mornings to make sure I get my hour or two hours in before all the other things fall in on me.",
+    "who": "Harvey Phillips on the embouchure and practice",
+    "where": "original, p. 9"
+   },
+   {
+    "text": "Talent does not make a great artist. Time makes a great artist, and no matter how much talent you have, if you don't apply it, you might as well not have it.",
+    "who": "Harvey Phillips",
+    "where": "original, p. 10"
+   },
+   {
+    "text": "We'd wait a respectable thirty seconds and call the widow to see if there were tubas.",
+    "who": "Harvey Phillips on buying a tuba in the 1940s",
+    "where": "original, p. 17"
+   },
+   {
+    "text": "If you want better music to play on the tuba, you have to do something about it!",
+    "who": "Vincent Persichetti to Harvey Phillips",
+    "where": "original, p. 13"
+   }
+  ],
+  "points": {
+   "difficulties": "in the 1940s bought tubas by calling the widows of dead orchestral players: no American professional tubas were made from 1930 through 1950, and every tuba chair was taken",
+   "lips": "keeps the embouchure in shape with early risings — a struggle for an hour or two of practice — and sings cantabile on the tuba with the lip in place of the vocal cord",
+   "practice": "before five Carnegie recitals in nine days he logged sixty-seven hours of rehearsals, some starting at two in the morning, the only time he could get players",
+   "sound": "holds the tuba as the foundation: elevate it and the whole pyramid rises; the finest adjustment of pitch is a change of color, not of pitch",
+   "school": "teaches survival, and music is part of it; talent does not make a great artist — time does, if it is applied"
+  }
+ }
+}

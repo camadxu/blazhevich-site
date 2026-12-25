@@ -1,0 +1,379 @@
+{
+ "title": {
+  "ru": "Мемуары и интервью",
+  "en": "Memoirs and interviews"
+ },
+ "eyebrow": {
+  "ru": "Медники о своём пути: губы, занятия, звук, трудности",
+  "en": "Brass players on their path: lips, practice, sound, hardships"
+ },
+ "lead": {
+  "ru": "Воспоминания, интервью и очерки тромбонистов, тубистов, валторнистов, трубачей и дирижёров — от класса Блажевича и Щербинина в Москве до оркестрантов Америки и Европы. К каждому тексту — разбор: о чём он, опыт музыканта по темам и дословные цитаты; рядом открываются файлы оригинала и русского перевода.",
+  "en": "Memoirs, interviews and essays by trombonists, tuba players, horn players, trumpeters and conductors — from the classes of Blazhevich and Shcherbinin in Moscow to orchestral players in America and Europe. Each text comes with a detailed commentary: what it is about, the player’s experience by theme and verbatim quotes, with the original and the Russian translation alongside."
+ },
+ "rights": {
+  "ru": "Тексты собраны из открытых источников; права принадлежат авторам, издателям и наследникам. Материалы размещены для изучения школы и снимаются по требованию правообладателя.",
+  "en": "The texts were collected from public sources; copyright remains with the authors, publishers and heirs. The files are hosted for the study of the school and are removed at the rights holder’s request."
+ },
+ "themes": [
+  {
+   "id": "difficulties",
+   "ru": {
+    "title": "Трудности и как с ними справлялись",
+    "text": [
+     "Прослушивания и конкурсы, войны и эвакуация, болезни и травмы губ, конфликты в оркестре и в классе. Авторы текстов рассказывают, что с ними случилось, что именно они сделали и чем это кончилось.",
+     "Тимофей Докшицер — как потерял звук после недели многочасовых занятий по «колёсам» Щербинина и месяц возвращал форму без инструмента. Алексей Лебедев — как вернулся к музыке после тяжёлого ранения на фронте и в 1945 году играл в сводном духовом оркестре на Параде Победы. Арнольд Джейкобс — как ушёл из Чикагского симфонического из-за глаукомы. Алексей Левашкин — как после провала читки у Кондрашина собрал собственную коллекцию оркестровых трудностей и в 1984 году по ней выиграл конкурс в Госоркестр."
+    ]
+   },
+   "en": {
+    "title": "Hardships and how they coped",
+    "text": [
+     "Auditions and competitions, wars and evacuation, illness and damaged lips, conflicts in the orchestra and in the class. The authors tell what happened to them, what exactly they did and how it ended.",
+     "Timofey Dokshizer — how he lost his sound after a week of Shcherbinin’s hour-long “wheels” and rebuilt his form over a month away from the instrument. Alexey Lebedev — how he returned to music after a severe wound at the front and in 1945 played in the combined wind orchestra at the Victory Parade. Arnold Jacobs — how he left the Chicago Symphony because of glaucoma. Alexey Levashkin — how, after failing a sight-reading for Kondrashin, he built his own collection of orchestral difficulties and won the State Orchestra competition with it in 1984."
+    ]
+   },
+   "order": [
+    "dokshizer",
+    "levashkin-lebedev",
+    "levashkin-memoirs",
+    "levashkin-grigoriev",
+    "clarke",
+    "kleinhammer",
+    "jacobs-lecture",
+    "pokorny",
+    "lobikov",
+    "burns",
+    "friedman",
+    "farkas"
+   ],
+   "skip": [
+    "bso1986",
+    "chicago-brass",
+    "yeo-bso-perspective",
+    "gilev",
+    "levashkin-gosorkestr",
+    "levashkin-macheho",
+    "bio-damm"
+   ]
+  },
+  {
+   "id": "lips",
+   "ru": {
+    "title": "Подготовка губ, амбушюр и дыхание",
+    "text": [
+     "Разминка и восстановление, постановка мундштука, дыхание и здоровье. Здесь рядом стоят школа Отто Ланже 1890 года, советы Щербинина его ученикам, метод Джейкобса и повседневные привычки оркестрантов.",
+     "Ланге ставит мундштук двумя третями на верхнюю губу и одной третью на нижнюю и требует дышать уголками рта. Щербинин советует Докшицеру бросить многочасовые «колёса», отнявшие у того звук. Джейкобс почти никогда не винит амбушюр: по его словам, его губит голод по объёму воздуха при избытке давления, а лечит более плотное, а не более сильное выдувание. Уильям Белл не разогревался вовсе, а Чарльз Вернон играл на сцене Карнеги-холла тетрадь разминки, составленную из уроков Джейкобса и Кляйнхаммера."
+    ]
+   },
+   "en": {
+    "title": "Lips, embouchure and breathing",
+    "text": [
+     "Warm-up and recovery, placing the mouthpiece, breathing and health. Otto Langey’s school of 1890 stands beside Shcherbinin’s advice to his pupils, Jacobs’s method and the everyday habits of orchestral players.",
+     "Langey places two thirds of the mouthpiece on the upper lip and one third on the lower and has the player breathe through the corners of the mouth. Shcherbinin advised Dokshizer to drop the hour-long “wheels” that cost him his sound. Jacobs almost never blames the embouchure: by his account it is starved of air volume under excess pressure, and the cure is a denser, not a stronger, flow. William Bell never warmed up, while Charles Vernon played his routine book from his lessons with Jacobs and Kleinhammer on the stage of Carnegie Hall."
+    ]
+   },
+   "order": [
+    "dokshizer",
+    "levashkin-anichkin",
+    "prokopov-life",
+    "kleinhammer",
+    "jacobs-lecture",
+    "russo",
+    "vernon",
+    "clarke",
+    "langey",
+    "levashkin-bell",
+    "friedman",
+    "schwendener"
+   ]
+  },
+  {
+   "id": "practice",
+   "ru": {
+    "title": "Занятия: распорядок и упражнения",
+    "text": [
+     "Распорядок, упражнения и самоконтроль: сколько занимались, что именно и в каком порядке.",
+     "В класс Щербинина нельзя было прийти с невыученными нотами: педагог работает над формой и фразами, а ноты ученик выучивает сам. Герберт Кларк шесть недель добивался одиннадцатого упражнения Арбана в одно дыхание и занимался по десять минут, давая крови течь в губах. Уильям Белл нормировал тот же Арбан — десять страниц в неделю, но идеальных. По Джейкобсу, дома ты солист: шестьдесят процентов времени — интерпретация, сорок — дриллы. Вячеслав Прокопов занимался без выходных и праздников, а партию к завтрашнему спектаклю просматривал накануне."
+    ]
+   },
+   "en": {
+    "title": "Practice: routine and exercises",
+    "text": [
+     "Routine, exercises and self-control: how much they practised, what exactly and in what order.",
+     "No one could come to Shcherbinin’s class with unlearned notes: the teacher works on form and phrasing, and the pupil learns the notes alone. Herbert Clarke spent six weeks perfecting the eleventh Arban exercise in one breath and practised ten minutes at a time, letting the blood flow back into his lips. William Bell set the Arban as the Bible — ten pages a week, devilishly perfect. For Jacobs, at home you are the soloist: sixty percent of the time for interpretation, forty for drills. Vyacheslav Prokopov practised with no days off or holidays and went through the next day’s part in advance."
+    ]
+   },
+   "order": [
+    "scherbinin",
+    "dokshizer",
+    "levashkin-anichkin",
+    "levashkin-memoirs",
+    "levashkin-grigoriev",
+    "prokopov-life",
+    "kleinhammer",
+    "bobo",
+    "vernon",
+    "clarke",
+    "levashkin-bell",
+    "jacobs-lecture"
+   ],
+   "skip": [
+    "jacobs-radio",
+    "bio-kotas",
+    "m-buyanovsky",
+    "v-buyanovsky",
+    "pokorny"
+   ]
+  },
+  {
+   "id": "sound",
+   "ru": {
+    "title": "Мощный звук: как его строили",
+    "text": [
+     "Сила, объём и проекция — и споры о том, каким должен быть звук медного инструмента.",
+     "Тимофей Докшицер считает крикливое фортиссимо признаком отсутствия мастерства: громкость должна оставлять резерв до максимальной черты, а объёмность набирается гласными. Левашкин приводит характеристику Зейналова: Алексей Лебедев — виртуоз с насыщенным мощным тембром, владевший и мелкой техникой, и кантиленой. Чикагские тромбонисты описывают свой звук как живой — много воздуха идёт через инструмент, и в нём много стержня, — и вспоминают дисциплину Херсета: ровно столько громкости, чтобы быть услышанным. Джейкобс отводит песне восемьдесят пять процентов, воздуху — пятнадцать; Мишель Лаплас передаёт другой идеал — тонкий светлый тон и острый удар, а большому звуку — приговор эпохи как дурному вкусу."
+    ]
+   },
+   "en": {
+    "title": "A powerful sound: how it was built",
+    "text": [
+     "Power, volume and projection — and the argument over what the sound of a brass instrument should be.",
+     "Timofey Dokshizer called a screaming fortissimo the mark of no mastery: volume must keep a reserve, and fullness comes from the vowels. Levashkin quotes Zeinalov: Alexey Lebedev — a virtuoso with a rich, powerful timbre, in full command of both fine technique and cantilena. The Chicago trombonists describe their sound as alive — much air goes through the instrument, and there is much core in it — and recall Herseth’s discipline: exactly as much loudness as it takes to be heard. Jacobs gives eighty-five percent to song and fifteen to air; Michel Laplace formulates the opposite ideal, a thin bright tone with a sharp attack, and passes on his era’s verdict of the big sound as bad taste."
+    ]
+   },
+   "order": [
+    "dokshizer",
+    "levashkin-lebedev",
+    "levashkin-anichkin",
+    "prokopov-life",
+    "levashkin-bell",
+    "kleinhammer",
+    "chicago-brass",
+    "friedman",
+    "jacobs-lecture",
+    "schwendener",
+    "v-buyanovsky",
+    "laplace"
+   ],
+   "skip": [
+    "levashkin-capella-trombones",
+    "bso1986",
+    "double-valve",
+    "brown",
+    "gilev",
+    "langey",
+    "bio-tuckwell",
+    "yeo-two-orchestras"
+   ]
+  },
+  {
+   "id": "school",
+   "ru": {
+    "title": "Блажевич — Щербинин — Московская школа",
+    "text": [
+     "Линия, с которой начался этот сайт. Владислав Блажевич вёл класс тромбона Московской консерватории; у него учились Владимир Щербинин (1924–1930), Борис Григорьев (с 1926 года), тубист Сергей Лещинский (1926–1931) и Клавдия Морейнис. Следующие звенья — Щербинин, солист Большого театра и профессор консерватории, в тромбонном классе которого занимался и тубист Алексей Лебедев, и Григорьев, воспитавший в Гнесинском институте тубистов Михаила Аничкина, Владимира Досадина и Алексея Левашкина (1944–1978).",
+     "Дальше — классы, с которыми её можно сравнить: ученики Докшицера в Гнесинском институте, чикагская линия Херсет — Джейкобс — Кляйнхаммер, ленинградская школа валторны Буяновских, французская школа от Арбана до Мориса Андре."
+    ]
+   },
+   "en": {
+    "title": "Blazhevich, Shcherbinin and the Moscow school",
+    "text": [
+     "The line this site began with. Vladislav Blazhevich ran the trombone class of the Moscow Conservatory; among his pupils were Vladimir Shcherbinin (1924–1930), Boris Grigoriev (from 1926), the tuba player Sergey Leshchinsky (1926–1931) and Klavdia Moreinis. The next links are Shcherbinin, soloist of the Bolshoi Theatre and professor of the Conservatory, in whose trombone class the tuba player Alexey Lebedev also studied, and Grigoriev, who from 1944 to 1978 raised the tuba players Mikhail Anichkin, Vladimir Dosadin and Alexey Levashkin at the Gnessin Institute.",
+     "Then the classes it can be compared with: Dokshizer’s students at the Gnessin Institute, the Chicago line of Herseth — Jacobs — Kleinhammer, the Leningrad horn school of the Buyanovskys and the French school from Arban to Maurice André."
+    ]
+   },
+   "order": [
+    "scherbinin",
+    "leshchinsky",
+    "levashkin-grigoriev",
+    "levashkin-anichkin",
+    "levashkin-memoirs",
+    "levashkin-lebedev",
+    "levashkin-gosorkestr",
+    "dokshizer",
+    "prokopov-life",
+    "prokopov-dokshizer90",
+    "levashkin-macheho",
+    "levashkin-bell"
+   ],
+   "skip": [
+    "double-valve",
+    "brown",
+    "gilev",
+    "gergiev-vandenko"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "moscow",
+   "ru": {
+    "title": "Москва: Блажевич, Щербинин и их класс",
+    "text": [
+     "Пять текстов Алексея Левашкина: Владимир Щербинин и его ученики, Борис Григорьев, тубисты Сергей Лещинский, Алексей Лебедев и Михаил Аничкин."
+    ]
+   },
+   "en": {
+    "title": "Moscow: Blazhevich, Shcherbinin and their school",
+    "text": [
+     "Five texts by Alexey Levashkin: Vladimir Shcherbinin and his pupils, Boris Grigoriev, and the tuba players Sergey Leshchinsky, Alexey Lebedev and Mikhail Anichkin."
+    ]
+   },
+   "order": [
+    "scherbinin",
+    "levashkin-grigoriev",
+    "leshchinsky",
+    "levashkin-lebedev",
+    "levashkin-anichkin"
+   ]
+  },
+  {
+   "id": "trombone",
+   "ru": {
+    "title": "Тромбон",
+    "text": [
+     "Чикагский симфонический и его педагоги, Бостонский симфонический, Кит Браун, Рассел Мур, класс Виктора Сумеркина в Петербурге и Алексей Лобиков."
+    ]
+   },
+   "en": {
+    "title": "Trombone",
+    "text": [
+     "The Chicago Symphony and its teachers, the Boston Symphony, Keith Brown, Russell Moore, Viktor Sumerkin’s class in St Petersburg and Alexey Lobikov."
+    ]
+   },
+   "order": [
+    "kleinhammer",
+    "friedman",
+    "vernon",
+    "chicago-brass",
+    "yeo-two-orchestras",
+    "yeo-bso-perspective",
+    "bso1986",
+    "double-valve",
+    "brown",
+    "moore",
+    "lobikov",
+    "levashkin-capella-trombones"
+   ]
+  },
+  {
+   "id": "tuba",
+   "ru": {
+    "title": "Туба",
+    "text": [
+     "Арнольд Джейкобс в лекциях, радиоэфирах и воспоминаниях учеников; его учителя и коллеги от Уильяма Белла до Джина Покорни; мемуары и очерки Алексея Левашкина."
+    ]
+   },
+   "en": {
+    "title": "Tuba",
+    "text": [
+     "Arnold Jacobs in lectures, radio broadcasts and his pupils’ recollections; his teachers and colleagues from William Bell to Gene Pokorny; Alexey Levashkin’s memoirs and essays."
+    ]
+   },
+   "order": [
+    "jacobs-lecture",
+    "jacobs-radio",
+    "frederiksen",
+    "russo",
+    "bobo",
+    "jostlein",
+    "phillips",
+    "pokorny",
+    "pilafian",
+    "torchinsky",
+    "schwendener",
+    "levashkin-bell",
+    "bio-bell",
+    "bio-johnson",
+    "levashkin-memoirs",
+    "levashkin-torchinsky",
+    "levashkin-macheho",
+    "levashkin-baadsvik",
+    "tuba-solo-russia"
+   ]
+  },
+  {
+   "id": "horn",
+   "ru": {
+    "title": "Валторна",
+    "text": [
+     "Филип Фаркас и Дейл Клевенджер в Чикаго, ленинградская школа Буяновских, европейские валторнисты и школа Отто Ланже 1890 года."
+    ]
+   },
+   "en": {
+    "title": "Horn",
+    "text": [
+     "Philip Farkas and Dale Clevenger in Chicago, the Leningrad school of the Buyanovskys, European horn players and Otto Langey’s school of 1890."
+    ]
+   },
+   "order": [
+    "farkas",
+    "clevenger-duffie",
+    "clevenger-developing",
+    "bio-horner",
+    "bio-kotas",
+    "bio-tuckwell",
+    "bio-baumann",
+    "bio-damm",
+    "bio-civil",
+    "bio-james",
+    "zook",
+    "m-buyanovsky",
+    "v-buyanovsky",
+    "buyanovsky-father",
+    "buyanovsky-serebryakov",
+    "volkov",
+    "gilev",
+    "langey"
+   ]
+  },
+  {
+   "id": "trumpet",
+   "ru": {
+    "title": "Труба",
+    "text": [
+     "Тимофей Докшицер и его ученики, Морис Андре, Герберт Кларк, французская школа Мишеля Лапласа, петербургские трубачи."
+    ]
+   },
+   "en": {
+    "title": "Trumpet",
+    "text": [
+     "Timofey Dokshizer and his pupils, Maurice André, Herbert Clarke, the French school of Michel Laplace, trumpeters of St Petersburg."
+    ]
+   },
+   "order": [
+    "dokshizer",
+    "clarke",
+    "laplace",
+    "prokopov-life",
+    "prokopov-dokshizer90",
+    "andre-bio",
+    "andre-midi",
+    "burns",
+    "taburetkin",
+    "martynov"
+   ]
+  },
+  {
+   "id": "orchestra",
+   "ru": {
+    "title": "Оркестр и дирижёры",
+    "text": [
+     "Госоркестр СССР в воспоминаниях Алексея Левашкина, круглый стол оркестровых музыкантов 1993 года и два разговора с Валерием Гергиевым."
+    ]
+   },
+   "en": {
+    "title": "Orchestra and conductors",
+    "text": [
+     "The USSR State Orchestra in Alexey Levashkin’s recollections, a 1993 round table of orchestral players and two conversations with Valery Gergiev."
+    ]
+   },
+   "order": [
+    "levashkin-gosorkestr",
+    "roundtable",
+    "gergiev-vandenko",
+    "gergiev-meaning"
+   ]
+  }
+ ]
+}

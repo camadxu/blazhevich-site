@@ -1,0 +1,162 @@
+{
+ "id": "bobo",
+ "kind": "interview",
+ "lang": "en",
+ "year": "1979",
+ "orig": {
+  "file": "bobo.pdf",
+  "pages": 8
+ },
+ "tr": {
+  "file": "bobo-ru.pdf",
+  "pages": 10,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "https://windsongpress.com/jacobs/written/Bobo%20-%20An%20interview%20with%20Arnold%20Jacobs.pdf",
+   "label": {
+    "ru": "windsongpress.com",
+    "en": "windsongpress.com"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Арнольд Джейкобс: о чём думать во время игры — интервью Роджера Бобо",
+  "short": "Арнольд Джейкобс",
+  "author": "Роджер Бобо",
+  "subject": "Арнольд Джейкобс",
+  "lead": "Интервью тубиста Роджера Бобо с тубистом Чикагского симфонического: как перевернуть пропорцию 85/15 в пользу музыки, чем думать на сцене, как не заскучать в оркестре — и история американского оркестрового рынка 1930-х с профсоюзами и обменами музыкантами.",
+  "about": [
+   "Роджер Бобо, тубист, беседует с Арнольдом Джейкобсом — тубистом Чикагского симфонического, которому в этой записи 64 года и который идёт уже тридцать шестой оркестровый сезон. Первая половина — педагогика. Джейкобс считает, что медники слишком уходят в инструмент и забывают о музыке: у студента, мыслящего механически, музыке достаётся процентов пятнадцать интеллектуальных сил, а восемьдесят пять — технике; он всегда переворачивает пропорцию — восемьдесят пять процентов на феномен звука, на вдохновенное мышление, пятнадцать — на осведомлённость о структурах и функциях, включая сам инструмент.",
+   "О чём он думает при игре: поёт в голове то, что должно выйти из инструмента, — как перфорация механического пианино, за клавиатурой он не стоит; ему неважно, что чувствует губа и как он сам себя чувствует, вся концентрация — на том, что должна услышать публика. Игра — рассказывание истории концепциями звука. Отсюда советы работающим тубистам: дома ты солист, занятия строить как исполнение, шестьдесят процентов времени отдавать интерпретации и стилю, сорок — рутинным дриллам; гамма может быть гаммой из Брамса, но это всё равно ситуация исполнения, и постоянное стремление улучшаться замедляет возрастной спад.",
+   "Вторая половина — карьера. Джейкобс поступил в Кёртис около 1930 года, в пятнадцать лет, с Фрицем Райнером за пультом; два сезона в Индианаполисе у Фабиана Севицкого, пять лет в Питтсбурге у Райнера, затем Чикаго — тридцать шесть лет. Восемнадцатилетним Кусевицкий звал его в Бостон без контракта; в Сент-Луисе за две недели до отъезда профсоюз телеграммой заблокировал перевод из-за хорошего местного тубиста; на прослушивании в Питтсбург 1938 года приехало около двадцати пяти тубистов, а Индианаполис и Питтсбург обменяли его, как в бейсбольной команде, на первую виолончель.",
+   "Дальше — Филадельфия, от которой он отказался из дружбы с Донателли, снова Бостон, звонок из NBC-симфонического на случай ухода Билла Белла, предложение Чикаго после второй тубы в Фантастической симфонии Берлиоза и управляющий Джордж Кайпер, позволявший ему самому назначать цену, пока Бостон вёл переговоры. Финал — рассказ о его особой специальности: терапия дыхания для музыкантов всех инструментов и голоса, физиотерапия вдали от инструмента, нормализация дыхательной функции вдали от музыки, чтобы мозг был свободен для музыкального послания."
+  ],
+  "experience": {
+   "difficulties": [
+    "Трудность — Бостон в восемнадцать лет: Кусевицкий звал, но контракта из-за молодости не давал, требовал начать с середины сезона и обещал контракт, если выйдет толк; оркестр был вне профсоюза, платили девяносто долларов в неделю — столько же он получал в филадельфийском ночном клубе. Он слышал, какой тот жёсткий дирижёр, и боялся, что если не вытянет, останется без профсоюза и без Бостона, то есть совсем вне дела; он отказался. В год прихода в Чикаго Кусевицкий звал снова, но его менеджмент не хотел платить достаточно.",
+    "Сент-Луис дал контракт, и за две недели до отъезда пришла телеграмма от профсоюза: перевод не примут — есть хороший местный тубист Джонни Бэмбридж. Он уже уволился из клуба и купил парадный фрак; места не было, и он вернулся в Кёртис, оставшись студентом. Десять лет спустя Сент-Луис, не зная этой истории, просил прослушать местного тубиста; он послушал — игрок не годился для симфонического оркестра — и рекомендовал нанять Макиналти, так и не раскрыв, что был тем самым придержанным музыкантом.",
+    "В Индианаполисе он был всегда без денег и занимал у дирекции, чтобы возвращаться на работу между пьесами; к приглашению в Питтсбург был должен оркестру изрядно и потому отказался от прослушивания — мешал контракт. Через две недели кадровик приехал в Филадельфию просить снова, невзирая на контракт; он согласился поехать со своим студентом в Стайнвей-холл, Райнер заставил его играть три четверти часа и вытащил из контракта обменом первой виолончели. Позже он отказался и от Филадельфии из дружбы с Донателли, а самое соблазнительное предложение из Калифорнии отклонил из-за профсоюзных осложнений."
+   ],
+   "lips": [
+    "Амбушюр в его системе мышления — предмет механического подхода, от которого он предостерегает: мысли о пальцевых схемах, тканях, амбушюре, дыхательной системе и языке оставляют музыке меньшую часть ума. При игре ему неважно, что чувствует губа и как он сам себя чувствует. Зато здоровье дыхания — медицинская тема: его специальность — нормализация дыхательных функций у сотен студентов всех инструментов и голоса; физиотерапию он делает обычно вдали от инструмента, нормализуя дыхательную функцию вдали от музыки, и лишь затем переносит её обратно на игру.",
+    "Общая физиологическая черта медников — склонность к гипервентиляции: она слегка меняет pH тела, отсюда зудящие носы, голод и жажда после концерта; а свободное время в Бетховене, Гайдне и Моцарте, когда кофейни открыты во время репетиций, за ряд лет делает человека несколько тяжеловеснее — не черта характера, а условия ремесла."
+   ],
+   "practice": [
+    "Работающим тубистам он советует видеть в оркестровой должности лишь одну фазу жизни и держать дома ситуацию солиста: ты солист, когда занимаешься дома, — имитировать условия исполнения, играть для других при каждой возможности, держать постоянный вызов, который заставляет играть лучше; иначе с возрастом играешь хуже, и только постоянное стремление улучшаться это замедляет.",
+    "Распределение времени: часть занятий, скажем шестьдесят процентов, должна быть интерпретаторской и стилистической, а не оркестровыми фрагментами; сорок процентов — рутинные дриллы. Но дрилл превращается в исполнение: гамма могла быть гаммой из Брамса или из рок-группы — всё равно ситуация исполнения, и занятия у медника всегда обращены наружу. Средний тубист в реальности занимается меньше трёх часов в день — прочие обязательства раздут это время до шести, восьми, двенадцати часов; ученикам он предупреждает о скудости рабочих мест и советует не складывать все яйца в одну корзину: учёба такого рода никогда не пропадает, она развивает мозг, но полезно завести и хобби, которое можно сделать делом на полную ставку."
+   ],
+   "sound": [
+    "Послание медному сообществу: сделать сильный акцент на звуке — инструмент важен, но это продолжение человека и не должен поглощать всё, сводя мысли к мундштукам и трубам; доминировать должна музыка, которую ты делаешь инструментом. Его собственное мышление при игре — пение в голове того, что должно выйти из инструмента, как рассказывание истории концепциями звука вместо слов.",
+    "Медная группа ЧСО для него — одна из лучших, какие он слышал в оркестрах: на первых трёх частях Фантастической симфонии он слушает коллег — Бада Херсета на трубе, Рэя Стилла на гобое, Ларри Комбса на кларнете. О предельных регистрах он говорит трезво: публика в общем услышит просто звуки середины, и если не увидит, что вы краснеете или синеете, не оценит; зато низкая нота в конце вызывает ту же реакцию, что высокая у трубача, — аплодисменты и изумление. Восприятие низкого регистра, по его наблюдению, растёт вместе с поколениями."
+   ],
+   "school": [
+    "Школа Джейкобса — американская: Институт музыки Кёртиса, куда он поступил около 1930 года в пятнадцать лет и где учился шесть-семь лет под дирижированием Фрица Райнера; далее Индианаполис Фабиана Севицкого и Питтсбург Райнера. В молодости он много лет учился вокалу и был бас-профундо — пел стариковские роли, и девушка всегда доставалась тенору; певческий подход он считает здоровым для любого медника, и студента, любящего петь, очень легко подвести к этому подходу.",
+    "Своей целью он называет доминанту человека в музыке выше доминанты музыканта: сотни студентов всех инструментов и голоса приходят не столько за развитием инструменталиста, сколько за нормализацией дыхательных функций. Терапия как у физического терапевта: нормализовать дыхательные мышцы, установить в мозге мысли, правильные для художественной формы, создать условия, где мозг мыслит правильно, а тело отвечает, — и перенести это на инструмент, оставив мозгу свободу концентрироваться на музыкальном послании."
+   ],
+   "orchestra": [
+    "Медная группа ЧСО собирается на репетиции секции крайне редко: если что-то надо поработать, всегда есть время перед концертами или репетициями; они играют вместе так долго, что знают, как думает каждый, и видят друг друга на сцене, вероятно, больше, чем свои семьи. Во главе — великолепная голова Херсет, играющий с высокими стандартами и большим авторитетом, за ним идут все по линии.",
+    "О пенсии в 64 он говорит спокойно: пенсия созрела бы четыре-пять лет назад, если бы он хотел уйти, но он всё ещё любит играть; у него одно из лучших мест в Оркестр-холле — слышит чудесные концерты, и ему ещё платят. Дирижёр просил остаться, и уходить ради ничегонеделания он не видит смысла. Практически каждый оркестр страны предлагал ему работу: Джордж Селл звал в Кливленд, Орманди брал в европейский тур 1949 года и пытался вернуть его в Филадельфию через попечителя, а первые четыре-пять лет в Чикаго Бостон пытался увести его каждый год."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Я пою в голове то, что должно выйти из инструмента.",
+    "who": "Джейкобс",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "часть занятий — скажем, шестьдесят процентов времени — должна быть интерпретаторской и стилистической, а не оркестровыми фрагментами; сорок процентов — рутинные дриллы",
+    "who": "Джейкобс",
+    "where": "перевод, стр. 2"
+   },
+   {
+    "text": "Я делаю физиотерапию обычно вдали от инструмента, нормализую дыхательную функцию вдали от музыки",
+    "who": "Джейкобс",
+    "where": "перевод, стр. 8"
+   },
+   {
+    "text": "Плохие звуки можно превратить в хорошие; молчание — нельзя.",
+    "who": "Джейкобс",
+    "where": "перевод, стр. 9"
+   }
+  ],
+  "points": {
+   "difficulties": "в восемнадцать отказал Кусевицкому без контракта, лишился Сент-Луиса из-за телеграммы профсоюза и уехал в Питтсбург по обмену на первую виолончель",
+   "lips": "лечит дыхание как терапевт, вдали от инструмента: нормализует дыхательную функцию вдали от музыки и переносит её обратно на игру",
+   "practice": "строит занятия как исполнение: дома ты солист, шестьдесят процентов времени — интерпретация, сорок — дриллы, а гамма пусть будет из Брамса",
+   "sound": "просит медный мир сделать акцент на звуке: публике безразличны ощущения губ — она должна услышать то, что поётся в голове",
+   "school": "переворачивает пропорцию студента: вместо пятнадцати процентов на музыку и восьмидесяти пяти на технику — восемьдесят пять на звук"
+  }
+ },
+ "en": {
+  "title": "Arnold Jacobs: what to think about while playing — an interview by Roger Bobo",
+  "short": "Arnold Jacobs",
+  "author": "Roger Bobo",
+  "subject": "Arnold Jacobs",
+  "lead": "An interview by tuba player Roger Bobo with the Chicago Symphony's Arnold Jacobs: turning the 85/15 ratio in favor of music, what to think about on stage, how not to get bored in an orchestra — and the story of the American orchestral market of the 1930s with its unions and trades of players.",
+  "about": [
+   "Roger Bobo, a tuba player, talks with Arnold Jacobs, tubist of the Chicago Symphony, who is 64 in this recording and already in his thirty-sixth orchestral season. The first half is pedagogy. Jacobs holds that brass players sink too far into the instrument and forget the music: a mechanically minded student gives maybe fifteen percent of his intellectual capacity to music and eighty-five to technique; Jacobs always turns the ratio around — eighty-five percent on the phenomenon of sound, on inspirational thinking, fifteen on awareness of structures and functions, including the instrument itself.",
+   "What he thinks about while playing: he sings in his head what has to go out of the horn — like the roll of a player piano, he is never at the keyboard; he does not care how the lip feels or how he feels, and his whole concentration is on what the audience is to hear. Playing is telling a story with concepts of sound. Hence his advice to working tuba players: you are a soloist when you practice at home, build practice as performance, give sixty percent of the time to interpretation and style, forty to routine drills; a scale could be a scale out of Brahms, but it is still a performance situation, and constantly trying to improve slows the age decline.",
+   "The second half is the career. Jacobs entered the Curtis Institute around 1930, at fifteen, with Fritz Reiner on the podium; two seasons in Indianapolis with Fabian Sevitsky, five years in Pittsburgh with Reiner, then Chicago — thirty-six years. At eighteen Koussevitsky summoned him to Boston without a contract; in St. Louis, two weeks before departure, the union blocked the transfer by telegram because of a good local tuba player; at the 1938 Pittsburgh audition some twenty-five tubists played, and Indianapolis and Pittsburgh traded him, like a baseball team, for their first cellist.",
+   "Then Philadelphia, which he refused out of friendship with Donatelli; Boston again; a call from the NBC Symphony in case Bill Bell left; the Chicago offer after playing second tuba in Berlioz's Symphonie Fantastique; and manager George Kuyper, who let him name his own price while Boston negotiated. The close is the story of his special calling: breath therapy for musicians of every instrument and of voice, physiotherapy away from the instrument, normalizing respiratory function away from music, so that the brain is free for the musical message."
+  ],
+  "experience": {
+   "difficulties": [
+    "The difficulty was Boston at eighteen: Koussevitsky wanted him but would give no contract because of his youth, requiring a start in the middle of the season and promising a contract if he made good; the orchestra was non-union, the pay was ninety dollars a week — what he already earned in a Philadelphia night club. He had heard how tough a conductor Koussevitsky was and feared that if he did not make good he would be out of the union and out of the Boston Symphony — out of business altogether; he turned it down. In the year he came to Chicago Koussevitsky called again, but his management would not pay enough.",
+    "St. Louis gave him a contract, and two weeks before departure a telegram came from the union: the transfer would not be accepted — there was a good local tuba player, Johnny Bambridge. He had already quit the club job and picked up a full dress suit; there was no place to go, and he went back to Curtis, still a student. Ten years later St. Louis, unaware of that story, asked him to test a local tuba player; he listened — the player could not do anything close to what a symphony orchestra needed — and recommended hiring Makinalty, never revealing that he was the very man they had held out.",
+    "In Indianapolis he was always broke and borrowed from the management to get back on the job between pieces; by the Pittsburgh invitation he owed the orchestra quite a bit and refused the audition — the contract was in the way. Two weeks later the personnel manager came to his home in Philadelphia to ask again, regardless of the contract; he agreed to drive up with his student to Steinway Hall, Reiner made him play for about three-quarters of an hour and got him out of the contract by trading the first cellist. Later he refused Philadelphia out of friendship with Donatelli, and the most tempting offer, from California, he declined because of union complications."
+   ],
+   "lips": [
+    "The embouchure in his system of thought is the property of a mechanical approach, against which he warns: thoughts about fingering patterns, the parts of one's tissues, the embouchure, the respiratory system and the tongue leave music the smaller share of the mind. While playing he does not care how the lip feels or how he himself feels. The health of breathing, however, is a medical matter: his specialty is normalizing the respiratory functions of hundreds of students of every instrument and of voice; he does his physiotherapy normally away from the instrument, normalizing respiratory function away from music, and only then transfers it back to playing.",
+    "A common physiological trait of brass players is the tendency to hyperventilate: it slightly changes the pH of the body, hence the itchy noses, the hunger and thirst after a concert; and the free time in Beethoven, Haydn and Mozart, when the coffee shops are open during rehearsals, makes one somewhat overweight over a number of years — not a trait of character but a condition of the trade."
+   ],
+   "practice": [
+    "To working tuba players he advises seeing the orchestral chair as only one phase of life and keeping a soloist's situation at home: you are a soloist when you practice at home — simulate the conditions of performance, play for others whenever possible, keep a constant challenge that makes you play better; otherwise you play worse as you get older, and only constantly trying to improve slows that down.",
+    "The division of time: part of the practice, say sixty percent, should be interpretive and stylistic rather than orchestral parts; forty percent in routine drill forms. But a drill turns into performance: a scale could have been a scale out of Brahms or out of a rock group — it is still a performance situation, and a brass player's practice is always extroverted. The average tuba player actually practices under three hours a day — other commitments run it up to six, eight, twelve hours; he warns students of the scarcity of jobs and tells them not to put all their eggs in one basket: study of this kind is never wasted, it develops the brain, but it is wise to take up a hobby that could go full-time as well."
+   ],
+   "sound": [
+    "His message to the brass community: put a heavy dominance on sound — the instrument is important, but it is an extension of the person and should not become all-consuming, reducing one's thoughts to mouthpieces and horns; the music you make with the instrument has to be dominant. His own thinking while playing is singing in his head what has to go out of the horn — telling a story with concepts of sound instead of words.",
+    "The CSO brass section, for him, is one of the finest he has heard in any orchestra: through the first three movements of the Symphonie Fantastique he listens to his colleagues — Bud Herseth on trumpet, Ray Still on oboe, Larry Combs on the clarinet. Of the extreme registers he speaks soberly: the audience in general merely hears midrange sounds, and unless they see you turning red or blue they will not appreciate them; but ending on a very low note brings the same reaction a trumpet player gets on a very high one — applause and amazement. The reception of the low register, he observes, grows with the generations."
+   ],
+   "school": [
+    "Jacobs's school is the American one: the Curtis Institute of Music, which he entered around 1930 at fifteen and where he studied six or seven years under Fritz Reiner's conducting; then Indianapolis under Fabian Sevitsky and Pittsburgh under Reiner. As a young man he studied voice for many years and was a basso profundo — he sang old men's roles, and the girl always went to the tenor; the vocal approach he holds healthy for any brass player, and a student who loves to sing is very easy to maneuver into that approach.",
+    "His stated goal is the dominance of the human being in music over the dominance of the musician: hundreds of students of every instrument and of voice come not so much for development as instrumentalists as for normalization of their respiratory functions. Therapy in the manner of a physical therapist: normalize the respiratory muscles, establish in the brain the thoughts right for the art form, create conditions where the brain thinks properly and the body responds — and transfer it back to the instrument, leaving the brain free to concentrate on the musical message."
+   ],
+   "orchestra": [
+    "The CSO brass section rarely gathers for sectional rehearsals: if something needs work, there is always time before concerts or rehearsals; they have played together so long that they know how each one thinks, and they see each other on stage, probably, more than their families. At the head stands a magnificent head in Herseth, who plays with very high standards and great authority, and everybody follows along down the line.",
+    "Of retirement at 64 he speaks calmly: his pension would have come through four or five years ago if he had wanted to leave, but he still loves to play; he has one of the best seats in Orchestra Hall — he hears wonderful concerts and they pay him for it. His conductor has asked him to stay, and quitting for the sake of doing nothing makes no sense to him. Practically every orchestra in the country offered him work: George Szell tried to get him to Cleveland, Ormandy took him on the European tour of 1949 and tried to bring him back to Philadelphia through a trustee, and in his first four or five years in Chicago Boston tried to take him away every year."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "I sing in my head what has to go out of the horn.",
+    "who": "Arnold Jacobs",
+    "where": "original, p. 2"
+   },
+   {
+    "text": "part of the practice - say, 60% of the practice time - should be interpretive and stylistic rather than the orchestral parts; 40% in routine drill forms, and so forth.",
+    "who": "Arnold Jacobs",
+    "where": "original, p. 2"
+   },
+   {
+    "text": "I do the physiotherapy, normally, away from the instrument, normalize respiratory function away from music, establish patterns of normalcy",
+    "who": "Arnold Jacobs",
+    "where": "original, p. 8"
+   },
+   {
+    "text": "Bad sounds can be made into good sounds; silence can't.",
+    "who": "Arnold Jacobs",
+    "where": "original, p. 8"
+   }
+  ],
+  "points": {
+   "difficulties": "at eighteen turned Koussevitsky down over a missing contract, lost St. Louis to a union telegram and reached Pittsburgh in a trade for the first cellist",
+   "lips": "treats breathing like a therapist, away from the instrument: normalizes respiratory function away from music and carries it back to playing",
+   "practice": "builds practice as performance: at home you are a soloist, sixty percent of the time for interpretation, forty for drills, and let the scale be out of Brahms",
+   "sound": "asks the brass world to put the accent on sound: the audience is indifferent to the lip's feelings — it is to hear what is sung in the head",
+   "school": "turns the student's ratio around: instead of fifteen percent for music and eighty-five for technique — eighty-five for sound"
+  }
+ }
+}

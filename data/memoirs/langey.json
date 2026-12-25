@@ -1,0 +1,151 @@
+{
+ "id": "langey",
+ "kind": "book",
+ "lang": "en",
+ "year": "1890",
+ "orig": {
+  "file": "langey.pdf",
+  "pages": 112
+ },
+ "sources": [
+  {
+   "url": "https://archive.org/details/ottolangeysnewly00lang",
+   "label": {
+    "ru": "archive.org",
+    "en": "archive.org"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Отто Ланге: школа игры на валторне (Нью-Йорк, 1890)",
+  "short": "Отто Ланге",
+  "author": "Отто Ланге",
+  "subject": "",
+  "lead": "Школа игры на валторне 1890 года нью-йоркского издательства Карла Фишера: от азбуки нот до оркестровых отрывков — с постановкой мундштука, дыханием уголками рта, гаммами закрытия раструба рукой и спором о клапанах, решённым в их пользу.",
+  "about": [
+   "Школа игры на валторне 1890 года, выпущенная в Нью-Йорке издательством Карла Фишера. Книга ведёт начинающего валторниста от азбуки нот до оркестровых отрывков: введение об истории валторны и клапанах; шесть «General Instructions» — посадка, держание инструмента, мундштук, извлечение звука, дыхание, кроны; полные гаммы для валторны с тремя клапанами в старой и новой нотации басовых нот; этюды Беллоли и Галле; пьесы от сицилийской рыбачьей песни до Охотничьего хора Вебера из «Вольного стрелка»; оркестровые отрывки от Бетховена до Брамса; словарь музыкальных терминов.",
+   "Ядро метода — физика игры. Тело держится прямо, без скованности, грудь раскрыта для свободного действия лёгких; инструмент не опирается на тело. Мундштук ставится примерно на две трети на верхнюю губу и на одну треть на нижнюю, а строгого правила его размера нет — многое зависит от строения губ. Атака: губы сомкнуты, как при улыбке, язык между зубами и быстро убирается, со слогом Too или Doo; сжатие губ даёт звук выше, расслабление — ниже. Дыхание идёт через небольшое открытие уголков рта, пока мундштук сохраняет положение, и никогда через мундштук; щёки раздувать нельзя — это делает язык тяжёлым и выглядит уродливо; чем медленнее взят вдох, тем больше воздуха остаётся у игрока.",
+   "Вокруг этого — главный спор эпохи. До клапанов ноты извлекались открытыми звуками или закрытием раструба правой рукой, что у посредственного игрока давало глухие тоны; некоторые старые игроки и теперь против полного использования клапанов, считая, что страдает характер исконного звука, — автор, сравнив хроматические гаммы, отдаёт предпочтение клапанной валторне: она исполняет каждую ноту с равной ясностью. Курс движется от гамм закрытия раструба рукой, где единственный проводник — слух, к высоким нотам, допускаемым лишь после постановки амбушюра, к длинным выдержанным нотам ради полного тона и долгого дыхания, к трелям, целиком производимым давлением губ, к портаменто, которое никогда не должно быть избыточным, к эффекту Echo и к транспозиции как обязательному оркестровому навыку."
+  ],
+  "experience": {
+   "difficulties": [
+    "Высокие ноты гамм недоступны начинающему, пока не поставлен амбушюр, и автор прямо велит пока их пропускать. Нижние басовые ноты помечены как очень трудные и получают отдельный раздел LOW OCTAVE с гаммами в басовом ключе. Трель на двух открытых нотах требует постоянной практики, потому что целиком производится давлением губ, — сперва медленно, затем с постепенно нарастающей скоростью.",
+    "В оркестре нет времени менять крон на другой строй, поэтому транспозиция — игра нот на другом кроне — названа очень важной; книга отрабатывает её с готовыми примерами, среди них пассаж из оперы Флотова «Марта»."
+   ],
+   "lips": [
+    "Постановка мундштука дана в пропорциях: около двух третей на верхней губе и около одной трети на нижней. Для самого мундштука строгого правила нет — для высоких нот лучше может подойти меньший, для низких больший, — потому что очень многое зависит от строения губ.",
+    "Атака прописана точно: губы сомкнуты, как при улыбке, язык вложен между зубами и быстро отводится, на ноту произносится слово Too или Doo; сжатие губ повышает звук, расслабление понижает. Раздутые щёки запрещены — они отяжеляют язык и выглядят уродливо.",
+    "Дыхание сохраняет мундштук на месте: воздух входит через небольшое открытие каждого уголка рта и никогда через мундштук. Вдох берётся как можно медленнее, насколько позволяет время, — чем медленнее он взят, тем больше воздуха у игрока в запасе, — и более частое дыхание полезно для здоровья. Посадка служит лёгким: тело прямо, без скованности, грудь хорошо раскрыта. Полный тон и долгое дыхание ставятся частыми занятиями на длинных выдержанных нотах; дыхание делается тихо, без шума и без всякого движения тела, а где его брать, зависит от строения тела."
+   ],
+   "practice": [
+    "Курс идёт по порядку: азбука музыки; первые упражнения со словом Too на каждую ноту; гаммы в секундах, терциях, квартах, квинтах, секстах, септимах и октавах; этюды по аккордам, хроматические этюды и большие этюды; пьесы; оркестровые отрывки. Начинающему советуется заниматься только на кронах Eb, E или F, остальные позже.",
+    "До клапанной техники идёт рука: гаммы закрытия раструба с отметками степеней закрытия — полностью открыто, четверть, половина, три четверти, — где ухо есть единственный проводник для игры в точном строе. Артикуляция разделена: точки — стаккато коротким ударом языка; точки под лигой и мелкая черта под лигой — мягкий удар со слогом Doo. Трель ставится сперва медленно, затем с постепенно нарастающей быстротой."
+   ],
+   "sound": [
+    "Школа подводит итог звуковому спору эпохи: до клапанов ноты брались открытыми звуками или закрытием раструба правой рукой, и старые игроки ещё возражают против полного использования клапанов, утверждая, что страдает характер исконного звука. Вердикт автора после сравнения хроматических гамм: предпочтение должно быть отдано клапанной валторне — она исполняет каждую ноту с равной ясностью.",
+    "Таблица оттенков звука ведёт от пиано к фортиссимо через p, pp, f, ff, mf, крещендо, диминуэндо, sf и fp. Портаменто делается губами: звук усиливается от нижних нот к верхним и ослабляется от верхних к нижним — и ни в коем случае не должно быть избыточным, иначе становится смешным. Отдельный эффект — Echo, производимый умелым игроком закрытием раструба на три четверти правой рукой, с транспозицией на полтона."
+   ],
+   "school": [
+    "Это американское издание 1890 года Карла Фишера в Нью-Йорке, опирающееся на французскую этюдную традицию: большие этюды принадлежат А. Беллоли и Галле. Репертуарная база — классика: оркестровые отрывки из симфоний Бетховена и его квинтета, Ноктюрна Мендельсона из «Сна в летнюю ночь», симфонии Брамса, «Оберона» Вебера и Охотничьего хора из «Вольного стрелка», «Сомнамбулы» Беллини, «Марты» Флотова, Россини, «Миньон» Тома, Лахнера, Раффа, Штраделлы и песни Шуберта."
+   ],
+   "orchestra": [
+    "Оркестровая антология дана с указанием кронов — валторна in Es, первая и вторая валторны, соло in F — от Бетховена до Брамса, с готовым примером транспозиции из «Марты» Флотова. Быт оркестранта проявлен в мелочах: длинные паузы считаются по тактам с номерами, а книгу замыкает словарь итальянских терминов. Дирижёрам адресовано отдельное предупреждение: басовые ноты, как здесь написаны, реально звучат октавой выше — новые композиторы пишут их так, как они звучат, и дирижёр должен указать это исполнителю."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "about two thirds of the mouthpiece on the upper and about one third on the under lip.",
+    "who": "Ланге — о постановке мундштука",
+    "where": "оригинал, стр. 15"
+   },
+   {
+    "text": "Breath must betaken by opening a little each corner of the mouth; while steadily retaining the position of the mouthpiece.",
+    "who": "Ланге — о дыхании",
+    "where": "оригинал, стр. 15"
+   },
+   {
+    "text": "Some old players are still opposed to the entire use of valves, because they argue, that the character of the original sound suffers in consequence.",
+    "who": "Ланге — о споре вокруг клапанов",
+    "where": "оригинал, стр. 14"
+   },
+   {
+    "text": "Omitthese high notes for the S present until a good embouchureis acquired.",
+    "who": "Ланге — начинающим",
+    "where": "оригинал, стр. 34"
+   }
+  ],
+  "points": {
+   "difficulties": "советует начинающим пропускать высокие ноты гамм, пока не поставлен амбушюр, а трель на двух открытых нотах ставить медленно и постепенно убыстрять",
+   "lips": "ставит мундштук на две трети на верхнюю губу и одну на нижнюю, требует дышать уголками рта без снятия мундштука и запрещает раздувать щёки",
+   "practice": "выстраивает путь от слога Too на каждую ноту через гаммы по интервалам к этюдам, пьесам и оркестровым отрывкам; новичку — только кроны Eb, E и F",
+   "sound": "после сравнения хроматических гамм отдаёт предпочтение клапанной валторне: она исполняет каждую ноту с равной ясностью",
+   "school": "опирается на французскую этюдную школу — большие этюды Беллоли и Галле — и на оркестровую классику от Бетховена до Брамса"
+  }
+ },
+ "en": {
+  "title": "Otto Langey: Tutor for French Horn (New York, 1890)",
+  "short": "Otto Langey",
+  "author": "Otto Langey",
+  "subject": "",
+  "lead": "An 1890 French horn tutor from New York publisher Carl Fischer: from the rudiments of music to orchestral excerpts — mouthpiece placement, corner-of-the-mouth breathing, hand-in-bell scales, and the valve question settled in favor of valves.",
+  "about": [
+   "A French horn tutor of 1890 published by Carl Fischer in New York. The book leads a beginning horn student from the rudiments of music to orchestral excerpts: an introduction on the history of the horn and valves; six General Instructions covering posture, holding the instrument, the mouthpiece, tone production, breathing and crooks; complete scales for the three-valve horn in old and new notation of the bass notes; studies by Belloli and Gallay; pieces from a Sicilian fisher song to Weber's Hunting Chorus from Der Freischütz; orchestral excerpts from Beethoven to Brahms; and a dictionary of musical terms.",
+   "The core of the method is physical. The body stays upright without stiffness, the chest expanded for the free action of the lungs; the instrument rests on nothing. The mouthpiece takes about two thirds on the upper lip and one third on the lower, and no strict rule for its size is possible, since very much depends on the formation of the lips. The attack: lips closed as in the act of smiling, the tongue between the teeth and quickly drawn back, with the syllable Too or Doo; a compression of the lips produces a higher sound, relaxing them a lower one. Breathing goes through a slight opening of the corners of the mouth while the mouthpiece keeps its position, never through the mouthpiece; the cheeks must not puff out — it makes the tongue heavy and looks ugly — and the slower the breath is taken, the more air the player keeps at disposal.",
+   "Around this stands the era's central dispute. Before valves, the notes of the scale were produced by open sounds or by closing the bell with the right hand, which at a mediocre player gave only dull tones; some old players still oppose the entire use of valves, arguing that the character of the original sound suffers — the author, having compared chromatic scales, gives the preference to the valved horn as it renders every note with equal clearness. The course moves from hand-in-bell scales, where the ear is the only guide, to high notes admitted only after a good embouchure, to long sustained notes for a full tone and a long breath, to shakes made entirely by lip pressure, to portamento never to be overdone, to the Echo effect, and to transposition as an obligatory orchestral skill."
+  ],
+  "experience": {
+   "difficulties": [
+    "The high notes of the scales are closed to a beginner until the embouchure is set, and the author says plainly to omit them for the present. The low bass notes are marked as very difficult and receive a separate LOW OCTAVE section with scales in the bass clef. A shake on two open notes requires constant practice, because it is entirely produced by the pressure from the lips — first slowly, then with gradually increasing velocity.",
+    "In the orchestra there is no time to change the crook to another pitch, so transposition — playing the notes on another crook — is named very important; the book drills it with worked examples, among them a passage from Flotow's opera Martha."
+   ],
+   "lips": [
+    "Mouthpiece placement is given in proportions: about two thirds on the upper lip and about one third on the lower. For the mouthpiece itself no strict rule is offered — a smaller one may answer best for high notes, a larger one for low — because very much depends on the formation of the lips.",
+    "The attack is prescribed exactly: the lips closed as in the act of smiling, the tongue put between the teeth and quickly drawn back, the word Too or Doo pronounced for the note; a compression of the lips raises the sound, relaxing them lowers it. Puffed cheeks are forbidden — they make the tongue heavy and look ugly.",
+    "Breathing keeps the mouthpiece in place: air enters through a slight opening of each corner of the mouth and never through the mouthpiece. Breath is taken as slowly as time permits — the more slowly it is taken, the more the player has at disposal — and respiring oftener is beneficial to health. Posture serves the lungs: the body upright without stiffness, the chest well expanded. A full tone and a long breath are set by frequently practicing long sustained notes; breathing is done quietly, without noise and without any motion of the body, and where to take it depends on the construction of the body."
+   ],
+   "practice": [
+    "The course runs in order: the rudiments of music; first exercises with the word Too pronounced for each note; scales in seconds, thirds, fourths, fifths, sixths, sevenths and octaves; studies by chords, chromatic studies and grand studies; pieces; orchestral excerpts. For the beginner only the Eb, E or F crook is advisable, the rest later.",
+    "Before valve technique comes the hand: scales of bell closure marked with degrees of shutting — fully open, one quarter, one half, three quarters — where the ear is the only guide for playing in perfect tune. Articulation is split: staccato dots with a short tongue stroke; dots under a slur and a fine dash under a slur with a soft stroke on Doo. The shake is built first slowly, then with gradually increasing velocity."
+   ],
+   "sound": [
+    "The tutor settles the sound dispute of the era: before valves the notes were taken by open sounds or by closing the bell with the right hand, and old players still argue that the character of the original sound suffers under the entire use of valves. The author's verdict after comparing chromatic scales: the preference must be given to the valved horn, which renders every note with equal clearness.",
+    "A table of shades of tone runs from piano to fortissimo through p, pp, f, ff, mf, crescendo, diminuendo, sf and fp. Portamento is made with the lips: the sound is increased from lower to higher notes and decreased from higher to lower — and should on no account be overdone, otherwise it becomes ridiculous. A separate effect, the Echo, is produced by a clever player shutting the bell three quarters with the right hand, with a transposition of a semitone."
+   ],
+   "school": [
+    "This is the American edition of 1890 by Carl Fischer of New York, built on the French study tradition: the grand studies are by A. Belloli and Gallay. The repertory base is classical — orchestral excerpts from Beethoven's symphonies and his quintet, Mendelssohn's nocturne from A Midsummer Night's Dream, a Brahms symphony, Weber's Oberon and the Hunting Chorus from Der Freischütz, Bellini's Somnambula, Flotow's Martha, Rossini, Thomas's Mignon, Lachner, Raff, Stradella and a Schubert song."
+   ],
+   "orchestra": [
+    "The orchestral anthology comes with crook indications — Horn in Eb, first and second Horn, solo in F — from Beethoven to Brahms, with a worked transposition example from Flotow's Martha. Orchestral routine shows in details: long rests are counted by numbered bars, and a dictionary of Italian terms closes the book. Conductors receive their own warning: the bass notes as written here in reality sound an octave higher — new composers write them as they sound, and the conductor should point this out to the performer."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "about two thirds of the mouthpiece on the upper and about one third on the under lip.",
+    "who": "Langey on mouthpiece placement",
+    "where": "original, p. 15"
+   },
+   {
+    "text": "Breath must betaken by opening a little each corner of the mouth; while steadily retaining the position of the mouthpiece.",
+    "who": "Langey on breathing",
+    "where": "original, p. 15"
+   },
+   {
+    "text": "Some old players are still opposed to the entire use of valves, because they argue, that the character of the original sound suffers in consequence.",
+    "who": "Langey on the valve debate",
+    "where": "original, p. 14"
+   },
+   {
+    "text": "Omitthese high notes for the S present until a good embouchureis acquired.",
+    "who": "Langey to beginners",
+    "where": "original, p. 34"
+   }
+  ],
+  "points": {
+   "difficulties": "tells beginners to omit the high scale notes until a good embouchure is acquired, and to build the shake on two open notes slowly, with gradually increasing velocity",
+   "lips": "places two thirds of the mouthpiece on the upper lip and one third on the lower, has the player breathe through the corners of the mouth and forbids puffed cheeks",
+   "practice": "builds the road from the word Too on each note through interval scales to studies, pieces and orchestral excerpts; for the beginner only the Eb, E or F crook",
+   "sound": "compares chromatic scales and prefers the valved horn, which plays every note with equal clarity",
+   "school": "rests on the French study tradition — grand studies by Belloli and Gallay — and on orchestral classics from Beethoven to Brahms"
+  }
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "id": "roundtable",
+ "kind": "roundtable",
+ "lang": "ru",
+ "year": "1993",
+ "orig": {
+  "file": "roundtable.pdf",
+  "pages": 32
+ },
+ "sources": [
+  {
+   "url": "https://www.mmv.ru/interview/15-01-1999_stol.htm",
+   "label": {
+    "ru": "www.mmv.ru",
+    "en": "www.mmv.ru"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Круглый стол оркестровых музыкантов: судьба оркестранта в 1993 году",
+  "short": "Круглый стол 1993",
+  "author": "Беседа Геннадия Шохмана; журнал «Музыкальная академия»",
+  "subject": "Оркестровые музыканты Москвы",
+  "lead": "Восемь оркестровых музыкантов Москвы о судьбе оркестранта на сломе эпох: власть дирижёра и контрактная система, консерватория, готовящая солистов, гастрольный быт и звучание оркестровых групп.",
+  "about": [
+   "Круглый стол журнала «Музыкальная академия», 1993 год. Беседу ведёт виолончелист Геннадий Шохман, директор оркестра «Новой Оперы», при участии редактора Ольги Бугровой. За столом — оркестровые музыканты Москвы: гобоист Анатолий Любимов, солист Госоркестра с 1972 года; альтист Георгий Капитонов, первый концертмейстер Госоркестра; валторнист Игорь Лифановский, солист Большого театра; виолончелист Юрий Лоевский, первый концертмейстер Большого театра и Госоркестра; скрипач Константин Столяревский, артист РНСО; тубист Юрий Ларин, солист АСО Московской филармонии. Письмом из Вашингтона к разговору присоединяется Виктор Юзефович, двадцать лет ведший в журнале отдел «Исполнительство». Коллективы участников — Госоркестр Светланова, БСО, оркестр Большого театра, АСО Московской филармонии, РНСО Плетнёва, «Новая Опера».",
+   "Отправная точка — вопрос Шохмана, почему мы работаем в оркестре: случайность, призвание или хлеб. Духовики говорят о второсортном отношении к инструменту: Любимов и Лифановский приводят в пример западных солистов — Дэниса Брайна, Германа Бауманна, Мориса Андре — и объясняют, почему сольная карьера без оркестра в России не кормит. Центральный узел дискуссии — отношения дирижёра и оркестра: Столяревский и Лифановский называют позицию оркестранта рабской и требуют контрактной системы и ответственности дирижёра только за качество исполнения; Капитонов защищает персональную власть главного. Разбираются истории Кондрашина и Китаенко в оркестре Московской филармонии, закостеневший оркестр Мравинского и многоконцертные гастроли Светланова на гастролях.",
+   "Большой пласт разговора — образование. По подсчёту Лифановского, 95 процентов выпускников оркестрового факультета работают в оркестрах, а консерватория при этом готовит солистов; предмет «Оркестр» — проформа, на специальность остаётся десятая часть времени. Шохман обосновывает ансамблевое музицирование как базу воспитания, Лоевский вспоминает проект оркестрового класса с первого курса и конкурсанта, не справившегося с соло из «Евгения Онегина». Далее — быт: гастрольные автобусы и налоги, замороженный валютный счёт, американский профсоюз и почасовая работа, лицо оркестра и различие звучания американской и европейской меди, иерархия пультов. Ценность текста — коллективный автопортрет оркестрового музыканта на сломе эпох, с прямыми оценками и сравнениями с западной практикой."
+  ],
+  "experience": {
+   "difficulties": [
+    "Первая трудность — экономика духовика-солиста: спроса нет, такие концерты залов не собирают, поэтому оркестр совмещают с сольной деятельностью; по словам Любимова, только преподавание помимо сольных выступлений позволяет нормально существовать — так живут и западные солисты Бауманн и Андре. Другой пример — вседозволенность главного дирижёра: он своей волей и властью моментально уволил двух-трёх человек за участие в конкурсе в плетнёвский оркестр; Столяревский в ответ ушёл к Плетневу. Оркестр Московской филармонии под Кондрашиным: музыканты не приняли более высокие требования, многие ушли в Большой театр, затем ушли Кондрашин, Китаенко и концертмейстер Валя Жук; оркестр пригласил Синайского на три года, но, по словам Ларина, разваливался на глазах, а система управления прямо порочна.",
+    "Гастрольные нагрузки и налоги: каждый день по 600–700 километров в автобусе; после гастролей государство дополнительно берёт налог по биржевому курсу доллара. Лоевский называет это похожим на государственный рэкет: денег у музыкантов уже нет, остались только справки, что они были. Валютный счёт филармонии заморозили после заказа инструментов и фраков на десятки тысяч долларов — заказ уже был оплачен из валютных отчислений Госконцерта; по словам Капитонова, оркестр остался без инструментов, без фраков и без денег. Лоевский вспоминает и случаи, когда люди на гастролях лишаются здоровья, иногда и жизни.",
+    "Выпускник консерватории в оркестре не знает профессии: на конкурсе 1971 года в Большой театр лауреат, по словам Лоевского, не справился с виолончельным соло из первого акта «Евгения Онегина», не прозвучало ни одной живой ноты; причина — незнание принципов оркестровой аппликатуры. Лоевский предлагал Симонову создать оркестровый класс с первого курса; разговор окончился ничем, остались только воспоминания о нём. Трудность иного рода — оркестр Мравинского, не умевший играть с другими дирижёрами: музыканты знали все специфические жесты маэстро и атаковали на треть секунды позже показа; с Мелик-Пашаевым в Скерцо Седьмой Бетховена оркестр разошёлся и развалился, и, по словам Лифановского, хорошо играл только с самим Мравинским за пультом."
+   ],
+   "practice": [
+    "Лоевский оценивает потенциал оркестранта-виртуоза: после 25 лет в оркестре достаточно одного часа в день, чтобы подготовиться к любому концерту наилучшим образом, и остаются ещё два часа, тратить которые не на что. Условие — работа дома: Капитонов переспрашивает, что делать, если люди не хотят заниматься дома; Ларин описывает западные репетиции, где музыканты в антракте от одной до другой цифры прорабатывают текст, чтобы не было киксов.",
+    "Лифановский рассказывает об американской подготовке: предупредив свою группу о «Раймонде», он обнаружил, что валторнисты уже вытащили из футляров папки с нотами, всё посмотрели и выучили, и признаёт американцев безупречными в отношении к работе. Шохман о самоконтроле в ансамбле: рука дирижёра как ориентир в ритме груба и приблизительна, остальное каждый музыкант должен поставить на место сам, а настоящий ориентир — хорошо развитый слух, умеющий слышать всю партитуру. Ларин о предмете «Оркестровая направленность» в училище: изучаются известные трудности, проходятся партии, регулярно проводится конкурс на лучшее исполнение сольной оркестровой партии."
+   ],
+   "sound": [
+    "Капитонов называет мощь звучания первым из того, что увлекло его симфоническим оркестром. Участники различают национальные звучания: американский оркестр отличается от европейского по звучанию духовых и струнных; американская медь берёт атакой, строем и своеобразной манерой игры, у европейцев звучание мягче — они в вопросах звука остаются консерваторами, и медь у них играет не на педалях, а на помпах. У струнников российских оркестров Лифановский распознаёт манеру играть по вождю: вступают не как один человек, а на каком-то отрезке времени; в этом плане он отделил бы от всех оркестр Мравинского. Столяревский связывает звук с дирижёром: тому нужна потребность в звуке оркестра, слышание оркестра насквозь; пример — Филадельфийский оркестр при Орманди. Любимов вспоминает гастроли Светланова: с оркестром происходило что-то совершенно поразительное."
+   ],
+   "school": [
+    "Участники учились в разных школах: Любимов и Столяревский — в ГМПИ им. Гнесиных, Капитонов — в Московской консерватории в классе альта профессора В. В. Страхова, в своё время концертмейстера альтовой группы Госоркестра, Ларин — там же по классу тубы, Лифановский — в Ленинградской консерватории, Лоевский — в аспирантуре Мстислава Ростроповича. Шохман сравнивает системы: за рубежом музыкальное воспитание базируется прежде всего на ансамблевом музицировании, в России — на сольном; при этом владением инструментом наши струнники зачастую превосходят зарубежных коллег.",
+    "Лифановский подсчитывает, что 95 процентов окончивших оркестровый факультет работают в оркестрах: значит, консерватория должна работать на оркестр, но обучает так, чтобы сделать всех солистами; предмет «Оркестр» — проформа, «Квартет» и «Ансамбль» студенты занимаются сами. Лоевский предлагает отдельный оркестровый класс с первого курса с преподавателями — ведущими солистами оркестров: полмесяца работать партию студента и вести его на спектакль; специфике оркестровой игры не научат ни Хомицер, ни Гутман, ни Шаховская. Петербургский пример — студенческий оркестр Рабиновича, куда приходили солисты: флейтист Перепёлкин и тромбонист Мариинского театра Поляцкин, занимавшийся с медной группой; репертуар — Штраус, Чайковский, Малер, Бриттен. Шохман мечтает об учебнике оркестровой игры с разбором оркестровых ситуаций; английский тромбонист Дэнис Вик написал книгу, 70 процентов которой посвящены оркестровой игре и трудностям исполнителя; Лифановский занят чем-то в этом роде."
+   ],
+   "orchestra": [
+    "Центральный вопрос — власть дирижёра. Столяревский и Лифановский описывают положение оркестранта как рабское: оркестр — рабы, дирижёр — хозяин, и в таком положении творить невозможно; Капитонов отвечает, что главный обязан быть личностью, берущей на себя персональную ответственность во всех случаях. Столяревский приводит Берлинскую филармонию, где состав утверждает сам оркестр голосованием. Худсовет по оценкам участников — орган совещательный, машина для поднятия рук, лёгкая декорация демократии. Юридической базы у контракта нет, и бумага ничего не стоит; американская система устроена иначе: три часа репетиции делятся на пятьдесят минут работы и десять минут антракта, переработка оплачивается как лишний час, роялти с записей и рекламы добился профсоюз.",
+    "Быт: на Западе у оркестра свой зал, столовая, душ и комнаты для занятий между двумя вызовами в день; при единой рассадке зарплата падает с каждым пультом дальше от дирижёра и концертмейстера, тогда как на Западе всем, кроме солистов и концертмейстеров, платят одинаково, и, по Шохману, играть на периферии оркестра много труднее. Плетнёв собрал РНСО всемосковским конкурсом из БСО, Госоркестра, филармонии и Малого симфонического, за свои личные деньги покупал инструменты в оркестр и доплачивал музыкантам из своих, когда не хватало на 100 долларов за концерт. Светланов на гастролях, по подсчётам участников, проводил 48–49 концертов из 54."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Меня увлекало что? Во-первых, мощь звучания.",
+    "who": "Георгий Капитонов",
+    "where": "оригинал, стр. 2"
+   },
+   {
+    "text": "раб не может быть творцом. Мы - да, все рабы.",
+    "who": "Игорь Лифановский",
+    "where": "оригинал, стр. 7"
+   },
+   {
+    "text": "Вытаскивают из футляров папки с нотами - оказывается, они уже все посмотрели, выучили.",
+    "who": "Игорь Лифановский об американских валторнистах",
+    "where": "оригинал, стр. 15"
+   },
+   {
+    "text": "У европейцев более мягкое звучание, в вопросах звука они остаются консерваторами: медные играют не на педалях, а на помпах.",
+    "who": "Юрий Ларин",
+    "where": "оригинал, стр. 29"
+   }
+  ],
+  "points": {
+   "difficulties": "совмещают оркестр с преподаванием, потому что сольные концерты духовика залов не собирают, и называют дирижёра, уволившего музыкантов за участие в конкурсе в плетнёвский оркестр",
+   "practice": "рассказывают об американских коллегах, выучивших ноты «Раймонды» до первой репетиции, и о западном обычае прорабатывать текст в антракте",
+   "sound": "различают американскую и европейскую медь по атаке, строю и мягкости звука: европейцы играют мягче, американцы жёстче",
+   "school": "насчитывают 95 процентов выпускников оркестрового факультета, работающих в оркестрах, и требуют готовить оркестрантов, а не солистов"
+  }
+ },
+ "en": {
+  "title": "Round table of orchestral musicians: the orchestral player's lot in 1993",
+  "short": "Round table 1993",
+  "author": "Discussion led by Gennady Shokhman; Muzykalnaya akademiya journal",
+  "subject": "Orchestral musicians of Moscow",
+  "lead": "Eight orchestral musicians of Moscow on the orchestral player's lot at a turning point: the conductor's power and the contract system, a conservatory training soloists, touring life and the sound of orchestral sections.",
+  "about": [
+   "A 1993 round table of the Muzykalnaya akademiya journal, led by cellist Gennady Shokhman, director of the Novaya Opera orchestra, with editor Olga Bugrova. At the table are Moscow orchestral players: oboist Anatoly Lyubimov, a soloist of the State Orchestra since 1972; violist Georgy Kapitonov, principal viola of the State Orchestra; horn player Igor Lifanovsky, soloist of the Bolshoi Theatre; cellist Yuri Loevsky, principal cello of the Bolshoi Theatre and of the State Orchestra; violinist Konstantin Stolyarevsky of the RNSO; tuba player Yuri Larin of the Moscow Philharmony's Academic Symphony Orchestra. Viktor Yuzefovich, who ran the journal's performance section for twenty years, joins by letter from Washington. Their orchestras include Svetlanov's State Orchestra, the BSO, the Bolshoi Theatre, the Moscow Philharmony's ASO, Pletnev's RNSO and the Novaya Opera.",
+   "The starting point is Shokhman's question: why do we work in an orchestra — chance, a calling, or bread. The wind players speak of the instrument's second-class status: Lyubimov and Lifanovsky cite western soloists such as Dennis Brain, Hermann Baumann and Maurice Andre, and explain why a solo career cannot feed a player in Russia without an orchestra. The central knot is the conductor-player relationship: Stolyarevsky and Lifanovsky call the orchestral player's position servile and demand a contract system and a conductor answerable only for the quality of performance; Kapitonov defends the music director's personal power. The discussion takes in the story of Kondrashin and Kitaenko with the Moscow Philharmony orchestra, Mravinsky's ossified orchestra and Svetlanov's feats on tour.",
+   "A large part of the talk is education. Lifanovsky counts that 95 percent of orchestral faculty graduates work in orchestras, yet the conservatory trains soloists; the orchestra class is a formality, and a tenth of the time is all that goes to the specialty. Shokhman argues for ensemble music-making as the base of training; Loevsky recalls his proposal for an orchestral class from the first year and a contest winner who failed the cello solo from Eugene Onegin. Then comes daily life: touring buses and taxes, a frozen currency account, the American union and hourly work, the face of the orchestra and the difference between American and European brass sound, the hierarchy of stands. The value of the text is a collective self-portrait of the orchestral musician at a break of epochs, with blunt judgments and comparisons with western practice."
+  ],
+  "experience": {
+   "difficulties": [
+    "The first difficulty is the economics of a wind soloist: there is no demand, such concerts do not fill halls, so the orchestra is combined with solo work; in Lyubimov's account, only teaching alongside solo appearances lets a player live normally — that is how the western soloists Baumann and Andre live too. Another example is a music director's impunity: he fired two or three players at once for entering the competition for Pletnev's orchestra, and Stolyarevsky left for Pletnev in response. The Moscow Philharmony orchestra under Kondrashin: the players did not accept his higher demands, many left for the Bolshoi Theatre, then Kondrashin and Kitaenko went, and so did concertmaster Valya Zhuk; the orchestra invited Vasily Sinaisky for three years, but by Larin's account it was falling apart before one's eyes, and the system of running it was downright vicious.",
+    "Touring loads and taxes: 600 or 700 kilometers in a bus every day; after a tour the state takes a further tax at the current dollar exchange rate. Loevsky calls this something like state racketeering: the players' money is gone, only certificates remain that they once had it. The philharmony's currency account was frozen after an order of instruments and tailcoats worth tens of thousands of dollars — the order had already been paid for out of Goskontsert's currency deductions; by Kapitonov's account the orchestra was left without instruments, without tailcoats and without money. Loevsky also recalls cases of players losing their health, and sometimes their lives, on tour.",
+    "A conservatory graduate in an orchestra does not know the profession: at a 1971 Bolshoi Theatre audition a prize winner, in Loevsky's account, failed the cello solo from the first act of Eugene Onegin, without a single living note; the cause was ignorance of the principles of orchestral fingering. Loevsky proposed to Yuri Simonov that an orchestral class be created from the first year; the talk led to nothing but memories of it. A difficulty of another kind is Mravinsky's orchestra, unable to play with other conductors: the players knew all his specific gestures and attacked a third of a second after the beat; with Melik-Pashayev, in the Scherzo of Beethoven's Seventh, the orchestra came apart, and by Lifanovsky's account it played well only with Mravinsky himself at the podium."
+   ],
+   "practice": [
+    "Loevsky sizes up the orchestral virtuoso's potential: after 25 years in an orchestra one hour a day is enough to prepare for any concert in the best possible way, and two more hours are left over with nothing to spend them on. The condition is work at home: Kapitonov asks what happens if people do not want to practice at home; Larin describes western rehearsals where players, in the interval, work through the text from one rehearsal figure to the next so that no slips occur.",
+    "Lifanovsky tells of American preparation: having warned his section about Raymonda, he found the horn players pulling folders with the music out of the cases, everything already looked through and learned, and calls the Americans impeccable in their attitude to the work. Shokhman on self-control in the ensemble: the conductor's hand as a guide in rhythm is rough and approximate, the rest each player must put in place himself, and the true guide is a highly developed ear that hears the whole score. Larin describes the music college subject of orchestral orientation: known difficulties are studied, parts are gone through, and a contest for the best performance of an orchestral solo passage is held regularly."
+   ],
+   "sound": [
+    "Kapitonov names the power of sound as the first thing that drew him to the symphony orchestra. The participants distinguish national sounds: an American orchestra differs from a European one in the sound of its winds and strings; the American brass wins by attack, ensemble precision and a very distinctive manner of playing, while the European sound is softer — the Europeans remain conservatives in matters of sound, and their brass plays not on pedals but on valves. In the string sections of Russian orchestras Lifanovsky always recognizes the manner of playing after the leader: entrances come not as one man but over some stretch of time, and in this respect he would single out Mravinsky's orchestra from all others. Stolyarevsky ties sound to the conductor: a conductor must have a need for the orchestra's sound, a hearing of the orchestra through and through — the Philadelphia Orchestra under Ormandy is his example. Lyubimov recalls Svetlanov's tour, when something completely astonishing was happening to the orchestra."
+   ],
+   "school": [
+    "The participants studied at different schools: Lyubimov and Stolyarevsky at the Gnessin Institute, Kapitonov at the Moscow Conservatory in the viola class of professor V. V. Strakhov, at one time principal viola of the State Orchestra, Larin in the tuba class there, Lifanovsky at the Leningrad Conservatory, Loevsky in Mstislav Rostropovich's graduate class. Shokhman compares the systems: abroad musical education rests above all on ensemble music-making, in Russia on solo playing; and in command of the instrument our string players often surpass their foreign colleagues.",
+    "Lifanovsky counts that 95 percent of those finishing the orchestral faculty work in orchestras: the conservatory should therefore work for the orchestra, yet it trains everyone to become soloists; the orchestra subject is a formality, and quartet and ensemble classes are usually left to the students themselves. Loevsky proposes a separate orchestral class from the first year, taught by leading orchestral soloists — half a month on a student's part, then taking him to a performance; the specifics of orchestral playing is what neither Khomitzer, nor Gutman, nor Shakhovskaya can show. A Leningrad example is Nikolai Rabinovich's student orchestra, joined by soloists: flutist Perepelkin and Polyatskin, a trombonist of the Mariinsky Theatre who worked with the brass section; the repertoire was Strauss, Tchaikovsky, Mahler and Britten. Shokhman dreams of a textbook of orchestral playing with analyses of orchestral situations; the English trombonist Denis Wick wrote a book, 70 percent of which is devoted to orchestral playing and the difficulties facing the player; Lifanovsky is occupied with something of the kind."
+   ],
+   "orchestra": [
+    "The central issue is the conductor's power. Stolyarevsky and Lifanovsky describe the orchestral player's position as servile: the orchestra are slaves, the conductor is the master, and in such a position creation is impossible; Kapitonov replies that the music director must be the person who takes personal responsibility in every case. Stolyarevsky points to the Berlin Philharmonic, where the orchestra itself approves the lineup by vote. In the participants' estimates the artistic council is a consultative body, a machine for raising hands, a light decoration of democracy. A contract has no legal base and the paper is worth nothing; the American system is different: a three-hour rehearsal is divided into fifty minutes of work and a ten-minute break, overtime is paid as an extra hour, and it was the union that won royalties from recordings and advertising.",
+    "Daily life: in the West an orchestra has its own hall, canteen, showers and rooms for practicing between the two daily calls; under a single seating plan the salary falls with every stand further from the conductor and the concertmaster, whereas in the West everyone but soloists and principals is paid alike, and by Shokhman's account playing at the periphery of the orchestra is much harder. Pletnev assembled the RNSO through an all-Moscow competition drawing on the BSO, the State Orchestra, the philharmony and the Small Symphony Orchestra, bought instruments for the orchestra with his own money and paid the players out of his own pocket when the hundred dollars a concert ran short. On tour, by the participants' count, Svetlanov conducted 48 or 49 of 54 concerts."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "What captivated me? First of all, the power of sound.",
+    "who": "Georgy Kapitonov",
+    "where": ""
+   },
+   {
+    "text": "A slave cannot be a creator. And we are all slaves.",
+    "who": "Igor Lifanovsky",
+    "where": ""
+   },
+   {
+    "text": "They pull folders with the music out of the cases and it turns out they have already looked through it all and learned it.",
+    "who": "Igor Lifanovsky on the American horn players",
+    "where": ""
+   },
+   {
+    "text": "The Europeans have a softer sound, in questions of sound they remain conservatives: the brass play not on pedals but on valves.",
+    "who": "Yuri Larin",
+    "where": ""
+   }
+  ],
+  "points": {
+   "difficulties": "combine the orchestra with teaching because a wind soloist's concerts do not fill halls, and tell of a music director who fired players for entering the competition for Pletnev's orchestra",
+   "practice": "tell of American colleagues who had learned the music of Raymonda before the first rehearsal, and of the western habit of working through the text in the interval",
+   "sound": "distinguish American from European brass by attack, ensemble precision and softness of sound: the Europeans play softer, the Americans harder",
+   "school": "count that 95 percent of orchestral faculty graduates work in orchestras and demand that the conservatory train orchestral players, not soloists"
+  }
+ }
+}

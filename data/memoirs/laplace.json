@@ -1,0 +1,142 @@
+{
+ "id": "laplace",
+ "kind": "book",
+ "lang": "fr",
+ "year": "2025",
+ "orig": {
+  "file": "laplace.pdf",
+  "pages": 13
+ },
+ "tr": {
+  "file": "laplace-ru.pdf",
+  "pages": 6,
+  "from": "fr"
+ },
+ "sources": [
+  {
+   "url": "https://trompetteactus.fr/wp-content/uploads/2025/05/MEMORIES-OF-YOU-Extrait2-sans-copyright.pdf",
+   "label": {
+    "ru": "trompetteactus.fr",
+    "en": "trompetteactus.fr"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Мишель Лаплас: мой мир трубы во Франции — от Арбана до Мориса Андре",
+  "short": "Мишель Лаплас",
+  "author": "Мишель Лаплас",
+  "subject": "Французская школа трубы",
+  "lead": "Воспоминания трубача и исследователя Мишеля Лапласа о французской школе трубы: в издательском фрагменте — предисловие и историческая глава о 1826–1945 годах, от класса Доверне в Парижской консерватории до Арбана, его штриха «ту ту ку ту» и учеников, делавших пластинки.",
+  "about": [
+   "Книга трубача и исследователя Мишеля Лапласа — сборник воспоминаний о французской школе трубы, выпущенный издательством Éditions Maïa в 2025 году; издательский фрагмент содержит предисловие и первую главу. Лаплас, автор книги «Trompette, Cuivres & XXe siècle» (2005) и сотрудник журнала Brass Bulletin, посвящает сборник памяти швейцарского трубача Жан-Пьера Матеза; время после войны он называет эпохой лихорадочного потребления всякой музыки, а в центре книги, по его словам, стоят Роже Герен и Роже Дельмотт. Год выхода символичен: 2025-й — двухсотлетие Арбана и столетие Пьера Поллена и Роже Дельмотта. По оглавлению выстроены главы о Фреде Жераре, солистах Жувене и Дю-Туре, Пьере Поллене, «Трубе Роже», Пьере Тибо и Морисе Андре — «священном чудовище» трубы XX века, с отдельным разделом о технике.",
+   "Первая глава — исторический очерк 1826–1945 годов. Отправная точка — 1826 год, когда Спонтини прислал в Париж вентильные инструменты: немецкое и итальянское влияние несут братья Гамбати в Опере. В 1833 году при директоре Керубини открывается первый класс трубы Парижской консерватории во главе с Доверне; вентильный корнет, изобретённый Аляри в 1825-м, назван подлинно новым инструментом, а метод Форестье 1844 года выходит раньше книг Доверне и Арбана и долго остаётся опорой французской традиции. Главной же задана формула французского звучания: тонкий светлый тон на вентильной трубе малого размера с узкой мензурой, острая ударная звукоподача — и приговор эпохи большому звуку как дурному вкусу; Берлиоз в «Трактате об оркестровке» 1842 года находил корнет более вульгарным, чем альт-трубу.",
+   "Вторая половина главы — Жан-Батист Арбан, первая международная звезда: в консерваторию в шестнадцать лет, первая премия по кулисной трубе (1845), класс вентильного корнета, созданный для него в 1869 году, и два профессорства (1869–1874, 1880–1889). «Большая школа» 1864 года нацелена скорее на солистскую карьеру, чем на оркестровую; новый составной штрих «ту ту ку ту» прочно утвердился; «14 характеристических этюдов» и «12 фантазий» вдохновлены скрипкой и оперным голосом. Современники, однако, свидетельствуют: большая ловкость и хороший для того времени диапазон — но не красивый звук; русская пресса в 1873 году отмечала маленький проникающий звук. Фрагмент обрывается на учениках Арбана, делавших пластинки, и «Новой полной школе» Александра Пти 1895 года."
+  ],
+  "experience": {
+   "lips": [
+    "О губах и дыхании фрагмент говорит через инструменты и школы. Корнетисты выбрали мундштуки с конической чашкой — этот выбор немало способствовал традиционному представлению о звучании вентильного корнета, короля кадрили, польки и мазурки. Дыханию посвящено место в «Новой полной школе» Александра Пти, ученика Арбана и профессора Парижской консерватории 1910–1925 годов: там говорится о диафрагмальном брюшном дыхании."
+   ],
+   "practice": [
+    "Учебный материал фрагмента — школы и этюдные сборники. «Большая школа» Арбана 1864 года, которой пользуются до сих пор, ориентирована больше на карьеру солиста, чем оркестрового музыканта, и даёт материал для работы над музыкальностью; незаменимые «14 характеристических этюдов» и «12 знаменитых фантазий и вариаций на темы арий» выросли из вдохновения скрипкой и оперным голосом. Штрих стал предметом занятий: многосложный détaché Доверне «ту ту гю ду» Арбан превратил в более острое «ту ту ку ту», прочно утвердившееся. «Искусство фразировки» собрано из 150 классических и народных мелодий и 68 дуэтов; метод Форестье 1844 года, вышедший раньше книг Доверне и Арбана, долго оставался опорой французской исполнительской традиции."
+   ],
+   "sound": [
+    "Формула французской традиции складывается из тонкого светлого тембра на вентильной трубе малого размера — меццо-сопрано в строе до и сопрано в строе ре, — узкой мензуры и блестящего, далеко летящего звука; атака острая, ударная, предельно чёткая. В то же время большим звуком эпоха пренебрегала как дурным вкусом. Совет Арбана переходить на корнет в строе до давал, по статье Франкена 1922 года, более светлый звук, близкий к звучанию меццо-сопрановой трубы.",
+    "Свидетельства об Арбане сдержанны: большая ловкость и хороший для того времени диапазон до высокого до, но не красивый звук; русская пресса в 1873 году отмечала маленький проникающий звук — по оценке Лапласа, вполне в духе той французской традиции, чьим истоком Арбан и стал. Краски звука оспаривались давно: корнету противопоставляли якобы благородное и героическое звучание альт-трубы с вентилями, а Берлиоз в «Трактате об оркестровке» 1842 года считал корнет более вульгарным."
+   ],
+   "school": [
+    "Очертания школы: Доверне — первый профессор класса трубы Парижской консерватории (1833, при директоре Керубини) — сам не был основателем французской школы трубы, но, по-видимому, играл на вентильной трубе одним из первых во Франции; его «Школа для трубы» содержит заимствования из немецкой школы Альтенбурга, а продвижение ученика выстроено консервативно — от натуральной трубы к кулисной или вентильной, альт-труба рекомендована только после натуральной. Принцип атаки слогом «ту», центральный для становления французского стиля, отстаивался учениками Доверне, в том числе Арбаном.",
+    "Арбан — фигура, без которой нельзя обойтись во французской школе вентильного корнета, ставшей школой вентильной меццо-сопрановой трубы: класс вентильного корнета создан для него в 1869 году, профессорство он занимал дважды (1869–1874, 1880–1889). Дальнейшая линия преемственности обещана оглавлением: Фред Жерар, Пьер Поллен, Роже Герен, Роже Дельмотт, Пьер Тибо и Морис Андре — «священное чудовище» трубы XX века. Отдельная ветвь — Александр Пти, ученик Арбана и профессор консерватории 1910–1925 годов, автор «Новой полной школы» 1895 года."
+   ],
+   "orchestra": [
+    "Оркестровый фон дают исторические премьеры в Парижской опере с участием вентильной альт-трубы: «Вильгельм Телль» Россини в 1829 году, где играл Доверне, и «Роберт-Дьявол» Мейербера 1831-го с Антонио Гамбати. Параллельно корнетисты оставались бальными музыкантами — королями кадрили, польки и мазурки."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "тонкий звук со светлым тембром, извлекаемый на вентильной трубе малого размера — меццо-сопрано в строе до и сопрано в строе ре, — с узкой мензурой, блестящий и далеко летящий",
+    "who": "Лаплас — о французском звучании",
+    "where": "перевод, стр. 2"
+   },
+   {
+    "text": "Арбан обладал большой ловкостью, хорошим для того времени диапазоном (до до второй октавы), но не красивым звуком",
+    "who": "Лаплас по свидетельствам современников",
+    "where": "перевод, стр. 5"
+   },
+   {
+    "text": "Школа Арбана, которой пользуются до сих пор, больше ориентирована на карьеру солиста, чем оркестрового музыканта, и даёт материал для работы над музыкальностью",
+    "who": "Лаплас — о школе Арбана",
+    "where": "перевод, стр. 5"
+   },
+   {
+    "text": "Эти корнетисты выбрали мундштуки с конической чашкой, что немало способствовало традиционному представлению о звучании вентильного корнета",
+    "who": "Лаплас — о корнетистах",
+    "where": "перевод, стр. 4"
+   }
+  ],
+  "points": {
+   "lips": "связывает традиционный образ звучания вентильного корнета с мундштуками конической чашки, а описание диафрагмального брюшного дыхания — со школой Александра Пти 1895 года",
+   "practice": "называет незаменимыми «14 характеристических этюдов» и «12 фантазий» Арбана и прослеживает эволюцию штриха от «ту ту гю ду» Доверне к острому «ту ту ку ту»",
+   "sound": "формулирует французский звук — тонкий светлый тон на узкомензурной трубе с острой ударной атакой — и передаёт приговор эпохи большому звуку как дурному вкусу",
+   "school": "строит линию школы от Доверне и класса вентильного корнета, созданного для Арбана в 1869 году, через учеников к Морису Андре — по оглавлению"
+  }
+ },
+ "en": {
+  "title": "Michel Laplace: my trumpet world in France, from Arban to Maurice André",
+  "short": "Michel Laplace",
+  "author": "Michel Laplace",
+  "subject": "The French trumpet school",
+  "lead": "The trumpeter and researcher Michel Laplace recalls the French trumpet school: the publisher's fragment gives the preface and a historical chapter on 1826–1945, from Dauverné's class at the Paris Conservatoire to Arban, his tu-tu-ku-tu articulation and his record-making pupils.",
+  "about": [
+   "A collection of memoirs on the French trumpet school by the trumpeter and researcher Michel Laplace, issued by Éditions Maïa in 2025; the publisher's fragment contains the preface and the first chapter. Laplace, author of Trompette, Cuivres & XXe siècle (2005) and a contributor to the journal Brass Bulletin, dedicates the book to the memory of the Swiss trumpeter Jean-Pierre Mathez; he names the postwar years an era of feverish consumption of every kind of music and places Roger Guérin and Roger Delmotte at the center of the book. The year of issue is symbolic: 2025 is the bicentenary of Arban and the centenary of Pierre Pollin and Roger Delmotte. The contents promise chapters on Fred Gérard, the soloists Jouvin and Du Tour, Pierre Pollin, La Trompette de Roger, Pierre Thibaud and Maurice André — the sacred monster of the twentieth-century trumpet, with a separate section on technique.",
+   "The first chapter is a historical essay covering 1826–1945. It starts in 1826, when Spontini sent valve instruments to Paris: the German and Italian influence is carried by the Gambati brothers at the Opera. In 1833, under the director Cherubini, the first trumpet class of the Paris Conservatoire opens under Dauverné; the valve cornet, invented by Alary in 1825, is called a truly new instrument, and Forestier's method of 1844 appeared before the books of Dauverné and Arban and long remained a pillar of the French tradition. The guiding formula is that of the French sound: a thin, bright tone on a small valve trumpet with a narrow bore, a sharp percussive attack — and the era's verdict on the big sound as bad taste; Berlioz, in his 1842 Treatise on Orchestration, found the cornet more vulgar than the alto trumpet.",
+   "The second half of the chapter belongs to Jean-Baptiste Arban, the first international star: into the conservatory at sixteen, a first prize on the slide trumpet in 1845, a valve cornet class created for him in 1869, two professorships (1869–1874, 1880–1889). The Grande Méthode of 1864 aims rather at a soloist's career than an orchestral one; the new compound articulation tu-tu-ku-tu took firm hold; the fourteen Characteristic Studies and twelve fantasies draw their inspiration from the violin and the operatic voice. Contemporaries, however, testify to great agility and a good range for the time — but not a beautiful sound; the Russian press in 1873 noted a small penetrating sound. The fragment breaks off with Arban's pupils making records and Alexandre Petit's New Complete Method of 1895."
+  ],
+  "experience": {
+   "lips": [
+    "The fragment speaks of lips and breathing through instruments and methods. Cornetists chose mouthpieces with a conical cup, and this choice greatly contributed to the traditional idea of the valve cornet's sound — the king of the quadrille, the polka and the mazurka. Breathing receives its place in the New Complete Method of Alexandre Petit, Arban's pupil and professor of the Paris Conservatoire from 1910 to 1925: it treats diaphragmatic abdominal breathing."
+   ],
+   "practice": [
+    "The fragment's working material is methods and study collections. Arban's Grande Méthode of 1864, still in use today, is oriented more toward a soloist's career than an orchestral musician's and gives material for working on musicianship; the indispensable fourteen Characteristic Studies and the twelve famous fantasies and variations on opera arias grew out of inspiration from the violin and the operatic voice. Articulation became a subject of practice: Dauverné's multi-syllable détaché tu-tu-gu-du was turned by Arban into the sharper tu-tu-ku-tu, which took firm hold. L'Art de phraser gathered 150 classical and folk melodies and 68 duets; Forestier's method of 1844, published before the books of Dauverné and Arban, long remained a pillar of the French performing tradition."
+   ],
+   "sound": [
+    "The formula of the French tradition is built from a thin bright timbre on a small valve trumpet — mezzo-soprano in C and soprano in D — a narrow bore and a brilliant, far-carrying sound; the attack is sharp, percussive, extremely clean. At the same time the era disdained the big sound as bad taste. Arban's advice to move to the C cornet gave, according to Francken's 1922 article, a lighter sound close to that of the mezzo-soprano trumpet.",
+    "The testimony about Arban is reserved: great agility and a good range for the time, up to high C, but not a beautiful sound — the Russian press in 1873 noted a small penetrating sound which, in Laplace's estimate, is quite in the spirit of the French tradition whose source Arban became. Tone colors had long been contested: the cornet was opposed to the supposedly noble and heroic sound of the valved alto trumpet, and Berlioz in the 1842 Treatise on Orchestration considered the cornet more vulgar."
+   ],
+   "school": [
+    "The outlines of the school: Dauverné, the first professor of the trumpet class of the Paris Conservatoire (1833, under the director Cherubini), was not himself the founder of the French trumpet school but apparently played the valve trumpet among the first in France; his trumpet method borrows from the German school of Altenburg, and the pupil's progress is arranged conservatively — from the natural trumpet to the slide or valve instrument, with the alto trumpet recommended only after the natural one. The attack on the syllable tu, central to the shaping of the French style, was defended by Dauverné's pupils, Arban among them.",
+    "Arban is the figure the French school of the valve cornet, which became the school of the valved mezzo-soprano trumpet, cannot do without: the valve cornet class was created for him in 1869, and he held the professorship twice (1869–1874, 1880–1889). The line of succession is promised by the contents: Fred Gérard, Pierre Pollin, Roger Guérin, Roger Delmotte, Pierre Thibaud and Maurice André — the sacred monster of the twentieth-century trumpet. A separate branch is Alexandre Petit, Arban's pupil and professor of the conservatory from 1910 to 1925, author of the New Complete Method of 1895."
+   ],
+   "orchestra": [
+    "The orchestral background is given by historic premieres at the Paris Opera with the valved alto trumpet: Rossini's Guillaume Tell in 1829, with Dauverné playing, and Meyerbeer's Robert le Diable of 1831 with Antonio Gambati. Alongside this, cornetists remained ballroom musicians — kings of the quadrille, the polka and the mazurka."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "a thin sound with a bright timbre, produced on a small valve trumpet — mezzo-soprano in C and soprano in D — with a narrow bore, brilliant and carrying far",
+    "who": "Laplace on the French sound",
+    "where": ""
+   },
+   {
+    "text": "Arban had great agility and, for his time, a good range (up to high C), but not a beautiful sound",
+    "who": "Laplace, after contemporaries",
+    "where": ""
+   },
+   {
+    "text": "Arban's method, still in use today, is oriented more toward a soloist's career than an orchestral player's, and gives material for working on musicianship",
+    "who": "Laplace on Arban's method",
+    "where": ""
+   },
+   {
+    "text": "These cornetists chose mouthpieces with a conical cup, which greatly contributed to the traditional idea of the valve cornet's sound",
+    "who": "Laplace on the cornetists",
+    "where": ""
+   }
+  ],
+  "points": {
+   "lips": "links the traditional image of the valve cornet's sound to conical-cup mouthpieces and the description of diaphragmatic abdominal breathing to Alexandre Petit's 1895 school",
+   "practice": "calls Arban's fourteen Characteristic Studies and twelve fantasies indispensable and traces the articulation from Dauverné's tu-tu-gu-du to the sharper tu-tu-ku-tu",
+   "sound": "formulates the French sound — a thin bright tone on a narrow-bore trumpet with a sharp percussive attack — and passes on the era's verdict of the big sound as bad taste",
+   "school": "builds the school's line from Dauverné and the valve cornet class created for Arban in 1869, through the pupils, to Maurice André — as promised by the contents"
+  }
+ }
+}
