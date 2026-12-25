@@ -114,7 +114,11 @@
 /* ---------- Base ---------- */
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html{scroll-behavior:auto;scroll-padding-top:calc(var(--header-h) + var(--s-5));overflow-x:clip}
+/* Полоса прокрутки страницы не показывается (решение владельца 25.12.2026): колесо, тачпад, клавиши и палец листают
+   как раньше. Скрыта только корневая прокрутка — внутренние (таблицы, список ленты) остаются. scrollbar-width:none —
+   Chrome 121+, Firefox, Safari 18.2+; ::-webkit-scrollbar — старые Safari и Chrome, где его не понимают. */
+html{scroll-behavior:auto;scroll-padding-top:calc(var(--header-h) + var(--s-5));overflow-x:clip;scrollbar-width:none}
+html::-webkit-scrollbar{display:none}
 body{margin:0;background:var(--paper) var(--grain);color:var(--ink);font:var(--t-body)/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip;text-rendering:optimizeLegibility}
 ::selection{background:var(--select);color:var(--ink)}
 a{color:var(--accent);text-underline-offset:.22em;text-decoration-thickness:1px}
