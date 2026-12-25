@@ -1,0 +1,140 @@
+{
+ "id": "double-valve",
+ "kind": "article",
+ "lang": "en",
+ "year": "2015",
+ "orig": {
+  "file": "double-valve.pdf",
+  "pages": 12
+ },
+ "tr": {
+  "file": "double-valve-ru.pdf",
+  "pages": 15,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "https://www.yeodoug.com/articles/Yeo_ITAJ_July_2015_Double_Valve_Bass_Trombone.pdf",
+   "label": {
+    "ru": "www.yeodoug.com",
+    "en": "www.yeodoug.com"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Бас-тромбон с двумя вентилями: миф о трёх изобретателях и хроника 1839–1978",
+  "short": "Два вентиля бас-тромбона",
+  "author": "Дуглас Йео",
+  "subject": "бас-тромбон с двумя вентилями",
+  "lead": "Дуглас Йео развенчивает миф о трёх изобретателях двухвентильного бас-тромбона и показывает, что история началась задолго до Кахилы, Острандера и Кляйнхаммера: от квартвентиля Заттлера 1839 года до серийных моделей 1960-х, с рассказами самих участников.",
+  "about": [
+   "Йео развенчивает распространённый миф: будто двухвентильный бас-тромбон изобрели в 1950–1960-е годы три титана — Кауко Кахила из Бостонского симфонического, Аллен Острандер из Нью-Йоркского филармонического и Эдвард Кляйнхаммер из Чикагского симфонического вместе с фирмами Reynolds и Holton. Он приводит их собственные рассказы: Кляйнхаммер — о разговоре с Винсентом Бахом и работе с Holton, Кахила — о чертежах для Reynolds, сделанных ради нижнего си в Концерте для оркестра Бартока, Острандер — в интервью Брюсу Трейси о работе с Reynolds. Затем следуют вопросы: кто был первым, какая фирма опередила, когда всё случилось. Ответ: никто из троих не изобретал инструмент — история началась задолго до них.",
+   "Дальше — предыстория длиной более столетия: квартвентиль Заттлера 1839 года, второй статический вентиль у Lefevre около 1910 года и у Kruspe, контрабас-тромбоны для «Кольца нибелунга» Вагнера у Морица 1876 года, независимый двухвентильный контрабас-тромбон Эрнста Демеля 1921 года для Байройта, американские модели со статическим вентилем Conn 70H 1926 года и Holton Symphony Model 6 1927-го, первый настоящий двухвентильный бас-тромбон Olds «F and E Bass Model» 1938-го. Изложена теория Джона Лоу: толчком могло стать низкое си-бекараное фортиссимо в партитуре Ваксмана к фильму «Невеста Франкенштейна» 1935 года и запросы лос-анджелесских студийных тромбонистов.",
+   "Затем 1950-е как десятилетие поиска: переделки мастера Кёдера для Кляйнхаммера и Джина Исайева, история Лоуренса Вайнмана, который после прослушивания у Антала Дорати уговорил Винсента Баха построить двухвентильный Bach 50B 1956 года, серийные Reynolds Contempora 78-X 1958 года и Bach 50B2 1961-го, съёмный вентиль Кляйнхаммера на Holton Model 169 1962 года, патенты Ганса Куница, независимые вентили 1967–1974 годов и трёх-четырёхвентильные опыты, отвергнутые рынком. Завершает текст итоговая хронология 1910–1974 годов.",
+   "Для читателя текст — фактура совместной работы исполнителей и мастеров над инструментальной проблемой, низким си-бекараном и глиссандо Бартока, с живыми цитатами участников. Педагогика осталась за рамками истории: речь об инструменте, фирмах и решениях игроков. Из смежных линий — заказ Кусевицкого на Концерт для оркестра Бартока и тенор-тромбон Рошю с ранним статическим вентилем. Плюс сравнение практик стран: Берлиоз писал для трёх теноровых B♭, в Англии до 1950-х играли на тенорах B♭ и бас-тромбонах в G, Holton брал размеры с инструментов Heckel."
+  ],
+  "experience": {
+   "difficulties": [
+    "Трудность — разрыв нижнего диапазона: квартвентиль опускал тромбон до CC, но низкого си-бекарана BB не давал, а на ранних Olds крону можно было выдвинуть лишь на 1,75 дюйма до выпадения. Тихое CC исполнитель мог легко подвести губами до BB, но сыграть BB на громкой динамике на ранних одновентильных тромбонах было просто невозможно. Решение — второй вентиль, сначала у Olds 1938 года, затем у всех фирм; итог — полностью хроматический нижний диапазон.",
+    "Вторая трудность — глиссандо от BB до F в Интермеццо Концерта для оркестра Бартока, неисполнимое на одновентильном бас-тромбоне в строе B♭/F: концерт предназначался для бас-тромбона в F, который в США не использовался. На прослушивании Вайнмана в 1956 году все сократили глиссандо, и Дорати спросил, может ли он достать надлежащий инструмент. Кёдер, к которому Вайнман собирался идти, перенёс инфаркт и не работал; начав паниковать, Вайнман уговорил Винсента Баха, знаком которого был по работе на фабрике, и достал двухвентильный Olds Кларка как образец механизма. Bach 50B с двумя вентилями был готов только в ночь перед отъездом в Миннеаполис.",
+    "Третья трудность — у Кляйнхаммера: Бах отказался делать двухвентильный бас-тромбон, посчитав перенастройку производства слишком дорогой. Кляйнхаммер разработал идею съёмного второго вентиля для Holton, а Острандер привлёк к идее Reynolds. Результат — Holton Model 169 1962 года со съёмной кроной E и серийные двухвентильные инструменты у Reynolds."
+   ],
+   "sound": [
+    "О звуке — со слов Берлиоза, которых Йео цитирует: довольно одного бас-тромбона с его резким звуком, чтобы разрушить равновесие трёх партий тромбонов, как их пишут композиторы. Конструкция прямо влияет на звук: Conn 70H имел необычно большой для своего времени канал — кулису с двойным каналом .547/.562; непопулярность Olds объясняют уменьшенными вентилями, кулисой с двойным каналом .530/.550, узким каналом вентильной секции и тесным горлом раструба."
+   ],
+   "school": [
+    "Русская линия здесь одна: Концерт для оркестра Бартока был заказан Сергеем Кусевицким и впервые исполнен Бостонским симфоническим оркестром в Symphony Hall 1 декабря 1944 года; именно для него Кахила составил чертежи для Reynolds. Жоаннес Рошю, первый тромбонист БСО 1925–1930 годов, оставил и образец раннего второго вентиля: его тенор-тромбон Lefevre около 1910 года со статическим вентилем в E.",
+    "Текст сравнивает практики стран: Берлиоз писал для трёх теноровых B♭ — обычай французских оркестров XIX и начала XX века; в Англии до 1950-х играли на тенорах B♭ и бас-тромбонах в G, все с узкими каналами; Holton Symphony Model 6 имел канал .530 в согласии с размерами тромбонов немецкого образца, которые фирма много лет копировала с инструментов Heckel."
+   ],
+   "orchestra": [
+    "Антал Дорати, музыкальный руководитель Миннеаполисского симфонического, учился композиции у Белы Бартока и до некоторой степени досадовал на укороченное глиссандо, которое большинство бас-тромбонистов подсовывало ему в Концерте для оркестра Бартока. Круг оркестровых бас-тромбонистов спаян: зимой 1957–58 годов, когда Бостон приезжал в Нью-Йорк, Кахила, Острандер и Коунихэн из «Метрополитен-оперы» собирались вместе и отлаживали Reynolds; Острандер менял брейсинг вокруг вентилей, Коунихэн настоял на роликах на рычагах.",
+    "Продажный аргумент Винсента Баха за серийный 50B2 — четвёртая тромбонная партия Третьей симфонии Глиэра «Илья Муромец» с множеством низких BB; о глиссандо Бартока в рекламе ни слова. Студийный быт Лос-Анджелеса: игроки-тенор-тромбонисты подрабатывали на бас-тромбоне, и размеры Olds, возможно, идеально подходили студийным игрокам."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "В начале 1950-х несколько из нас, бас-тромбонистов, начали осознавать недостатки обычного бас-тромбона, и родился инструмент с двумя вентилями",
+    "who": "Кляйнхаммер — в буклете Holton",
+    "where": "перевод, стр. 8"
+   },
+   {
+    "text": "На моём прослушивании нас всех попросили сыграть глиссандо из Концерта для оркестра Бартока, и все сыграли сокращённую версию",
+    "who": "Вайнман",
+    "where": "перевод, стр. 6"
+   },
+   {
+    "text": "Фабрика была готова сделать с инструментом что угодно. Основной проект был у Кахилы. К счастью, я держал рот закрытым: у меня были идеи, но у Кахилы они были куда лучше",
+    "who": "Острандер",
+    "where": "перевод, стр. 2"
+   },
+   {
+    "text": "Тут я начал паниковать, потому что в открывающей программе стоял Концерт для оркестра Бартока",
+    "who": "Вайнман",
+    "where": "перевод, стр. 6"
+   }
+  ],
+  "points": {
+   "difficulties": "после прослушивания у Дорати, где все сокращали глиссандо Бартока, Вайнман уговорил Винсента Баха построить двухвентильный Bach 50B",
+   "sound": "одного бас-тромбона с его резким звуком, по Берлиозу, достаточно, чтобы разрушить равновесие трёх тромбонных партий",
+   "school": "тенор-тромбон Рошю со статическим вентилем в E, примерно 1910 год, — второй вентиль задолго до 1950-х"
+  }
+ },
+ "en": {
+  "title": "The double-valve bass trombone: the myth of three inventors and a chronicle, 1839–1978",
+  "short": "Double-valve bass trombone",
+  "author": "Douglas Yeo",
+  "subject": "the double-valve bass trombone",
+  "lead": "Douglas Yeo debunks the myth of the three inventors of the double-valve bass trombone and shows the story began long before Kahila, Ostrander and Kleinhammer: from Sattler's 1839 F-attachment to the serial models of the 1960s, in the players' own words.",
+  "about": [
+   "Yeo debunks a widespread myth: that the double-valve bass trombone was invented in the 1950s and 1960s by three titans — Kauko Kahila of the Boston Symphony, Allen Ostrander of the New York Philharmonic and Edward Kleinhammer of the Chicago Symphony, together with the Reynolds and Holton firms. He lets them tell it themselves: Kleinhammer on his conversation with Vincent Bach and his work with Holton, Kahila on the drawings he made for Reynolds for the low B in Bartók's Concerto for Orchestra, Ostrander in a Bruce Tracy interview on working with Reynolds. Then come the questions: who was first, which firm got ahead, when did it happen. The answer: none of the three invented the instrument — the story began long before them.",
+   "What follows is a prehistory over a century long: Sattler's Quartventil of 1839, the second static valve (Stellventil) at Lefevre around 1910 and at Kruspe, the contrabass trombones Moritz built for Wagner's Ring of the Nibelung in 1876, Ernst Dehmel's independent two-valve contrabass trombone of 1921 for Bayreuth, the American static-valve models Conn 70H of 1926 and Holton Symphony Model 6 of 1927, and the first true double-valve bass trombone, the Olds F and E Bass Model of 1938. John Lowe's theory is laid out: the push may have been the long fortissimo low BB in Waxman's score for The Bride of Frankenstein of 1935 and the demands of Los Angeles studio trombonists.",
+   "Then the 1950s as a decade of searching: repairman Koeder's conversions for Kleinhammer and Gene Isaeff, the story of Lawrence Weinman, who after his audition for Antal Dorati talked Vincent Bach into building the two-valve Bach 50B of 1956, the serial Reynolds Contempora 78-X of 1958 and Bach 50B2 of 1961, Kleinhammer's removable valve on the Holton Model 169 of 1962, Kunitz's patents, independent valves in 1967–1974 and three- and four-valve experiments rejected by the market. A summary chronology of 1910–1974 closes the text.",
+   "For the reader the text is the texture of players and craftsmen working together on an instrumental problem, the low B-natural and the Bartók glissando, with the participants' own words. Teaching itself stays outside the story: what is told is about instruments, firms and the players' decisions. The adjacent lines are Koussevitzky's commission for Bartók's Concerto for Orchestra and Rochut's tenor trombone with an early static valve. Add the comparison of national practices: Berlioz wrote for three tenor B-flats, England played tenor B-flats and G bass trombones into the 1950s, and Holton took its dimensions from Heckel instruments."
+  ],
+  "experience": {
+   "difficulties": [
+    "The difficulty was a gap in the low range: the Quartventil took the trombone down to CC but gave no low B-natural (BB), and on early Olds models the slide could be extended only 1.75 inches before falling out. A player could easily lip a quietly played CC down to BB, but playing BB loud on early single-valve Olds trombones was simply impossible. The solution was a second valve, first at Olds in 1938, then at every firm; the result was a fully chromatic low register.",
+    "The second difficulty was the glissando from BB to F in the Intermezzo of Bartók's Concerto for Orchestra, unplayable on a single-valve bass trombone in B-flat/F: the concerto was written for bass trombone in F, an instrument not used in the United States. At Weinman's 1956 audition everyone shortened the glissando, and Dorati asked whether he could get the proper instrument. Koeder, whom Weinman planned to go to, had suffered a heart attack and was not working; starting to panic, Weinman talked Vincent Bach, whom he knew from working at the factory, into the job, and got Vincent Clarke's two-valve Olds as a sample of the mechanism. The two-valve Bach 50B was ready only on the night before he left for Minneapolis.",
+    "The third difficulty was Kleinhammer's: Bach refused to build a double-valve bass trombone, judging the retooling of production too costly. Kleinhammer worked out the idea of a removable second valve for Holton, and Ostrander brought Reynolds into the idea. The result was the Holton Model 169 of 1962 with a removable E slide, and serial two-valve instruments at Reynolds."
+   ],
+   "sound": [
+    "On sound, in the words of Berlioz that Yeo quotes: one bass trombone with its harsh tone is enough to upset the balance of the three trombone parts as composers write them. Construction feeds sound directly: the Conn 70H had an unusually large bore for its time, a .547/.562 dual-bore slide; the unpopularity of the Olds is explained by reduced valves, a .530/.550 dual-bore slide, a narrow bore in the valve section and a tight throat to the bell."
+   ],
+   "school": [
+    "The Russian line here is single: Bartók's Concerto for Orchestra was commissioned by Serge Koussevitzky and first performed by the Boston Symphony Orchestra at Symphony Hall on December 1, 1944; it was for it that Kahila drew his plans for Reynolds. Joannès Rochut, principal trombonist of the BSO in 1925–1930, also left a sample of an early second valve: his Lefevre tenor trombone of about 1910 with a static valve in E.",
+    "The text compares national practices: Berlioz wrote for three tenor B-flats, the custom of French orchestras through the nineteenth and early twentieth centuries; in England, players kept to tenor B-flats and G bass trombones, all with narrow bores, into the 1950s; the Holton Symphony Model 6 had a .530 bore in agreement with the dimensions of German-pattern trombones, which the firm had copied from Heckel instruments for many years."
+   ],
+   "orchestra": [
+    "Antal Dorati, music director of the Minneapolis Symphony, studied composition with Béla Bartók and to some degree resented the shortened glissando that most bass trombonists handed him in the Concerto for Orchestra. The circle of orchestral bass trombonists was tight: in the winter of 1957–58, when Boston came to New York, Kahila, Ostrander and Counihan of the Metropolitan Opera got together and worked on the Reynolds; Ostrander had them change the bracing around the valves, and Counihan insisted on the rollers on the levers.",
+    "Vincent Bach's sales argument for the serial 50B2 was the fourth trombone part of Glière's Third Symphony, Ilya Muromets, with its many low BBs; the Bartók glissando goes unmentioned in the advertising. Studio life in Los Angeles: tenor trombonists moonlighted on bass trombone, and the Olds dimensions may have suited studio players ideally."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Early in the 1950s a few of us bass trombonists began to realize the inadequacies of the conventional bass trombone and a two valve instrument evolved.",
+    "who": "Kleinhammer, in a Holton brochure",
+    "where": "original, p. 8"
+   },
+   {
+    "text": "At my audition we were all asked to play the glissando from the Bartók Concerto for Orchestra and everyone there played the abridged version.",
+    "who": "Weinman",
+    "where": "original, p. 7"
+   },
+   {
+    "text": "The factory would do anything to the horn we wanted. Kahila had the basic design. Fortunately I kept my mouth shut. I had ideas, but Kahila’s were far better.",
+    "who": "Ostrander",
+    "where": "original, p. 4"
+   },
+   {
+    "text": "At this point I began to panic because the opening program had the Bartók Concerto for Orchestra on it.",
+    "who": "Weinman",
+    "where": "original, p. 7"
+   }
+  ],
+  "points": {
+   "difficulties": "after an audition where everyone shortened the Bartók glissando for Dorati, Weinman talked Vincent Bach into building the two-valve Bach 50B",
+   "sound": "one bass trombone with its harsh tone is enough, in Berlioz's words, to upset the balance of the three trombone parts",
+   "school": "Rochut's tenor trombone with a static valve in E, from about 1910, is a second valve decades before the 1950s"
+  }
+ }
+}

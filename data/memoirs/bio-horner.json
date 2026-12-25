@@ -1,0 +1,136 @@
+{
+ "id": "bio-horner",
+ "kind": "biography",
+ "lang": "en",
+ "year": "1971",
+ "orig": {
+  "file": "bio-horner.pdf",
+  "pages": 2
+ },
+ "tr": {
+  "file": "bio-horner-ru.pdf",
+  "pages": 2,
+  "from": "en"
+ },
+ "sources": [
+  {
+   "url": "https://windsongpress.com/brass%20players/horn/Horner.pdf",
+   "label": {
+    "ru": "windsongpress.com",
+    "en": "windsongpress.com"
+   }
+  }
+ ],
+ "ru": {
+  "title": "Антон Хорнер: первая валторна Филадельфийского оркестра и школа Кёртиса",
+  "short": "Антон Хорнер",
+  "author": "Международное общество валторнистов",
+  "subject": "Антон Хорнер",
+  "lead": "Краткая биография валторниста Антона Хорнера: от скрипки в Австрии и Лейпцига до первой валторны Филадельфийского оркестра, двойной валторны в США и класса Кёртиса; на уроках ученики стояли ради дыхания, а педагог пел, сберегая амбушюр к вечерним концертам.",
+  "about": [
+   "Краткая биография Антона Хорнера от Международного общества валторнистов — изложение фактов без голоса героя, от рождения в Австрии в 1877 году до почётного членства IHS 1971-го. Открывает текст оценка: Хорнер основал самобытно американский стиль игры на валторне, и его влияние ощущается до сих пор; ему приписывают введение двойной валторны в США и практики помощника первой валторны.",
+   "Путь: скрипка у отца-скрипача с 8 до 13 лет; после смерти отца в 1890-м семья вернулась в Австрию; в 1891-м — Лейпцигская консерватория студентом-скрипачом, где по настоянию двоюродного деда Йозефа Земмлера Хорнер взял валторну вторым инструментом у Фридриха Гумперта и через год сделал её главным. Далее Филадельфия, театр «Уолнат-стрит» и разные места; в 1899-м Виктор Герберт назначил его первой валторной Питтсбургского оркестра; лето 1900-го — европейское турне с питтсбургским коллективом, 1901-й — первая валторна оркестра Суза; в 1902-м — прослушивание и пост первой валторны Филадельфийского оркестра, который ему дал Фриц Шеель. Рядом — брат Джозеф, вторая валторна до 1938 года.",
+   "Карьера в Филадельфии: сольные выступления несколько раз, последнее — 1928-й, Sinfonia concertante Моцарта; в сезоне 1929/30 Хорнер делил первый пульт, дальше — третья валторна до пенсии в 1946-м; за годы в оркестре — Бетлехемский баховский фестиваль и первый концертный сезон Балтиморского симфонического. Вторая часть биографии — педагогика и инструмент: с 1924 по 1942 год профессор Кёртисовского института, ученики — Чемберс, Фишер, Джонс, братья Берв — играют в оркестрах по всему миру; двойная валторна Крузпе по объявлению, модель Хорнера с 1902 года, продажи до Второй мировой, копии — Конн 8D; главное издание — Primary Studies for the French Horn; учредитель IHS и почётный член 1971 года.",
+   "Для сайта текст ценен конкретикой уроков — ученики стояли ради дыхания, педагог пел вместо игры, сберегая амбушюр к вечерним концертам, — и картиной американской школы, выросшей через Лейпциг и Гумперта в самобытный стиль, влияние которого биограф ощущает и сегодня."
+  ],
+  "experience": {
+   "difficulties": [
+    "Трудность — смерть отца в 1890 году: семья вернулась из Филадельфии в Австрию, и смену страны пришлось соединить со сменой инструмента. Хорнер поступил в Лейпцигскую консерваторию скрипачом, но по настоянию двоюродного деда Йозефа Земмлера, валторниста и учителя музыки, взял валторну как второй инструмент и занимался у Фридриха Гумперта; через год валторна стала его главным инструментом. Смена инструмента под давлением родни обернулась карьерой первой валторны — уже в 1899-м Виктор Герберт назначил его первым в Питтсбургском оркестре."
+   ],
+   "lips": [
+    "Охрана губ — бытовая деталь биографии: совмещая класс в Кёртисе с вечерними концертами, Хорнер демонстрировал на уроках голосом, а не инструментом — показывая, скорее пел, чем играл, сберегая амбушюр для вечерних концертов. Вторая опора урока — дыхание: ученикам он велел стоять, для пользы дыхания. Оба приёма относятся к годам профессорства в Кёртисовском институте, с 1924 по 1942-й, когда класс и вечерний концерт приходились на один день."
+   ],
+   "school": [
+    "Линия школы — Лейпциг, Гумперт, США: по оценке биографа, Хорнер создал самобытно американский стиль игры на валторне, и его влияние ощущается и сегодня; ему приписывают введение двойной валторны в США и введение практики помощника первой валторны. Первым инструментом Хорнера была двойная валторна модели Гумперта — конструкция Эдмунда Гумперта, племянника Фридриха.",
+    "Педагогика Кёртиса: с 1924 по 1942 год Хорнер профессор со дня основания института; ученики — Джеймс Чемберс, Марк Фишер, Мэйсон Джонс, Артур и Гарри Берв и многие другие — играют в оркестрах по всему миру. В первые годы профессора сами исполняли первые партии в школьном оркестре, так что студенты слышали педагогов и смотрели на них. Урок стоя и демонстрация пением дополняют картину класса."
+   ],
+   "orchestra": [
+    "Назначения приходили от дирижёров: в 1899-м Виктор Герберт поставил Хорнера первой валторной Питтсбургского оркестра, в 1902-м после прослушивания Фриц Шеель — первой валторной Филадельфийского; между ними — европейское турне 1900 года и сезон 1901-го первой валторной оркестра Суза. В Филадельфии рядом стоял брат Джозеф: вторая валторна, первым оркестрантом на этом пульте, до 1938 года. Солировал с оркестром несколько раз, последнее — Sinfonia concertante Моцарта в 1928-м.",
+    "Инструментальная сторона быта: с 1902 года Хорнер заказывал инструменты по собственным требованиям — модель Хорнера — и ввозил и продавал их до Второй мировой войны; конструкцию копировали несколько фирм, самая известная — Конн 8D. История двойной валторны началась с объявления фирмы Крузпе, по которому Хорнер заказал двойную валторну; первым его инструментом была модель Гумперта."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "Бог сделал некоторых людей валторнистами; другим не так повезло",
+    "who": "слова Хорнера, приводимые биографом",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Ему приписывают введение двойной валторны в США и введение практики помощника первой валторны.",
+    "who": "биограф",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "На уроках Хорнер велел ученикам стоять — для пользы дыхания.",
+    "who": "биограф",
+    "where": "перевод, стр. 1"
+   },
+   {
+    "text": "Показывая, он скорее пел, чем играл, сберегая амбушюр для вечерних концертов.",
+    "who": "биограф",
+    "where": "перевод, стр. 1"
+   }
+  ],
+  "points": {
+   "difficulties": "после смерти отца ушёл из скрипки: по настоянию двоюродного деда взял валторну вторым инструментом в Лейпциге и через год сделал её главным",
+   "lips": "на уроках пел вместо игры, сберегая амбушюр к вечерним концертам, и велел ученикам стоять — для пользы дыхания",
+   "school": "принёс в США двойную валторну и практику помощника первой валторны; по оценке биографа, создал самобытно американский стиль игры"
+  }
+ },
+ "en": {
+  "title": "Anton Horner: first horn of the Philadelphia Orchestra and the Curtis school",
+  "short": "Anton Horner",
+  "author": "International Horn Society",
+  "subject": "Anton Horner",
+  "lead": "A short biography of horn player Anton Horner: from violin in Austria and Leipzig to first horn of the Philadelphia Orchestra, the double horn in the US and the Curtis class; students stood in lessons for the sake of breathing, and the teacher sang to save his embouchure for evening concerts.",
+  "about": [
+   "A short biography of Anton Horner by the International Horn Society sets out the facts without the subject's own voice, from his birth in Austria in 1877 to his IHS honorary membership of 1971. It opens with the verdict: Horner founded a distinctively American style of horn playing, and his impact is still felt; he is credited with having introduced the double horn in the US and the use of an assistant first horn.",
+   "The path: violin with his violinist father from age 8 to 13; after his father's death in 1890 the family returned to Austria; in 1891 he entered the Leipzig Conservatory as a violin student, where at the insistence of his great uncle Josef Semmler he took up the horn as a second instrument with Friedrich Gumpert and made it his primary instrument a year later. Then Philadelphia, the Walnut Street Theater and other jobs; in 1899 Victor Herbert appointed him first horn of the Pittsburgh Orchestra; the summer of 1900 brought a European tour with the Pittsburgh ensemble, 1901 first horn of the Sousa Band, and in 1902 an audition and the first horn chair of the Philadelphia Orchestra under Fritz Scheel. Beside him stood his brother Joseph, second horn until 1938.",
+   "The Philadelphia career: solo appearances with the orchestra several times, the last in 1928 in Mozart's Sinfonia concertante; in the 1929–30 season Horner shared first horn duties, then moved to third horn until his retirement in 1946; along the way came the Bethlehem Bach Festival and the Baltimore Symphony's first series of concerts. The second half of the biography is teaching and instruments: professor at the Curtis Institute from 1924 to 1942, his students — Chambers, Fischer, Jones, the Berv brothers — performing in orchestras worldwide; a Kruspe double horn ordered from an advertisement, the Horner Model from 1902, sales until World War II, copies such as the Conn 8D; his major publication, Primary Studies for the French Horn; original member of the IHS and honorary member in 1971.",
+   "For the reader the text is worth its lesson specifics — students stood for the sake of breathing, the teacher sang instead of playing to save his embouchure for evening concerts — and for the picture of an American school that grew out of Leipzig and Gumpert into a distinct style whose impact, in the biographer's words, is still with us."
+  ],
+  "experience": {
+   "difficulties": [
+    "The difficulty was his father's death in 1890: the family returned from Philadelphia to Austria, and the change of country came together with a change of instrument. Horner entered the Leipzig Conservatory as a violinist, but at the insistence of his great uncle Josef Semmler, a hornist and music teacher, he took the horn as a second instrument and studied with Friedrich Gumpert; within a year the horn had become his primary instrument. The switch made under family pressure turned into a first horn career — already in 1899 Victor Herbert appointed him first horn of the Pittsburgh Orchestra."
+   ],
+   "lips": [
+    "Saving the embouchure is a domestic detail of the biography: combining a Curtis class with evening concerts, Horner demonstrated in lessons with his voice rather than the instrument — showing, he would sing rather than play, saving his embouchure for evening concerts. The lesson's second pillar was breathing: he had his students stand in their lessons to aid breathing. Both practices belong to the years of professorship at the Curtis Institute, 1924 to 1942, when class and an evening concert fell on the same day."
+   ],
+   "school": [
+    "The school line runs Leipzig, Gumpert, USA: in the biographer's assessment Horner founded a distinctively American style of horn playing, and his impact is still felt today; he is credited with introducing the double horn in the US and the practice of an assistant first horn. His first instrument was the Gumpert model double, a design by Edmund Gumpert, Friedrich's nephew.",
+    "The Curtis pedagogy: from 1924 to 1942 Horner was a professor from the institute's founding; his students — James Chambers, Marc Fischer, Mason Jones, Arthur and Harry Berv and many others — perform in orchestras worldwide. In the first years the faculty played the principal parts in the school orchestra, so students heard and watched their teachers. The standing lesson and singing demonstrations complete the picture of the class."
+   ],
+   "orchestra": [
+    "Appointments came from conductors: in 1899 Victor Herbert placed Horner as first horn of the Pittsburgh Orchestra, in 1902, after an audition, Fritz Scheel placed him as first horn of the Philadelphia Orchestra; between them came the European tour of 1900 and the 1901 season as first horn of the Sousa Band. In Philadelphia his brother Joseph stood next to him: second horn, the original player on that chair, until 1938. He appeared as soloist with the orchestra several times, the last time in Mozart's Sinfonia concertante in 1928.",
+    "The instrumental side of daily life: from 1902 Horner had horns built to his own specifications — the Horner Model — and imported and sold them until World War II; the design was copied by several makers, the most notable being the Conn 8D. The double horn story began with a Kruspe advertisement after which Horner ordered a double horn; his first instrument was the Gumpert model."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "God made some people Horn players; others are not so fortunate.",
+    "who": "Horner, as quoted by the biographer",
+    "where": "original, p. 1"
+   },
+   {
+    "text": "He is credited with having introduced the double horn in the US and having introduced the use of an assistant first horn.",
+    "who": "the biographer",
+    "where": "original, p. 1"
+   },
+   {
+    "text": "Horner had his students stand in their lessons to aid breathing.",
+    "who": "the biographer",
+    "where": "original, p. 1"
+   },
+   {
+    "text": "He would sing rather than play to demonstrate, saving his embouchure for evening concerts.",
+    "who": "the biographer",
+    "where": "original, p. 1"
+   }
+  ],
+  "points": {
+   "difficulties": "after his father's death left the violin: at his great uncle's insistence took the horn as a second instrument in Leipzig and made it his main one within a year",
+   "lips": "sang instead of playing in lessons, saving his embouchure for evening concerts, and had his students stand to aid breathing",
+   "school": "brought the double horn and the assistant-first-horn practice to the US, founding what the biographer calls a distinctively American style"
+  }
+ }
+}

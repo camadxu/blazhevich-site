@@ -113,21 +113,24 @@ PAGES = {  # файл: (секции, заголовок, описание)
                        'Петербургско-ленинградская школа тромбона: Тюрнер, Волков, Козлов, Венгловский, Квартет тромбонов филармонии, дискография.'),
     'shelf.html': (['shelf'], 'Полка тромбониста — Blazhevich',
                    'Что издано у Блажевича, где лежат ноты в открытом доступе и что охраняется: свои PDF с источником и ссылки на библиотеки.'),
+    'memoirs.html': (['memoirs'], 'Мемуары и интервью — Blazhevich',
+                     'Мемуары, интервью и очерки медников: трудности, подготовка губ, занятия, звук; Блажевич, Щербинин и Московская школа. Тексты с разбором, PDF и переводами.'),
     'us-schools.html': (['us-schools'], 'Американские школы тромбона — Blazhevich',
                         'Истмен и Ремингтон, Чикаго и Джейкобс, Curtis и Алесси, Northwestern: как устроены американские тромбоновые школы и чем они похожи на московскую и ленинградскую.'),
 }
-# реестр пяти разделов (порядок 01–05): меню шапки, витрина и пейджер; третья колонка — подпись в списке разделов
+# реестр разделов (порядок 01–06): меню шапки, витрина и пейджер; третья колонка — подпись в списке разделов
 HUB_RU = [('works', 'Труды', 'Каталог: 13 концертов, школы, этюды и ансамбли — со ссылками на ноты'),
           ('listen', 'Слушать', 'Записи и видео: как его музыка звучит сегодня'),
           ('biography', 'Биография', 'Москва, Большой театр, консерватория — по документам и источникам'),
           ('schools', 'Школа и традиция', 'Две школы русского тромбона и досье: Москва, Петербург, Америка'),
+          ('memoirs', 'Мемуары', 'Мемуары, интервью и очерки медников: губы, занятия, звук, трудности; Блажевич, Щербинин, Московская школа'),
           ('about', 'О проекте', 'Источники, права на изображения и принципы работы')]
 NAV_RU = [(i, t) for i, t, _ in HUB_RU]
 # английские зеркала есть у всех страниц, кроме витрины (у неё — en/index.html)
 from archive_info import EMAIL, MAIL, INFO, footer_links
 
 EN_TWINS = {*INFO['ru'], 'works.html', 'listen.html', 'schools.html', 'about.html', 'shelf.html',
-            'moscow.html', 'leningrad.html', 'us-schools.html'}
+            'moscow.html', 'leningrad.html', 'us-schools.html', 'memoirs.html'}
 # досье-подстраницы: крошка ведёт на родительский раздел, в меню подсвечен он же
 PARENT_RU = {f: ('schools', 'Школа и традиция') for f in ('moscow.html', 'leningrad.html', 'us-schools.html')}
 PARENT_RU['shelf.html'] = ('works', 'Труды')   # «Полка» — вход с «Трудов», в меню её нет
@@ -546,7 +549,7 @@ def site_footer(lang):
 
     def nav_href(i):
         pages = PAGES if ru else EN_PAGES
-        if f'{i}.html' in pages:                 # настоящая страница раздела
+        if f'{i}.html' in pages or i == 'memoirs':   # настоящая страница раздела; английские «Мемуары» собраны из данных
             return f'{i}.html'
         return f'index.html#{i}'
 
@@ -610,11 +613,13 @@ def jsonld(path, lang, url, title, desc):
     name = path.removeprefix('en/')
     kind = {'contact.html': 'ContactPage', 'about.html': 'AboutPage',
             'works.html': 'CollectionPage', 'listen.html': 'CollectionPage',
-            'schools.html': 'CollectionPage', 'shelf.html': 'CollectionPage'}.get(name, 'WebPage')
+            'schools.html': 'CollectionPage', 'shelf.html': 'CollectionPage',
+            'memoirs.html': 'CollectionPage'}.get(name, 'WebPage')
     wp = {'@type': kind, '@id': f'{url}#page', 'url': url, 'name': title, 'description': desc,
           'inLanguage': lang, 'isPartOf': {'@id': f'{DOM}/#website'}}
     g = [wp]
-    if not path.removeprefix('en/').startswith('news/') and name not in INFO[lang]:
+    # страницы ленты и отдельных текстов «Мемуаров» — не о Блажевиче: его карточка в их разметке лишняя
+    if not name.startswith(('news/', 'memoirs/')) and name not in INFO[lang]:
         wp['about'] = {'@id': person['@id']}
         g.append(person)
     if name == 'index.html':
@@ -828,6 +833,222 @@ NEWS = load_news()
 NEWS_EN = load_news_en(NEWS)
 NEWS_EN_TWINS = {'news/', 'news/index.html'} | {f'news/{s["release"]}.html' for s in NEWS_EN} if NEWS_EN else set()
 
+# ---------------- «Мемуары»: мемуары, интервью и очерки медников — тексты, переводы и разбор ----------------
+# Свод раздела (вступление, темы опыта, группы текстов) — data/memoirs/index.json, по файлу на текст — data/memoirs/<id>.json;
+# файлы — memoirs/<id>.pdf (оригинал) и memoirs/<id>-ru.pdf (русский перевод). Папка уходит в сборку как есть: files/ для них
+# не годится — там каждый PDF закрывается access.php (закрытая библиотека нот). Описание полей — data/memoirs.md.
+MEMOIRS_DIR = ROOT / 'data' / 'memoirs'
+MEMOIRS_FILES = ROOT / 'memoirs'
+MEMOIR_ID = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
+MEMOIR_KIND = {'memoirs': ('мемуары', 'memoirs'), 'interview': ('интервью', 'interview'), 'essay': ('очерк', 'essay'),
+               'biography': ('биография', 'biography'), 'article': ('статья', 'article'), 'book': ('книга', 'book'),
+               'roundtable': ('круглый стол', 'round table')}
+# Разделы опыта на странице текста; первые пять — темы витрины раздела, в порядке задачи владельца 25.12.2026.
+MEMOIR_SECTION = {'difficulties': ('Трудности и как с ними справлялись', 'Hardships and how they coped'),
+                  'lips': ('Подготовка губ, амбушюр и дыхание', 'Lips, embouchure and breathing'),
+                  'practice': ('Занятия', 'Practice'),
+                  'sound': ('Звук и мощь', 'Sound and power'),
+                  'school': ('Школа и педагогика', 'School and teaching'),
+                  'orchestra': ('Оркестр и быт', 'Orchestra and everyday life')}
+MEMOIR_LANG = {'ru': ('русский', 'Russian'), 'en': ('английский', 'English'), 'fr': ('французский', 'French'),
+               'de': ('немецкий', 'German')}
+MEMOIR_FROM = {'ru': 'с русского', 'en': 'с английского', 'fr': 'с французского', 'de': 'с немецкого'}
+MEMOIR_SHOWN = 12   # сколько пунктов темы видно на витрине; остальные — под «Ещё N текстов»
+_txt = lambda t: html.escape(str(t), quote=False)   # в тексте страниц кавычки остаются типографскими
+CYRILLIC = re.compile('[А-Яа-яЁё]')
+
+def validate_memoirs(index, entries):
+    """Данные раздела: оба языка у каждого текста, английский без кириллицы, файлы на месте и все заняты."""
+    def bad(msg):
+        raise SystemExit(f'data/memoirs: {msg}')
+    for key in ('title', 'eyebrow', 'lead', 'rights'):
+        if not all(isinstance(index.get(key), dict) and str(index[key].get(l, '')).strip() for l in ('ru', 'en')):
+            bad(f'index.json: поле {key} нужно на обоих языках')
+    groups, themes = index.get('groups', []), index.get('themes', [])
+    ids = [e.get('id') for e in entries]
+    listed = [i for g in groups for i in g.get('order', [])]
+    if not ids or len(set(ids)) != len(ids) or sorted(listed) != sorted(ids):
+        bad('каждый текст должен входить в order ровно одной группы')
+    for what, items in (('группа', groups), ('тема', themes)):
+        if len({i.get('id') for i in items}) != len(items):
+            bad(f'повторяющийся id {what}ы')
+        for item in items:
+            if not all(isinstance(item.get(l), dict) and str(item[l].get('title', '')).strip() for l in ('ru', 'en')):
+                bad(f'{what} {item.get("id")!r}: нет названия на обоих языках')
+    for t in themes:
+        if t.get('id') not in MEMOIR_SECTION or any(i not in ids for i in t.get('order', []) + t.get('skip', [])):
+            bad(f'тема {t.get("id")!r}: id не из разделов опыта или ведёт на неизвестный текст')
+    files = {p.name for p in MEMOIRS_FILES.iterdir() if p.is_file()} if MEMOIRS_FILES.is_dir() else set()
+    used = set()
+    for e in entries:
+        where = f'текст {e.get("id")!r}'
+        if not isinstance(e.get('id'), str) or not MEMOIR_ID.fullmatch(e['id']):
+            bad(f'{where}: id из латинских букв, цифр и дефисов')
+        if e.get('kind') not in MEMOIR_KIND or e.get('lang') not in MEMOIR_LANG or not isinstance(e.get('year'), str):
+            bad(f'{where}: kind и lang — из словарей сборщика, year — строка')
+        for key in ('orig', 'tr'):
+            f = e.get(key)
+            if f is None and key == 'tr':
+                continue
+            tail = '' if key == 'orig' else '-ru'
+            if not isinstance(f, dict) or f.get('file') != f'{e["id"]}{tail}.pdf' or not isinstance(f.get('pages'), int):
+                bad(f'{where}: файл {key} — {{file: {e["id"]}{tail}.pdf, pages: число}}')
+            used.add(f['file'])
+        for s in e.get('sources', []):
+            if not _weburl(s.get('url')) or not isinstance(s.get('label'), dict) \
+                    or not all(isinstance(s['label'].get(l), str) for l in ('ru', 'en')):
+                bad(f'{where}: источник — {{url, label: {{ru, en}}}}')
+        for l in ('ru', 'en'):
+            d = e.get(l)
+            if not isinstance(d, dict):
+                bad(f'{where}: нет текста на {l}')
+            if l == 'en' and CYRILLIC.search(json.dumps(d, ensure_ascii=False)):
+                bad(f'{where}: кириллица в английском тексте')
+            if any(not isinstance(d.get(k), str) for k in ('title', 'short', 'author', 'subject', 'lead')) \
+                    or not all(d[k].strip() for k in ('title', 'short', 'lead')):
+                bad(f'{where}.{l}: нужны строки title, short, lead (author и subject могут быть пустыми)')
+            about, exp = d.get('about'), d.get('experience')
+            if not isinstance(about, list) or not about or not all(isinstance(p, str) and p.strip() for p in about):
+                bad(f'{where}.{l}: about — непустой список абзацев')
+            if not isinstance(exp, dict) or any(k not in MEMOIR_SECTION or not isinstance(v, list) or not v
+                                                or not all(isinstance(p, str) and p.strip() for p in v) for k, v in exp.items()):
+                bad(f'{where}.{l}: experience — словарь «раздел опыта → непустой список абзацев»')
+            quotes, points = d.get('quotes', []), d.get('points', {})
+            if not isinstance(quotes, list) or any(not isinstance(q, dict) or not str(q.get('text', '')).strip()
+                                                   or not all(isinstance(q.get(k, ''), str) for k in ('who', 'where')) for q in quotes):
+                bad(f'{where}.{l}: quotes — список {{text, who, where}}')
+            if not isinstance(points, dict) or any(k not in MEMOIR_SECTION or not isinstance(v, str) for k, v in points.items()):
+                bad(f'{where}.{l}: points — словарь «раздел опыта → предложение»')
+    if files - used:
+        bad(f'в memoirs/ файлы вне данных: {", ".join(sorted(files - used))}')
+
+def load_memoirs():
+    """Записи в порядке каталога: группы index.json задают порядок, порядок файлов внутри группы — её order."""
+    if not MEMOIRS_DIR.is_dir():
+        raise SystemExit('Нет data/memoirs/: раздел «Мемуары» собран из данных')
+    index = json.loads((MEMOIRS_DIR / 'index.json').read_text(encoding='utf-8'))
+    entries = [json.loads(p.read_text(encoding='utf-8')) for p in sorted(MEMOIRS_DIR.glob('*.json')) if p.name != 'index.json']
+    validate_memoirs(index, entries)
+    by_id = {e['id']: e for e in entries}
+    return index, [by_id[i] for g in index['groups'] for i in g['order']]
+
+def _plural(n, forms):
+    """Три формы слова по числу: 1 текст, 2 текста, 5 текстов."""
+    if n % 10 == 0 or n % 10 > 4 or 12 <= n % 100 <= 14:
+        return forms[2]
+    return forms[0 if n % 10 == 1 else 1]
+
+def _paras(items):
+    return ''.join(f'<p>{_txt(p)}</p>' for p in items)
+
+def memoirs_hub(lang):
+    """Витрина раздела: темы опыта (кто что говорит — ссылками на разборы) и каталог текстов по группам."""
+    ru = lang == 'ru'
+    loc = lambda d: d[lang]
+    T = (dict(toc='По странице', themes='Опыт музыкантов по темам', catalogue='Каталог текстов', texts=('текст', 'текста', 'текстов'),
+              files=('файл', 'файла', 'файлов'), orig='оригинал', tr=', русский перевод', write='Написать сайту') if ru else
+         dict(toc='On this page', themes='Players’ experience by theme', catalogue='Catalogue of texts', texts=('texts',) * 3,
+              files=('files',) * 3, orig='original', tr=', Russian translation', write='Write to the site', more='more texts'))
+    themes, groups = MEMOIRS_INDEX['themes'], MEMOIRS_INDEX['groups']
+    by_id = {e['id']: e for e in MEMOIRS}
+    toc = ''.join(f'<li><a href="#{t["id"]}"><span>{n:02d}.</span> {_txt(loc(t)["title"])}</a></li>' for n, t in enumerate(themes, 1)) \
+        + f'<li><a href="#catalogue"><span>{len(themes) + 1:02d}.</span> {T["catalogue"]}</a></li>'
+    blocks = ''
+    for t in themes:
+        point = lambda i: loc(by_id[i])['points'].get(t['id'], '').strip()   # отобранные по порядку темы, затем — остальные в порядке каталога
+        skip = set(t.get('skip', []))                                      # skip — пункт к теме не относится, в витрине не показываем
+        ids = [i for i in t['order'] if point(i)] + [i for i in by_id if point(i) and i not in t['order'] and i not in skip]
+        items = lambda seq: ''.join(f'<li><a href="memoirs/{i}.html"><b>{_txt(loc(by_id[i])["short"])}</b></a> — {_txt(point(i))}</li>'
+                                    for i in seq)
+        more = ids[MEMOIR_SHOWN:]
+        blocks += ('<article class="memoir-theme" id="{}"><h3>{}</h3>{}<ul class="memoir-points">{}</ul>'.format(
+            t['id'], _txt(loc(t)['title']), _paras(loc(t)['text']), items(ids[:MEMOIR_SHOWN]))
+            + (f'<details class="memoir-more"><summary>{len(more)} {_plural(len(more), T["texts"]) if ru else T["more"]}</summary>'
+               f'<ul class="memoir-points">{items(more)}</ul></details>' if more else '') + '</article>\n')
+    def row(e):
+        d = loc(e)
+        meta = ' · '.join(x for x in (MEMOIR_KIND[e['kind']][0 if ru else 1], d['author'], e['year'],
+                                      'PDF: ' + T['orig'] + (T['tr'] if 'tr' in e else '')) if x)
+        return (f'<li class="memoir-row"><h4><a href="memoirs/{e["id"]}.html">{_txt(d["title"])}</a></h4>'
+                f'<p class="memoir-meta">{_txt(meta)}</p><p>{_txt(d["lead"])}</p></li>\n')
+    catalogue = ''.join(
+        '<section class="memoir-group" id="g-{}"><h3>{}</h3>{}<ol class="memoir-index">{}</ol></section>\n'.format(
+            g['id'], _txt(loc(g)['title']), _paras(loc(g).get('text', [])),
+            ''.join('    ' + row(by_id[i]) for i in g['order']))
+        for g in groups)
+    n_files = sum(1 + ('tr' in e) for e in MEMOIRS)
+    head = MEMOIRS_INDEX
+    return ('<section id="memoirs" class="block memoirs-hub"><div class="wrap">\n'
+            f'  <div class="section-head"><h2>{_txt(head["title"][lang])}</h2><div class="eyebrow">{_txt(head["eyebrow"][lang])}</div>'
+            f'<p>{_txt(head["lead"][lang])}</p><nav class="dossier-toc memoir-toc" aria-label="{T["toc"]}"><ol>{toc}</ol></nav></div>\n'
+            f'  <h2 id="themes">{T["themes"]}</h2>\n  <div class="memoir-themes">\n  {blocks}  </div>\n'
+            f'  <h2 id="catalogue">{T["catalogue"]}</h2>\n'
+            f'  <p class="note memoir-count">{len(MEMOIRS)} {_plural(len(MEMOIRS), T["texts"])}, '
+            f'{n_files} {_plural(n_files, T["files"])}</p>\n'
+            f'  <div class="memoir-groups">\n{catalogue}  </div>\n'
+            f'  <p class="note memoir-rights">{_txt(head["rights"][lang])} '
+            f'<a href="contact.html">{T["write"]}</a></p>\n</div></section>\n')   # обе витрины лежат рядом со своей страницей контактов
+
+def memoir_page(entry, lang, prefix=''):
+    """Страница текста: о чём он, опыт музыканта по разделам, дословные цитаты, файлы и первоисточник."""
+    ru = lang == 'ru'
+    d = entry[lang]
+    T = (dict(about='О чём этот текст', experience='Опыт музыканта', quotes='Дословно', read='Читать', orig='Оригинал',
+              tr='Русский перевод', open='Открыть PDF', pages='стр.', toc='По странице') if ru else
+         dict(about='What this text is about', experience='The player’s experience', quotes='In their own words', read='Read',
+              orig='Original', tr='Russian translation', open='Open PDF', pages='pp.', toc='On this page'))
+    group = next(g for g in MEMOIRS_INDEX['groups'] if entry['id'] in g['order'])
+    meta = ' · '.join(x for x in (d['author'], d['subject'], entry['year']) if x)
+    sections = [(k, title, d['experience'][k]) for k, title in ((k, v[0 if ru else 1]) for k, v in MEMOIR_SECTION.items())
+                if d['experience'].get(k)]
+    toc = [('about', T['about']), ('experience', T['experience'])] + ([('quotes', T['quotes'])] if d['quotes'] else []) + [('read', T['read'])]
+    toc = ''.join(f'<li><a href="#{i}"><span>{n:02d}.</span> {t}</a></li>' for n, (i, t) in enumerate(toc, 1))
+    quote = lambda q: ('«' if ru else '“') + _txt(q['text']) + ('»' if ru else '”')
+    who = lambda q: _txt(' · '.join(x for x in (q.get('who', ''), q.get('where', '')) if x))
+    o = entry['orig']
+    rows = [f'<li class="file-row"><p class="file-name"><b>{T["orig"]}</b><span class="note">PDF · {o["pages"]} {T["pages"]}</span></p>'
+            f'<p class="file-links"><a href="{prefix}memoirs/{o["file"]}">{T["open"]}</a>'
+            + ''.join(f'<a href="{_esc(s["url"])}" rel="noopener">{_txt(s["label"][lang])}</a>' for s in entry.get('sources', []))
+            + '</p></li>']
+    tr = entry.get('tr')
+    if tr:
+        made = f'Перевод {MEMOIR_FROM.get(tr.get("from", entry["lang"]), "с языка оригинала")} — blazhevich.tech' if ru \
+            else f'Translated from {MEMOIR_LANG[tr.get("from", entry["lang"])][1].lower()} by blazhevich.tech'
+        rows.append(f'<li class="file-row"><p class="file-name"><b>{T["tr"]}</b><span class="note">PDF · {tr["pages"]} {T["pages"]} · {made}</span></p>'
+                    f'<p class="file-links"><a href="{prefix}memoirs/{tr["file"]}">{T["open"]}</a></p></li>')
+    head = (f'  <div class="section-head"><h2>{_txt(d["title"])}</h2>'
+            f'<div class="eyebrow">{_txt(group[lang]["title"])} · {MEMOIR_KIND[entry["kind"]][0 if ru else 1]}</div>'
+            + (f'<p class="memoir-meta">{_txt(meta)}</p>' if meta else '')
+            + f'<p>{_txt(d["lead"])}</p><nav class="dossier-toc" aria-label="{T["toc"]}"><ol>{toc}</ol></nav></div>\n')
+    return ('<section id="memoir" class="block memoir-page"><div class="wrap">\n' + head
+            + f'  <h2 id="about">{T["about"]}</h2>\n  <div class="memoir-text">{_paras(d["about"])}</div>\n'
+            + (f'  <h2 id="experience">{T["experience"]}</h2>\n  <div class="memoir-facts">\n'
+               + ''.join(f'    <div id="{k}"><h3>{title}</h3>{_paras(paras)}</div>\n' for k, title, paras in sections) + '  </div>\n'
+               if sections else '')
+            + (f'  <h2 id="quotes">{T["quotes"]}</h2>\n'
+               + ''.join(f'  <blockquote class="quote"><p>{quote(q)}</p>' + (f'<footer>{who(q)}</footer>' if who(q) else '') + '</blockquote>\n'
+                         for q in d['quotes']) if d['quotes'] else '')
+            + f'  <h2 id="read">{T["read"]}</h2>\n  <ul class="files-list">\n' + ''.join('    ' + r + '\n' for r in rows)
+            + '  </ul>\n</div></section>\n')
+
+def memoir_pager(entry, lang, prefix=''):
+    """← предыдущий текст · все тексты · следующий → в порядке каталога."""
+    ru = lang == 'ru'
+    n = next(i for i, e in enumerate(MEMOIRS) if e['id'] == entry['id'])
+    short = lambda e: e[lang]['short']
+    links = (f'<a class="pg-way" rel="prev" href="{prefix}memoirs/{MEMOIRS[n - 1]["id"]}.html">← {_txt(short(MEMOIRS[n - 1]))}</a>' if n else '') \
+        + f'<a class="pg-all" href="{prefix}memoirs.html">{"Все тексты" if ru else "All texts"}</a>' \
+        + (f'<a class="pg-way" rel="next" href="{prefix}memoirs/{MEMOIRS[n + 1]["id"]}.html">{_txt(short(MEMOIRS[n + 1]))} →</a>'
+           if n < len(MEMOIRS) - 1 else '')
+    return f'<nav class="pager wrap" aria-label="{"Соседние тексты" if ru else "Neighbouring texts"}">{links}</nav>\n'
+
+MEMOIRS_INDEX, MEMOIRS = load_memoirs()
+MEMOIR_TWINS = {f'memoirs/{e["id"]}.html' for e in MEMOIRS}   # языковые пары страниц текстов: hreflang и sitemap
+for e in MEMOIRS:   # хлебные крошки страниц текстов — в JSON-LD
+    CRUMBS[f'memoirs/{e["id"]}.html'] = [('Главная', ''), ('Мемуары и интервью', 'memoirs.html'), (e['ru']['title'], f'memoirs/{e["id"]}.html')]
+    CRUMBS[f'en/memoirs/{e["id"]}.html'] = [('Home', 'en/'), ('Memoirs and interviews', 'en/memoirs.html'),
+                                             (e['en']['title'], f'en/memoirs/{e["id"]}.html')]
+
 # OG-картинки под страницы: файл делает tools/media/make_og.py, результат коммитится.
 # Страницы без своей картинки (витрина, лента) и EN-зеркала берут общую или картинку своей RU-страницы.
 OG_DEFAULT = ('og-image.jpg', 'Владислав Блажевич с тромбоном перед Большим залом консерватории и Большим театром',
@@ -870,7 +1091,8 @@ def head(title, desc, path, lang, prefix, fonts):
             m += [f'<link rel="alternate" hreflang="ru" href="{DOM}/">',
                   f'<link rel="alternate" hreflang="en" href="{DOM}/en/">',
                   f'<link rel="alternate" hreflang="x-default" href="{DOM}/">']
-        elif path.removeprefix('en/') in EN_TWINS or path.removeprefix('en/') in NEWS_EN_TWINS:   # раздел, досье или выпуск ленты с английским зеркалом
+        elif path.removeprefix('en/') in EN_TWINS or path.removeprefix('en/') in NEWS_EN_TWINS \
+                or path.removeprefix('en/') in MEMOIR_TWINS:   # раздел, досье, выпуск ленты или текст «Мемуаров» с английским зеркалом
             f_ = path.removeprefix('en/')
             f_ = f_[:-11] + '/' if f_.endswith('/index.html') else f_   # индекс ленты живёт на адресе news/
             m += [f'<link rel="alternate" hreflang="ru" href="{DOM}/{f_}">',
@@ -966,15 +1188,19 @@ for source in (ROOT / 'files').iterdir():
     with (OUT / 'files' / (source.name + '.php')).open('wb') as dest, source.open('rb') as pdf:
         dest.write(score_header)
         shutil.copyfileobj(pdf, dest)
+# «Мемуары»: оригиналы и переводы лежат открытой папкой memoirs/ — без access.php, это не ноты
+if MEMOIRS_FILES.is_dir():
+    shutil.copytree(MEMOIRS_FILES, OUT / 'memoirs')
 # Закрытая библиотека независима от доступа к нотам из «Трудов».
 if (ROOT / 'src' / 'library' / 'index.php').is_file():
     (OUT / 'library').mkdir()
     shutil.copy2(ROOT / 'src' / 'library' / 'index.php', OUT / 'library' / 'index.php')
 
+DATA_PAGES = ('shelf.html', 'memoirs.html')   # собираются из данных, исходника в src/ у них нет
 # карта «id → (страница, главная секция страницы)»
 id_page = {}
 for f, (ss, _, _) in PAGES.items():
-    for s_ in ([] if f == 'shelf.html' else ss):   # «Полка» собирается из данных, у неё нет исходника в src/
+    for s_ in ([] if f in DATA_PAGES else ss):
         for i in ids_in(sec(s_)):
             id_page[i] = (f, s_)
 # старые якоря одностраничника: куда теперь ведёт каждый раздел (ссылки из контента и стабы).
@@ -988,7 +1214,7 @@ nav = ''.join(f'<a href="{"index.html#biography" if i == "biography" else i + ".
 HUB_N = {f'{i}.html': n for n, (i, _, _) in enumerate(HUB_RU)}   # номер страницы в порядке разделов 01–05
 for f, (ss, title, desc) in PAGES.items():
     par = PARENT_RU.get(f)
-    parts = ([] if f == 'shelf.html' else   # «Полка» собирается из данных, у неё нет исходника в src/
+    parts = ([] if f in DATA_PAGES else   # страницы из данных — «Полка» и «Мемуары» — в src/ не живут
              [work_render(sec(s_), 'ru') if f == 'works.html' else sec(s_) for s_ in ss])
     en_href = 'en/index.html' if f == 'index.html' else f'en/{f}'
     if f == 'index.html':   # витрина: первый экран, вступление, биография + полоса «Школы», лента
@@ -1004,6 +1230,8 @@ for f, (ss, title, desc) in PAGES.items():
             content = score_selection('ru', WORKS_REGISTRY, FILES_BASE, SCORES_DIR) + ''.join(parts) + files_block('ru')
         elif f == 'shelf.html':
             content = inner(shelf_page('ru'), *crumb)
+        elif f == 'memoirs.html':
+            content = inner(memoirs_hub('ru'), *crumb)
         else:
             content = inner(parts[0], *crumb) + ''.join(parts[1:])
         body = header(nav, f'<a class="lang" href="{en_href}" hreflang="en" lang="en">EN</a>', 'index.html') \
@@ -1044,6 +1272,19 @@ if NEWS:   # «Лента»: свежий выпуск с архивом, пос
     ]}
     (OUT / 'news' / 'today.json').write_text(json.dumps(today, ensure_ascii=False, separators=(',', ':')) + '\n')
 
+# «Мемуары»: страница каждого текста (постоянный адрес memoirs/<id>.html); в меню подсвечен раздел
+nav_mem = ''.join('<a href="../' + (f'{i}.html' if f'{i}.html' in PAGES else f'index.html#{i}') + f'">{t}</a>' for i, t in NAV_RU)
+nav_mem = nav_mem.replace('<a href="../memoirs.html">', '<a href="../memoirs.html" class="active" aria-current="true">', 1)
+memoirs_footer = re.sub(r'href="(?!https?:|#|mailto:)', 'href="../', FOOTER_RU())
+for entry in MEMOIRS:
+    f = f'memoirs/{entry["id"]}.html'
+    d = entry['ru']
+    body = header(nav_mem, f'<a class="lang" href="../en/{f}" hreflang="en" lang="en">EN</a>', '../index.html') \
+        + '<main id="main">\n' + inner(memoir_page(entry, 'ru', '../'), 'Мемуары и интервью', '../memoirs.html', '../') \
+        + memoir_pager(entry, 'ru', '../') + '</main>\n'
+    (OUT / f).write_text(page('ru', _esc(f'{d["title"]} — Мемуары — Blazhevich'), _esc(d['lead'][:300]), f, '../', body,
+                              f'<link rel="stylesheet" href="../assets/{FONTS_FILE}">', memoirs_footer))
+
 for k, tgt in OLD_RU.items():   # старые адреса разделов одностраничника
     if f'{k}.html' in PAGES:    # настоящий раздел — не переадресация
         continue
@@ -1065,6 +1306,7 @@ EN_HUB = [('works', 'Works', 'The catalogue: 13 concertos, schools, studies and 
           ('listen', 'Listen', 'Recordings and video: how his music sounds today'),
           ('biography', 'Biography', 'Moscow, the Bolshoi, the Conservatory — by documents and sources'),
           ('schools', 'The school and its lineage', 'Two Russian trombone schools and the dossiers: Moscow, St Petersburg, America'),
+          ('memoirs', 'Memoirs', 'Memoirs, interviews and essays by brass players: lips, practice, sound, hardships; Blazhevich, Shcherbinin, the Moscow school'),
           ('about', 'About', 'Sources, image credits and how this project works')]
 EN_STUB_TITLE = {'scores': 'Scores', 'concertos': 'Concertos', 'usa': 'In America', 'biography': 'Biography'}
 need = {s_ for ss, _, _ in EN_PAGES.values() for s_ in ss} | {'biography'}   # секция нужна витрине en/
@@ -1125,6 +1367,27 @@ for f_, (ss_, title, desc) in EN_PAGES.items():   # страницы разде�
             body = body.replace(pat, pat[:-1] + ' class="active" aria-current="page">', 1)
             break
     (OUT / 'en' / f_).write_text(page('en', title, desc, f'en/{f_}', '../', en_words(body), FONTS_EN, FOOTER_EN()))
+# английское зеркало «Мемуаров»: раздел и страницы текстов собраны из тех же данных, что и русские
+MEMOIRS_TITLE_EN = 'Memoirs and interviews — Blazhevich'
+MEMOIRS_DESC_EN = ('Memoirs, interviews and essays by brass players: hardships, embouchure, practice, sound; Blazhevich, '
+                   'Shcherbinin and the Moscow school. Texts with commentary, PDFs and translations.')
+nav_mem_en = nav_en.replace('<a href="memoirs.html">', '<a href="memoirs.html" class="active" aria-current="page">', 1)
+body = (header(nav_mem_en, '<a class="lang" href="../memoirs.html" hreflang="ru" lang="ru">RU</a>', 'index.html', skip_text='Skip to content')
+        + '<main id="main">\n' + inner(memoirs_hub('en'), 'Sections', 'index.html', '../') + pager('memoirs', 'en') + '</main>\n')
+(OUT / 'en' / 'memoirs.html').write_text(page('en', MEMOIRS_TITLE_EN, MEMOIRS_DESC_EN, 'en/memoirs.html', '../', en_words(body), FONTS_EN, FOOTER_EN()))
+(OUT / 'en' / 'memoirs').mkdir()
+nav_mem_en = nav_en.replace('href="', 'href="../../').replace(
+    '<a href="../../memoirs.html">', '<a href="../../memoirs.html" class="active" aria-current="true">', 1)
+memoirs_footer_en = re.sub(r'href="(?!https?:|#|mailto:|\.\./)', 'href="../../', FOOTER_EN())   # ссылка на русскую версию уже с ../
+for entry in MEMOIRS:
+    f = f'en/memoirs/{entry["id"]}.html'
+    d = entry['en']
+    body = header(nav_mem_en, f'<a class="lang" href="../../memoirs/{entry["id"]}.html" hreflang="ru" lang="ru">RU</a>', '../index.html',
+                  skip_text='Skip to content') \
+        + '<main id="main">\n' + inner(memoir_page(entry, 'en', '../../'), 'Memoirs and interviews', '../../memoirs.html', '../../') \
+        + memoir_pager(entry, 'en', '../../') + '</main>\n'
+    (OUT / f).write_text(page('en', _esc(f'{d["title"]} — Memoirs — Blazhevich'), _esc(d['lead'][:300]), f, '../../', en_words(body),
+                              f'<link rel="stylesheet" href="../../assets/{FONTS_FILE}">', memoirs_footer_en))
 body = (header(nav_en.replace('<a href="works.html">', '<a href="works.html" class="active" aria-current="true">', 1),
                '<a class="lang" href="../shelf.html" hreflang="ru" lang="ru">RU</a>', 'index.html', skip_text='Skip to content')
         + '<main id="main">\n' + inner(shelf_page('en', '../'), 'Works', 'works.html', '../') + '</main>\n')
@@ -1164,13 +1427,14 @@ export(OUT, DOM or 'https://blazhevich.tech', EN_TWINS)
 
 if a.release:
     today = datetime.date.fromisoformat(a.lastmod).isoformat() if a.lastmod else datetime.date.today().isoformat()
-    urls = [''] + [f for f in PAGES if f != 'index.html'] + ['en/', 'en/shelf.html'] + [f'en/{f}' for f in (*EN_PAGES, *EN_DOSSIERS)]
+    urls = [''] + [f for f in PAGES if f != 'index.html'] + ['en/', 'en/shelf.html', 'en/memoirs.html'] + [f'en/{f}' for f in (*EN_PAGES, *EN_DOSSIERS)]
+    urls += [f'{p}memoirs/{e["id"]}.html' for e in MEMOIRS for p in ('', 'en/')]   # страницы текстов «Мемуаров», оба языка
     urls += [prefix + name for prefix in ('', 'en/') for name in INFO['ru']]
     def sitemap_url(u, lastmod):
         """Адрес + языковые пары (hreflang), те же, что в <head> страницы; для поисковиков без обхода HTML."""
         row = f'  <url><loc>{DOM}/{u}</loc><lastmod>{lastmod}</lastmod>'
         twin = '' if u in ('', 'en/') else u.removeprefix('en/')
-        if twin == '' or twin in EN_TWINS or twin in NEWS_EN_TWINS:
+        if twin == '' or twin in EN_TWINS or twin in NEWS_EN_TWINS or twin in MEMOIR_TWINS:
             pair = ['', 'en/'] if twin == '' else [twin, f'en/{twin}']
             row += ''.join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{DOM}/{p}"/>' for h, p in zip(('ru', 'en', 'x-default'), (*pair, pair[0])))
         else:   # страница только по-русски (лента): ссылка на себя
