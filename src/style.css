@@ -1,9 +1,10 @@
 /* ---------- Плашка cookie (25.12.2026): бумага, гарнитура и цвета сайта — до этого была старая палитра
    (#faf4e6, #213449) с Georgia. В один ряд: текст слева, кнопки справа, высота около 50 px — на первом визите
-   плашка не закрывает надпись BLAZHEVICH (отступ низа первого экрана 42–96 px). На «Трудах» берёт её ч/б токены. */
+   плашка не закрывает надпись BLAZHEVICH (отступ низа первого экрана 42–96 px). На «Трудах» берёт её ч/б токены.
+   На телефоне (правило в конце блока) — текст и ряд кнопок во всю ширину; снизу учтена безопасная зона (env). */
 .blz-cookie{position:fixed;inset:auto 0 0;z-index:9999;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-2) var(--s-5);
   background:color-mix(in srgb,var(--surface) 96%,transparent);color:var(--muted);border-top:1px solid var(--rule);box-shadow:0 -6px 16px -10px var(--shade-deep);
-  padding-block:var(--s-2);padding-inline:max(16px,calc((100% - var(--container))/2));max-height:65vh;overflow:auto;font:var(--t-small)/1.5 var(--body)}
+  padding-block:var(--s-2) max(var(--s-2),env(safe-area-inset-bottom,0px));padding-inline:max(16px,calc((100% - var(--container))/2));max-height:65vh;overflow:auto;font:var(--t-small)/1.5 var(--body)}
 .blz-cookie > div:first-child{flex:1 1 15rem;min-width:0}
 .blz-cookie[hidden],.blz-options[hidden]{display:none}
 .blz-actions{display:flex;gap:var(--s-2);flex-wrap:wrap;order:2;margin-left:auto}
@@ -15,6 +16,16 @@
 .blz-options label{display:flex;align-items:center;gap:var(--s-2);color:var(--ink);font-weight:600}
 .blz-options p{margin-top:var(--s-2)}
 .blz-options summary{width:fit-content;cursor:pointer;text-decoration:underline}
+/* Телефон: текст и ряд из трёх кнопок во всю ширину (высота 99 px вместо 139, при 320 px — 120 вместо 200). Кнопки
+   компактнее — 13 px, 36 px под палец, — и не переносятся на второй ряд: где русские подписи не влезают (ширина экрана
+   до 374 px), они сворачиваются в две строки внутри кнопки; от 360 px «Принять все» места хватает всегда. */
+@media(max-width:620px){
+  .blz-cookie{gap:var(--s-1)}
+  .blz-cookie > div:first-child{flex-basis:100%}
+  .blz-actions{flex:1 1 100%;flex-wrap:nowrap;gap:var(--s-1)}
+  .blz-actions button{flex:1 1 auto;min-height:36px;padding:2px var(--s-2);font-size:13px;line-height:1.15;text-align:center}
+}
+@media(min-width:360px) and (max-width:620px){#blz-all{flex-shrink:0}}
 /* Hallmark · page · genre: editorial · theme: custom (cream empire, by request) · job: find a score, then read the life · hero: Settled, name left, the signed 1903 photograph in a mat right · nav: wordmark left, links right (decided) · footer: one line (decided) · surface: tinted paper · signature: the 1903 photograph with his own signature · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V3 · weakest: V, cream paper and a serif were pinned by the owner; the page earns its look from the signed photograph and a catalogue ruled like a library card index instead of tiles */
 /* Hallmark · waive 65 · the owner asked for cream classical · paper and serif stay, the accent moved off clay to empire blue */
