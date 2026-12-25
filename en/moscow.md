@@ -290,6 +290,8 @@ These notes were compiled on 16 November 2026 from open sources. Where the sourc
 
 - Dmitry Mikhailovich Piguzov (1938–2022) — bass trombonist of the Svetlanov State Academic Symphony Orchestra of Russia, People’s Artist of the Russian Federation ([Decree No. 962 of 2 September 2006](http://www.kremlin.ru/acts/bank/24274)). Graduated from the Rimsky-Korsakov Leningrad State Conservatory in 1964, according to the [State College of Wind Music faculty list](https://gudi1991.ucoz.ru/index/personalnyj_sostav_pedagogicheskikh_rabotnikov/0-173) and the [archived State Academic Symphony Orchestra biography](https://web.archive.org/web/20071013105036/http://gaso.ru:80/staff/artists/Tromboni/pigusov). These sources do not name his teacher. From 1987 he taught at the military conductors’ faculty of the Moscow Conservatory.
 
+The players speak of the school themselves: memoirs and essays on Shcherbinin, his pupils and Moscow’s tuba players are in the [Memoirs and interviews](https://blazhevich.tech/en/memoirs.html#school) section.
+
 ## Who served where
 
 | Musician | Years | Orchestra or theatre | Years of service | Note
