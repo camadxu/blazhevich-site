@@ -1128,7 +1128,7 @@ section.news-panel .news-chips{max-width:928px;margin-bottom:var(--s-2)}
 
 /* «Поддержать проект» и «Оркестровка по заказу» (страницы из data/, 25.12.2026): бумага, гарнитуры и цвета сайта;
    карточки монет и услуг повторяют листы .memoir-facts, ход полосы сбора — золотом */
-.project-page > .wrap > h2,.svc-cols h2{max-width:var(--measure);margin:var(--s-8) 0 var(--s-4);font-size:var(--t-title-l);scroll-margin-top:var(--s-9)}
+.project-page h2{max-width:var(--measure);margin:var(--s-8) 0 var(--s-4);font-size:var(--t-title-l);scroll-margin-top:var(--s-9)}
 .project-page > .wrap > p{color:var(--muted)}
 .draft-note{margin-bottom:var(--s-6);padding:var(--s-4) var(--s-5);border-left:3px solid var(--accent);border-radius:var(--radius);background:color-mix(in srgb,var(--surface) 70%,transparent);color:var(--ink)}
 .fund{display:grid;gap:var(--s-3);max-width:var(--measure)}
