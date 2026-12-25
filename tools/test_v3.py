@@ -114,6 +114,36 @@ assert 'href="shelf.html"' in _w and 'href="shelf.html"' in (ROOT/'site'/'en'/'w
 # чужие файлы — только ссылками: их адреса есть на «Полке», файлов в сборке нет
 for u in ('https://imslp.org/wiki/70_Tuba_Studies_(Blazhevich,_Vladislav)','https://imslp.org/wiki/Concert_Duets_for_Trombone_(Blazhevich,_Vladislav)','https://imslp.org/wiki/Concert_Sketch_No.5_(Blazhevich,_Vladislav)'):
  assert u in (ROOT/'site'/'shelf.html').read_text(),u
+# «Поддержать проект» и «Оркестровка по заказу» (25.12.2026): страницы из data/ на обоих языках, входы с «О проекте»,
+# подвала и «Трудов»; адреса на странице — из data/donate.json и проходят проверку, QR подписан тем же адресом,
+# валидатор ловит адрес с изменённым знаком (перевод по опечатанному адресу не вернуть)
+sys.path.insert(0,str(ROOT));from wallet_address import check as _wallet
+_donate=json.loads((ROOT/'data'/'donate.json').read_text(encoding='utf-8'))
+_services=json.loads((ROOT/'data'/'services.json').read_text(encoding='utf-8'))
+for pre,label in (('','Поддержать проект'),('en/','Support the project')):
+ s=(ROOT/'site'/pre/'support.html').read_text(encoding='utf-8')
+ assert label in s and 'rel="canonical"' in s and 'hreflang="en"' in s and 'hreflang="ru"' in s,pre+'support.html'
+ for c in _donate['coins']:
+  assert _wallet(c['chain'],c['address']) is None,(c['id'],'адрес не проходит проверку')
+  assert s.count(f'<code>{c["address"]}</code>')==1 and f'data-copy="{c["address"]}' in s,pre+c['id']
+  if c.get('qr'):assert f'data-payload="{c["address"]}"' in (ROOT/'site'/c['qr']).read_text(encoding='utf-8'),c['qr']
+ assert '<progress class="fund-bar" value="' in s and f'max="{_donate["goal"]["amount"]:g}"' in s,pre+'support.html'
+ assert ('class="draft-note"' in s)==(not _donate['published']),pre+'support.html'
+for chain,good,bad in (('btc','1BoatSLRHtKNngkdXEeobR76b53LETtpyT','1BoatSLRHtKNngkdXEeobR76b53LETtpyU'),
+                       ('btc','bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4','bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t5'),
+                       ('tron','T9yD14Nj9j7xAB4dbGeiX9h8unkKHxuWwb','T9yD14Nj9j7xAB4dbGeiX9h8unkKHxuWwc'),
+                       ('eth','0x000000000000000000000000000000000000dEaD','0x000000000000000000000000000000000000dEA')):
+ assert _wallet(chain,good) is None and _wallet(chain,bad) is not None,(chain,bad)
+for pre,label in (('','Оркестровка по заказу'),('en/','Arranging on request')):
+ s=(ROOT/'site'/pre/'services.html').read_text(encoding='utf-8')
+ assert label in s and 'rel="canonical"' in s and 'hreflang="en"' in s and 'hreflang="ru"' in s,pre+'services.html'
+ assert 'href="mailto:' in s and '?subject=' in s and s.count('<li><h3>')==len(_services['steps']),pre+'services.html: заявка и шаги заказа'
+for pg in ('index.html','about.html','works.html','en/index.html','en/about.html','en/works.html'):
+ assert 'href="support.html"' in (ROOT/'site'/pg).read_text(encoding='utf-8'),pg+': нет входа на «Поддержать проект»'
+for pg in ('about.html','works.html','en/about.html','en/works.html'):
+ assert 'href="services.html"' in (ROOT/'site'/pg).read_text(encoding='utf-8'),pg+': нет входа на «Оркестровку по заказу»'
+for pre,old in (('','не собирает пожертвования'),('en/','does not accept donations')):
+ assert old not in (ROOT/'site'/pre/'about.html').read_text(encoding='utf-8').replace('\u00a0',' '),pre+'about.html: старый отказ от пожертвований'
 # «Мемуары и интервью»: раздел из data/memoirs — на обоих языках страница каждого текста, его PDF и ссылки с витрины
 _mids=sorted(p.stem for p in (ROOT/'data'/'memoirs').glob('*.json') if p.stem!='index')
 assert _mids,'data/memoirs: нет ни одной записи'
@@ -132,8 +162,8 @@ for pg in ['index.html',*HUB,'moscow.html','leningrad.html','us-schools.html','e
  assert 'property="og:image" content=' in _s and 'og:image:alt' in _s,pg
 for pg,img in [('works.html','og-works.jpg'),('moscow.html','og-moscow.jpg'),('us-schools.html','og-us-schools.jpg')]:
  for pre in ('','en/'):assert img in (ROOT/'site'/pre/pg).read_text(),pre+pg
-# sitemap: адреса считаются, а не зашиты — 22 основные страницы (включая контакты и условия), раздел «Мемуаров» на двух языках
-# и по адресу на текст, индекс ленты и по адресу на выпуск
+# sitemap: адреса считаются, а не зашиты — 26 основных страниц (включая контакты, условия, «Поддержать проект»
+# и «Оркестровку по заказу»), раздел «Мемуаров» на двух языках, по адресу на текст, индекс ленты и по адресу на выпуск
 _sm=(ROOT/'site'/'sitemap.xml').read_text()
 _urls=re.findall(r'<loc>([^<]+)</loc>',_sm)
 _news=[]; _news_en=[]
@@ -155,7 +185,7 @@ for prefix,issues in [('',_news),('en/',_news_en)]:
   links.extend(news_links((root/'news'/(issue.stem+'.html')).read_text(encoding='utf-8')))
  assert links and news_links(home)==links and 'data-agent-limit' not in home, prefix+'index.html: на главной нужна вся лента'
 # английское зеркало ленты: индекс и по адресу на переводённый выпуск
-assert len(_urls)==24+2*len(_mids)+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
+assert len(_urls)==28+2*len(_mids)+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
 assert 'biography.html' not in _sm
 # hreflang в sitemap повторяет языковые пары из <head> тех же страниц (ru, en, x-default)
 _dom=os.environ.get('BLZ_DOMAIN','https://blazhevich.tech').rstrip('/')
@@ -186,7 +216,7 @@ for pre in ('','en/'):
 assert all('hreflang="ru"' in (ROOT/'site'/pg).read_text() for pg in ['en/moscow.html','en/leningrad.html'])
 assert 'autograph-1903' in (ROOT/'site'/'en'/'moscow.html').read_text() and 'autograph-1903' not in (ROOT/'site'/'en'/'leningrad.html').read_text()
 # п. 5.0 и 5.2–5.3 docs/PLAN.md: контейнеры страниц сбалансированы; JSON-LD и x-default есть на индексируемых страницах публичной сборки
-for pg in ['index.html',*HUB,'moscow.html','leningrad.html','us-schools.html','en/index.html',*['en/'+p for p in HUB],'en/moscow.html','en/leningrad.html','en/us-schools.html','memoirs/'+_mids[0]+'.html','en/memoirs/'+_mids[0]+'.html']:
+for pg in ['index.html',*HUB,'moscow.html','leningrad.html','us-schools.html','en/index.html',*['en/'+p for p in HUB],'en/moscow.html','en/leningrad.html','en/us-schools.html','support.html','services.html','en/support.html','en/services.html','memoirs/'+_mids[0]+'.html','en/memoirs/'+_mids[0]+'.html']:
  s=(ROOT/'site'/pg).read_text();assert s.count('<div')==s.count('</div>'),pg
  if 'rel="canonical"' in s:assert 'application/ld+json' in s and 'hreflang="x-default"' in s,pg
 # страница ошибки входит в сборку и ведёт на разделы многостраничника

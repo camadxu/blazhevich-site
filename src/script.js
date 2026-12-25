@@ -66,6 +66,15 @@
     dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
     dlg.addEventListener('close',()=>{pic.removeAttribute('src');cap.textContent='';if(opener){opener.focus({preventScroll:true});opener=null}});
   }
+  /* «Поддержать проект»: «Копировать адрес» кладёт адрес кошелька в буфер обмена. Без буфера обмена (нет HTTPS или разрешения)
+     адрес выделяется целиком — остаётся нажать Ctrl+C; без JavaScript его выделяет клик по самому адресу (user-select:all) */
+  const copied=document.documentElement.lang==='en'?'Copied':'Скопировано';
+  document.querySelectorAll('.copy[data-copy]').forEach(btn=>btn.addEventListener('click',async()=>{
+    const label=btn.textContent;
+    try{await navigator.clipboard.writeText(btn.dataset.copy)}catch(e){
+      const range=document.createRange();range.selectNodeContents(btn.closest('.coin').querySelector('code'));
+      const selection=getSelection();selection.removeAllRanges();selection.addRange(range);return}
+    btn.textContent=copied;setTimeout(()=>{btn.textContent=label},2000)}));
   /* Меню-поповер: после перехода к разделу закрывается, чтобы не висеть над текстом */
   const menu=document.getElementById('menu');
   if(menu&&menu.hidePopover)menu.addEventListener('click',e=>{if(e.target.closest('a'))menu.hidePopover()});

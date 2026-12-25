@@ -4,7 +4,8 @@
   python3 tools/check_site.py путь/к/site
 
 Что проверяется:
-  • все страницы на месте: витрина, шесть разделов, три досье, страницы текстов «Мемуаров» — на обоих языках;
+  • все страницы на месте: витрина, шесть разделов, три досье, страницы текстов «Мемуаров»,
+    «Поддержать проект» и «Оркестровка по заказу» — на обоих языках;
   • каждая внутренняя ссылка (href/src/srcset и url() во внешних CSS) ведёт на существующий файл,
     а ссылка с #якорем — на существующий id в целевой странице;
   • нет повторяющихся id на странице, у каждой страницы ровно один <h1>;
@@ -20,7 +21,9 @@
   • favicon — один data-URI SVG без пробелов во всех файлах, включая 404.html;
   • на страницах нет служебных пометок реестра (data/works.md) и ссылок на известные мёртвые сайты;
   • ссылки, не отличимые от текста цветом, подчёркнуты; отдельные цели — не меньше 24 px;
-  • CSP из .deploy/htaccess: форма директив, хэш каждого инлайн-скрипта сборки; HSTS с includeSubDomains.
+  • CSP из .deploy/htaccess: форма директив, хэш каждого инлайн-скрипта сборки; HSTS с includeSubDomains;
+  • «Поддержать проект»: адреса кошельков на странице — из data/donate.json, QR подписан тем же адресом,
+    полоса сбора и черновая пометка согласованы с данными; входы с «О проекте», подвала и «Трудов».
 Внешние ссылки (<a href="https://…">) только перечисляются; их доступность не проверяется.
 Код выхода 1 — если найдены ошибки.
 """
@@ -32,8 +35,9 @@ from xml.etree import ElementTree
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent.parent / 'site').resolve()
 # Сайт — витрина index.html, шесть разделов и три досье на каждом языке; старые адреса — переадресации
 HUB = ['works.html', 'listen.html', 'schools.html', 'memoirs.html', 'about.html']
-PAGES = ['index.html', *HUB, 'moscow.html', 'leningrad.html', 'us-schools.html',
-         'en/index.html', *[f'en/{p}' for p in HUB], 'en/moscow.html', 'en/leningrad.html', 'en/us-schools.html']
+PAGES = ['index.html', *HUB, 'moscow.html', 'leningrad.html', 'us-schools.html', 'support.html', 'services.html',
+         'en/index.html', *[f'en/{p}' for p in HUB], 'en/moscow.html', 'en/leningrad.html', 'en/us-schools.html',
+         'en/support.html', 'en/services.html']
 # страницы текстов «Мемуаров» — по записям data/memoirs/<id>.json (index.json — свод раздела, не текст)
 MEMOIR_DATA = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'memoirs'
 MEMOIR_IDS = sorted(p.stem for p in MEMOIR_DATA.glob('*.json') if p.stem != 'index') if MEMOIR_DATA.is_dir() else []
@@ -298,6 +302,52 @@ for name in ('shelf.html', 'en/shelf.html'):
     if row and re.search('общественное достояние|public domain', row.group(1)):
         errors.append(f'{name}: переложение Cofield (1994) помечено общественным достоянием')
 
+# «Поддержать проект» и «Оркестровка по заказу» (25.12.2026): страница принимает деньги, поэтому адреса на ней —
+# байт-в-байт из data/donate.json, QR-картинка подписана тем же адресом, полоса сбора считает те же числа, что и данные.
+_repo = pathlib.Path(__file__).resolve().parent.parent
+_donate_file = _repo / 'data' / 'donate.json'
+_donate = json.loads(_donate_file.read_text(encoding='utf-8')) if _donate_file.exists() else None
+if _donate:
+    for pre in ('', 'en/'):
+        pg = f'{pre}support.html'
+        if not (SITE / pg).exists():
+            errors.append(f'нет страницы {pg}')
+            continue
+        s = (SITE / pg).read_text(encoding='utf-8')
+        bar = re.search(r'<progress class="fund-bar" value="([\d.]+)" max="([\d.]+)"', s)
+        goal, raised = float(_donate['goal']['amount']), min(float(_donate['collected']['amount']), float(_donate['goal']['amount']))
+        if not bar:
+            errors.append(f'{pg}: нет полосы сбора')
+        elif (float(bar[2]), float(bar[1])) != (goal, raised):
+            errors.append(f'{pg}: полоса сбора расходится с data/donate.json')
+        for coin in _donate['coins']:
+            if f'<code>{coin["address"]}</code>' not in s or f'data-copy="{coin["address"]}"' not in s:
+                errors.append(f'{pg}: адрес {coin["id"]} не совпадает с data/donate.json')
+            if coin.get('qr'):
+                qr = SITE / coin['qr']
+                if not qr.is_file():
+                    errors.append(f'{pg}: нет файла {coin["qr"]}')
+                elif f'data-payload="{coin["address"]}"' not in qr.read_text(encoding='utf-8'):
+                    errors.append(f'{coin["qr"]}: QR подписан другим адресом (data-payload) — перегенерируйте tools/make_donate_qr.py')
+        if ('class="draft-note"' in s) == _donate['published']:
+            errors.append(f'{pg}: published={_donate["published"]} — черновая пометка {"лишняя" if _donate["published"] else "нужна"}')
+        for name in (f'{pre}support.html', f'{pre}services.html'):
+            if (SITE / name).exists() and '"@type":"Person"' in (SITE / name).read_text(encoding='utf-8'):
+                errors.append(f'{name}: страница о сайте, а не о Блажевиче — его карточка в разметке лишняя')
+        if (SITE / f'{pre}services.html').exists():
+            form = re.search(r'<a class="btn btn-brass" href="mailto:([^"?]+)\?subject=', (SITE / f'{pre}services.html').read_text(encoding='utf-8'))
+            if not form:
+                errors.append(f'{pre}services.html: нет кнопки заявки — письма с темой и шаблоном')
+    for pg in ('index.html', 'about.html', 'works.html', 'en/index.html', 'en/about.html', 'en/works.html'):
+        if (SITE / pg).exists() and 'href="support.html"' not in (SITE / pg).read_text(encoding='utf-8'):
+            errors.append(f'{pg}: нет входа на «Поддержать проект»')
+    for pg in ('about.html', 'works.html', 'en/about.html', 'en/works.html'):
+        if (SITE / pg).exists() and 'href="services.html"' not in (SITE / pg).read_text(encoding='utf-8'):
+            errors.append(f'{pg}: нет входа на «Оркестровку по заказу»')
+    for pg, old in (('about.html', 'не собирает пожертвования'), ('en/about.html', 'does not accept donations')):
+        if (SITE / pg).exists() and old in (SITE / pg).read_text(encoding='utf-8').replace('\u00a0', ' '):
+            errors.append(f'{pg}: осталось «{old}» — сайт принимает пожертвования')
+
 # sitemap.xml (публичная сборка) не должен перечислять переадресации с noindex
 sm = SITE / 'sitemap.xml'
 if sm.exists():
@@ -404,6 +454,8 @@ print('Режим:', 'ПУБЛИЧНЫЙ' if robots and robots.group(1).startswi
       '| sitemap.xml:', 'есть' if (SITE / 'sitemap.xml').exists() else 'нет',
       '| robots.txt:', 'есть' if (SITE / 'robots.txt').exists() else 'нет')
 print('Внешние сайты в ссылках (не проверялись на доступность):', ', '.join(sorted(external)))
+if _donate and not _donate.get('published'):
+    print('Внимание: data/donate.json published=false — «Поддержать проект» показывает черновую пометку: публиковать прод с ней нельзя')
 if errors:
     print('\nОШИБКИ:'); [print(' -', e) for e in errors]; sys.exit(1)
 print('Ошибок не найдено.')
