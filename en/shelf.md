@@ -8,37 +8,37 @@
 
 What was published and where it lives
 
-Blazhevich died in 1942 and his music is in the public domain. Our own files are hosted here, each with its source named; everything else is given as links to libraries and publishers. Arrangements by other authors carry their own status.
+Blazhevich died in 1942 and his music is in the public domain. Our own files are hosted here, each with its source named; everything else is given as links to libraries and publishers. Arrangements by other authors carry their own status. PDFs on this site require a code sent by email.
 
 ## Files on this site
 
 | What | Edition | Status | Where to get it
 
-| Valse de concert | Arrangement for four trombones by Frank G. Cofield (Balcony Music, 1994) | Arrangement by Frank G. Cofield (1994) under copyright | [Open PDF](https://blazhevich.tech/files/blazhevich-valse-de-concert-partitur.pdf) · Project archive
+| Valse de concert | Arrangement for four trombones by Frank G. Cofield (Balcony Music, 1994) | Arrangement by Frank G. Cofield (1994) under copyright | [Open PDF](https://blazhevich.tech/files/blazhevich-valse-de-concert-partitur.pdf.php?lang=en) · Project archive
 
-| Concerto No. 2 | Muzgiz, 1933 (trombone and piano) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf) · [IMSLP · Russian State Library](https://imslp.org/wiki/Trombone_Concerto_No.2_%28Blazhevich,_Vladislav%29)
+| Concerto No. 2 | Muzgiz, 1933 (trombone and piano) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php?lang=en) · [IMSLP · Russian State Library](https://imslp.org/wiki/Trombone_Concerto_No.2_%28Blazhevich,_Vladislav%29)
 
-| Concerto No. 5 | Universal Edition / Muzsektor, 1930 (trombone, trumpet in B-flat or bassoon, with piano) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf) · [IMSLP · Russian State Library](https://imslp.org/wiki/Trombone_Concerto_No.5_%28Blazhevich,_Vladislav%29)
+| Concerto No. 5 | Universal Edition / Muzsektor, 1930 (trombone, trumpet in B-flat or bassoon, with piano) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php?lang=en) · [IMSLP · Russian State Library](https://imslp.org/wiki/Trombone_Concerto_No.5_%28Blazhevich,_Vladislav%29)
 
-| Sequences: 26 Melodic Exercises | Muzgiz, 1925 (trombone) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf) · [IMSLP · Russian State Library](https://imslp.org/wiki/Sequences_%28Blazhevich,_Vladislav%29)
+| Sequences: 26 Melodic Exercises | Muzgiz, 1925 (trombone) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf.php?lang=en) · [IMSLP · Russian State Library](https://imslp.org/wiki/Sequences_%28Blazhevich,_Vladislav%29)
 
-| Trombone School | | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf) · Project archive
+| Trombone School | | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf.php?lang=en) · Project archive
 
-| Daily Collective Exercises for Wind Orchestra | Moscow: Muzyka, 1991 (score) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf) · [tubastas.ru · scores section](https://tubastas.ru/scores)
+| Daily Collective Exercises for Wind Orchestra | Moscow: Muzyka, 1991 (score) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf.php?lang=en) · [tubastas.ru · scores section](https://tubastas.ru/scores)
 
-| Concert Duets for Two Trombones | International Music Company, New York, No. 1454; no year | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf) · [IMSLP](https://imslp.org/wiki/Concert_Duets_for_Trombone_%28Blazhevich,_Vladislav%29)
+| Concert Duets for Two Trombones | International Music Company, New York, No. 1454; no year | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php?lang=en) · [IMSLP](https://imslp.org/wiki/Concert_Duets_for_Trombone_%28Blazhevich,_Vladislav%29)
 
-| Tuba School. Part 1 | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-1/)
+| Tuba School. Part 1 | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf.php?lang=en) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-1/)
 
-| Tuba School. Part 1. Piano Score | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1-klavir.pdf) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/lebedev/Composition/shkola-igry-na-tube-chast-1-klavir/)
+| Tuba School. Part 1. Piano Score | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1-klavir.pdf.php?lang=en) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/lebedev/Composition/shkola-igry-na-tube-chast-1-klavir/)
 
-| Tuba School. Part 1. Tuba Part | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1-tuba-part.pdf) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/lebedev/Composition/shkola-igry-na-tube-chast-1-partiya-tuby/)
+| Tuba School. Part 1. Tuba Part | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1-tuba-part.pdf.php?lang=en) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/lebedev/Composition/shkola-igry-na-tube-chast-1-partiya-tuby/)
 
-| Tuba School. Part 2. Etudes, pp. 29–47 | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-29-47/)
+| Tuba School. Part 2. Etudes, pp. 29–47 | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf.php?lang=en) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-29-47/)
 
-| Tuba School. Part 2. Etudes, pp. 48–66 | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-48-66/)
+| Tuba School. Part 2. Etudes, pp. 48–66 | 1943 edition per the classON library; not collated against the scan’s title page | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf.php?lang=en) · [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhevich/Composition/shkola-igry-na-tube-chast-2-etyudy-str-48-66/)
 
-| School for the Slide Trombone | Muzgiz (Muzsektor), 1925 per the RSL card; sources disagree on the year (1924, 1935) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf) · [National Electronic Library (RSL) · blagovest.net mirror](https://rusneb.ru/catalog/000199_000009_004466669)
+| School for the Slide Trombone | Muzgiz (Muzsektor), 1925 per the RSL card; sources disagree on the year (1924, 1935) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf.php?lang=en) · [National Electronic Library (RSL) · blagovest.net mirror](https://rusneb.ru/catalog/000199_000009_004466669)
 
 ## By link
 
@@ -46,15 +46,15 @@ Blazhevich died in 1942 and his music is in the public domain. Our own files are
 
 | Sequences
 
-26 melodic exercises in various rhythms and clefs. Muzgiz edition, 1925 (year per the IMSLP entry). | Muzgiz, 1925 | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf)
+26 melodic exercises in various rhythms and clefs. Muzgiz edition, 1925 (year per the IMSLP entry). | Muzgiz, 1925 | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf.php?lang=en)
 
 | Trombone School
 
-A scan without a title page; it opens with a preface in Russian and German. | No publisher data on the scan | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf)
+A scan without a title page; it opens with a preface in Russian and German. | No publisher data on the scan | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf.php?lang=en)
 
 | School for the Slide Trombone
 
-His method for beginners, with piano accompaniment. | Muzgiz (Muzsektor), 1925 per the RSL card; sources disagree on the year (1924, 1935) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
+His method for beginners, with piano accompaniment. | Muzgiz (Muzsektor), 1925 per the RSL card; sources disagree on the year (1924, 1935) | File on this site, public domain | [Open PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf.php?lang=en)
 
 | School for Trombone in Clefs (Clef Studies)
 
@@ -62,15 +62,15 @@ His best-known work in the US. American editions: Raichman (Leeds, 1948), Ostran
 
 | Tuba School, Part 1
 
-Score entry in the classON library. Access and terms of use are set by the library. | Russian edition | Link only: terms set by the library | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf)
+Score entry in the classON library. Access and terms of use are set by the library. | Russian edition | Link only: terms set by the library | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf.php?lang=en)
 
 | Tuba School, Part 2, etudes pp. 29–47
 
-Page numbers follow the classON entry. | Russian edition | Link only: terms set by the library | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf)
+Page numbers follow the classON entry. | Russian edition | Link only: terms set by the library | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf.php?lang=en)
 
 | Tuba School, Part 2, etudes pp. 48–66
 
-A continuation of the classON library listing. | Russian edition | Link only: terms set by the library | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf)
+A continuation of the classON library listing. | Russian edition | Link only: terms set by the library | [Open PDF](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf.php?lang=en)
 
 | 70 Studies for Tuba — Volume I
 
@@ -86,7 +86,7 @@ F minor. A scan from the China Conservatory of Music with no publisher data (3 p
 
 | Concert Duets
 
-38 duets. International Music Company reprint, No. 1454 (63 pages); per the IMSLP entry, a Muzgiz reprint. | International Music Company, No. 1454; no year | File on this site; source: IMSLP | [Open PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
+38 duets. International Music Company reprint, No. 1454 (63 pages); per the IMSLP entry, a Muzgiz reprint. | International Music Company, No. 1454; no year | File on this site; source: IMSLP | [Open PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php?lang=en)
 
 | Caleb Lambert — The Solo Trombone Works of Vladislav Blazhevich
 

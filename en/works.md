@@ -4,9 +4,11 @@
 
 ##
 
+Previews are open to everyone. To open the full PDFs, use a code sent by email. No password needed.
+
 ## Methods & exercises
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/slide-trombone-school-1925-1.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/slide-trombone-school-1925-1.webp?v=2d9c09fb)
 
 ### Method for Slide Trombone
 
@@ -14,11 +16,11 @@ Preface and instructions in Russian and German.
 
 Moscow, State Publishing House, Music Section, 1925 · 90 pp.
 
-[Title · 1](https://blazhevich.tech/assets/scores-78b6421ddb/slide-trombone-school-1925-1.webp?v=8d5382bd)[Music · 46](https://blazhevich.tech/assets/scores-78b6421ddb/slide-trombone-school-1925-46.webp?v=8d5382bd)
+[Title · 1](https://blazhevich.tech/assets/scores-0fbdeaed26/slide-trombone-school-1925-1.webp?v=2d9c09fb)[Music · 46](https://blazhevich.tech/assets/scores-0fbdeaed26/slide-trombone-school-1925-46.webp?v=2d9c09fb)
 
-[Open PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
+[Open PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf.php?lang=en)
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/sequences-3.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/sequences-3.webp?v=2d9c09fb)
 
 ### Sequences
 
@@ -26,11 +28,11 @@ Moscow, State Publishing House, Music Section, 1925 · 90 pp.
 
 Muzgiz, 1925 according to IMSLP · 31 pp.
 
-[Exercise 1 · 3](https://blazhevich.tech/assets/scores-78b6421ddb/sequences-3.webp?v=8d5382bd)[Title · 1](https://blazhevich.tech/assets/scores-78b6421ddb/sequences-1.webp?v=8d5382bd)
+[Exercise 1 · 3](https://blazhevich.tech/assets/scores-0fbdeaed26/sequences-3.webp?v=2d9c09fb)[Title · 1](https://blazhevich.tech/assets/scores-0fbdeaed26/sequences-1.webp?v=2d9c09fb)
 
-[Open PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf)
+[Open PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf.php?lang=en)
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/trombone-school-45.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/trombone-school-45.webp?v=2d9c09fb)
 
 ### Trombone Method
 
@@ -38,15 +40,15 @@ Archive scan without a title page. It opens with the preface.
 
 Edition undated · 88 pp.
 
-[Music · 45](https://blazhevich.tech/assets/scores-78b6421ddb/trombone-school-45.webp?v=8d5382bd)[Preface · 1](https://blazhevich.tech/assets/scores-78b6421ddb/trombone-school-1.webp?v=8d5382bd)
+[Music · 45](https://blazhevich.tech/assets/scores-0fbdeaed26/trombone-school-45.webp?v=2d9c09fb)[Preface · 1](https://blazhevich.tech/assets/scores-0fbdeaed26/trombone-school-1.webp?v=2d9c09fb)
 
-[Open PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf)
+[Open PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf.php?lang=en)
 
 [Clef Studies: editions](https://blazhevich.tech/en/works.html#shelf-clef-studies)[Six studies with teaching notes](https://blazhevich.tech/en/listen.html#world-practice)
 
 ## Concertos
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-26.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-2-26.webp?v=2d9c09fb)
 
 ### Concerto No. 2
 
@@ -56,11 +58,11 @@ Muzgiz edition, 1933 · 31 pp.
 
 [Hao Guo · Concerto No. 2 on YouTube](https://www.youtube.com/watch?v=-5f5isB_45k)
 
-[Trombone · 26](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-26.webp?v=8d5382bd)[Piano · 2](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-2.webp?v=8d5382bd)[Title · 1](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-2-1.webp?v=8d5382bd)
+[Trombone · 26](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-2-26.webp?v=2d9c09fb)[Piano · 2](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-2-2.webp?v=2d9c09fb)[Title · 1](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-2-1.webp?v=2d9c09fb)
 
-[Trombone part](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf#page=26)[Piano score](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf#page=2)Part in PDF: pp. 26–31
+[Trombone part](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php?lang=en#page=26)[Piano score](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php?lang=en#page=2)Part in PDF: pp. 26–31
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-37.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-5-37.webp?v=2d9c09fb)
 
 ### Concerto No. 5
 
@@ -68,15 +70,15 @@ E-flat major. Trombone, B-flat trumpet or bassoon with piano.
 
 Universal Edition and Muzsektor, 1930 · 41 pp.
 
-[Trombone · 37](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-37.webp?v=8d5382bd)[Piano · 2](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-2.webp?v=8d5382bd)[Title · 1](https://blazhevich.tech/assets/scores-78b6421ddb/concerto-5-1.webp?v=8d5382bd)
+[Trombone · 37](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-5-37.webp?v=2d9c09fb)[Piano · 2](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-5-2.webp?v=2d9c09fb)[Title · 1](https://blazhevich.tech/assets/scores-0fbdeaed26/concerto-5-1.webp?v=2d9c09fb)
 
-[Trombone part](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf#page=37)[Piano score](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf#page=2)Part in PDF: pp. 37–41
+[Trombone part](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php?lang=en#page=37)[Piano score](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php?lang=en#page=2)Part in PDF: pp. 37–41
 
 [All 13 concertos](https://blazhevich.tech/en/works.html#concertos)[Caleb Lambert · Concertos Nos. 1–4](https://www.caleblambertlowbrass.com/blazhevich-recording-project)
 
 ## Duets
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/concert-duets-3.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/concert-duets-3.webp?v=2d9c09fb)
 
 ### Concert Duets
 
@@ -86,15 +88,15 @@ New York, International Music Company, No. 1454 · 63 pp.
 
 [Brian Wilson · 38 duets on YouTube](https://youtube.com/playlist?list=PLoicqoIlTClY27_iZAIfgLDqiMCylSQuL)
 
-[Duet 1 · 3](https://blazhevich.tech/assets/scores-78b6421ddb/concert-duets-3.webp?v=8d5382bd)[Title · 2](https://blazhevich.tech/assets/scores-78b6421ddb/concert-duets-2.webp?v=8d5382bd)
+[Duet 1 · 3](https://blazhevich.tech/assets/scores-0fbdeaed26/concert-duets-3.webp?v=2d9c09fb)[Title · 2](https://blazhevich.tech/assets/scores-0fbdeaed26/concert-duets-2.webp?v=2d9c09fb)
 
-[Open PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
+[Open PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php?lang=en)
 
 [Other ensembles](https://blazhevich.tech/en/works.html#shelf-cat-ensembles)
 
 ## Band
 
-[ ](https://blazhevich.tech/assets/scores-78b6421ddb/daily-collective-exercises-2.webp?v=8d5382bd)
+[ ](https://blazhevich.tech/assets/scores-0fbdeaed26/daily-collective-exercises-2.webp?v=2d9c09fb)
 
 ### Daily Ensemble Exercises
 
@@ -102,9 +104,9 @@ Full score for wind band.
 
 Moscow: Muzyka, 1991 · 25 pp.
 
-[Score · 2](https://blazhevich.tech/assets/scores-78b6421ddb/daily-collective-exercises-2.webp?v=8d5382bd)[Title · 1](https://blazhevich.tech/assets/scores-78b6421ddb/daily-collective-exercises-1.webp?v=8d5382bd)
+[Score · 2](https://blazhevich.tech/assets/scores-0fbdeaed26/daily-collective-exercises-2.webp?v=2d9c09fb)[Title · 1](https://blazhevich.tech/assets/scores-0fbdeaed26/daily-collective-exercises-1.webp?v=2d9c09fb)
 
-[Open PDF](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf)
+[Open PDF](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf.php?lang=en)
 
 [All sheet music files](https://blazhevich.tech/en/works.html#files)[Editions and rights](https://blazhevich.tech/en/shelf.html)
 
@@ -140,13 +142,13 @@ He had ten concert pieces (Friedman’s count) or five (Kharlamov’s). Only Con
 
 | 1 | E♭ major | 1923 | Only edition: Edition BIM, from a manuscript copy that Benny Sluchin received in Moscow in 1981; according to Kharlamov, without an agreement with the family. Lambert recording
 
-| 2 | D♭ major | 1924 | Muzgiz 1933; Cundy-Bettoney, Boston 1939; IMC 1950. Lambert recording[PDF, 31 pp.](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf)
+| 2 | D♭ major | 1924 | Muzgiz 1933; Cundy-Bettoney, Boston 1939; IMC 1950. Lambert recording[PDF, 31 pp.](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php?lang=en)
 
 | 3 | E♭ major | 1924 | One published edition. Lambert recording
 
 | 4 | B♭ major | 1924 | One published edition. Lambert recording
 
-| 5 | E♭ major | 1924 | Muzsektor (State Publishing House) / Universal Edition 1930; IMC 1956. Often a set piece in Eastern European competitions.[PDF, 41 pp.](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf)
+| 5 | E♭ major | 1924 | Muzsektor (State Publishing House) / Universal Edition 1930; IMC 1956. Often a set piece in Eastern European competitions.[PDF, 41 pp.](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php?lang=en)
 
 | 6 | B♭ major | 1924 | —
 
@@ -174,7 +176,7 @@ Method for trombone
 
 A scan without a title page; it opens with a preface in Russian and German.
 
-[Open PDF · 88 pp.](https://blazhevich.tech/files/blazhevich-trombone-school.pdf)
+[Open PDF · 88 pp.](https://blazhevich.tech/files/blazhevich-trombone-school.pdf.php?lang=en)
 
 #### School for the Slide Trombone
 
@@ -182,7 +184,7 @@ Method for trombone
 
 His method for beginners, with piano accompaniment.
 
-[Scan at the National Electronic Library (RSL)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
+[Scan at the National Electronic Library (RSL)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf.php?lang=en)
 
 #### School of Legato Development
 
@@ -204,7 +206,7 @@ Method for tuba
 
 Score entry in the classON library. Access and terms of use are set by the library.
 
-[Score in the library (in Russian)](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf)
+[Score in the library (in Russian)](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf.php?lang=en)
 
 ### Studies and exercises
 
@@ -214,7 +216,7 @@ Exercises for trombone
 
 26 melodic exercises in various rhythms and clefs. Muzgiz edition, 1925 (year per the IMSLP entry).
 
-[Open PDF · 31 pp.](https://blazhevich.tech/files/blazhevich-sequences.pdf)
+[Open PDF · 31 pp.](https://blazhevich.tech/files/blazhevich-sequences.pdf.php?lang=en)
 
 #### Tuba School, Part 2, etudes pp. 29–47
 
@@ -222,7 +224,7 @@ Etudes for tuba
 
 Page numbers follow the classON entry.
 
-[Score in the library (in Russian)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf)
+[Score in the library (in Russian)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf.php?lang=en)
 
 #### Tuba School, Part 2, etudes pp. 48–66
 
@@ -230,7 +232,7 @@ Etudes for tuba
 
 A continuation of the classON library listing.
 
-[Score in the library (in Russian)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf)
+[Score in the library (in Russian)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf.php?lang=en)
 
 #### 70 Studies for Tuba — Volume I
 
@@ -264,7 +266,7 @@ Ensemble for two trombones
 
 38 duets. International Music Company reprint, No. 1454 (63 pages); per the IMSLP entry, a Muzgiz reprint.
 
-[Open PDF · 63 pp.](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
+[Open PDF · 63 pp.](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php?lang=en)
 
 #### Three Studies for Trombone Quartet
 
@@ -314,7 +316,7 @@ A solo trombone carries the concerto line; three orchestral trombones can form a
 
 #### From score to recording
 
-[Concerto No. 2 with piano, 1933 edition](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf) · [Other concertos: Lambert’s recordings of Nos. 1, 3 and 4](https://www.caleblambertlowbrass.com/blazhevich-recording-project) · [Wind ensemble arrangement](https://blazhevich.tech/en/shelf.html#shelf-concerto-two-winds).
+[Concerto No. 2 with piano, 1933 edition](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php?lang=en) · [Other concertos: Lambert’s recordings of Nos. 1, 3 and 4](https://www.caleblambertlowbrass.com/blazhevich-recording-project) · [Wind ensemble arrangement](https://blazhevich.tech/en/shelf.html#shelf-concerto-two-winds).
 
 In the 1972–2013 US programmes surveyed by [Jay Daniel Roberts, pp. 27 and 32](https://keep.lib.asu.edu/items/154198), Concert Piece No. 5 was the most frequently performed Blazhevich solo. It is distinct from Concerto No. 5. [Concert band edition](https://blazhevich.tech/en/shelf.html#shelf-piece-five-band).
 
@@ -326,7 +328,7 @@ In the 1972–2013 US programmes surveyed by [Jay Daniel Roberts, pp. 27 and 32]
 
 The local score and audio base
 
-The files live in the project’s own base and are served directly; entries appear here as the registry grows.
+Choose a PDF and enter the code emailed to you. You won’t need a separate code for each file.
 
 Valse de concert Concert
 
@@ -338,7 +340,7 @@ Source: Project archive
 
 File origin: File from the project’s archive
 
-[Score (PDF)](https://blazhevich.tech/files/blazhevich-valse-de-concert-partitur.pdf)
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-valse-de-concert-partitur.pdf.php?lang=en)
 
 Concerto No. 2 Concert 1933
 
@@ -348,7 +350,7 @@ Source: [IMSLP · Russian State Library](https://imslp.org/wiki/Trombone_Concert
 
 File origin: Scan of the 1933 edition
 
-[Score (PDF)](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf)
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php?lang=en)
 
 Concerto No. 5 Concert 1930
 
@@ -358,7 +360,7 @@ Source: [IMSLP · Russian State Library](https://imslp.org/wiki/Trombone_Concert
 
 File origin: Scan of the 1930 edition
 
-[Score (PDF)](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf)
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php?lang=en)
 
 Sequences: 26 Melodic Exercises Studies 1925
 
@@ -370,7 +372,7 @@ Source: [IMSLP · Russian State Library](https://imslp.org/wiki/Sequences_%28Bla
 
 File origin: Scan of the edition
 
-[Score (PDF)](https://blazhevich.tech/files/blazhevich-sequences.pdf)
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-sequences.pdf.php?lang=en)
 
 Trombone School School
 
@@ -382,7 +384,7 @@ Source: Project archive
 
 File origin: Scan without a title page (opens with a preface in Russian and German)
 
-[Score (PDF)](https://blazhevich.tech/files/blazhevich-trombone-school.pdf)
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-trombone-school.pdf.php?lang=en)
 
 Daily Collective Exercises for Wind Orchestra Studies 1991
 
@@ -394,7 +396,7 @@ Source: [tubastas.ru · scores section](https://tubastas.ru/scores)
 
 File origin: Copied from the open scores section of tubastas.ru
 
-[Score (PDF)](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf)
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf.php?lang=en)
 
 Concert Duets for Two Trombones Ensemble
 
@@ -406,7 +408,7 @@ Source: [IMSLP](https://imslp.org/wiki/Concert_Duets_for_Trombone_%28Blazhevich,
 
 File origin: Scan of the edition (a Muzgiz reprint, per the IMSLP entry)
 
-[Score (PDF)](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf)
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php?lang=en)
 
 Tuba School. Part 1 School
 
@@ -418,7 +420,7 @@ Source: [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhev
 
 File origin: File from the open classON.ru sheet music library
 
-[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf)
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1.pdf.php?lang=en)
 
 Tuba School. Part 1. Piano Score School
 
@@ -430,7 +432,7 @@ Source: [classON Sheet Music Library](https://www.classon.ru/lib/catalog/lebedev
 
 File origin: File from the open classON.ru sheet music library
 
-[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1-klavir.pdf)
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1-klavir.pdf.php?lang=en)
 
 Tuba School. Part 1. Tuba Part School
 
@@ -442,7 +444,7 @@ Source: [classON Sheet Music Library](https://www.classon.ru/lib/catalog/lebedev
 
 File origin: File from the open classON.ru sheet music library
 
-[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1-tuba-part.pdf)
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part1-tuba-part.pdf.php?lang=en)
 
 Tuba School. Part 2. Etudes, pp. 29–47 School
 
@@ -454,7 +456,7 @@ Source: [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhev
 
 File origin: File from the open classON.ru sheet music library
 
-[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf)
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-29-47.pdf.php?lang=en)
 
 Tuba School. Part 2. Etudes, pp. 48–66 School
 
@@ -466,7 +468,7 @@ Source: [classON Sheet Music Library](https://www.classon.ru/lib/catalog/blazhev
 
 File origin: File from the open classON.ru sheet music library
 
-[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf)
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-tuba-school-part2-etudes-48-66.pdf.php?lang=en)
 
 School for the Slide Trombone School 1925
 
@@ -478,6 +480,6 @@ Source: [National Electronic Library (RSL) · blagovest.net mirror](https://rusn
 
 File origin: File from the open blagovest.net mirror; the original scan is held by the Russian State Library
 
-[Score (PDF)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf)
+[Score (PDF)](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf.php?lang=en)
 
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)
