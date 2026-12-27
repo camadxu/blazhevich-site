@@ -78,5 +78,5 @@ def export(out, domain, twins):
                 text += f'\n\n[{EMAIL}](mailto:{EMAIL})'
             target = path.with_suffix('.md')
             target.write_text(f'# {title}\n\n<{url}>\n\n{text}\n', encoding='utf-8')
-            guide.append(f'- [{title}]({domain}/{folder}{target.name})')
+            guide.append(f'- [{title}]({domain}/{target.relative_to(out).as_posix()})')
     (out / 'llms.txt').write_text('\n'.join(guide) + '\n', encoding='utf-8')

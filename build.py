@@ -17,6 +17,7 @@ us-schools.html и английские зеркала всех страниц �
 import argparse, atexit, datetime, hashlib, html, json, pathlib, re, shutil, time
 from urllib.parse import quote, urlsplit
 from scores import score_selection
+import almanac
 
 ROOT = pathlib.Path(__file__).parent
 
@@ -65,6 +66,8 @@ CSS = CSS + EXTRA_CSS
 # в artifact.html — он собирается одним файлом для предпросмотра вне сайта.
 CSS_FILE = 'main.' + hashlib.sha256(CSS.encode('utf-8')).hexdigest()[:10] + '.css'
 # Отдельный лист только для внутренних страниц. URL считаются от site/assets/.
+ALMANAC_CSS = (SRC / 'almanac.css').read_text()
+ALMANAC_FILE = 'almanac.' + hashlib.sha256(ALMANAC_CSS.encode('utf-8')).hexdigest()[:10] + '.css'
 INDUSTRY_CSS = (SRC / 'industry.css').read_text()
 for source, folder in (('scores', SCORES_DIR), ('industry', INDUSTRY_DIR)):
     INDUSTRY_CSS = INDUSTRY_CSS.replace(f'url({source}/', f'url({pathlib.Path(folder).name}/')
@@ -100,7 +103,7 @@ FAVICON_SVG = ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rec
 FAVICON = '<link rel="icon" href="data:image/svg+xml,' + quote(FAVICON_SVG, safe="'=,/:") + '">'
 
 def sec(name, lang='ru'):
-    return (SRC / lang / f'{name}.html').read_text()
+    return almanac.teasers((SRC / lang / f'{name}.html').read_text(), lang)
 
 # ---------------- Русские страницы ----------------
 # «Труды» собираются из src/ru/works.html (контентёр волны hub-pages). Пока файла нет,
@@ -134,16 +137,19 @@ HUB_RU = [('works', 'Труды', 'Каталог: 13 концертов, шко
           ('listen', 'Слушать', 'Записи и видео: как его музыка звучит сегодня'),
           ('biography', 'Биография', 'Москва, Большой театр, консерватория — по документам и источникам'),
           ('schools', 'Школа и традиция', 'Две школы русского тромбона и досье: Москва, Петербург, Америка'),
-          ('memoirs', 'Мемуары', 'Мемуары, интервью и очерки медников: губы, занятия, звук, трудности; Блажевич, Щербинин, Московская школа'),
+          ('almanac', almanac.TITLE[0], almanac.DESCRIPTION[0]),
           ('about', 'О проекте', 'Источники, права на изображения и принципы работы')]
 NAV_RU = [(i, t) for i, t, _ in HUB_RU]
 # английские зеркала есть у всех страниц, кроме витрины (у неё — en/index.html)
 from archive_info import EMAIL, MAIL, INFO, footer_links
 
 EN_TWINS = {*INFO['ru'], 'works.html', 'listen.html', 'schools.html', 'about.html', 'shelf.html',
-            'moscow.html', 'leningrad.html', 'us-schools.html', 'memoirs.html'}
+            'moscow.html', 'leningrad.html', 'us-schools.html', 'memoirs.html', 'almanac.html'}
+ARTICLE_PATHS = [f'almanac/{slug}.html' for slug in almanac.ARTICLES]
+EN_TWINS.update(ARTICLE_PATHS)
 # досье-подстраницы: крошка ведёт на родительский раздел, в меню подсвечен он же
 PARENT_RU = {f: ('schools', 'Школа и традиция') for f in ('moscow.html', 'leningrad.html', 'us-schools.html')}
+PARENT_RU['memoirs.html'] = ('almanac', 'Альманах')
 PARENT_RU['shelf.html'] = ('works', 'Труды')   # «Полка» — вход с «Трудов», в меню её нет
 # английские досье: src/en/<имя>.html → en/<имя>.html (заголовок, описание)
 EN_DOSSIERS = {
@@ -272,14 +278,14 @@ def bio_school(lang, bio_html, sch_html):
         bio_label, sec_label, more = 'Биография', 'Школа и традиция', 'Весь раздел «Школа и традиция»'
     else:
         bio_label, sec_label, more = 'Biography', 'The school and its lineage', 'The full section: the school and its lineage'
-    studies = 'Статьи и практикумы' if ru else 'Articles and workshops'
+    studies = 'Альманах: статьи и мемуары' if ru else 'Almanac: articles and memoirs'
     return (f'<section id="biography" class="block bio-band" aria-label="{bio_label}"><div class="wrap">\n'
             f'{bio}</div></section>\n'
             f'<section class="block school-strip" aria-label="{sec_label}"><div class="wrap">\n'
             f'  <div class="section-head"><h2>{h2}</h2><div class="eyebrow">{eyebrow}</div><p>{lead}</p></div>\n'
             f'  <div class="dossiers-strip">\n{cards}  </div>\n'
             f'  <div class="school-paths"><a class="school-more" href="schools.html">{more} <i aria-hidden="true">→</i></a>\n'
-            f'  <a class="school-more" href="schools.html#studies">{studies} <i aria-hidden="true">→</i></a></div>\n'
+            f'  <a class="school-more" href="almanac.html">{studies} <i aria-hidden="true">→</i></a></div>\n'
             f'</div></section>\n')
 
 def pager(page_id, lang, prefix=''):
@@ -556,16 +562,13 @@ def en_words(html):
         html = html.replace(ru, en_)
     return html
 
-def site_footer(lang):
+def site_footer(lang, *, home=False):
     """Подвал: имя и годы, разделы, досье школ, язык. Ссылки с адресом страницы — подвал общий для витрины, разделов и досье."""
     ru = lang == 'ru'
     nav = NAV_RU if ru else [(i, t) for i, t, _ in EN_HUB]
 
     def nav_href(i):
-        pages = PAGES if ru else EN_PAGES
-        if f'{i}.html' in pages or i == 'memoirs':   # настоящая страница раздела; английские «Мемуары» собраны из данных
-            return f'{i}.html'
-        return f'index.html#{i}'
+        return 'index.html#biography' if i == 'biography' else f'{i}.html'
 
     secs = ''.join(f'<li><a href="{nav_href(i)}">{t}</a></li>' for i, t in nav)
     T = (dict(who='Владислав Блажевич', about='Тромбонист, педагог, композитор. Независимый проект о его жизни, нотах и школе.',
@@ -577,11 +580,21 @@ def site_footer(lang):
               s='Sections', d='Trombone schools', m='The Moscow trombone school', l='The Leningrad trombone school', u='American schools',
               o='Language', other='<a href="../index.html" hreflang="ru" lang="ru">Русская версия</a>',
               fine='Sources and image credits are listed under <a href="about.html">About</a>.', top='Back to top', nav='Footer'))
-    return ('<footer><div class="wrap foot">\n'
+    # На главной ссылки разделов выносим из подвала на светлую полосу сразу после ленты.
+    if home:
+        menu = ''.join(f'<a href="{nav_href(i)}">{t}</a>' for i, t in nav)
+        strip = f'<div class="wrap"><nav class="home-nav" aria-label="{T["s"]}">{menu}{T["other"]}</nav></div>\n'
+        sections = languages = ''
+    else:
+        strip = ''
+        sections = f'  <div class="foot-col" role="navigation" aria-label="{T["nav"]}"><h2>{T["s"]}</h2><ul class="foot-secs">{secs}</ul></div>\n'
+        languages = f'<h2>{T["o"]}</h2><ul><li>{T["other"]}</li></ul>'
+    layout = 'wrap foot home-foot' if home else 'wrap foot'
+    return (strip + f'<footer><div class="{layout}">\n'
             f'  <div class="foot-id"><a href="index.html" class="brand">Blazhevich</a><p class="foot-name">{T["who"]} <span>1881–1942</span></p><p>{T["about"]}</p></div>\n'
-            f'  <div class="foot-col" role="navigation" aria-label="{T["nav"]}"><h2>{T["s"]}</h2><ul class="foot-secs">{secs}</ul></div>\n'
-            f'  <div class="foot-col"><h2>{T["d"]}</h2><ul><li><a href="moscow.html">{T["m"]}</a></li><li><a href="leningrad.html">{T["l"]}</a></li><li><a href="us-schools.html">{T["u"]}</a></li></ul>'
-            f'<h2>{T["o"]}</h2><ul><li>{T["other"]}</li></ul></div>\n'
+            + sections
+            + f'  <div class="foot-col"><h2>{T["d"]}</h2><ul><li><a href="moscow.html">{T["m"]}</a></li><li><a href="leningrad.html">{T["l"]}</a></li><li><a href="us-schools.html">{T["u"]}</a></li></ul>'
+            f'{languages}</div>\n'
             f'  <p class="foot-fine">{T["fine"]}<br>{footer_links(lang)}</p>\n'
             '</div></footer>\n')
 
@@ -628,12 +641,14 @@ def jsonld(path, lang, url, title, desc):
     kind = {'contact.html': 'ContactPage', 'about.html': 'AboutPage',
             'works.html': 'CollectionPage', 'listen.html': 'CollectionPage',
             'schools.html': 'CollectionPage', 'shelf.html': 'CollectionPage',
-            'memoirs.html': 'CollectionPage'}.get(name, 'WebPage')
+            'memoirs.html': 'CollectionPage', 'almanac.html': 'CollectionPage'}.get(name, 'WebPage')
+    if name in ARTICLE_PATHS:
+        kind = 'Article'
     wp = {'@type': kind, '@id': f'{url}#page', 'url': url, 'name': title, 'description': desc,
           'inLanguage': lang, 'isPartOf': {'@id': f'{DOM}/#website'}}
     g = [wp]
     # страницы ленты и отдельных текстов «Мемуаров» — не о Блажевиче: его карточка в их разметке лишняя
-    if not name.startswith(('news/', 'memoirs/')) and name not in INFO[lang]:
+    if not name.startswith(('news/', 'memoirs/', 'almanac/')) and name not in INFO[lang]:
         wp['about'] = {'@id': person['@id']}
         g.append(person)
     if name == 'index.html':
@@ -761,12 +776,14 @@ def news_card(i, lang='ru', *, compact=False):
             body_html = f'<details class="news-text"><summary>Читать перевод</summary>{body_html}</details>'
     else:
         body_html = ''
+    tags_html = ''.join(f'<span>{t}</span>' for t in tags)
+    meta_tags = f'<span class="news-tags">{tags_html}</span>' if compact and tags else ''
     return (f'<li class="news-item" data-agent-instruments="{_esc(" ".join(i.get("instruments", [])))}">'
-            f'<p class="news-meta"><span class="news-source">{_esc(i.get("source", ""))}</span><time datetime="{_esc(i["published"])}">{date(i["published"])}</time></p>'
+            f'<p class="news-meta"><span class="news-source">{_esc(i.get("source", ""))}</span><time datetime="{_esc(i["published"])}">{date(i["published"])}</time>{meta_tags}</p>'
             f'<h3><a href="{_esc(i["url"])}" rel="noopener">{_esc(i["title"])}</a></h3>'
             + (f'<p class="news-sum">{_esc(i["summary"])}</p>' if i.get('summary') else '')
             + body_html
-            + (f'<p class="news-tags">{"".join(f"<span>{t}</span>" for t in tags)}</p>' if tags else '')
+            + (f'<p class="news-tags">{tags_html}</p>' if tags and not compact else '')
             + (f'<p class="news-more">Об этом же: {more}</p>' if more else '') + '</li>')
 
 def news_chips(items, lang='ru'):
@@ -783,19 +800,21 @@ def news_panel(issues, lang='ru'):
     """Вся лента на главной, от свежего выпуска к старым, без сетевой подгрузки."""
     items = [item for issue in issues for item in issue['items']]
     ru = lang == 'ru'
-    title = 'Лента' if ru else 'Feed'
-    label = 'Новости медных духовых' if ru else 'Brass news'
-    count = 'Заметок' if ru else 'Items'
-    expand, collapse = ('Развернуть ленту', 'Свернуть ленту') if ru else ('Expand feed', 'Collapse feed')
-    archive = 'Выпуски по датам' if ru else 'Browse issues by date'
+    title = 'Новости и публикации' if ru else 'News and articles'
+    release = issues[0]['release']
+    latest = f'Последний выпуск: {ru_date(release)}' if ru else f'Latest issue: {en_date(release)}'
+    count = 'Всего заметок' if ru else 'Items'
+    expand, collapse = ('Показать все', 'Свернуть ленту') if ru else ('Show all', 'Collapse feed')
+    archive = 'Все выпуски по датам' if ru else 'Browse issues by date'
     rss = '<a href="feed.xml">RSS</a>' if ru else ''
     return ('<section id="news" class="block news-panel" aria-labelledby="news-title"><div class="wrap">\n'
-            f'  <div class="section-head"><h2 id="news-title">{title}</h2></div>\n'
-            + news_chips(items, lang)
+            f'  <div class="news-heading"><h2 id="news-title">{title}</h2>'
+            f'<a href="news/{release}.html"><time datetime="{release}">{latest}</time></a></div>\n'
+            '<div class="news-controls">' + news_chips(items, lang)
             + f'<div class="news-tools"><span>{count}: <output data-agent-count>{len(items)}</output></span>'
             f'<button type="button" data-agent-expand data-agent-collapse="{collapse}" aria-controls="news-stream" '
-            f'aria-expanded="false" hidden>{expand}</button></div>\n'
-            f'<ol class="news-list" id="news-stream" data-agent-list tabindex="0" aria-label="{label}">'
+            f'aria-expanded="false" hidden>{expand}</button></div></div>\n'
+            f'<ol class="news-list" id="news-stream" data-agent-list aria-labelledby="news-title">'
             + ''.join(news_card(i, lang, compact=True) for i in items) + '</ol>\n'
             f'  <p class="news-foot"><a href="news/#archive">{archive}</a>{rss}</p>\n'
             '</div></section>\n')
@@ -1147,6 +1166,8 @@ def page(lang, title, desc, path, prefix, body, fonts, footer):
     if path not in ('index.html', 'en/index.html'):
         html = html.replace('</head>', f'<link rel="stylesheet" href="{prefix}assets/{INDUSTRY_FILE}">\n</head>')
     edition = path.removeprefix('en/')
+    if edition == 'almanac.html' or edition in ARTICLE_PATHS:
+        html = html.replace('</head>', f'<link rel="stylesheet" href="{prefix}assets/{ALMANAC_FILE}">\n</head>')
     if edition == 'memoirs.html' or edition in MEMOIR_TWINS:
         html = html.replace('</head>', f'<link rel="stylesheet" href="{prefix}{MEMOIR_ART_DIR}/memoirs.css">\n</head>')
     if footer:
@@ -1196,6 +1217,7 @@ shutil.copytree(SRC / 'scores', OUT / SCORES_DIR)
 shutil.copytree(SRC / 'industry', OUT / INDUSTRY_DIR)
 shutil.copytree(SRC / 'memoir-art', OUT / MEMOIR_ART_DIR)
 (OUT / 'assets' / INDUSTRY_FILE).write_text(INDUSTRY_CSS)
+(OUT / 'assets' / ALMANAC_FILE).write_text(ALMANAC_CSS)
 (OUT / 'assets' / CSS_FILE).write_text(CSS)
 (OUT / 'assets' / FONTS_FILE).write_text(FONTS_CSS)
 # Не оставляем рядом открытый PDF. PHP не разбирает байты после __halt_compiler().
@@ -1241,11 +1263,11 @@ for f, (ss, title, desc) in PAGES.items():
     en_href = 'en/index.html' if f == 'index.html' else f'en/{f}'
     if f == 'index.html':   # витрина: первый экран, вступление, биография + полоса «Школы», лента
         hdr = header(nav, '<a class="lang" href="en/index.html" hreflang="en" lang="en">EN</a>', 'index.html', hero_page=True)
-        hero = sec('hero')
+        hero = sec('hero').replace('<!--home-menu-->', nav)
         # Шапка — banner-landmark перед main; CSS оставляет её fixed/sticky и показывает после hero.
         body = (hdr + '<main id="main">\n' + hero + bio_school('ru', sec('biography'), sec('schools'))
                 + (news_panel(NEWS) if NEWS else '') + '</main>\n')
-        footer = FOOTER_RU()
+        footer = site_footer('ru', home=True)
     else:
         crumb = (par[1], f'{par[0]}.html') if par else ('Разделы', 'index.html')
         if f == 'works.html':
@@ -1272,7 +1294,7 @@ for f, (ss, title, desc) in PAGES.items():
                               f'<link rel="stylesheet" href="assets/{FONTS_FILE}">', footer))
 if NEWS:   # «Лента»: свежий выпуск с архивом, постоянные адреса выпусков, RSS и снимок для живого обновления
     (OUT / 'news').mkdir()
-    nav_news = ''.join('<a href="../' + (f'{i}.html' if f'{i}.html' in PAGES else f'index.html#{i}') + f'">{t}</a>' for i, t in NAV_RU) \
+    nav_news = ''.join('<a href="../' + ('index.html#biography' if i == 'biography' else f'{i}.html') + f'">{t}</a>' for i, t in NAV_RU) \
         + '<a href="index.html" class="active">Лента</a>'
     news_footer = re.sub(r'href="(?!https?:|#|mailto:)', 'href="../', FOOTER_RU())
     for n_, issue in enumerate([NEWS[0]] + NEWS):
@@ -1295,17 +1317,17 @@ if NEWS:   # «Лента»: свежий выпуск с архивом, пос
     (OUT / 'news' / 'today.json').write_text(json.dumps(today, ensure_ascii=False, separators=(',', ':')) + '\n')
 
 # «Мемуары»: страница каждого текста (постоянный адрес memoirs/<id>.html); в меню подсвечен раздел
-nav_mem = ''.join('<a href="../' + (f'{i}.html' if f'{i}.html' in PAGES else f'index.html#{i}') + f'">{t}</a>' for i, t in NAV_RU)
-nav_mem = nav_mem.replace('<a href="../memoirs.html">', '<a href="../memoirs.html" class="active" aria-current="true">', 1)
-memoirs_footer = re.sub(r'href="(?!https?:|#|mailto:)', 'href="../', FOOTER_RU())
+nav_article = ''.join('<a href="../' + ('index.html#biography' if i == 'biography' else f'{i}.html') + f'">{t}</a>' for i, t in NAV_RU)
+nav_article = nav_article.replace('<a href="../almanac.html">', '<a href="../almanac.html" class="active" aria-current="true">', 1)
+article_footer = re.sub(r'href="(?!https?:|#|mailto:)', 'href="../', FOOTER_RU())
 for entry in MEMOIRS:
     f = f'memoirs/{entry["id"]}.html'
     d = entry['ru']
-    body = header(nav_mem, f'<a class="lang" href="../en/{f}" hreflang="en" lang="en">EN</a>', '../index.html') \
+    body = header(nav_article, f'<a class="lang" href="../en/{f}" hreflang="en" lang="en">EN</a>', '../index.html') \
         + '<main id="main">\n' + inner(memoir_page(entry, 'ru', '../'), 'Мемуары и интервью', '../memoirs.html', '../') \
         + memoir_pager(entry, 'ru', '../') + '</main>\n'
     (OUT / f).write_text(page('ru', _esc(f'{d["title"]} — Мемуары — Blazhevich'), _esc(d['lead'][:300]), f, '../', body,
-                              f'<link rel="stylesheet" href="../assets/{FONTS_FILE}">', memoirs_footer))
+                              f'<link rel="stylesheet" href="../assets/{FONTS_FILE}">', article_footer))
 
 for k, tgt in OLD_RU.items():   # старые адреса разделов одностраничника
     if f'{k}.html' in PAGES:    # настоящий раздел — не переадресация
@@ -1328,7 +1350,7 @@ EN_HUB = [('works', 'Works', 'The catalogue: 13 concertos, schools, studies and 
           ('listen', 'Listen', 'Recordings and video: how his music sounds today'),
           ('biography', 'Biography', 'Moscow, the Bolshoi, the Conservatory — by documents and sources'),
           ('schools', 'The school and its lineage', 'Two Russian trombone schools and the dossiers: Moscow, St Petersburg, America'),
-          ('memoirs', 'Memoirs', 'Memoirs, interviews and essays by brass players: lips, practice, sound, hardships; Blazhevich, Shcherbinin, the Moscow school'),
+          ('almanac', almanac.TITLE[1], almanac.DESCRIPTION[1]),
           ('about', 'About', 'Sources, image credits and how this project works')]
 EN_STUB_TITLE = {'scores': 'Scores', 'concertos': 'Concertos', 'usa': 'In America', 'biography': 'Biography'}
 need = {s_ for ss, _, _ in EN_PAGES.values() for s_ in ss} | {'biography'}   # секция нужна витрине en/
@@ -1354,8 +1376,8 @@ nav_en = ''.join(f'<a href="{"index.html#biography" if i == "biography" else i +
 FONTS_EN = f'<link rel="stylesheet" href="../assets/{FONTS_FILE}">'
 if NEWS_EN:   # английское зеркало ленты: /en/news/ и постоянные адреса переводённых выпусков
     (OUT / 'en' / 'news').mkdir()
-    nav_news_en = nav_en.replace('href="', 'href="../../') + '<a href="../index.html" class="active">Feed</a>'
-    news_footer_en = re.sub(r'href="(?!https?:|#|mailto:)', 'href="../../', FOOTER_EN())
+    nav_news_en = nav_en.replace('href="', 'href="../') + '<a href="index.html" class="active">Feed</a>'
+    news_footer_en = re.sub(r'href="(?!https?:|#|mailto:)', 'href="../', FOOTER_EN())
     for n_, issue in enumerate([NEWS_EN[0]] + NEWS_EN):
         permalink = n_ > 0
         f = f'en/news/{issue["release"]}.html' if permalink else 'en/news/index.html'
@@ -1368,13 +1390,13 @@ if NEWS_EN:   # английское зеркало ленты: /en/news/ и п�
                                   f'<link rel="stylesheet" href="../../assets/{FONTS_FILE}">', news_footer_en))
 hdr_en = header(nav_en, '<a class="lang" href="../index.html" hreflang="ru" lang="ru">RU</a>', 'index.html',
                 hero_page=True, skip_text='Skip to content')
-hero = en_secs['hero']
+hero = en_secs['hero'].replace('<!--home-menu-->', nav_en)
 body = (hdr_en + '<main id="main">\n' + hero + bio_school('en', en_secs['biography'], en_secs['schools'])
         + (news_panel(NEWS_EN, 'en') if NEWS_EN else '') + '</main>\n')
 (OUT / 'en' / 'index.html').write_text(page(
     'en', 'Vladislav Blazhevich — trombone',
     'Vladislav Blazhevich (1881–1942): biography, the 13 trombone concertos, Clef Studies and other method books, how his music reached America.',
-    'en/index.html', '../', en_words(relink(body, 'index.html', id_page_en, OLD_EN)), FONTS_EN, FOOTER_EN()))
+    'en/index.html', '../', en_words(relink(body, 'index.html', id_page_en, OLD_EN)), FONTS_EN, site_footer('en', home=True)))
 for f_, (ss_, title, desc) in EN_PAGES.items():   # страницы разделов
     body = (header(nav_en, f'<a class="lang" href="../{f_}" hreflang="ru" lang="ru">RU</a>', 'index.html', skip_text='Skip to content')
             + '<main id="main">\n' + (score_selection('en', WORKS_REGISTRY, FILES_BASE or '../', '../' + SCORES_DIR)
@@ -1393,24 +1415,24 @@ for f_, (ss_, title, desc) in EN_PAGES.items():   # страницы разде�
 MEMOIRS_TITLE_EN = 'Memoirs and interviews — Blazhevich'
 MEMOIRS_DESC_EN = ('Memoirs, interviews and essays by brass players: hardships, embouchure, practice, sound; Blazhevich, '
                    'Shcherbinin and the Moscow school. Texts with commentary, PDFs and translations.')
-nav_mem_en = nav_en.replace('<a href="memoirs.html">', '<a href="memoirs.html" class="active" aria-current="page">', 1)
-body = (header(nav_mem_en, '<a class="lang" href="../memoirs.html" hreflang="ru" lang="ru">RU</a>', 'index.html', skip_text='Skip to content')
-        + '<main id="main">\n' + inner(memoirs_hub('en'), 'Sections', 'index.html', '../') + pager('memoirs', 'en') + '</main>\n')
+nav_article_en = nav_en.replace('<a href="almanac.html">', '<a href="almanac.html" class="active" aria-current="true">', 1)
+body = (header(nav_article_en, '<a class="lang" href="../memoirs.html" hreflang="ru" lang="ru">RU</a>', 'index.html', skip_text='Skip to content')
+        + '<main id="main">\n' + inner(memoirs_hub('en'), 'Almanac', 'almanac.html', '../') + '</main>\n')
 (OUT / 'en' / 'memoirs.html').write_text(page('en', MEMOIRS_TITLE_EN, MEMOIRS_DESC_EN, 'en/memoirs.html', '../', en_words(body), FONTS_EN, FOOTER_EN()))
 (OUT / 'en' / 'memoirs').mkdir()
 # Из en/memoirs/ один уровень до разделов на английском, два — до общих PDF и русской версии.
-nav_mem_en = nav_en.replace('href="', 'href="../').replace(
-    '<a href="../memoirs.html">', '<a href="../memoirs.html" class="active" aria-current="true">', 1)
-memoirs_footer_en = re.sub(r'href="(?!https?:|#|mailto:)', 'href="../', FOOTER_EN())
+nav_article_en = nav_en.replace('href="', 'href="../').replace(
+    '<a href="../almanac.html">', '<a href="../almanac.html" class="active" aria-current="true">', 1)
+article_footer_en = re.sub(r'href="(?!https?:|#|mailto:)', 'href="../', FOOTER_EN())
 for entry in MEMOIRS:
     f = f'en/memoirs/{entry["id"]}.html'
     d = entry['en']
-    body = header(nav_mem_en, f'<a class="lang" href="../../memoirs/{entry["id"]}.html" hreflang="ru" lang="ru">RU</a>', '../index.html',
+    body = header(nav_article_en, f'<a class="lang" href="../../memoirs/{entry["id"]}.html" hreflang="ru" lang="ru">RU</a>', '../index.html',
                   skip_text='Skip to content') \
         + '<main id="main">\n' + inner(memoir_page(entry, 'en', '../../'), 'Memoirs and interviews', '../memoirs.html', '../../') \
         + memoir_pager(entry, 'en', '../') + '</main>\n'
     (OUT / f).write_text(page('en', _esc(f'{d["title"]} — Memoirs — Blazhevich'), _esc(d['lead'][:300]), f, '../../', en_words(body),
-                              f'<link rel="stylesheet" href="../../assets/{FONTS_FILE}">', memoirs_footer_en))
+                              f'<link rel="stylesheet" href="../../assets/{FONTS_FILE}">', article_footer_en))
 body = (header(nav_en.replace('<a href="works.html">', '<a href="works.html" class="active" aria-current="true">', 1),
                '<a class="lang" href="../shelf.html" hreflang="ru" lang="ru">RU</a>', 'index.html', skip_text='Skip to content')
         + '<main id="main">\n' + inner(shelf_page('en', '../'), 'Works', 'works.html', '../') + '</main>\n')
@@ -1432,6 +1454,34 @@ for f, (title, desc) in EN_DOSSIERS.items():
 for lang, folder, prefix, menu in [('ru', '', '', nav), ('en', 'en/', '../', nav_en)]:
     ru = lang == 'ru'
     other = 'en' if ru else 'ru'
+    # Обложка — пятый пункт общего меню. Вложенные статьи используют те же пути, что и мемуары.
+    en = not ru
+    title = almanac.TITLE[en]
+    skip = 'Перейти к содержимому' if ru else 'Skip to content'
+    hub = 'almanac.html'
+    current_menu = menu.replace('<a href="almanac.html">', '<a href="almanac.html" class="active" aria-current="page">', 1)
+    mirror = 'en/' if ru else '../'
+    switch = f'<a class="lang" href="{mirror}{hub}" hreflang="{other}" lang="{other}">{other.upper()}</a>'
+    cover = almanac.cover(lang, MEMOIR_ART_DIR, MEMOIRS)
+    body = (header(current_menu, switch, 'index.html', skip_text=skip)
+            + '<main id="main">' + cover + pager('almanac', lang) + '</main>')
+    fonts = f'<link rel="stylesheet" href="{prefix}assets/{FONTS_FILE}">'
+    (OUT / folder / hub).write_text(page(lang, title + ' — Blazhevich', almanac.DESCRIPTION[en], folder + hub,
+                                        prefix, body if ru else en_words(body), fonts, site_footer(lang)))
+    (OUT / folder / 'almanac').mkdir()
+    base = prefix + '../'
+    fonts = f'<link rel="stylesheet" href="{base}assets/{FONTS_FILE}">'
+    for slug, item in almanac.ARTICLES.items():
+        d = item[lang]
+        path = f'almanac/{slug}.html'
+        CRUMBS[folder + path] = [('Главная' if ru else 'Home', folder), (title, folder + hub), (d['title'], folder + path)]
+        switch = f'<a class="lang" href="../{mirror}{path}" hreflang="{other}" lang="{other}">{other.upper()}</a>'
+        body = (header(nav_article if ru else nav_article_en, switch, '../index.html', skip_text=skip)
+                + '<main id="main">' + almanac.article(slug, lang, base, SCORES_DIR) + '</main>')
+        (OUT / folder / path).write_text(page(lang, _esc(f'{d["title"]} — {title} — Blazhevich'), _esc(d['lead']),
+                                              folder + path, base, body if ru else en_words(body), fonts,
+                                              article_footer if ru else article_footer_en))
+
     for name, (title, desc, text) in INFO[lang].items():
         twin = ('en/' if ru else '../') + name
         switch = f'<a class="lang" href="{twin}" hreflang="{other}" lang="{other}">{other.upper()}</a>'
@@ -1452,7 +1502,7 @@ if a.release:
     today = datetime.date.fromisoformat(a.lastmod).isoformat() if a.lastmod else datetime.date.today().isoformat()
     urls = [''] + [f for f in PAGES if f != 'index.html'] + ['en/', 'en/shelf.html', 'en/memoirs.html'] + [f'en/{f}' for f in (*EN_PAGES, *EN_DOSSIERS)]
     urls += [f'{p}memoirs/{e["id"]}.html' for e in MEMOIRS for p in ('', 'en/')]   # страницы текстов «Мемуаров», оба языка
-    urls += [prefix + name for prefix in ('', 'en/') for name in INFO['ru']]
+    urls += [prefix + name for prefix in ('', 'en/') for name in ('almanac.html', *ARTICLE_PATHS, *INFO['ru'])]
     def sitemap_url(u, lastmod):
         """Адрес + языковые пары (hreflang), те же, что в <head> страницы; для поисковиков без обхода HTML."""
         row = f'  <url><loc>{DOM}/{u}</loc><lastmod>{lastmod}</lastmod>'
@@ -1476,7 +1526,7 @@ else:   # черновая сборка (тест-поддомен): meta noinde
 
 # ---------------- Одностраничная версия для предпросмотра на claude.ai ----------------
 one = ''.join(deco(sec(s_)) for s_ in WORKS_SECS + ['listen', 'biography', 'schools', 'about'])
-nav = ''.join(f'<a href="#{i}">{t}</a>' for i, t, _ in HUB_RU)
+nav = ''.join(f'<a href="#{i}">{t}</a>' for i, t, _ in HUB_RU if i != 'almanac')
 art = ('<title>Blazhevich</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n'
        '<meta name="robots" content="noindex,nofollow">\n<meta name="theme-color" content="#e8dbbf">\n' + FAVICON + '\n' + FONTS_GOOGLE
        + f'\n<style>\n{CSS}</style>\n\n'

@@ -1,0 +1,92 @@
+{
+  "style-dates": {
+    "section": "research",
+    "source": "works",
+    "related": "world-practice",
+    "ru": {
+      "title": "Блажевич и Шостакович. Что известно о датах",
+      "short": "Блажевич и Шостакович",
+      "lead": "Что говорят даты рукописей двух концертов Блажевича и Первой симфонии Шостаковича."
+    },
+    "en": {
+      "title": "Blazhevich and Shostakovich. What the dates tell us",
+      "short": "Blazhevich and Shostakovich",
+      "lead": "What the dates tell us about two Blazhevich concertos and Shostakovich’s First Symphony."
+    }
+  },
+  "world-practice": {
+    "section": "performance",
+    "source": "listen",
+    "related": "practice-guide",
+    "ru": {
+      "title": "Как играют Блажевича: от смены ключей до оркестровой фразы",
+      "short": "Как играют Блажевича",
+      "lead": "Где услышать пульс в синкопах? Как провести одну фразу через смену ключей? Шесть записей тромбонистов и тубистов с подсказками для слушателя."
+    },
+    "en": {
+      "title": "How musicians practise Blazhevich",
+      "short": "Playing Blazhevich",
+      "lead": "Where is the beat in a syncopated étude? How do you carry a phrase across a clef change? Six recordings by trombonists and tuba players, with listening notes."
+    }
+  },
+  "practice-guide": {
+    "section": "workshop",
+    "source": "schools",
+    "related": "heavy-routine",
+    "ru": {
+      "title": "Мастерская тромбониста. От первого звука до выхода на сцену",
+      "short": "Мастерская тромбониста",
+      "lead": "С чего начать занятие, как разобрать трудное место и что оставить на день концерта."
+    },
+    "en": {
+      "title": "A trombonist’s workshop. From first note to performance",
+      "short": "A trombonist’s workshop",
+      "lead": "How to start a session, work through a difficult passage and prepare for concert day."
+    }
+  },
+  "heavy-routine": {
+    "section": "workshop",
+    "source": "moscow",
+    "related": "skobelev-profile",
+    "ru": {
+      "title": "«Тяжёлый комплекс» Щербинина: что происходит после сильной ноты",
+      "short": "«Тяжёлый комплекс» Щербинина",
+      "lead": "Два варианта упражнения на выдержку. Что меняется, когда после каждой ноты приходится заново начинать звук?"
+    },
+    "en": {
+      "title": "Shcherbinin’s heavy routine. What comes after the loud note?",
+      "short": "Shcherbinin’s heavy routine",
+      "lead": "Two approaches to endurance. What changes when each note needs a fresh start?"
+    }
+  },
+  "skobelev-profile": {
+    "section": "people",
+    "source": "leningrad",
+    "related": "rochut-1927",
+    "ru": {
+      "title": "Анатолий Тихонович Скобелев. Слышать всю группу",
+      "short": "Анатолий Скобелев",
+      "lead": "Как Скобелев играл в квартете со своим педагогом и выстраивал звучание тромбонной группы в Большом театре."
+    },
+    "en": {
+      "title": "Anatoly Tikhonovich Skobelev. Hearing the whole section",
+      "short": "Anatoly Skobelev",
+      "lead": "Playing in a quartet with his teacher and shaping the sound of the Bolshoi trombone section."
+    }
+  },
+  "rochut-1927": {
+    "section": "research",
+    "source": "us-schools",
+    "related": "style-dates",
+    "ru": {
+      "title": "Каких нот ждал Рошю? Письмо из Бостона",
+      "short": "Каких нот ждал Рошю?",
+      "lead": "В ноябре 1927 года Яков Райхман написал Блажевичу из Бостона. В письме — просьба коллеги и встречный подарок."
+    },
+    "en": {
+      "title": "The music Rochut was waiting for: a letter from Boston",
+      "short": "Which scores did Rochut want?",
+      "lead": "In November 1927, Jacob Raichman wrote to Blazhevich from Boston with a colleague’s request and an offer in return."
+    }
+  }
+}
