@@ -76,11 +76,14 @@ def score_selection(lang, registry, files_base, assets):
         sections += (f'<section id="{anchor}"><h2>{label}</h2>\n{cards}\n'
                      f'<div class="related">{links}</div></section>\n')
     nav += link('#catalog', text('Весь каталог', 'Full catalogue'))
-    return f'''<div class="scores">
-<h1><picture>
-  <source media="(max-width:620px)" srcset="{assets}/press-{lang}-narrow.webp" width="1200" height="494">
-  <img alt="{title}" src="{assets}/press-{lang}-wide.webp" width="2880" height="648" fetchpriority="high">
-</picture></h1>
+    return f'''<div class="wrap">
+<div class="section-head poster scores-cover">
+  <a class="crumb" href="index.html">← {text('Разделы', 'Sections')}</a>
+  <h1 class="page-title">{title}</h1>
+  <div class="eyebrow">{text('Владислав Блажевич', 'Vladislav Blazhevich')}</div>
+  <p><a href="#concertos">{text('13 концертов для тромбона', '13 trombone concertos')} ↓</a></p>
+</div></div>
+<div class="scores">
 <nav aria-label="{title}">{nav}</nav>
 <p class="access-note">{text('Страницы для просмотра открыты всем. Полные PDF — по коду из письма, без пароля.', 'Previews are open to everyone. To open the full PDFs, use a code sent by email. No password needed.')}</p>
 {sections}

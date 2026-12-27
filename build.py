@@ -33,12 +33,17 @@ if _sys.version_info >= (3, 10):
     pathlib.Path.write_text = _write_text_lf
 
 SRC = ROOT / 'src'
-# Свой набор статики: новый плакат не сбрасывает кэш изображений главной.
-_scores_hash = hashlib.sha256()
-for _file in sorted((SRC / 'scores').iterdir()):
-    if _file.is_file():
-        _scores_hash.update(_file.name.encode() + b'\0' + _file.read_bytes())
-SCORES_DIR = 'assets/scores-' + _scores_hash.hexdigest()[:10]
+
+def static_dir(name):
+    """Свой набор статики: новый плакат не сбрасывает кэш изображений главной."""
+    digest = hashlib.sha256()
+    for file in sorted((SRC / name).iterdir()):
+        if file.is_file():
+            digest.update(file.name.encode() + b'\0' + file.read_bytes())
+    return 'assets/' + name + '-' + digest.hexdigest()[:10]
+
+SCORES_DIR = static_dir('scores')
+INDUSTRY_DIR = static_dir('industry')
 ap = argparse.ArgumentParser()
 ap.add_argument('--release', action='store_true')
 ap.add_argument('--domain', default='')
@@ -58,6 +63,11 @@ CSS = CSS + EXTRA_CSS
 # переходе, а .deploy/htaccess кэширует такой файл навсегда (immutable). Инлайн остаётся только
 # в artifact.html — он собирается одним файлом для предпросмотра вне сайта.
 CSS_FILE = 'main.' + hashlib.sha256(CSS.encode('utf-8')).hexdigest()[:10] + '.css'
+# Отдельный лист только для внутренних страниц. URL считаются от site/assets/.
+INDUSTRY_CSS = (SRC / 'industry.css').read_text()
+for source, folder in (('scores', SCORES_DIR), ('industry', INDUSTRY_DIR)):
+    INDUSTRY_CSS = INDUSTRY_CSS.replace(f'url({source}/', f'url({pathlib.Path(folder).name}/')
+INDUSTRY_FILE = 'industry.' + hashlib.sha256(INDUSTRY_CSS.encode('utf-8')).hexdigest()[:10] + '.css'
 # Шрифтовой CSS тоже с хэшем: text/css кэшируется на сутки, а старые имена шрифтов после
 # чистки дублей исчезают — версия в имени избавляет от 404 у тех, у кого старый CSS в кэше.
 FONTS_CSS = (ROOT / 'assets' / 'fonts.css').read_text()
@@ -199,20 +209,21 @@ def vignette(v, prefix=''):
     w, h = VIGNETTE_WH[v]
     return (f'<figure class="head-vignette" aria-hidden="true"><img src="{prefix}assets/{v}" alt="" '
             f'width="{w}" height="{h}" loading="lazy" decoding="async"></figure>')
-# сцена во всю ширину с текстом поверх (assets/scene-*.webp делает tools/scenes/*.py)
+# Архивная панорама рядом с оглавлением, отдельно от рисованного плаката.
 SCENE = {'moscow', 'leningrad'}
 
 def inner(h, crumb, href='index.html', prefix=''):
     """На внутренней странице заголовок секции становится h1 с «хлебной крошкой»."""
     sid = re.match(r'\s*<section id="([\w-]+)"', h)
-    v = VIGNETTE.get(sid.group(1)) if sid else None
-    fig = vignette(v, prefix) if v else ''
-    cls = f' scene scene-{sid.group(1)}' if sid and sid.group(1) in SCENE else ''
-    # url() во встроенном CSS считается от страницы: из папки en/ картинку сцены даём с префиксом
-    sty = (f' style="--scene:url({prefix}assets/scene-{sid.group(1)}.webp);--scene-sm:url({prefix}assets/scene-{sid.group(1)}-960.webp)"'
-           if cls and prefix else '')
+    name = sid.group(1) if sid else ''
+    if name in SCENE:
+        scene = f'{prefix}assets/scene-{name}'
+        panorama = (f'<img class="panorama" alt="" loading="lazy" src="{scene}.webp" '
+                    f'srcset="{scene}-960.webp 960w, {scene}.webp 1920w" sizes="(max-width: 720px) 100vw, 48vw">')
+        h = h.replace('</nav>', '</nav>' + panorama, 1)
+    poster = '' if name in ('memoir', 'terms', 'contact') else ' poster'
     h = h.replace('<div class="section-head">',
-                  f'<div class="section-head{cls}"{sty}><a class="crumb" href="{href}">← {crumb}</a>{fig}', 1)
+                  f'<div class="section-head{poster}"><a class="crumb" href="{href}">← {crumb}</a>', 1)
     return re.sub(r'<h2>(.*?)</h2>', r'<h1 class="page-title">\1</h1>', h, count=1)
 
 def heading_levels(html):
@@ -1130,6 +1141,8 @@ def page(lang, title, desc, path, prefix, body, fonts, footer):
         base = prefix + SCORES_DIR
         html = html.replace('</head>', f'<link rel="stylesheet" href="{base}/scores.css">\n'
                             f'<script defer src="{base}/viewer.js"></script>\n</head>')
+    if path not in ('index.html', 'en/index.html'):
+        html = html.replace('</head>', f'<link rel="stylesheet" href="{prefix}assets/{INDUSTRY_FILE}">\n</head>')
     if footer:
         html = html.replace('</head>', f'<script defer src="{prefix}assets/privacy.js"></script>\n</head>')
     return asset_urls(html)
@@ -1174,6 +1187,8 @@ atexit.register(clean_out, STAGE_ROOT)
 (OUT / 'en').mkdir(parents=True)
 shutil.copytree(ROOT / 'assets', OUT / 'assets')
 shutil.copytree(SRC / 'scores', OUT / SCORES_DIR)
+shutil.copytree(SRC / 'industry', OUT / INDUSTRY_DIR)
+(OUT / 'assets' / INDUSTRY_FILE).write_text(INDUSTRY_CSS)
 (OUT / 'assets' / CSS_FILE).write_text(CSS)
 (OUT / 'assets' / FONTS_FILE).write_text(FONTS_CSS)
 # Не оставляем рядом открытый PDF. PHP не разбирает байты после __halt_compiler().

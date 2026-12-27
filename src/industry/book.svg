@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 570" aria-hidden="true" focusable="false">
+<defs>
+  <pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse">
+  <circle cx="2" cy="2" r="1.1" fill="#202322" opacity=".45"/></pattern></defs>
+  <circle cx="400" cy="242" r="217" fill="#c53b23"/>
+  <path fill="url(#mesh)" d="M0 322 680 28v132L0 470z"/>
+<g fill="#202322">
+  <path d="M74 511 346 432 599 235 680 454 359 558 83 561Z"/>
+<path fill="#ae3822" d="M73 512 352 494 645 363 653 451 351 541 75 540Z"/>
+<path fill="#efe3c4" stroke="#202322" stroke-width="6" d="M92 367Q224 324 353 423Q455 304 615 273L659 437Q522 442 356 529Q244 465 90 519Z"/>
+<path d="M353 423Q435 312 610 241L632 328Q478 315 353 423L356 524Z"/>
+<path fill="#e4b563" d="M358 510 365 414Q422 318 561 265L562 313Q473 332 386 428Z"/>
+<path stroke="#202322" stroke-width="5" fill="none" d="M378 480Q471 385 621 374M379 492Q509 398 632 399M385 501Q493 429 642 420M110 467Q199 435 319 487M105 483Q210 452 323 498"/>
+<path fill="#bd3823" d="M504 426l53 -17 8 130 -31 -14 -25 28Z"/></g>
+</svg>

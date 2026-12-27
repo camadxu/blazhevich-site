@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 570" aria-hidden="true" focusable="false">
+<defs>
+  <pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse">
+  <circle cx="2" cy="2" r="1.1" fill="#202322" opacity=".45"/></pattern></defs>
+  <circle cx="400" cy="242" r="217" fill="#c53b23"/>
+  <path fill="url(#mesh)" d="M0 327 680 29v140L0 464z"/>
+<path fill="#75877f" d="M102 503v-52h117v-31h116v-60h77v26h60v-41h47v-34h103v66h58v108Z"/>
+<path fill="#242726" d="M506 405v-74h24v-36h11l9-62 9 62h11v36h28v66ZM0 568v-76h126l124-92 15 25-114 85h270l-81-126 23-16 93 115h224v87H0Z"/>
+<path fill="#eadbbc" d="M152 564q18-35 71-35h145q44 0 61 35Zm331-16q48-77 180-35v35Z"/>
+<path fill="#bd3823" d="M0 490h120l128-95 6 9-130 96H0zm355-124 9-8 103 116h213v11H462Z"/>
+<path d="M0 565h680m-601-15h248m95 0h258m-161-20h141" stroke="#75877f" stroke-width="7"/>
+</svg>
