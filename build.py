@@ -88,7 +88,7 @@ for _asset_name, _asset in _assets:
     _asset_hash.update(_asset.read_bytes())
     _asset_hash.update(b'\0')
 ASSET_VER = _asset_hash.hexdigest()[:8]
-_ASSET_RE = re.compile(r'((?:\.\./)?assets/[A-Za-z0-9_./-]+\.(?:webp|png|jpg|jpeg|svg))(?=["\s,)\\])')
+_ASSET_RE = re.compile(r'((?:\.\./)?assets/[A-Za-z0-9_./-]+\.(?:webp|avif|png|jpg|jpeg|svg))(?=["\s,)\\])')
 def asset_urls(html):
     """К адресам картинок добавляется ?v=<версия>, чтобы кэш не показывал старый снимок."""
     return _ASSET_RE.sub(lambda m: m.group(1) + '?v=' + ASSET_VER, html)
@@ -1138,7 +1138,7 @@ def head(title, desc, path, lang, prefix, fonts):
     if path in ('index.html', 'en/index.html'):   # снимок первого экрана браузер начинает качать сразу, не дожидаясь разбора встроенных стилей
         hs = ', '.join(f'{prefix}assets/hero-home-{w}.avif {w}w' for w in (960, 1440, 2880))   # те же srcset и sizes, что у <source> в hero
         m.append(f'<link rel="preload" as="image" type="image/avif" imagesrcset="{hs}" '
-                 'imagesizes="(max-aspect-ratio: 2880/1568) 184vh, 100vw" fetchpriority="high">')
+                 'imagesizes="(max-aspect-ratio: 16/9) 177.78vh, 100vw" fetchpriority="high">')
         # шрифт надписи BLAZHEVICH на первом экране: без preload браузер узнаёт о нём только после разбора fonts.css
         m.append(f'<link rel="preload" as="font" type="font/woff2" href="{prefix}assets/fonts/cormorant-garamond-500-normal-latin.woff2" crossorigin>')
     if NEWS and lang == 'ru':   # автообнаружение RSS ленты
