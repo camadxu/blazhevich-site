@@ -90,6 +90,9 @@ for path in (ROOT/'site').rglob('*.html'):
  if '<main id="main">' in s:
   home=path.relative_to(ROOT/'site').as_posix() in ('index.html','en/index.html')
   assert bool(re.search(r'/industry\.[a-f0-9]{10}\.css"',s)) == (not home),path
+  # Листы альманаха и его оглавление — единственные страницы с оформлением НЭПа.
+  memoir=path.name=='memoirs.html' or path.parent.name=='memoirs'
+  assert bool(re.search(r'/memoir-art-[a-f0-9]{10}/memoirs\.css"',s))==memoir,path
   if not home:
    assert re.search(r'<h1 class="page-title">[^<]+</h1>',s),path
 for pg in ['works.html','en/works.html']:
@@ -131,7 +134,13 @@ for pre,up in (('', '../'),('en/','../../')):
   assert f'href="memoirs/{i}.html"' in _hub,pre+'memoirs.html: нет ссылки на текст '+i
   assert 'hreflang="ru"' in _pg and 'hreflang="en"' in _pg and 'id="experience"' in _pg,pre+i
   assert f'{up}memoirs/{i}.pdf"' in _pg and (ROOT/'site'/'memoirs'/(i+'.pdf')).is_file(),pre+i
-  assert f'{up}memoirs.html"' in _pg,pre+i+': нет возврата на раздел'
+  # PDF общие, но меню, возврат в раздел и соседние тексты — в текущей языковой версии.
+  for _cls in ('crumb','pg-all'):
+   assert f'class="{_cls}" href="../memoirs.html"' in _pg,pre+i+': неверный возврат '+_cls
+  assert 'href="../memoirs.html" class="active"' in _pg,pre+i+': неверный раздел в меню'
+  assert '<a href="../memoirs.html">' in _pg.split('<footer>',1)[-1],pre+i+': неверный раздел в подвале'
+  _ways=re.findall(r'class="pg-way"[^>]*href="([^"]+)"',_pg)
+  assert _ways and all(u.startswith('../memoirs/') for u in _ways),pre+i+': смена языка у соседних текстов'
 # og:image с alt на всех индексируемых страницах; у разделов и досье — своя картинка семейства og-*.jpg
 for pg in ['index.html',*HUB,'moscow.html','leningrad.html','us-schools.html','en/index.html',*['en/'+p for p in HUB],'en/moscow.html','en/leningrad.html','en/us-schools.html']:
  _s=(ROOT/'site'/pg).read_text()

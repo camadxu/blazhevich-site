@@ -44,6 +44,7 @@ def static_dir(name):
 
 SCORES_DIR = static_dir('scores')
 INDUSTRY_DIR = static_dir('industry')
+MEMOIR_ART_DIR = static_dir('memoir-art')
 ap = argparse.ArgumentParser()
 ap.add_argument('--release', action='store_true')
 ap.add_argument('--domain', default='')
@@ -221,7 +222,7 @@ def inner(h, crumb, href='index.html', prefix=''):
         panorama = (f'<img class="panorama" alt="" loading="lazy" src="{scene}.webp" '
                     f'srcset="{scene}-960.webp 960w, {scene}.webp 1920w" sizes="(max-width: 720px) 100vw, 48vw">')
         h = h.replace('</nav>', '</nav>' + panorama, 1)
-    poster = '' if name in ('memoir', 'terms', 'contact') else ' poster'
+    poster = '' if name in ('memoirs', 'memoir', 'terms', 'contact') else ' poster'
     h = h.replace('<div class="section-head">',
                   f'<div class="section-head{poster}"><a class="crumb" href="{href}">← {crumb}</a>', 1)
     return re.sub(r'<h2>(.*?)</h2>', r'<h1 class="page-title">\1</h1>', h, count=1)
@@ -1143,6 +1144,9 @@ def page(lang, title, desc, path, prefix, body, fonts, footer):
                             f'<script defer src="{base}/viewer.js"></script>\n</head>')
     if path not in ('index.html', 'en/index.html'):
         html = html.replace('</head>', f'<link rel="stylesheet" href="{prefix}assets/{INDUSTRY_FILE}">\n</head>')
+    edition = path.removeprefix('en/')
+    if edition == 'memoirs.html' or edition in MEMOIR_TWINS:
+        html = html.replace('</head>', f'<link rel="stylesheet" href="{prefix}{MEMOIR_ART_DIR}/memoirs.css">\n</head>')
     if footer:
         html = html.replace('</head>', f'<script defer src="{prefix}assets/privacy.js"></script>\n</head>')
     return asset_urls(html)
@@ -1188,6 +1192,7 @@ atexit.register(clean_out, STAGE_ROOT)
 shutil.copytree(ROOT / 'assets', OUT / 'assets')
 shutil.copytree(SRC / 'scores', OUT / SCORES_DIR)
 shutil.copytree(SRC / 'industry', OUT / INDUSTRY_DIR)
+shutil.copytree(SRC / 'memoir-art', OUT / MEMOIR_ART_DIR)
 (OUT / 'assets' / INDUSTRY_FILE).write_text(INDUSTRY_CSS)
 (OUT / 'assets' / CSS_FILE).write_text(CSS)
 (OUT / 'assets' / FONTS_FILE).write_text(FONTS_CSS)
@@ -1391,16 +1396,17 @@ body = (header(nav_mem_en, '<a class="lang" href="../memoirs.html" hreflang="ru"
         + '<main id="main">\n' + inner(memoirs_hub('en'), 'Sections', 'index.html', '../') + pager('memoirs', 'en') + '</main>\n')
 (OUT / 'en' / 'memoirs.html').write_text(page('en', MEMOIRS_TITLE_EN, MEMOIRS_DESC_EN, 'en/memoirs.html', '../', en_words(body), FONTS_EN, FOOTER_EN()))
 (OUT / 'en' / 'memoirs').mkdir()
-nav_mem_en = nav_en.replace('href="', 'href="../../').replace(
-    '<a href="../../memoirs.html">', '<a href="../../memoirs.html" class="active" aria-current="true">', 1)
-memoirs_footer_en = re.sub(r'href="(?!https?:|#|mailto:|\.\./)', 'href="../../', FOOTER_EN())   # ссылка на русскую версию уже с ../
+# Из en/memoirs/ один уровень до разделов на английском, два — до общих PDF и русской версии.
+nav_mem_en = nav_en.replace('href="', 'href="../').replace(
+    '<a href="../memoirs.html">', '<a href="../memoirs.html" class="active" aria-current="true">', 1)
+memoirs_footer_en = re.sub(r'href="(?!https?:|#|mailto:)', 'href="../', FOOTER_EN())
 for entry in MEMOIRS:
     f = f'en/memoirs/{entry["id"]}.html'
     d = entry['en']
     body = header(nav_mem_en, f'<a class="lang" href="../../memoirs/{entry["id"]}.html" hreflang="ru" lang="ru">RU</a>', '../index.html',
                   skip_text='Skip to content') \
-        + '<main id="main">\n' + inner(memoir_page(entry, 'en', '../../'), 'Memoirs and interviews', '../../memoirs.html', '../../') \
-        + memoir_pager(entry, 'en', '../../') + '</main>\n'
+        + '<main id="main">\n' + inner(memoir_page(entry, 'en', '../../'), 'Memoirs and interviews', '../memoirs.html', '../../') \
+        + memoir_pager(entry, 'en', '../') + '</main>\n'
     (OUT / f).write_text(page('en', _esc(f'{d["title"]} — Memoirs — Blazhevich'), _esc(d['lead'][:300]), f, '../../', en_words(body),
                               f'<link rel="stylesheet" href="../../assets/{FONTS_FILE}">', memoirs_footer_en))
 body = (header(nav_en.replace('<a href="works.html">', '<a href="works.html" class="active" aria-current="true">', 1),

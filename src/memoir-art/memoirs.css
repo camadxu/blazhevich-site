@@ -1,0 +1,83 @@
+/* Альманах. Современные иллюстрации по мотивам графики НЭПа —
+   оформление раздела, не архивные свидетельства или портреты авторов. */
+@media screen{
+  :root{
+    --paper:#f0e3c8;--surface:#f6ecd7;--ink:#192638;--accent:#932f1c;
+    --muted:#484236;--gold:#7b421d;--line:#baaa89;--rule:#996338;
+  }
+  .section-head .crumb{justify-self:start;min-height:44px}
+  .dossier-toc a{display:flex;align-items:baseline;gap:.65em;min-height:44px}
+  .dossier-toc span{font:600 1.12em/1 var(--press);font-variant-numeric:tabular-nums}
+  .dossier-toc li{border-color:var(--line)}
+  .dossier-toc ol{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--s-6);margin:0}
+  .wrap > h2,.memoir-group > h3{font:600 clamp(34px,4.4vw,64px)/1.04 var(--display)}
+  .wrap > h2::first-letter,.memoir-theme > h3::first-letter{color:var(--accent)}
+
+  /* Фронтиспис и оглавление. Не обрезать рисунок по высоте текста. */
+  #memoirs .section-head{
+    display:grid;grid-template-columns:39% minmax(0,1fr);column-gap:3%;row-gap:0;
+    grid-template-rows:repeat(5,auto);max-width:none;border:0;padding:0;
+    margin-bottom:0;container-type:inline-size;
+  }
+  #memoirs .crumb{grid-area:1/1}
+  #memoirs .section-head::before{
+    content:'';grid-area:2/2/5/3;align-self:center;width:100%;aspect-ratio:7/4;
+    background:url(sunrise.webp) center/contain no-repeat;
+  }
+  #memoirs .page-title{
+    grid-area:2/1;align-self:end;font:italic 600 7.6cqw/.98 var(--display);
+    color:var(--accent);letter-spacing:-.035em;text-wrap:balance;
+  }
+  #memoirs .page-title::first-line{font:normal 700 8.35cqw/1.12 var(--press);color:var(--ink);text-transform:uppercase}
+  #memoirs:lang(en) .page-title{font-size:6.45cqw}
+  #memoirs .eyebrow{grid-area:3/1;margin:1.15em 0 .7em;font:600 clamp(16px,1.45vw,21px)/1.32 var(--body);text-wrap:pretty}
+  #memoirs .section-head > p{grid-area:4/1;font-size:clamp(16px,1.26vw,18px);line-height:1.53;color:var(--ink);text-wrap:pretty}
+  .memoir-toc{grid-area:5/1/6/-1;border-top:5px double var(--ink);padding-top:6px;margin-top:clamp(20px,2.4vw,36px)}
+  .memoir-toc a{font-weight:500}
+
+  /* Два шмуцтитула: труд музыканта и собранные голоса. */
+  #memoirs .wrap > h2{display:grid;grid-template-columns:1fr 44%;align-items:center;gap:6%;
+    max-width:none;padding-block:var(--s-5);border-top:2px solid var(--ink);font-size:clamp(42px,5.8vw,84px)}
+  #memoirs .wrap > h2::after{content:'';grid-area:1/2;width:100%;aspect-ratio:16/9;background:center/contain no-repeat}
+  #memoirs #themes::after{background-image:url(machines.webp)}
+  #memoirs #catalogue::after{background-image:url(orchestra.webp)}
+  .memoir-theme{border-color:var(--ink)}
+  .memoir-theme > h3{font-size:clamp(32px,3.3vw,48px)}
+  .memoir-points li{border:0;border-bottom:1px solid var(--line);padding:0 0 var(--s-3)}
+  .memoir-points a{color:var(--accent);text-decoration-color:currentColor}
+  .memoir-row h4{font-size:clamp(22px,2.05vw,29px)}
+  .memoir-index{border-top:4px double var(--ink)}
+  .memoir-count{padding-bottom:var(--s-3);border-bottom:1px solid var(--ink)}
+
+  /* Листы для чтения: название и наборная полоса, без повторения обложки. */
+  #memoir .wrap{max-width:1150px}
+  #memoir .section-head{padding-top:0;max-width:none;border-bottom:5px double var(--ink)}
+  #memoir .page-title{max-width:26ch;font:600 clamp(38px,5.15vw,74px)/1 var(--display);letter-spacing:-.025em}
+  #memoir .eyebrow{font:600 19px/1.35 var(--body)}
+  #memoir .section-head p{max-width:67ch}
+  #memoir .dossier-toc{margin-top:var(--s-3)}
+  .memoir-text > p:first-child::first-letter{float:left;margin:.04em .09em 0 0;color:var(--accent);font:600 3.9em/.79 var(--display)}
+  .memoir-facts > div{background:none;border:0;border-top:2px solid var(--ink);border-radius:0;padding:var(--s-4) 0}
+  .memoir-facts h3{color:var(--accent)}
+  .memoir-page .quote{padding:var(--s-4) 0 0;border:0;border-top:1px solid var(--rule)}
+
+  @media(min-width:761px) and (max-width:1040px){
+    #memoirs .section-head::before{grid-row:2/4}
+    #memoirs .section-head > p{grid-area:4/1/5/-1;max-width:75ch;margin-top:var(--s-4)}
+  }
+  @media(max-width:760px){
+    #memoirs .section-head{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(6,auto)}
+    #memoirs .page-title{grid-area:2/1;text-align:center;font-size:min(16.8cqw,84px);max-width:5.7em;justify-self:center}
+    #memoirs .page-title::first-line{font-size:min(19.5cqw,94px)}
+    #memoirs:lang(en) .page-title{font-size:min(14.5cqw,74px);max-width:6.5em}
+    #memoirs .section-head::before{grid-area:3/1;margin-top:var(--s-4)}
+    #memoirs .eyebrow{grid-area:4/1;font-size:18px}
+    #memoirs .section-head > p{grid-area:5/1;max-width:none}
+    .memoir-toc{grid-row:6}
+    .dossier-toc ol{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}
+    #memoirs .wrap > h2{grid-template-columns:minmax(0,1fr);gap:var(--s-4);font-size:clamp(36px,8vw,54px);
+      margin-block:var(--s-6) var(--s-4);padding:var(--s-4) 0 0}
+    #memoirs .wrap > h2::after{grid-area:2/1}
+    #memoir .wrap > h2{margin-top:var(--s-6)}
+  }
+}
