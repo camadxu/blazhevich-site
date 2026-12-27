@@ -1,23 +1,7 @@
 /* Only works.html loads this sheet. The catalogue and its old anchors follow the selection. */
-@font-face{font-family:Oswald;src:url(oswald.woff2) format('woff2');font-weight:200 700;font-display:swap}
-:root{
-  --paper:#fff;--surface:#fff;--band:#eee;--ink:#111;--muted:#444;--line:#999;--field:#444;
-  --accent:#111;--accent-hi:#333;--gold:#222;--rule:#111;--select:#ccc;--on-accent:#fff;
-  --display:Oswald,Onest,sans-serif;--pad:max(5vw,(100% - 1260px)/2);--grain:none;
-}
-body,body #top-bar{background:white}
-body::after,body::before,.staff,.bar .brand::before{display:none}
-#top-bar{border-bottom:2px solid #111}
-#top-bar .bar{max-width:none;padding-inline:var(--pad);gap:10px}
-#top-bar .brand{font:700 clamp(20px,2vw,30px)/1.2 var(--display);letter-spacing:0;margin-right:auto}
-#top-bar nav a{font-weight:600;color:#111}
-#top-bar .fab,#top-bar .lang{background:white;border:1px solid #111;box-shadow:none;border-radius:0}
-#top-bar nav a.active::after{height:3px}
-#works,#files,.pager,.foot,.blz-cookie{filter:grayscale(1)}
-body .blz-cookie,body .blz-cookie button{font-family:var(--body)}
-.scores{background:white;color:#111;font:17px/1.45 var(--body);padding-bottom:48px}
-.scores h1,.scores h2,.scores h3,.scores p{margin:0;padding:0;max-width:none;text-align:left}
-.scores h1,.scores picture,.scores h1 img{display:block;width:100%;height:auto;border:0;line-height:0}
+.scores{--display:Oswald,Onest,sans-serif;--pad:max(5vw,(100% - 1260px)/2);
+  color:var(--ink);font:17px/1.45 var(--body);padding-bottom:48px}
+.scores h2,.scores h3,.scores p{margin:0;padding:0;max-width:none;text-align:left}
 .scores nav{display:flex;justify-content:space-between;padding:0 var(--pad);background:#101010}
 .scores nav a,.scores h2,.scores .pdf{font:650 clamp(17px,1.4vw,23px)/1.2 var(--display);letter-spacing:.015em;text-transform:uppercase}
 .scores nav a,.scores .pdf{display:flex;gap:10px;align-items:center;color:white;padding:15px 0;text-decoration:none}
@@ -61,9 +45,7 @@ body .blz-cookie,body .blz-cookie button{font-family:var(--body)}
 .scan-view button[aria-pressed=true]{width:max(1080px,100%);height:auto;cursor:zoom-out}
 body:has(.scores dialog[open]){overflow:hidden}
 @media(max-width:960px){
-  #top-bar .bar{flex-wrap:nowrap;justify-content:space-between}
-  #top-bar .bar nav>a:not(.lang),.scores nav a:last-child{display:none}
-  #top-bar .fab{position:static;display:inline-flex;align-items:center;opacity:1;pointer-events:auto}
+  .scores nav a:last-child{display:none}
   .scores article{grid-template-columns:94px minmax(0,1fr);gap:10px 22px;align-items:start}
   .scores .scan{grid-row:1/3}
   .score-actions{grid-column:2;flex-flow:row wrap;align-items:center}

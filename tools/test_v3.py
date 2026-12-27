@@ -86,6 +86,12 @@ for path in (ROOT/'site').rglob('*.html'):
  s=path.read_text()
  expected=path.relative_to(ROOT/'site').as_posix() in ('works.html','en/works.html')
  assert ('/scores.css"' in s)==expected and ('/viewer.js"' in s)==expected,path
+ # У внутренних страниц своя серия плакатов. news/index.html — не главная.
+ if '<main id="main">' in s:
+  home=path.relative_to(ROOT/'site').as_posix() in ('index.html','en/index.html')
+  assert bool(re.search(r'/industry\.[a-f0-9]{10}\.css"',s)) == (not home),path
+  if not home:
+   assert re.search(r'<h1 class="page-title">[^<]+</h1>',s),path
 for pg in ['works.html','en/works.html']:
  s=(ROOT/'site'/pg).read_text()
  assert 'id="files"' in s and 'id="catalog"' in s and 'id="concertos"' in s,pg
