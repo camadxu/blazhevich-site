@@ -272,12 +272,14 @@ def bio_school(lang, bio_html, sch_html):
         bio_label, sec_label, more = 'Биография', 'Школа и традиция', 'Весь раздел «Школа и традиция»'
     else:
         bio_label, sec_label, more = 'Biography', 'The school and its lineage', 'The full section: the school and its lineage'
+    studies = 'Статьи и практикумы' if ru else 'Articles and workshops'
     return (f'<section id="biography" class="block bio-band" aria-label="{bio_label}"><div class="wrap">\n'
             f'{bio}</div></section>\n'
             f'<section class="block school-strip" aria-label="{sec_label}"><div class="wrap">\n'
             f'  <div class="section-head"><h2>{h2}</h2><div class="eyebrow">{eyebrow}</div><p>{lead}</p></div>\n'
             f'  <div class="dossiers-strip">\n{cards}  </div>\n'
-            f'  <a class="school-more" href="schools.html">{more} <i aria-hidden="true">→</i></a>\n'
+            f'  <div class="school-paths"><a class="school-more" href="schools.html">{more} <i aria-hidden="true">→</i></a>\n'
+            f'  <a class="school-more" href="schools.html#studies">{studies} <i aria-hidden="true">→</i></a></div>\n'
             f'</div></section>\n')
 
 def pager(page_id, lang, prefix=''):
