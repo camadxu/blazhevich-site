@@ -176,7 +176,7 @@
 
 [ОчеркМосковская школаВитнебен и Борк, Блажевич, Щербинин и его ученики→](https://blazhevich.tech/moscow.html) [СборникЛенинградская школаТюрнер, Волков, Козлов, Венгловский; Квартет тромбонов филармонии→](https://blazhevich.tech/leningrad.html) [ДосьеАмериканская линияРайхман, Clef Studies и издания, связавшие русскую школу с США→](https://blazhevich.tech/us-schools.html)
 
-[Весь раздел «Школа и традиция» →](https://blazhevich.tech/schools.html)
+[Весь раздел «Школа и традиция» →](https://blazhevich.tech/schools.html) [Статьи и практикумы →](https://blazhevich.tech/schools.html#studies)
 
 ## Лента
 

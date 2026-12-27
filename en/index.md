@@ -174,7 +174,7 @@ The Moscow and St. Petersburg schools developed side by side, and Jacob Raichman
 
 [EssayThe Moscow schoolWittneben and Bork, Blazhevich, Shcherbinin and his pupils→](https://blazhevich.tech/en/moscow.html) [CollectionThe Leningrad schoolTürner, Volkov, Kozlov, Venglovsky; the Philharmonic Trombone Quartet→](https://blazhevich.tech/en/leningrad.html) [DossierThe American lineRaichman, the Clef Studies and the editions that linked the Russian school with the USA→](https://blazhevich.tech/en/us-schools.html)
 
-[The full section: the school and its lineage →](https://blazhevich.tech/en/schools.html)
+[The full section: the school and its lineage →](https://blazhevich.tech/en/schools.html) [Articles and workshops →](https://blazhevich.tech/en/schools.html#studies)
 
 ## Feed
 

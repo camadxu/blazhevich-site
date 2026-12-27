@@ -10,8 +10,6 @@ Two schools of the Russian trombone
 
 The Moscow and St. Petersburg schools developed side by side, and Jacob Raichman linked both of them with America. Below: who the professors studied with, and whom they trained themselves. Gaps in the sources are marked in the text.
 
-[Practice, recovery and performance](https://blazhevich.tech/en/schools.html#practice-guide) · [Shcherbinin](https://blazhevich.tech/en/moscow.html#heavy-routine) · [Skobelev](https://blazhevich.tech/en/leningrad.html#skobelev-profile)
-
 ## Dossiers
 
 [The Moscow schoolOverviewWittneben and Bork, Blazhevich in his own 1928 questionnaire, Shcherbinin and his pupils, the Gnesin branch, scores and recordings.→](https://blazhevich.tech/en/moscow.html) [The Leningrad schoolOverviewTürner, Volkov, Kozlov, Venglovsky; the “singing” manner, the Philharmonic Trombone Quartet, Melodiya records.→](https://blazhevich.tech/en/leningrad.html) [American trombone schoolsOverviewEastman and Remington, Chicago and Jacobs, Curtis and Alessi, Northwestern; a separate chapter — “Blazhevich in America”.→](https://blazhevich.tech/en/us-schools.html)
@@ -184,6 +182,8 @@ The biography of Jacob Raichman, who linked both schools with America, is in the
 
 ## A trombonist’s workshop. From first note to performance
 
+[Read in Russian](https://blazhevich.tech/schools.html#practice-guide)
+
 ### Building a session
 
 Start with a question you can answer from a recording. Does a quiet B flat speak as easily after an étude as before? Record a comfortable phrase and return to it at the same dynamic and microphone distance.
@@ -213,5 +213,7 @@ A week ahead. Rehearse walking on, tuning and waiting. For an orchestral solo, l
 The day before and on stage. Prepare your instrument, music, water and route. Protect sleep rather than squeezing in a marathon. Use a familiar warm-up. Let hurried breathing settle comfortably. Hear the tempo and first phrase. After a slip, listen forward; review it later.
 
 If anxiety regularly interferes with performing, seek help from a psychologist familiar with musicians. [BAPAM on performance anxiety](https://www.bapam.org.uk/managing-performance-anxiety/). The rehearsal plan and exercises are editorial suggestions.
+
+[All articles and workshops](https://blazhevich.tech/en/schools.html#studies)
 
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)

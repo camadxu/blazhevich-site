@@ -12,7 +12,7 @@ A detailed account of the succession of the Moscow school: from the first trombo
 
 Autograph of V. M. Blazhevich, 1903
 
-[Heavy routine](https://blazhevich.tech/en/moscow.html#heavy-routine) · [Recovery](https://blazhevich.tech/en/schools.html#practice-guide)
+[Shcherbinin’s heavy routine](https://blazhevich.tech/en/moscow.html#heavy-routine) [Recovery after playing](https://blazhevich.tech/en/schools.html#practice-guide) [All articles and workshops](https://blazhevich.tech/en/schools.html#studies)
 
 ## Lineage of the school
 
@@ -362,6 +362,8 @@ Teaching legacy
 
 ## Shcherbinin’s heavy routine. What comes after the loud note?
 
+[Read in Russian](https://blazhevich.tech/moscow.html#heavy-routine)
+
 Imagine playing a scale twice. The first time, play down and back up at forte. The second time, play softly and lift the mouthpiece away between notes. Now every note has to start from scratch. Can you hear each pitch before you play it?
 
 The published description distinguishes light and heavy routines. Within the heavy routine two patterns alternate. The observations and practice suggestions here are editorial, not instructions from an autograph.
@@ -405,6 +407,8 @@ On bass trombone compare a note in two positions, with and without a valve where
 ### Rings
 
 Play four notes, breathe, repeat the last note before going on. Does its pitch and colour survive the breath? The [published account and notation](https://tubastas.ru/method/shcherbinin-system) show the heavy routine in figures 11–13, Rings separately in figure 14 and a scale warm-up in figures 15–16.
+
+[All articles and workshops](https://blazhevich.tech/en/schools.html#studies)
 
 ## Freely available scores
 

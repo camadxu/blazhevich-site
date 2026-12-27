@@ -132,6 +132,8 @@ Neue Etüden für Bass- und Kontrabasstuba · EP, 2026
 
 ## Как играют Блажевича: от смены ключей до оркестровой фразы
 
+[English](https://blazhevich.tech/en/listen.html#world-practice)
+
 Мир о Блажевиче · США и Япония
 
 ### Ноа Гладстоун. Сыграть знакомый этюд иначе
@@ -187,6 +189,8 @@ Neue Etüden für Bass- und Kontrabasstuba · EP, 2026
 | Туба | [№ 50, Con moto](https://www.youtube.com/watch?v=v-Xel2kvvw4) | Low Brass U | «70 этюдов». Отметьте места, где вы бы взяли дыхание, и сравните с исполнением.
 
 [Лиза Лизанец о записи Lento](https://lisaliztrombone.com/blog/2020/8/10/tmea-2020-2021-all-state-tenor-trombone-etude-2-voxman-pg-4-blazhevich-g-minor-lento). Номера из разных сборников не образуют единой последовательности.
+
+[Все статьи и практикумы](https://blazhevich.tech/schools.html#studies)
 
 ## Видео
 
