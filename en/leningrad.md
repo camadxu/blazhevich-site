@@ -12,7 +12,7 @@ The St. Petersburg–Leningrad school is one of the oldest lines of Russian bras
 
 The St. Petersburg Conservatory on Theatre Square, archival photograph
 
-[Anatoly Skobelev](https://blazhevich.tech/en/leningrad.html#skobelev-profile)
+[Anatoly Skobelev. Hearing the whole section](https://blazhevich.tech/en/leningrad.html#skobelev-profile) [All articles and workshops](https://blazhevich.tech/en/schools.html#studies)
 
 ## Lineage of the school
 
@@ -112,6 +112,8 @@ Victor Fyodorovich Venglovsky (1926–1994) — soloist and leader of the Lening
 
 ## Anatoly Tikhonovich Skobelev. Hearing the whole section
 
+[Read in Russian](https://blazhevich.tech/leningrad.html#skobelev-profile)
+
 Leningrad · 16 April 1946 – 19 August 2011 · People’s Artist of the Russian Federation [Dates](https://ruspanteon.ru/skobelev-anatolij-tihonovich/)
 
 At a Moscow concert in January 1986 each member of the trombone quartet played a solo. The same programme included a trio by Blazhevich, a trio with voice by Edison Denisov and an octet for eight trombones by T. Adomavichus. Over a single evening the audience heard the instrument as a soloist, a partner to a singer and one voice among eight.
@@ -157,6 +159,8 @@ Skobelev joined the Moscow Conservatory in 1979, became associate professor in 1
 His [students](https://www.mosconsv.ru/ru/person/9066) included Arkady Starkov, Erkin Yusupov, I. Irkhin, D. Zheleznov and A. Fedotov. [Yusupov’s biography](https://www.mosconsv.ru/ru/person/132028) mentions both Venglovsky and Skobelev, whose Moscow class he joined in 1995.
 
 On 14 January 2010 the students took the same Rachmaninov Hall stage where their teacher had introduced American music. The [concert notice](https://www.mosconsv.ru/ru/concert/17636) has just a single billing: Professor A. T. Skobelev’s trombone class. Admission was free. In December 2019 Moscow’s Orchestrion announced the [fifth festival in his name](https://www.classicalmusicnews.ru/anons/5-skobelev-trombone-fest-2019/).
+
+[All articles and workshops](https://blazhevich.tech/en/schools.html#studies)
 
 ## The school today
 

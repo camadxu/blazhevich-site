@@ -10,6 +10,8 @@ Vladislav Blazhevich
 
 [13 trombone concertos ↓](https://blazhevich.tech/en/works.html#concertos)
 
+[Blazhevich and Shostakovich: what the dates tell us](https://blazhevich.tech/en/works.html#style-dates)
+
 Previews are open to everyone. To open the full PDFs, use a code sent by email. No password needed.
 
 ## Methods & exercises
@@ -308,13 +310,13 @@ Doctoral essay, University of Iowa, 2020. 44 pages; not a score.
 
 [PDF on the author’s site](https://static1.squarespace.com/static/5f68ca3f4f54480b7bf578b0/t/5f6a4799bd059e17895aa1db/1600800678933/The+Solo+Trombone+Works+of+Vladislav+Blazhevich.pdf)
 
-[Blazhevich and Shostakovich · scores and recordings](https://blazhevich.tech/en/works.html#style-dates)
-
 What else was published, where the file lives and what is protected — on a separate page.
 
 [Trombonist’s shelf](https://blazhevich.tech/en/shelf.html)
 
 ### Blazhevich and Shostakovich. What the dates tell us
+
+[Read in Russian](https://blazhevich.tech/works.html#style-dates)
 
 [Andrey Kharlamov](https://jayfriedman.net/blazhevich-the-history-of-selected-works) reports that the manuscripts of Concertos Nos. 2 and 9 bear the composer’s date of 1924. [DSCH Publishers](https://shostakovich.ru/268ru) dates work on Shostakovich’s First Symphony to February 1924 – July 1925 and mentions an early autograph from 1923. The score calls for three trombones. These dates do not tell us when the parts were written.
 
@@ -329,6 +331,8 @@ In the 1972–2013 US programmes surveyed by [Jay Daniel Roberts, pp. 27 and 32]
 #### From study to quartet
 
 [Karl Lyden performs three studies](https://www.youtube.com/watch?v=4nLpGZLw2IE) · [Quartet music](https://blazhevich.tech/en/shelf.html#shelf-lyden-quartet). Follow the tune first, then listen to the other parts in its rests.
+
+[All articles and workshops](https://blazhevich.tech/en/schools.html#studies)
 
 ## Downloads
 

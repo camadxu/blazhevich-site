@@ -10,6 +10,8 @@ Teachers, orchestras, conservatories
 
 This is not a single technique, and it is not a contest between cities. It is a network of teachers, orchestras, and conservatories. Singing, breathing, ensemble playing, and repertoire work show up in different traditions, and the boundaries between them are porous: Remington in Rochester held up the phrasing of Gardell Simons of Philadelphia as a model, and Alessi studied with Dodson at Curtis before he took charge of the trombones of the New York Philharmonic.
 
+[The music Rochut was waiting for: a letter from Boston](https://blazhevich.tech/en/us-schools.html#rochut-1927) [All articles and workshops](https://blazhevich.tech/en/schools.html#studies)
+
 Divisions
 
 ## Six addresses where the tradition takes institutional form
@@ -112,6 +114,8 @@ The bridge for Blazhevich. In 1948 Raichman published Blazhevich’s school in c
 
 ## The music Rochut was waiting for: a letter from Boston
 
+[Read in Russian](https://blazhevich.tech/us-schools.html#rochut-1927)
+
 On 10 November 1927, Jacob Raichman wrote to Vladislav Blazhevich about his Boston Symphony Orchestra colleague Joannès Rochut. Rochut already knew Blazhevich’s études. When Raichman showed him more of the composer’s music, Rochut wanted to order copies for himself. He also planned to send some of the music to a friend who taught trombone at the Paris Conservatory.
 
 Raichman asked Blazhevich to help place the order and tell him where to send the money. He also mentioned a gift travelling the other way: Rochut was sending Blazhevich his own arrangements of Bach for two trombones.
@@ -119,6 +123,8 @@ Raichman asked Blazhevich to help place the order and tell him where to send the
 “Rochut is waiting for the music that he asked for with great impatience. I hope that you will not delay.”
 
 Translated from Russian by Andrey Kharlamov, as quoted by Douglas Yeo. ITA Journal, 2025. [Page 80, note 192 (PDF)](https://www.yeodoug.com/Yeo_ITAJ_January_2025_Joannes_Rochut.pdf#page=51)
+
+[All articles and workshops](https://blazhevich.tech/en/schools.html#studies)
 
 ## Eastman: Emory Remington and the Trombone Choir
 

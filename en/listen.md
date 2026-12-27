@@ -124,6 +124,8 @@ Writing about the Boston Symphony Orchestra’s trombone section, Yeo traces Jac
 
 ## How musicians practise Blazhevich
 
+[Read in Russian](https://blazhevich.tech/listen.html#world-practice)
+
 ### Noah Gladstone on returning to familiar studies
 
 “You can always approach the Blaz in a different way […] in a different style.” In conversation with Angel Subero, host Noah Gladstone describes how he revisits books he first played as a student. He even used them to prepare for a performance on the serpent. [Trombone Corner, episode 18, Gladstone’s turn at 26:30–27:35](https://bobreeves.com/blog/angel-subero-trombone-interview/).
@@ -155,6 +157,8 @@ Numbers belong to different collections. The links open recordings on the perfor
 - Tuba: [No. 1](https://www.youtube.com/watch?v=BNP-9odRZaI), Tuba Lab / Fujita Record. A play-along example.
 
 - Tuba: [No. 50, Con moto](https://www.youtube.com/watch?v=v-Xel2kvvw4), Low Brass U. Mark your breaths before listening and compare.
+
+[All articles and workshops](https://blazhevich.tech/en/schools.html#studies)
 
 ## Video
 

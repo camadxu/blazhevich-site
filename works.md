@@ -10,6 +10,8 @@
 
 [13 концертов для тромбона ↓](https://blazhevich.tech/works.html#concertos)
 
+[Блажевич и Шостакович: что известно о датах](https://blazhevich.tech/works.html#style-dates)
+
 Страницы для просмотра открыты всем. Полные PDF — по коду из письма, без пароля.
 
 ## Школы и упражнения
@@ -310,13 +312,13 @@
 
 [PDF на сайте автора](https://static1.squarespace.com/static/5f68ca3f4f54480b7bf578b0/t/5f6a4799bd059e17895aa1db/1600800678933/The+Solo+Trombone+Works+of+Vladislav+Blazhevich.pdf)
 
-[Блажевич и Шостакович · ноты и записи](https://blazhevich.tech/works.html#style-dates)
-
 Что ещё издано, где лежит файл и что охраняется, — на отдельной странице.
 
 [Полка тромбониста](https://blazhevich.tech/shelf.html)
 
 ### Блажевич и Шостакович. Что известно о датах
+
+[English](https://blazhevich.tech/en/works.html#style-dates)
 
 [Андрей Харламов](https://jayfriedman.net/blazhevich-the-history-of-selected-works) сообщает об авторской дате 1924 на рукописях концертов № 2 и 9. [Издательство DSCH](https://shostakovich.ru/268ru) датирует работу над Первой симфонией Шостаковича февралем 1924 — июлем 1925 года и упоминает ранний автограф 1923 года. В партитуре три тромбона. Когда именно были написаны их партии, эти даты не говорят.
 
@@ -331,6 +333,8 @@
 #### Как один этюд становится квартетом
 
 [Карл Лайден: запись трёх этюдов](https://www.youtube.com/watch?v=4nLpGZLw2IE) · [Ноты квартета](https://blazhevich.tech/shelf.html#shelf-lyden-quartet). Сначала следите за темой, затем за тем, что делают остальные голоса в паузах мелодии.
+
+[Все статьи и практикумы](https://blazhevich.tech/schools.html#studies)
 
 ## Файлы для скачивания
 
