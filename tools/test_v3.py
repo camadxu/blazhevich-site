@@ -30,6 +30,25 @@ for page in ['index.html','en/index.html']:
 for page in [*HUB,'moscow.html','leningrad.html','us-schools.html']:
  for pre in ('','en/'):
   assert (ROOT/'site'/pre/page).exists(),'нет страницы '+pre+page
+# Из полосы школы — к указателю, из него — к исходной статье, не к началу длинной страницы.
+studies={'schools':'practice-guide','moscow':'heavy-routine','listen':'world-practice',
+         'leningrad':'skobelev-profile','us-schools':'rochut-1927','works':'style-dates'}
+for pre,other in (('', 'en/'), ('en/', '../')):
+ root=ROOT/'site'/pre
+ assert 'href="schools.html#studies"' in (root/'index.html').read_text(),pre+'index: нет ссылки на статьи'
+ school=(root/'schools.html').read_text()
+ toc=school.split('id="studies"',1)[1].split('</nav>',1)[0]
+ assert school.index('id="studies"') < school.index('id="dossiers"')
+ for name,anchor in studies.items():
+  page=name+'.html'
+  link=('#' if name=='schools' else page+'#')+anchor
+  assert toc.count(f'href="{link}"')==1,pre+link
+  doc=(root/page).read_text()
+  start,article=doc.split(f'id="{anchor}"')
+  assert f'href="#{anchor}"' in start,pre+page+': нет местной ссылки на статью'
+  article=article.split('</article>',1)[0]
+  assert ('href="#studies"' if name=='schools' else 'href="schools.html#studies"') in article,pre+page
+  assert f'href="{other}{page}#{anchor}"' in article,pre+page+': потерян якорь перевода'
 # биография живёт на витрине: факты и полный текст в полосе bio-band на обоих языках
 _ix=(ROOT/'site'/'index.html').read_text();_ie=(ROOT/'site'/'en'/'index.html').read_text()
 assert 'class="facts"' in _ix and 'id="ch-army"' in _ix and 'class="block bio-band"' in _ix

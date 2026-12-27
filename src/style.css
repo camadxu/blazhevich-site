@@ -569,7 +569,8 @@ html:not(.js) #top-bar.on-hero{position:sticky;top:0}
 .dossier-card:hover i,.dossier-card:focus-visible i{opacity:1}
 .dossier-card:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .school-strip .dossiers-strip{margin-bottom:var(--s-6)}
-.school-more{display:inline-flex;gap:var(--s-2);align-items:baseline;padding-bottom:var(--s-1);margin-top:var(--s-6);border-bottom:1px solid var(--rule);font:500 18px/1.3 var(--display);color:var(--ink);text-decoration:none}
+.school-paths{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-7)}
+.school-more{display:inline-flex;gap:var(--s-2);align-items:center;min-height:44px;padding-block:var(--s-2);border-bottom:1px solid var(--rule);font:600 20px/1.3 var(--display);color:var(--ink);text-decoration:none}
 .school-more i{font-style:normal;color:var(--gold)}
 .school-more:hover{color:var(--accent);border-color:var(--accent)}
 .school-more:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
@@ -1132,19 +1133,60 @@ section.news-panel .news-chips{max-width:928px;margin-bottom:var(--s-2)}
     radial-gradient(120% 100% at 50% 40%,transparent 40%,var(--deep-band) 100%),var(--deep-paper) var(--grain)}
 }
 
-/* Essays share the site's paper, type and link colours. */
-.study-text{max-width:70ch;margin:3rem auto;line-height:1.65;overflow-wrap:anywhere}
-.study-text h3,.study-text h4{line-height:1.25;margin:1.6em 0 .65em;text-wrap:balance}
-.study-text h3{font-size:clamp(1.45rem,3vw,2rem)}
-.study-text h4{font-size:1.2rem}
-.study-text p,.study-text li{margin:.75em 0}
+/* Статьи и практикумы: указатель в «Школе», полные тексты на прежних местах. */
+.study-index,.study-links,.study-text{overflow-wrap:anywhere;border-bottom:1px solid var(--rule)}
+.study-index{display:grid;align-items:start;gap:var(--s-5) var(--s-6);padding-bottom:var(--s-5)}
+.study-index h3,.study-title h3{font:600 clamp(30px,3.25vw,48px)/1.12 var(--press,var(--display));text-wrap:balance}
+.study-index h4,.study-text h4{margin:0;font:600 clamp(22px,1.85vw,28px)/1.28 var(--press,var(--display));text-wrap:balance}
+.study-index h4{color:var(--accent);padding-bottom:var(--s-3);border-bottom:2px solid var(--ink)}
+.study-index ul{list-style:none;margin:0;padding:0}
+.study-index li+li{border-top:1px solid var(--line)}
+.study-index li a{display:block;padding:var(--s-3) var(--s-5) var(--s-3) 0;font:600 var(--t-lead)/1.35 var(--body);color:var(--ink)}
+.study-index li a::before{content:'';position:absolute;right:var(--s-1);top:1.1em;width:8px;height:8px;border:solid var(--accent);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.study-index li a:is(:hover,:focus-visible){color:var(--accent);text-decoration:underline}
+.study-index span{display:block;margin-top:var(--s-1);font:400 16px/1.4 var(--body);color:var(--muted)}
+.study-index div > a,.study-links a,.study-title a,.study-back{display:inline-flex;align-items:center;min-height:44px;padding-block:var(--s-2);font:600 16px/1.4 var(--body)}
+.study-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 var(--s-6);padding-bottom:var(--s-3);margin-bottom:var(--s-6)}
+.study-links a:first-child{color:var(--ink);font-size:var(--t-lead)}
+
+.study-text{margin:var(--s-8) auto;padding-block:var(--s-6);border-top:3px solid var(--ink);max-width:var(--measure);line-height:1.65}
+.study-title{margin-bottom:var(--s-3)}
+.study-title a,.study-index div > a{margin-top:var(--s-2);padding-inline:0;text-decoration:underline;color:var(--accent)}
+.study-text h4{margin:var(--s-6) 0 var(--s-3);color:var(--accent)}
+.study-body > :first-child{margin-top:0}
+.study-text p,.study-text li{margin:0 0 1em}
+.study-body > p:first-child:has(> em:only-child){color:var(--muted)}
 .study-text ul{padding-inline-start:1.3em;list-style:disc}
-.study-text blockquote{margin:1em 0;padding-inline-start:1em;border-inline-start:2px solid}
+.study-text blockquote{margin:var(--s-5) 0;padding-inline-start:var(--s-4);border-inline-start:2px solid var(--accent)}
 .study-text a{text-decoration:underline;text-underline-offset:.16em}
-.study-scroll{overflow-x:auto}
+.study-scroll{overflow-x:auto;margin-block:var(--s-5)}
 .study-scroll table{width:100%;border-collapse:collapse;overflow-wrap:normal}
-.study-scroll td,.study-scroll th{text-align:start;vertical-align:top;padding:.45em;border-bottom:1px solid}
-.study-text[id]{scroll-margin-top:6rem}
+.study-scroll td,.study-scroll th{text-align:start;vertical-align:top;padding:.45em;border-bottom:1px solid var(--line)}
+.study-scroll th{border-color:var(--rule)}
+/* У видеотеки четыре графы. На телефоне каждое исполнение читается сверху вниз. */
+@media screen and (max-width:720px){
+  #world-practice .study-scroll thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #world-practice .study-scroll :is(table,tbody,tr,td){display:block}
+  #world-practice .study-scroll tr{padding-block:var(--s-4);border-top:1px solid var(--rule)}
+  #world-practice .study-scroll td{padding:0;border:0}
+  #world-practice .study-scroll td:is(:first-child,:nth-child(3)){font-size:16px;color:var(--muted)}
+  #world-practice .study-scroll td a{display:inline-block;padding-block:var(--s-2);font-size:var(--t-lead);font-weight:600}
+  #world-practice .study-scroll td:last-child{margin-top:var(--s-2)}
+}
+@media screen and (min-width:721px){
+  .study-index{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .study-index > div:first-child{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;gap:var(--s-4)}
+}
+@media screen and (min-width:981px){
+  .study-index{grid-template-columns:minmax(0,.78fr) repeat(2,minmax(0,1fr));column-gap:var(--s-7)}
+  .study-links a:last-child{margin-inline-start:auto}
+  .study-index > div:first-child{grid-column:auto;display:block;align-self:center}
+  .study-text{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);align-items:start;gap:var(--s-7);max-width:1100px}
+  .study-title{position:sticky;top:calc(var(--header-h) + var(--s-5))}
+  .study-body{font-size:18px}
+}
+
+@media print{.study-index,.study-links,.study-title a,.study-back{display:none}}
 
 /* «Мемуары и интервью» (раздел из data/memoirs): на витрине — темы опыта и каталог текстов, на странице текста — разбор.
    Бумага, гарнитуры и цвета сайта; сетки повторяют карточки досье и строки ленты. */

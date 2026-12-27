@@ -81,7 +81,8 @@ def score_selection(lang, registry, files_base, assets):
   <a class="crumb" href="index.html">← {text('Разделы', 'Sections')}</a>
   <h1 class="page-title">{title}</h1>
   <div class="eyebrow">{text('Владислав Блажевич', 'Vladislav Blazhevich')}</div>
-  <p><a href="#concertos">{text('13 концертов для тромбона', '13 trombone concertos')} ↓</a></p>
+  <p><a href="#concertos">{text('13 концертов для тромбона', '13 trombone concertos')} ↓</a><br>
+  <a href="#style-dates">{text('Блажевич и Шостакович: что известно о датах', 'Blazhevich and Shostakovich: what the dates tell us')}</a></p>
 </div></div>
 <div class="scores">
 <nav aria-label="{title}">{nav}</nav>
