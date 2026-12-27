@@ -2,7 +2,7 @@
 
 <https://blazhevich.tech/memoirs.html>
 
-[← Разделы](https://blazhevich.tech/index.html)
+[← Альманах](https://blazhevich.tech/almanac.html)
 
 ## Мемуары и интервью
 

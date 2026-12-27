@@ -2,7 +2,7 @@
 
 <https://blazhevich.tech/en/memoirs.html>
 
-[← Sections](https://blazhevich.tech/en/index.html)
+[← Almanac](https://blazhevich.tech/en/almanac.html)
 
 ## Memoirs and interviews
 

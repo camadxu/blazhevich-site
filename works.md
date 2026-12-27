@@ -10,13 +10,13 @@
 
 [13 концертов для тромбона ↓](https://blazhevich.tech/works.html#concertos)
 
-[Блажевич и Шостакович: что известно о датах](https://blazhevich.tech/works.html#style-dates)
+[Блажевич и Шостакович: что известно о датах](https://blazhevich.tech/almanac/style-dates.html)
 
 Страницы для просмотра открыты всем. Полные PDF — по коду из письма, без пароля.
 
 ## Школы и упражнения
 
-[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/slide-trombone-school-1925-1.webp?v=2d9c09fb)
+[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/slide-trombone-school-1925-1.webp?v=67187021)
 
 ### Школа для раздвижного тромбона
 
@@ -24,11 +24,11 @@
 
 Москва, Музсектор Госиздата, 1925 · 90 с.
 
-[Титул · 1](https://blazhevich.tech/assets/scores-d41fee0e1f/slide-trombone-school-1925-1.webp?v=2d9c09fb)[Ноты · 46](https://blazhevich.tech/assets/scores-d41fee0e1f/slide-trombone-school-1925-46.webp?v=2d9c09fb)
+[Титул · 1](https://blazhevich.tech/assets/scores-d41fee0e1f/slide-trombone-school-1925-1.webp?v=67187021)[Ноты · 46](https://blazhevich.tech/assets/scores-d41fee0e1f/slide-trombone-school-1925-46.webp?v=67187021)
 
 [Открыть PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf.php)
 
-[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/sequences-3.webp?v=2d9c09fb)
+[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/sequences-3.webp?v=67187021)
 
 ### Секвенции
 
@@ -36,11 +36,11 @@
 
 Музгиз, 1925 по каталогу IMSLP · 31 с.
 
-[Упражнение № 1 · 3](https://blazhevich.tech/assets/scores-d41fee0e1f/sequences-3.webp?v=2d9c09fb)[Титул · 1](https://blazhevich.tech/assets/scores-d41fee0e1f/sequences-1.webp?v=2d9c09fb)
+[Упражнение № 1 · 3](https://blazhevich.tech/assets/scores-d41fee0e1f/sequences-3.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-d41fee0e1f/sequences-1.webp?v=67187021)
 
 [Открыть PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf.php)
 
-[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/trombone-school-45.webp?v=2d9c09fb)
+[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/trombone-school-45.webp?v=67187021)
 
 ### Школа для тромбона
 
@@ -48,15 +48,15 @@
 
 Год издания не указан · 88 с.
 
-[Ноты · 45](https://blazhevich.tech/assets/scores-d41fee0e1f/trombone-school-45.webp?v=2d9c09fb)[Предисловие · 1](https://blazhevich.tech/assets/scores-d41fee0e1f/trombone-school-1.webp?v=2d9c09fb)
+[Ноты · 45](https://blazhevich.tech/assets/scores-d41fee0e1f/trombone-school-45.webp?v=67187021)[Предисловие · 1](https://blazhevich.tech/assets/scores-d41fee0e1f/trombone-school-1.webp?v=67187021)
 
 [Открыть PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf.php)
 
-[Школа в ключах: издания](https://blazhevich.tech/works.html#shelf-clef-studies)[Шесть этюдов с комментариями педагогов](https://blazhevich.tech/listen.html#world-practice)
+[Школа в ключах: издания](https://blazhevich.tech/works.html#shelf-clef-studies)[Шесть этюдов с комментариями педагогов](https://blazhevich.tech/almanac/world-practice.html)
 
 ## Концерты
 
-[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-2-26.webp?v=2d9c09fb)
+[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-2-26.webp?v=67187021)
 
 ### Концерт № 2
 
@@ -66,11 +66,11 @@
 
 [Хао Го · Концерт № 2 на YouTube](https://www.youtube.com/watch?v=-5f5isB_45k)
 
-[Тромбон · 26](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-2-26.webp?v=2d9c09fb)[Клавир · 2](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-2-2.webp?v=2d9c09fb)[Титул · 1](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-2-1.webp?v=2d9c09fb)
+[Тромбон · 26](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-2-26.webp?v=67187021)[Клавир · 2](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-2-2.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-2-1.webp?v=67187021)
 
 [Партия тромбона](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php#page=26)[Клавир](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php#page=2)Партия в PDF: с. 26–31
 
-[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-5-37.webp?v=2d9c09fb)
+[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-5-37.webp?v=67187021)
 
 ### Концерт № 5
 
@@ -78,7 +78,7 @@
 
 Издание Universal Edition и Музсектора, 1930 · 41 с.
 
-[Тромбон · 37](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-5-37.webp?v=2d9c09fb)[Клавир · 2](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-5-2.webp?v=2d9c09fb)[Титул · 1](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-5-1.webp?v=2d9c09fb)
+[Тромбон · 37](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-5-37.webp?v=67187021)[Клавир · 2](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-5-2.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-d41fee0e1f/concerto-5-1.webp?v=67187021)
 
 [Партия тромбона](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php#page=37)[Клавир](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php#page=2)Партия в PDF: с. 37–41
 
@@ -86,7 +86,7 @@
 
 ## Дуэты
 
-[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/concert-duets-3.webp?v=2d9c09fb)
+[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/concert-duets-3.webp?v=67187021)
 
 ### Концертные дуэты
 
@@ -96,7 +96,7 @@
 
 [Брайан Уилсон · 38 дуэтов на YouTube](https://youtube.com/playlist?list=PLoicqoIlTClY27_iZAIfgLDqiMCylSQuL)
 
-[Дуэт № 1 · 3](https://blazhevich.tech/assets/scores-d41fee0e1f/concert-duets-3.webp?v=2d9c09fb)[Титул · 2](https://blazhevich.tech/assets/scores-d41fee0e1f/concert-duets-2.webp?v=2d9c09fb)
+[Дуэт № 1 · 3](https://blazhevich.tech/assets/scores-d41fee0e1f/concert-duets-3.webp?v=67187021)[Титул · 2](https://blazhevich.tech/assets/scores-d41fee0e1f/concert-duets-2.webp?v=67187021)
 
 [Открыть PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php)
 
@@ -104,7 +104,7 @@
 
 ## Оркестр
 
-[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/daily-collective-exercises-2.webp?v=2d9c09fb)
+[ ](https://blazhevich.tech/assets/scores-d41fee0e1f/daily-collective-exercises-2.webp?v=67187021)
 
 ### Ежедневные коллективные упражнения
 
@@ -112,7 +112,7 @@
 
 М.: Музыка, 1991 · 25 с.
 
-[Партитура · 2](https://blazhevich.tech/assets/scores-d41fee0e1f/daily-collective-exercises-2.webp?v=2d9c09fb)[Титул · 1](https://blazhevich.tech/assets/scores-d41fee0e1f/daily-collective-exercises-1.webp?v=2d9c09fb)
+[Партитура · 2](https://blazhevich.tech/assets/scores-d41fee0e1f/daily-collective-exercises-2.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-d41fee0e1f/daily-collective-exercises-1.webp?v=67187021)
 
 [Открыть PDF](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf.php)
 
@@ -316,25 +316,9 @@
 
 [Полка тромбониста](https://blazhevich.tech/shelf.html)
 
-### Блажевич и Шостакович. Что известно о датах
+### [Блажевич и Шостакович](https://blazhevich.tech/almanac/style-dates.html)
 
-[English](https://blazhevich.tech/en/works.html#style-dates)
-
-[Андрей Харламов](https://jayfriedman.net/blazhevich-the-history-of-selected-works) сообщает об авторской дате 1924 на рукописях концертов № 2 и 9. [Издательство DSCH](https://shostakovich.ru/268ru) датирует работу над Первой симфонией Шостаковича февралем 1924 — июлем 1925 года и упоминает ранний автограф 1923 года. В партитуре три тромбона. Когда именно были написаны их партии, эти даты не говорят.
-
-В концерте один тромбон ведёт сольную линию, в симфонии три инструмента могут составить аккорд. Сравнивая их звучание, попробуйте отделить сходство тембра от сходства мелодий: пропойте фразы без инструмента. Документированного высказывания музыканта, прямо сравнивающего стили двух авторов, мы пока не нашли. Совпадение дат не доказывает влияния.
-
-#### От нот к записи
-
-[Концерт № 2 с фортепиано, издание 1933 года](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php) · [Другие концерты: записи Ламберта № 1, 3 и 4](https://www.caleblambertlowbrass.com/blazhevich-recording-project) · [Переложение для духового состава](https://blazhevich.tech/shelf.html#shelf-concerto-two-winds).
-
-В американских программах 1972–2013 годов, исследованных [Джеем Дэниелом Робертсом, с. 27 и 32](https://keep.lib.asu.edu/items/154198), среди сольных сочинений Блажевича чаще всего встречалась Концертная пьеса № 5. Это не Пятый концерт. [Издание для тромбона с духовым оркестром](https://blazhevich.tech/shelf.html#shelf-piece-five-band).
-
-#### Как один этюд становится квартетом
-
-[Карл Лайден: запись трёх этюдов](https://www.youtube.com/watch?v=4nLpGZLw2IE) · [Ноты квартета](https://blazhevich.tech/shelf.html#shelf-lyden-quartet). Сначала следите за темой, затем за тем, что делают остальные голоса в паузах мелодии.
-
-[Все статьи и практикумы](https://blazhevich.tech/schools.html#studies)
+Что говорят даты рукописей двух концертов Блажевича и Первой симфонии Шостаковича.
 
 ## Файлы для скачивания
 
