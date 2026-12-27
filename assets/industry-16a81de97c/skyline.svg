@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 570" aria-hidden="true" focusable="false">
+<defs>
+  <pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse">
+  <circle cx="2" cy="2" r="1.1" fill="#202322" opacity=".45"/></pattern></defs>
+  <circle cx="400" cy="242" r="217" fill="#c53b23"/>
+  <path fill="url(#mesh)" d="M0 312 680 24v158L0 480Z"/>
+<path fill="#798a83" d="M50 570v-65h75v-52h87v-53h91v-22h178v-68h91v69h73v-73h35v264Z"/>
+<path fill="#202322" d="M0 570v-41h113v-44h67v47h41v-80h44v-39h61v87h35v-62h49v-83h30v-28h35v89h36v-89h22v-36h13l13-62 10 62h16v36h19v150h17v-93h59v186Z"/>
+<path fill="#9e3623" d="M269 415h34v91h-34zm155-56h19v83h-19zm111-26h24v164h-24zm94 55h28v105h-28z"/>
+<path d="M285 426v67m267-149v115m19-111v108m65-51v46m-393 24v55" stroke="#f2d69b" stroke-dasharray="8 6" stroke-width="8"/>
+<path fill="#202322" d="M0 562 680 460v110H0Z"/>
+  <path d="M18 567 680 474M160 569l520-65" stroke="#e5b964" stroke-width="6"/>
+</svg>
