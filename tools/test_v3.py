@@ -13,7 +13,7 @@ class Cards(HTMLParser):
  def handle_endtag(self,t):
   if t=='article':self.current=None
 results=[]
-HUB=['works.html','listen.html','schools.html','memoirs.html','about.html']  # биография — на витрине (index.html#biography)
+HUB=['works.html','listen.html','schools.html','almanac.html','about.html']  # биография — на витрине (index.html#biography)
 for page in ['index.html','en/index.html']:
  s=(ROOT/'site'/page).read_text()
  # витрина: первый экран, биография во всю ширину + полоса «Школа и традиция»; карточек разделов и бокового меню больше нет
@@ -27,28 +27,42 @@ for page in ['index.html','en/index.html']:
  # шапка стоит под hero и выезжает по прокрутке (класс on-hero, JS ставит past-hero)
  assert '<header id="top-bar" class="on-hero">' in s
  assert all(f'href="{p}"' in s for p in HUB)   # меню ведёт на страницы разделов
+ # Под лентой повторяем всё меню, включая переход на другой язык, но не дублируем его в подвале.
+ head=s.split('<header id="top-bar"',1)[1].split('<nav ',1)[1].split('</nav>',1)[0]
+ assert 'class="home-nav"' in s,page+': нет навигации под лентой'
+ bottom=s.split('class="home-nav"',1)[1].split('</nav>',1)[0]
+ assert re.findall('href="([^"]+)"',head)==re.findall('href="([^"]+)"',bottom),page
+ mobile=s.split('<nav id="menu"',1)[1].split('</nav>',1)[0]
+ assert re.findall('href="([^"]+)"',mobile.replace('href="#biography"','href="index.html#biography"'))==re.findall('href="([^"]+)"',head)[:-1],page+': мобильное меню не совпадает с шапкой'
+ assert s.index('class="home-nav"')<s.index('<footer>') and 'class="foot-secs"' not in s,page
+for page in (ROOT/'site'/'en'/'news').glob('*.html'):
+ s=page.read_text()
+ for marker in ('<header id="top-bar"','<nav id="menu"','class="foot-secs"'):
+  part=s.split(marker,1)[1].split('</ul>' if marker=='class="foot-secs"' else '</nav>',1)[0]
+  assert all(f'href="../{p}"' in part for p in [*HUB,'index.html#biography']),(page,marker)
+  if marker!='class="foot-secs"':assert 'href="index.html" class="active">Feed</a>' in part,(page,marker)
 for page in [*HUB,'moscow.html','leningrad.html','us-schools.html']:
  for pre in ('','en/'):
   assert (ROOT/'site'/pre/page).exists(),'нет страницы '+pre+page
-# Из полосы школы — к указателю, из него — к исходной статье, не к началу длинной страницы.
+# Из альманаха и по старым адресам — к статье и её переводу.
 studies={'schools':'practice-guide','moscow':'heavy-routine','listen':'world-practice',
          'leningrad':'skobelev-profile','us-schools':'rochut-1927','works':'style-dates'}
-for pre,other in (('', 'en/'), ('en/', '../')):
+for pre,other in (('', '../en/'), ('en/', '../../')):
  root=ROOT/'site'/pre
- assert 'href="schools.html#studies"' in (root/'index.html').read_text(),pre+'index: нет ссылки на статьи'
- school=(root/'schools.html').read_text()
- toc=school.split('id="studies"',1)[1].split('</nav>',1)[0]
- assert school.index('id="studies"') < school.index('id="dossiers"')
+ cover=(root/'almanac.html').read_text()
+ assert 'href="memoirs.html"' in cover and 'id="studies"' in (root/'schools.html').read_text()
+ for section in ('workshop','performance','people','research','memoir-archive'):
+  assert f'href="#{section}"' in cover and f'id="{section}"' in cover,pre+section
  for name,anchor in studies.items():
-  page=name+'.html'
-  link=('#' if name=='schools' else page+'#')+anchor
-  assert toc.count(f'href="{link}"')==1,pre+link
-  doc=(root/page).read_text()
-  start,article=doc.split(f'id="{anchor}"')
-  assert f'href="#{anchor}"' in start,pre+page+': нет местной ссылки на статью'
-  article=article.split('</article>',1)[0]
-  assert ('href="#studies"' if name=='schools' else 'href="schools.html#studies"') in article,pre+page
-  assert f'href="{other}{page}#{anchor}"' in article,pre+page+': потерян якорь перевода'
+  path='almanac/'+anchor+'.html'
+  assert f'href="{path}"' in cover,pre+path
+  source=(root/(name+'.html')).read_text()
+  teaser=source.split(f'id="{anchor}"')[1].split('</article>',1)[0]
+  assert f'href="{path}"' in teaser and 'class="study-body"' not in source,pre+name
+  article=(root/path).read_text()
+  assert article.count('<h1 ')==1 and 'class="study-body"' in article,pre+path
+  assert f'href="{other}{path}"' in article and 'href="../almanac.html" class="active"' in article,pre+path
+  assert 'class="folio-related"' in article and (root/path).with_suffix('.md').is_file(),pre+path
 # биография живёт на витрине: факты и полный текст в полосе bio-band на обоих языках
 _ix=(ROOT/'site'/'index.html').read_text();_ie=(ROOT/'site'/'en'/'index.html').read_text()
 assert 'class="facts"' in _ix and 'id="ch-army"' in _ix and 'class="block bio-band"' in _ix
@@ -73,20 +87,20 @@ assert not list((ROOT/'files').glob('*.mp3')) and not list((ROOT/'site'/'files')
 assert 'https://music.yandex.ru/iframe/album/42318197' in (ROOT/'site'/'listen.html').read_text()
 assert 'https://www.caleblambertlowbrass.com/blazhevich-recording-project' in (ROOT/'site'/'en'/'listen.html').read_text()
 results.append({'own_audio':'removed by owner decision 2026-11-27'})
-# пейджер разделов: порядок шести реальных страниц, без самоссылок («Мемуары» — между «Школой» и «О проекте»)
+# пейджер разделов: порядок шести реальных страниц, без самоссылок («Альманах» — между «Школой» и «О проекте»)
 _w=(ROOT/'site'/'works.html').read_text();_a=(ROOT/'site'/'about.html').read_text()
 assert 'class="pager' in _w and 'href="listen.html"' in _w and 'rel="prev"' not in _w
-assert 'class="pager' in _a and 'rel="prev" href="memoirs.html"' in _a and 'rel="next"' not in _a
+assert 'class="pager' in _a and 'rel="prev" href="almanac.html"' in _a and 'rel="next"' not in _a
 # биография — на витрине: пейджеры «Слушать» и «Школы» ведут на index.html#biography
 assert 'href="index.html#biography"' in (ROOT/'site'/'listen.html').read_text()
 assert 'href="index.html#biography"' in (ROOT/'site'/'schools.html').read_text()
-assert 'rel="next" href="memoirs.html"' in (ROOT/'site'/'schools.html').read_text()
-_m=(ROOT/'site'/'memoirs.html').read_text()
+assert 'rel="next" href="almanac.html"' in (ROOT/'site'/'schools.html').read_text()
+_m=(ROOT/'site'/'almanac.html').read_text()
 assert 'rel="prev" href="schools.html"' in _m and 'rel="next" href="about.html"' in _m
 _es=(ROOT/'site'/'en'/'schools.html').read_text();_ea=(ROOT/'site'/'en'/'about.html').read_text()
-assert 'rel="next" href="memoirs.html"' in _es and 'rel="next" href="about.html"' not in _es
-assert 'rel="prev" href="memoirs.html"' in _ea and 'rel="next"' not in _ea
-assert 'rel="prev" href="schools.html"' in (ROOT/'site'/'en'/'memoirs.html').read_text()
+assert 'rel="next" href="almanac.html"' in _es and 'rel="next" href="about.html"' not in _es
+assert 'rel="prev" href="almanac.html"' in _ea and 'rel="next"' not in _ea
+assert 'rel="prev" href="schools.html"' in (ROOT/'site'/'en'/'almanac.html').read_text()
 # База = реестр data/works.json: в files/ лежат только файлы реестра, у каждого файла назван источник.
 _wreg=json.loads((ROOT/'data'/'works.json').read_text(encoding='utf-8'))
 _owned=set()
@@ -156,8 +170,8 @@ for pre,up in (('', '../'),('en/','../../')):
   # PDF общие, но меню, возврат в раздел и соседние тексты — в текущей языковой версии.
   for _cls in ('crumb','pg-all'):
    assert f'class="{_cls}" href="../memoirs.html"' in _pg,pre+i+': неверный возврат '+_cls
-  assert 'href="../memoirs.html" class="active"' in _pg,pre+i+': неверный раздел в меню'
-  assert '<a href="../memoirs.html">' in _pg.split('<footer>',1)[-1],pre+i+': неверный раздел в подвале'
+  assert 'href="../almanac.html" class="active"' in _pg,pre+i+': неверный раздел в меню'
+  assert '<a href="../almanac.html">' in _pg.split('<footer>',1)[-1],pre+i+': неверный раздел в подвале'
   _ways=re.findall(r'class="pg-way"[^>]*href="([^"]+)"',_pg)
   assert _ways and all(u.startswith('../memoirs/') for u in _ways),pre+i+': смена языка у соседних текстов'
 # og:image с alt на всех индексируемых страницах; у разделов и досье — своя картинка семейства og-*.jpg
@@ -166,7 +180,7 @@ for pg in ['index.html',*HUB,'moscow.html','leningrad.html','us-schools.html','e
  assert 'property="og:image" content=' in _s and 'og:image:alt' in _s,pg
 for pg,img in [('works.html','og-works.jpg'),('moscow.html','og-moscow.jpg'),('us-schools.html','og-us-schools.jpg')]:
  for pre in ('','en/'):assert img in (ROOT/'site'/pre/pg).read_text(),pre+pg
-# sitemap: адреса считаются, а не зашиты — 22 основные страницы (включая контакты и условия), раздел «Мемуаров» на двух языках
+# sitemap: к прежнему составу добавлены обложка альманаха и пары статей.
 # и по адресу на текст, индекс ленты и по адресу на выпуск
 _sm=(ROOT/'site'/'sitemap.xml').read_text()
 _urls=re.findall(r'<loc>([^<]+)</loc>',_sm)
@@ -188,8 +202,10 @@ for prefix,issues in [('',_news),('en/',_news_en)]:
  for issue in sorted(issues,reverse=True):
   links.extend(news_links((root/'news'/(issue.stem+'.html')).read_text(encoding='utf-8')))
  assert links and news_links(home)==links and 'data-agent-limit' not in home, prefix+'index.html: на главной нужна вся лента'
+ assert home.index('id="news-stream"')<home.index('class="home-nav"'),prefix
+ assert f'href="news/{max(issues).stem}.html"' in home and 'href="news/#archive"' in home,prefix
 # английское зеркало ленты: индекс и по адресу на переводённый выпуск
-assert len(_urls)==24+2*len(_mids)+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
+assert len(_urls)==24+2*(1+len(studies)+len(_mids))+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
 assert 'biography.html' not in _sm
 # hreflang в sitemap повторяет языковые пары из <head> тех же страниц (ru, en, x-default)
 _dom=os.environ.get('BLZ_DOMAIN','https://blazhevich.tech').rstrip('/')
@@ -230,5 +246,5 @@ def digest():return {str(p.relative_to(ROOT/'site')):hashlib.sha256(p.read_bytes
 # сразу после сборки с теми же параметрами (по умолчанию — параметры релиза v3).
 _lastmod=os.environ.get('BLZ_LASTMOD','2026-11-09');_domain=os.environ.get('BLZ_DOMAIN','https://blazhevich.tech')
 before=digest();subprocess.run([sys.executable,'build.py','--release','--domain',_domain,'--lastmod',_lastmod],cwd=ROOT,check=True);assert before==digest()
-report={'tests':results,'repeat_build_identical':True,'file_count':len(before),'content_pages':18+2*len(_mids),'error_page':True,'browser_test':'NOT RUN','live_publication':'NOT PERFORMED'}
+report={'tests':results,'repeat_build_identical':True,'file_count':len(before),'content_pages':2*(len(HUB)+5+len(studies)+len(_mids)),'error_page':True,'browser_test':'NOT RUN','live_publication':'NOT PERFORMED'}
 (ROOT/'TEST-RESULTS.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False))

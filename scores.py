@@ -8,7 +8,7 @@ GROUPS = (
     ('practice', 'Школы и упражнения', 'Methods & exercises',
      ('slide-trombone-school-1925', 'sequences', 'trombone-school'), (
          ('#shelf-clef-studies', 'Школа в ключах: издания', 'Clef Studies: editions'),
-         ('listen.html#world-practice', 'Шесть этюдов с комментариями педагогов', 'Six studies with teaching notes'))),
+         ('almanac/world-practice.html', 'Шесть этюдов с комментариями педагогов', 'Six studies with teaching notes'))),
     ('solo', 'Концерты', 'Concertos', ('concerto-2', 'concerto-5'), (
         ('#concertos', 'Все 13 концертов', 'All 13 concertos'),
         ('https://www.caleblambertlowbrass.com/blazhevich-recording-project',
@@ -82,7 +82,7 @@ def score_selection(lang, registry, files_base, assets):
   <h1 class="page-title">{title}</h1>
   <div class="eyebrow">{text('Владислав Блажевич', 'Vladislav Blazhevich')}</div>
   <p><a href="#concertos">{text('13 концертов для тромбона', '13 trombone concertos')} ↓</a><br>
-  <a href="#style-dates">{text('Блажевич и Шостакович: что известно о датах', 'Blazhevich and Shostakovich: what the dates tell us')}</a></p>
+  <a href="almanac/style-dates.html">{text('Блажевич и Шостакович: что известно о датах', 'Blazhevich and Shostakovich: what the dates tell us')}</a></p>
 </div></div>
 <div class="scores">
 <nav aria-label="{title}">{nav}</nav>

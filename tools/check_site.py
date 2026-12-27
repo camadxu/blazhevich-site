@@ -31,13 +31,16 @@ from xml.etree import ElementTree
 
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent.parent / 'site').resolve()
 # Сайт — витрина index.html, шесть разделов и три досье на каждом языке; старые адреса — переадресации
-HUB = ['works.html', 'listen.html', 'schools.html', 'memoirs.html', 'about.html']
+HUB = ['works.html', 'listen.html', 'schools.html', 'almanac.html', 'about.html']
 PAGES = ['index.html', *HUB, 'moscow.html', 'leningrad.html', 'us-schools.html',
          'en/index.html', *[f'en/{p}' for p in HUB], 'en/moscow.html', 'en/leningrad.html', 'en/us-schools.html']
 # страницы текстов «Мемуаров» — по записям data/memoirs/<id>.json (index.json — свод раздела, не текст)
 MEMOIR_DATA = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'memoirs'
 MEMOIR_IDS = sorted(p.stem for p in MEMOIR_DATA.glob('*.json') if p.stem != 'index') if MEMOIR_DATA.is_dir() else []
 PAGES += [f'{pre}memoirs/{i}.html' for pre in ('', 'en/') for i in MEMOIR_IDS]
+ALMANAC = json.loads((MEMOIR_DATA.parent / 'almanac.json').read_text(encoding='utf-8'))
+PAGES += [f'{pre}memoirs.html' for pre in ('', 'en/')]
+PAGES += [f'{pre}almanac/{i}.html' for pre in ('', 'en/') for i in ALMANAC]
 # старый адрес → (страница, обязательный якорь; '?' = якорь optional, пока глава переносится)
 STUBS = (('scores.html', 'works.html', ''), ('concertos.html', 'works.html', 'concertos'), ('usa.html', 'us-schools.html', '?'),
          ('biography.html', 'index.html', 'biography'))

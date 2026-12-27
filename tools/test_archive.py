@@ -15,12 +15,17 @@ for root in (site, site / 'en'):
     assert payload
     graph = json.loads(payload[1])['@graph']
     assert any(n.get('email') == mail and n['@type'] == 'ContactPoint' for n in graph)
-    for name in ('index', 'works', 'listen', 'schools', 'about', 'contact', 'terms'):
+    for name in ('index', 'works', 'listen', 'schools', 'almanac', 'about', 'contact', 'terms'):
         file = root / (name + '.md')
         assert file.is_file(), file
         text = file.read_text(encoding='utf-8')
         assert text.startswith('# ') and '/library/' not in text and mail in text
         assert '<script' not in text and 'data:image/' not in text
+    cover = (root / 'almanac.md').read_text(encoding='utf-8')
+    for article in (root / 'almanac').glob('*.html'):
+        url = article.relative_to(site).as_posix()
+        assert re.search(r'^#{2,3} \[[^\n]+\]\(https?://[^/]+/' + re.escape(url) + r'\)$', cover, re.M), url
+        assert article.with_suffix('.md').read_text(encoding='utf-8').startswith('# ')
 index = (site / 'llms.txt').read_text(encoding='utf-8')
 assert mail in index and '/en/index.md' in index and '/library/' not in index
 for link in re.findall(r'\]\((https?://[^)]+)\)', index):
