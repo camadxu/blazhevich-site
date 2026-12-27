@@ -174,235 +174,181 @@ The Moscow and St. Petersburg schools developed side by side, and Jacob Raichman
 
 [EssayThe Moscow schoolWittneben and Bork, Blazhevich, Shcherbinin and his pupils→](https://blazhevich.tech/en/moscow.html) [CollectionThe Leningrad schoolTürner, Volkov, Kozlov, Venglovsky; the Philharmonic Trombone Quartet→](https://blazhevich.tech/en/leningrad.html) [DossierThe American lineRaichman, the Clef Studies and the editions that linked the Russian school with the USA→](https://blazhevich.tech/en/us-schools.html)
 
-[The full section: the school and its lineage →](https://blazhevich.tech/en/schools.html) [Articles and workshops →](https://blazhevich.tech/en/schools.html#studies)
+[The full section: the school and its lineage →](https://blazhevich.tech/en/schools.html) [Almanac: articles and memoirs →](https://blazhevich.tech/en/almanac.html)
 
-## Feed
+## News and articles
+
+[Latest issue: December 21, 2026](https://blazhevich.tech/en/news/2026-12-21.html)
 
 Items: 32
 
-NordicTrombone · TromboneChatMay 16, 2026
+NordicTrombone · TromboneChatMay 16, 2026trombone
 
 ### [Reading across clef changes with Blazhevich’s Sequences](https://trombonechat.com/viewtopic.php?t=44064#p298573)
 
 Asked which books to use for tenor and alto clef, TromboneChat contributor NordicTrombone recommends the Sequences. The same figure rises through the key, changing clefs as needed. The player prefers the Mulcahy edition.
 
-trombone
-
-International Trombone AssociationDecember 18, 2026
+International Trombone AssociationDecember 18, 2026trombone
 
 ### [International Trombone Week returns on April 4–11, 2027](https://trombone.net/resources-events/international-trombone-week/)
 
 A student recital or an online long-tone warm-up can be part of International Trombone Week. The ITA calendar also welcomes events throughout April and in the adjacent weeks of March and May.
 
-trombone
-
-Andrey Kharlamov · Jay FriedmanJanuary 10, 2009
+Andrey Kharlamov · Jay FriedmanJanuary 10, 2009trombone
 
 ### [Which of Blazhevich’s two trombone methods has a piano part?](https://www.jayfriedman.net/blazhevich-the-history-of-selected-works/)
 
 In a 2009 article, Andrey Kharlamov explains why the titles cause confusion. He traces the American Clef Studies back to the 1925 method for more advanced players. The 1936 book uses piano accompaniment to train beginners’ ears.
 
-trombone
-
-Texas Tech UniversitySeptember 5, 2026
+Texas Tech UniversitySeptember 5, 2026trombone
 
 ### [Ko’ichiro Yamamoto and Brian Hecht to play in Lubbock](https://www.depts.ttu.edu/music/community/conferences/big-12-trombone/)
 
 Texas Tech University’s preliminary schedule for the Big 12 Trombone Conference lists a masterclass with Ko’ichiro Yamamoto on January 16, 2027, followed by a joint recital with Brian Hecht that evening. Hecht leads a masterclass the next morning.
 
-trombone
-
-Laskey MouthpiecesDecember 7, 2026
+Laskey MouthpiecesDecember 7, 2026tuba
 
 ### [How to prepare Blazhevich’s Etude No. 23: the second tuba piece at the TMEA 2027 audition](https://www.youtube.com/watch?v=l8gQqMZIYqE)
 
 At 0:23 Cutts shows how to divide the 6/4 bar into two groups of three beats. At 1:03 — which notes to slur and which to start with a separate attack.
 
-tuba
-
-European Gramophone · Christian LindbergAugust 6, 2024
+European Gramophone · Christian LindbergAugust 6, 2024trombone
 
 ### [Blazhevich. Duet No. 1, first movement](https://www.youtube.com/watch?v=ogQiTLUgTqI)
 
 Christian Lindberg and Joseph Alessi play the first movement of the duet. The recording lasts barely a minute and a half. Try following each part on its own.
 
-trombone
-
-HAO GUOJanuary 18, 2023
+HAO GUOJanuary 18, 2023trombone
 
 ### [Blazhevich. Concerto No. 2 for trombone](https://www.youtube.com/watch?v=-5f5isB_45k)
 
 A recording from Hao Guo’s video archive. Duration — 7 minutes 22 seconds.
 
-trombone
-
-Alexander BurdissApril 1, 2020
+Alexander BurdissApril 1, 2020trombone
 
 ### [Play along: Blazhevich’s Concert Duet No. 4 for two trombones](https://www.youtube.com/watch?v=cFV9o7uTJZ8)
 
 A link to the score in the IMSLP library is in the video description.
 
-trombone
-
-YouTubeNovember 28, 2026
+YouTubeNovember 28, 2026brass band
 
 ### [Stalin’s Route: Blazhevich’s march played by the wind orchestra of the Moscow Institute of Culture](https://www.youtube.com/watch?v=H7HZhmpbroY)
 
 Russia. The Concert Wind Orchestra of the Moscow State Institute of Culture under Vyacheslav Khudyakov plays the 1937 march written in honour of Chkalov’s flight over the North Pole to America. The video description gives the story of the march; the recording was made at an anniversary concert dedicated to Blazhevich and provided by the Moscow Conservatory. The orchestra’s artistic director is Pavel Deliy.
 
-brass band
-
-YouTube · Central Military Band of the Russian Ministry of DefenceMarch 29, 2026
+YouTube · Central Military Band of the Russian Ministry of DefenceMarch 29, 2026brass band
 
 ### [Stalin’s Route in the Conservatory Great Hall: the Central Military Band](https://www.youtube.com/watch?v=CH9FJAjFQjU)
 
 Moscow, Russia. On 23 February 2026 the Central Military Band of the Russian Ministry of Defence under Captain Vladelen Babichev played Blazhevich’s 1937 march in the Great Hall of the Moscow Conservatory. The recording was posted on 29 March and has close to four thousand views.
 
-brass band
-
-Apple Music · European GramophoneMay 21, 2026
+Apple Music · European GramophoneMay 21, 2026trombonealbum
 
 ### [Lindberg and Liarmakopoulos record Duet No. 19](https://music.apple.com/us/album/vladislav-blazhevich-trombone-duet-no-19-single/1895656815)
 
 The single came out on 21 May 2026 on the European Gramophone label. It is a new duo from Blazhevich’s Concert Duets: in February 2025 Lindberg had already released Volume I of the duets with Joseph Alessi, Ian Bousfield, Kelton Koch and Adam Hanna.
 
-trombonealbum
-
-YouTubeNovember 20, 2026
+YouTubeNovember 20, 2026tuba
 
 ### [The ‘Solo Etude’ for contrabass tuba: a recording from Valencia](https://www.youtube.com/watch?v=uSdZhZu65ng)
 
 Spain. Tuba player Pau García Salt and pianist Adolfo García Baraza recorded Blazhevich’s ‘Solo Etude’ in a single take on 29 October 2026 at the Conservatorio de Música de Torrent, Valencia. They play the version transcribed by Kimberly Russ and edited by Chris Olka.
 
-tuba
-
-T. A. Dokshitser Children’s Music SchoolDecember 10, 2026
+T. A. Dokshitser Children’s Music SchoolDecember 10, 2026tubacompetition
 
 ### [Concerto No. 4 for tuba at the Moscow Dokshitser Competition](https://dokschitser.music.mos.ru/activity/competitions/school/naimenovanie-konkursa/)
 
 Moscow, Russia. On 10–12 December the fifth open brass competition took place at the Dokshitser Children’s Music School (the school’s page says it ran to 13 December). The tuba programme sets the first movement of Blazhevich’s Concerto No. 4 and a piece of the player’s choice.
 
-tubacompetition
-
-Apple Music · Ridder RecordsFebruary 7, 2026
+Apple Music · Ridder RecordsFebruary 7, 2026tubaalbum
 
 ### [Daniel Ridder records six Blazhevich etudes for tuba](https://music.apple.com/us/album/blazhevich-neue-et%C3%BCden-f%C3%BCr-bass-und-kontrabasstuba-ep/1874955251)
 
 Six etudes — Nos. 1, 17, 28, 35, 38 and 40 — were recorded by tuba player Daniel Ridder; the EP came out on 7 February 2026 on his label, Ridder Records. The collection they are taken from is not named in the description.
 
-tubaalbum
-
-From the Blazhevich archiveJanuary 17, 2011
+From the Blazhevich archiveJanuary 17, 2011trombone
 
 ### [Concerto No. 7 played by Anton Masloboev: a recording for Blazhevich’s 130th anniversary](https://www.youtube.com/watch?v=bgpUtg1Fg7I)
 
 Moscow, Russia. On 17 January 2011 a concert marking the 130th anniversary of Blazhevich’s birth took place at the Central House of Art Workers. Anton Masloboev (Moscow Conservatory) played Concerto No. 7 for trombone and piano; the piano part was played by Maria Dzhemesyuk.
 
-trombone
-
-IHSMADecember 16, 2026
+IHSMADecember 16, 2026tuba
 
 ### [Iowa: two Blazhevich etudes for tuba at the All-State audition](https://ihsma.org/wp-content/uploads/2026/07/2026-All-State-Wind-and-Percussion-Etudes.pdf)
 
 Iowa, USA. For the 2026 All-State auditions the state’s school music association (IHSMA) sets etudes Nos. 14 and 30 from volume one of Blazhevich’s 70 Studies for tuba, in the Robert King edition. Trombonists on the same list are set Voxman.
 
-tuba
-
-Social Sciences Research JournalAugust 22, 2023
+Social Sciences Research JournalAugust 22, 2023tuba
 
 ### [How difficult are Blazhevich’s tuba studies? A closer look at Volume I](https://socialsciencesresearchjournal.com/index.php/ssrj/article/view/154)
 
 Of the 42 studies in Volume I, only No. 4 was rated at level two on the International Tuba Euphonium Association’s five-level scale. Most fell at levels three and four. The assessment covered range, dexterity, rhythm, tempo and compositional techniques. Three experts independently rated ten randomly selected studies to check consistency.
 
-tuba
-
-From the Blazhevich archiveDecember 15, 2026
+From the Blazhevich archiveDecember 15, 2026trombone
 
 ### [What scores was Rochut waiting for? A letter from Boston](https://blazhevich.tech/en/us-schools.html#rochut-1927)
 
 Rochut wanted to commission works from Blazhevich and send part of the scores to Paris. And what did he himself send to Moscow as a gift? Yakov Raichman wrote about it to Blazhevich on 10 November 1927.
 
-trombone
-
-From the Blazhevich archiveDecember 15, 2026
+From the Blazhevich archiveDecember 15, 2026trombone
 
 ### [Why the Ninth Concerto never came out in America](https://www.jayfriedman.net/blazhevich-destiny-of-works-in-the-west/)
 
 In 1926 Yakov Raichman brought the scores to Boston. Andrei Kharlamov suggests that Raichman considered study books more in demand than difficult concertos. The exact reason why he did not publish the Ninth is unknown.
 
-trombone
-
-From ITA materialsDecember 15, 2026
+From ITA materialsDecember 15, 2026trombone
 
 ### [Blazhevich’s Second Concerto in the final of the Gilberto Gagliardi Competition](https://trombone.net/competition/gilberto-gagliardi-tenor-trombone-competition/)
 
 In 2027 the finalists will play Blazhevich’s Second Concerto. For the preliminary round trombonists must record David Uber’s ‘Romance’ with live piano accompaniment.
 
-trombone
-
-Last Row MusicDecember 14, 2026
+Last Row MusicDecember 14, 2026trumpettuba
 
 ### [Ombra: trumpet, tuba and piano](https://www.lastrowmusic.com/ombra-by-brookwood-trio/)
 
 On the Brookwood Trio’s album listen to Arthur Frackenpohl’s Sonata. In its three movements — Fast, Slowly and Lively — you can follow how the roles of trumpet and tuba change.
 
-trumpettuba
-
-Last Row MusicDecember 13, 2026
+Last Row MusicDecember 13, 2026trombone
 
 ### [Doug Beavers and his sextet: Another Sunrise](https://www.lastrowmusic.com/another-sunrise-by-doug-beavers/)
 
 Alongside Beavers’s trombone the ensemble features Michael Zilber’s tenor saxophone. The title track opens the album, and ‘Lullaby for a Sleepless Night’ closes it.
 
-trombone
-
-From the Blazhevich archiveDecember 13, 2026
+From the Blazhevich archiveDecember 13, 2026trombone
 
 ### [What scores did Yakov Raichman take to Boston?](https://blazhevich.tech/en/us-schools.html#usa)
 
 In 1926 Raichman took Blazhevich’s School, the 26 Sequences, the concert duets, the legato school and the Ninth Concerto. In Boston he taught students from the School, and then asked Blazhevich to send new material.
 
-trombone
-
-From the Blazhevich archiveDecember 13, 2026
+From the Blazhevich archiveDecember 13, 2026trombone
 
 ### [Duets Nos. 2, 8 and 38: listen to the second voice](https://blazhevich.tech/en/listen.html#listen)
 
 Kelton Koch and Adam Hanna recorded three duets by Blazhevich. Pick one and follow the second trombone: where does it support the melody, and where does it answer the first?
 
-trombone
-
-From the Blazhevich archiveDecember 13, 2026
+From the Blazhevich archiveDecember 13, 2026tuba
 
 ### [How to tell the two volumes of ‘70 Studies for Tuba’ apart](https://blazhevich.tech/en/works.html#shelf-tuba-studies-1)
 
 In the Robert King Music reprint both volumes run to 52 pages. Look at the letter at the end of the publisher’s number: 2002A is volume one, 2002B volume two. They sit side by side on the shelf.
 
-tuba
-
-Slipped DiscDecember 6, 2026
+Slipped DiscDecember 6, 2026hornin memoriam
 
 ### [Bolshoi principal horn Vasily Tarasov dies at 76](https://slippedisc.com/2026/12/bolshoi-principal-horn-dies-76/?utm_source=rss&utm_medium=rss&utm_campaign=bolshoi-principal-horn-dies-76)
 
 Vasily Tarasov, a soloist of the Bolshoi Theatre orchestra since 1972, died on 30 November at the age of 76. He was the most influential horn player in the Russian capital and remained open to any musical challenge.
 
-hornin memoriam
-
-UK Jazz NewsDecember 4, 2026
+UK Jazz NewsDecember 4, 2026tubafestival
 
 ### [Harben Kay — ‘Space for Dreaming’ at the Soundhouse Winter Festival](https://ukjazznews.com/harben-kay-space-for-dreaming-at-soundhouse-winter-festival/)
 
 Written for the Soundhouse Winter Festival for an unusual line-up: Kay’s tenor sax, Danielle Price’s tuba, Brodie Laird-Jarvie’s bass guitar and Steven Henderson’s drums, with Pippa Blundell (guitar, vocals) joining after the interval. The tuba was often in the foreground — from eerie harmonics to a unison with the saxophone in ‘Bright Warrior’.
 
-tubafestival
-
-UK Jazz NewsDecember 4, 2026
+UK Jazz NewsDecember 4, 2026trumpetalbum
 
 ### [Interview with trumpeter Pete Judge](https://ukjazznews.com/interview-with-pete-judge/)
 
 The Bristol trumpeter, a quarter of Get The Blessing, talks about his projects: the ambient duo Eyebrow, the chamber-like JOW with cellist James Gow, Three Cane Whale and his solo piano albums, with ‘Piano 4’ due in autumn 2027.
-
-trumpetalbum
 
 Last Row MusicNovember 25, 2026
 
@@ -410,29 +356,23 @@ Last Row MusicNovember 25, 2026
 
 Dave Douglas, trumpet. Label: Greenleaf Music. Released: 2026. With Tomeka Reid (cello), James Brandon Lewis (tenor sax), Rafiq Bhatia (guitar), Ian Chang (drums). Nine tracks, from ‘Come Sunday’ to the title track.
 
-HornMattersNovember 26, 2026
+HornMattersNovember 26, 2026horn
 
 ### [Two single horns with piston valves](https://www.hornmatters.com/2026/11/two-piston-valve-singles/)
 
 A repairer’s bench notes on a pair of decommissioned US military single horns — a Conn and a King — bought separately and rebuilt. The piston-valve block gives an almost ideal air flow; the King plays the better of the two.
 
-horn
-
-Last Row MusicNovember 24, 2026
+Last Row MusicNovember 24, 2026brass band
 
 ### [Aubrey Foard joins the brass faculty of Rice University](https://www.lastrowmusic.com/aubrey-foard-joins-rice-university-brass-faculty/)
 
 Houston, Texas, 23 November 2026. The Shepherd School of Music appointed Baltimore Symphony principal tuba and Shepherd alumna Aubrey Foard professor of practice in tuba from autumn 2027. He takes over the tuba class from David Kirk, who has taught at Shepherd since 1982.
 
-brass band
-
-UK Jazz NewsNovember 18, 2026
+UK Jazz NewsNovember 18, 2026brass bandalbum
 
 ### [Noel Langley — ‘Syzygy’](https://ukjazznews.com/noel-langley-syzygy/)
 
 Noel Langley’s latest album ‘Syzygy’ is a captivating collection: solo pieces on many brass and ‘near-brass’ instruments, duets with pianist Alcyona Mick recorded live in Oxford, and pieces with other musicians. All of them share a meditative, almost mystical quality.
-
-brass bandalbum
 
 [Browse issues by date](https://blazhevich.tech/en/news/#archive)
 

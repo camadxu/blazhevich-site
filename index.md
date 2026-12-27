@@ -176,13 +176,15 @@
 
 [ОчеркМосковская школаВитнебен и Борк, Блажевич, Щербинин и его ученики→](https://blazhevich.tech/moscow.html) [СборникЛенинградская школаТюрнер, Волков, Козлов, Венгловский; Квартет тромбонов филармонии→](https://blazhevich.tech/leningrad.html) [ДосьеАмериканская линияРайхман, Clef Studies и издания, связавшие русскую школу с США→](https://blazhevich.tech/us-schools.html)
 
-[Весь раздел «Школа и традиция» →](https://blazhevich.tech/schools.html) [Статьи и практикумы →](https://blazhevich.tech/schools.html#studies)
+[Весь раздел «Школа и традиция» →](https://blazhevich.tech/schools.html) [Альманах: статьи и мемуары →](https://blazhevich.tech/almanac.html)
 
-## Лента
+## Новости и публикации
 
-Заметок: 32
+[Последний выпуск: 21 декабря 2026](https://blazhevich.tech/news/2026-12-21.html)
 
-NordicTrombone · TromboneChat16 мая 2026
+Всего заметок: 32
+
+NordicTrombone · TromboneChat16 мая 2026тромбон
 
 ### [Как читать в разных ключах: «Секвенции» Блажевича](https://trombonechat.com/viewtopic.php?t=44064#p298573)
 
@@ -194,11 +196,9 @@ NordicTrombone · TromboneChat16 мая 2026
 
 Перевод с английского — blazhevich.tech · оригинал: [NordicTrombone · TromboneChat](https://trombonechat.com/viewtopic.php?t=44064#p298573)
 
-тромбон
-
 Об этом же: [«Секвенции» на IMSLP](https://clara.imslp.org/work/484249?imslpIndex=298930)
 
-International Trombone Association18 декабря 2026
+International Trombone Association18 декабря 2026тромбон
 
 ### [Международная неделя тромбона пройдёт с 4 по 11 апреля 2027 года](https://trombone.net/resources-events/international-trombone-week/)
 
@@ -214,11 +214,9 @@ International Trombone Association18 декабря 2026
 
 Перевод с английского — blazhevich.tech · оригинал: [International Trombone Association](https://trombone.net/resources-events/international-trombone-week/)
 
-тромбон
-
 Об этом же: [добавить событие в календарь](https://trombone.net/submit-event/)
 
-Андрей Харламов · Jay Friedman10 января 2009
+Андрей Харламов · Jay Friedman10 января 2009тромбон
 
 ### [Две «Школы» Блажевича: в какой из них есть партия фортепиано?](https://www.jayfriedman.net/blazhevich-the-history-of-selected-works/)
 
@@ -238,9 +236,7 @@ International Trombone Association18 декабря 2026
 
 Перевод с английского — blazhevich.tech · оригинал: [Андрей Харламов · Jay Friedman](https://www.jayfriedman.net/blazhevich-the-history-of-selected-works/)
 
-тромбон
-
-International Trombone Association5 сентября 2026
+International Trombone Association5 сентября 2026тромбон
 
 ### [Коичиро Ямамото и Брайан Хект выступят в Лаббоке](https://trombone.net/event/21157/)
 
@@ -254,11 +250,9 @@ International Trombone Association5 сентября 2026
 
 Перевод с английского — blazhevich.tech · оригинал: [International Trombone Association](https://trombone.net/event/21157/)
 
-тромбон
-
 Об этом же: [предварительная программа Texas Tech University](https://www.depts.ttu.edu/music/community/conferences/big-12-trombone/)
 
-Laskey Mouthpieces7 декабря 2026
+Laskey Mouthpieces7 декабря 2026туба
 
 ### [Как подготовить этюд № 23 Блажевича. Второй этюд для тубы на прослушивании TMEA 2027](https://www.youtube.com/watch?v=l8gQqMZIYqE)
 
@@ -272,27 +266,21 @@ Laskey Mouthpieces7 декабря 2026
 
 Перевод с английского — blazhevich.tech · оригинал: [Laskey Mouthpieces](https://www.youtube.com/watch?v=l8gQqMZIYqE)
 
-туба
-
 Об этом же: [урок по этюду № 17](https://www.youtube.com/watch?v=S7dpiEBHI54)
 
-European Gramophone · Christian Lindberg6 августа 2024
+European Gramophone · Christian Lindberg6 августа 2024тромбон
 
 ### [Блажевич. Дуэт № 1, первая часть](https://www.youtube.com/watch?v=ogQiTLUgTqI)
 
 Кристиан Линдберг и Джозеф Алесси играют первую часть дуэта. Запись длится всего полторы минуты. Попробуйте проследить за каждым голосом по отдельности.
 
-тромбон
-
-HAO GUO18 января 2023
+HAO GUO18 января 2023тромбон
 
 ### [Блажевич. Концерт № 2 для тромбона](https://www.youtube.com/watch?v=-5f5isB_45k)
 
 Запись из видеоархива Хао Го. Продолжительность — 7 минут 22 секунды.
 
-тромбон
-
-Alexander Burdiss1 апреля 2020
+Alexander Burdiss1 апреля 2020тромбон
 
 ### [Сыграем вместе: концертный дуэт № 4 Блажевича для двух тромбонов](https://www.youtube.com/watch?v=cFV9o7uTJZ8)
 
@@ -304,147 +292,111 @@ Alexander Burdiss1 апреля 2020
 
 Перевод с английского — blazhevich.tech · оригинал: [Alexander Burdiss](https://www.youtube.com/watch?v=cFV9o7uTJZ8)
 
-тромбон
-
-YouTube28 ноября 2026
+YouTube28 ноября 2026брасс-бэнд
 
 ### [«Сталинский маршрут»: марш Блажевича в исполнении духового оркестра МГИК](https://www.youtube.com/watch?v=H7HZhmpbroY)
 
 Россия. Концертный духовой оркестр Московского государственного института культуры под управлением Вячеслава Худякова исполнил марш 1937 года, написанный в честь перелёта Чкалова через Северный полюс в Америку. В описании к видео — история создания марша; запись сделана на юбилейном концерте, посвящённом Блажевичу, и предоставлена Московской консерваторией. Художественный руководитель оркестра — Павел Делий.
 
-брасс-бэнд
-
-YouTube · Центральный военный оркестр МО РФ29 марта 2026
+YouTube · Центральный военный оркестр МО РФ29 марта 2026брасс-бэнд
 
 ### [«Сталинский маршрут» в Большом зале консерватории: Центральный военный оркестр](https://www.youtube.com/watch?v=CH9FJAjFQjU)
 
 Россия, Москва. 23 февраля 2026 года Центральный военный оркестр Министерства обороны РФ под управлением капитана Владелена Бабичева сыграл марш Блажевича 1937 года в Большом зале Московской консерватории. Запись выложена 29 марта; у неё почти четыре тысячи просмотров.
 
-брасс-бэнд
-
 Об этом же: [духовой оркестр МГИК](https://www.youtube.com/watch?v=H7HZhmpbroY)
 
-Apple Music · European Gramophone21 мая 2026
+Apple Music · European Gramophone21 мая 2026тромбональбом
 
 ### [Линдберг и Лиармакопулос записали Дуэт № 19](https://music.apple.com/us/album/vladislav-blazhevich-trombone-duet-no-19-single/1895656815)
 
 Сингл вышел 21 мая 2026 года на лейбле European Gramophone. Это новый дуэт из сборника концертных дуэтов Блажевича: в феврале 2025-го Линдберг уже выпустил первый том записи — с Джозефом Алесси, Яном Баусфилдом, Келтоном Кохом и Адамом Ханной.
 
-тромбональбом
-
-YouTube20 ноября 2026
+YouTube20 ноября 2026туба
 
 ### [«Соло-этюд» для контрабасовой тубы: запись в Валенсии](https://www.youtube.com/watch?v=uSdZhZu65ng)
 
 Испания. Тубист Пау Гарсия Сальт и пианист Адольфо Гарсия Бараса записали «Соло-этюд» Блажевича одной попыткой 29 октября 2026 года в консерватории Torrent под Валенсией. Исполнена версия в переложении Кимберли Расс и редакции Криса Олки.
 
-туба
-
-ДМШ имени Т. А. Докшицера10 декабря 2026
+ДМШ имени Т. А. Докшицера10 декабря 2026тубаконкурс
 
 ### [Концерт № 4 для тубы на Московском конкурсе имени Докшицера](https://dokschitser.music.mos.ru/activity/competitions/school/naimenovanie-konkursa/)
 
 Россия, Москва. 10–12 декабря в Детской музыкальной школе имени Докшицера прошёл пятый открытый конкурс медников (на странице школы — по 13 декабря). В программе для тубы — первая часть Концерта № 4 Блажевича и произведение по выбору исполнителя.
 
-тубаконкурс
-
-Apple Music · Ridder Records7 февраля 2026
+Apple Music · Ridder Records7 февраля 2026тубаальбом
 
 ### [Даниэль Риддер записал шесть этюдов Блажевича для тубы](https://music.apple.com/us/album/blazhevich-neue-et%C3%BCden-f%C3%BCr-bass-und-kontrabasstuba-ep/1874955251)
 
 Шесть этюдов — № 1, 17, 28, 35, 38 и 40 — записал тубист Даниэль Риддер; мини-альбом вышел 7 февраля 2026 года на его лейбле Ridder Records. Сборник, из которого взяты этюды, в описании не указан.
 
-тубаальбом
-
-Из архива Блажевича17 января 2011
+Из архива Блажевича17 января 2011тромбон
 
 ### [Концерт № 7 в исполнении Антона Маслобоева: запись к 130-летию Блажевича](https://www.youtube.com/watch?v=bgpUtg1Fg7I)
 
 Россия, Москва. 17 января 2011 года в Центральном доме работников искусств прошёл концерт к 130-летию Блажевича. Антон Маслобоев (Московская консерватория) сыграл Концерт № 7 для тромбона с фортепиано, партию фортепиано — Мария Джемесюк.
 
-тромбон
-
-IHSMA16 декабря 2026
+IHSMA16 декабря 2026туба
 
 ### [Айова: два этюда Блажевича для тубы на отборе в оркестр All-State](https://ihsma.org/wp-content/uploads/2026/07/2026-All-State-Wind-and-Percussion-Etudes.pdf)
 
 США, Айова. Ассоциация школьной музыки штата (IHSMA) включила в программу отбора в оркестр All-State 2026 года для тубы этюды № 14 и № 30 из первого тома «70 этюдов» Блажевича в издании Robert King. Тромбонистам в том же списке задан Воксман.
 
-туба
-
-Social Sciences Research Journal22 августа 2023
+Social Sciences Research Journal22 августа 2023туба
 
 ### [Насколько трудны «70 этюдов» Блажевича для тубы? Исследование первого тома](https://socialsciencesresearchjournal.com/index.php/ssrj/article/view/154)
 
 Из 42 этюдов первого тома только № 4 попал на вторую ступень пятибалльной шкалы Международной ассоциации тубистов и исполнителей на эуфониуме (ITEA). Большинство этюдов отнесли к третьей и четвёртой ступеням. При оценке учитывали диапазон, подвижность, ритм, темп и особенности письма. Для проверки три эксперта независимо оценили десять случайно выбранных этюдов.
 
-туба
-
-Из архива Блажевича15 декабря 2026
+Из архива Блажевича15 декабря 2026тромбон
 
 ### [Каких нот ждал Рошю? Письмо из Бостона](https://blazhevich.tech/us-schools.html#rochut-1927)
 
 Рошю хотел заказать сочинения Блажевича и отправить часть нот в Париж. А что он сам посылал в Москву в подарок? Об этом Яков Райхман писал Блажевичу 10 ноября 1927 года.
 
-тромбон
-
-Из архива Блажевича15 декабря 2026
+Из архива Блажевича15 декабря 2026тромбон
 
 ### [Почему Девятый концерт не вышел в Америке?](https://www.jayfriedman.net/blazhevich-destiny-of-works-in-the-west/)
 
 В 1926 году Яков Райхман привёз ноты в Бостон. Андрей Харламов предполагает, что Райхман считал учебные сборники более востребованными, чем трудные концерты. Точная причина, по которой он не издал Девятый, неизвестна.
 
-тромбон
-
-По материалам ITA15 декабря 2026
+По материалам ITA15 декабря 2026тромбон
 
 ### [Второй концерт Блажевича в финале конкурса имени Гилберто Гальярди](https://trombone.net/competition/gilberto-gagliardi-tenor-trombone-competition/)
 
 В 2027 году финалисты исполнят Второй концерт Блажевича. Для отборочного тура тромбонистам нужно записать «Романс» Дэвида Убера с живым фортепианным сопровождением.
 
-тромбон
-
-Last Row Music14 декабря 2026
+Last Row Music14 декабря 2026трубатуба
 
 ### [Ombra: труба, туба и фортепиано](https://www.lastrowmusic.com/ombra-by-brookwood-trio/)
 
 На диске Brookwood Trio послушайте Сонату Артура Фракенпола. В трёх частях — Fast, Slowly и Lively — можно проследить, как меняются роли трубы и тубы.
 
-трубатуба
-
-Last Row Music13 декабря 2026
+Last Row Music13 декабря 2026тромбон
 
 ### [Даг Биверс и его секстет: Another Sunrise](https://www.lastrowmusic.com/another-sunrise-by-doug-beavers/)
 
 Вместе с тромбоном Биверса в ансамбле звучит тенор-саксофон Майкла Зилбера. Открывает альбом заглавная пьеса, а завершает «Колыбельная для бессонной ночи».
 
-тромбон
-
-Из архива Блажевича13 декабря 2026
+Из архива Блажевича13 декабря 2026тромбон
 
 ### [Какие ноты Яков Райхман увёз в Бостон?](https://blazhevich.tech/us-schools.html#usa)
 
 В 1926 году Райхман взял с собой «Школу» Блажевича, 26 секвенций, концертные дуэты, школу легато и Девятый концерт. В Бостоне он занимался со студентами по «Школе», а потом попросил Блажевича прислать новые материалы.
 
-тромбон
-
-Из архива Блажевича13 декабря 2026
+Из архива Блажевича13 декабря 2026тромбон
 
 ### [Дуэты № 2, 8 и 38: вслушайтесь во второй голос](https://blazhevich.tech/listen.html#listen)
 
 Келтон Кох и Адам Ханна записали три дуэта Блажевича. Выберите один и проследите за вторым тромбоном: где он поддерживает мелодию, а где отвечает первому?
 
-тромбон
-
-Из архива Блажевича13 декабря 2026
+Из архива Блажевича13 декабря 2026туба
 
 ### [Как различить два тома «70 этюдов для тубы»](https://blazhevich.tech/works.html#shelf-tuba-studies-1)
 
 В перепечатке Robert King Music у обоих томов по 52 страницы. Смотрите на букву в конце издательского номера: 2002A — первый том, 2002B — второй. На полке они стоят рядом.
 
-туба
-
-Slipped Disc6 декабря 2026
+Slipped Disc6 декабря 2026валторнапамять
 
 ### [Скончался первый валторнист Большого театра Василий Тарасов, ему было 76](https://slippedisc.com/2026/12/bolshoi-principal-horn-dies-76/?utm_source=rss&utm_medium=rss&utm_campaign=bolshoi-principal-horn-dies-76)
 
@@ -454,9 +406,7 @@ Slipped Disc6 декабря 2026
 
 Перевод с английского — blazhevich.tech · оригинал: [Slipped Disc](https://slippedisc.com/2026/12/bolshoi-principal-horn-dies-76/?utm_source=rss&utm_medium=rss&utm_campaign=bolshoi-principal-horn-dies-76)
 
-валторнапамять
-
-UK Jazz News4 декабря 2026
+UK Jazz News4 декабря 2026тубафестиваль
 
 ### [Харбен Кей — „Space for Dreaming“ на зимнем фестивале Soundhouse](https://ukjazznews.com/harben-kay-space-for-dreaming-at-soundhouse-winter-festival/)
 
@@ -478,9 +428,7 @@ UK Jazz News4 декабря 2026
 
 Перевод с английского — blazhevich.tech · оригинал: [UK Jazz News](https://ukjazznews.com/harben-kay-space-for-dreaming-at-soundhouse-winter-festival/)
 
-тубафестиваль
-
-UK Jazz News4 декабря 2026
+UK Jazz News4 декабря 2026трубаальбом
 
 ### [Интервью с трубачом Питом Джаджем](https://ukjazznews.com/interview-with-pete-judge/)
 
@@ -502,8 +450,6 @@ Eyebrow — «кинематографичный эмбиент-джаз-мин�
 
 Перевод с английского — blazhevich.tech · оригинал: [UK Jazz News](https://ukjazznews.com/interview-with-pete-judge/)
 
-трубаальбом
-
 Last Row Music25 ноября 2026
 
 ### [„Transcend“ Дэйва Дугласа](https://www.lastrowmusic.com/transcend-by-dave-douglas/)
@@ -518,7 +464,7 @@ Last Row Music25 ноября 2026
 
 Перевод с английского — blazhevich.tech · оригинал: [Last Row Music](https://www.lastrowmusic.com/transcend-by-dave-douglas/)
 
-HornMatters26 ноября 2026
+HornMatters26 ноября 2026валторна
 
 ### [Две одновентильные валторны с поршневыми вентилями](https://www.hornmatters.com/2026/11/two-piston-valve-singles/)
 
@@ -540,9 +486,7 @@ King. А вот King играть веселее — потому что игр�
 
 Перевод с английского — blazhevich.tech · оригинал: [HornMatters](https://www.hornmatters.com/2026/11/two-piston-valve-singles/)
 
-валторна
-
-Last Row Music24 ноября 2026
+Last Row Music24 ноября 2026брасс-бэнд
 
 ### [Обри Форд присоединился к кафедре медных духовых Университета Райса](https://www.lastrowmusic.com/aubrey-foard-joins-rice-university-brass-faculty/)
 
@@ -570,9 +514,7 @@ Last Row Music24 ноября 2026
 
 Перевод с английского — blazhevich.tech · оригинал: [Last Row Music](https://www.lastrowmusic.com/aubrey-foard-joins-rice-university-brass-faculty/)
 
-брасс-бэнд
-
-UK Jazz News18 ноября 2026
+UK Jazz News18 ноября 2026брасс-бэндальбом
 
 ### [Ноэл Лэнгли — „Syzygy“](https://ukjazznews.com/noel-langley-syzygy/)
 
@@ -592,8 +534,6 @@ UK Jazz News18 ноября 2026
 
 Перевод с английского — blazhevich.tech · оригинал: [UK Jazz News](https://ukjazznews.com/noel-langley-syzygy/)
 
-брасс-бэндальбом
-
-[Выпуски по датам](https://blazhevich.tech/news/#archive)[RSS](https://blazhevich.tech/feed.xml)
+[Все выпуски по датам](https://blazhevich.tech/news/#archive)[RSS](https://blazhevich.tech/feed.xml)
 
 [tbn@blazhevich.blazhevich.tech](mailto:tbn@blazhevich.blazhevich.tech)

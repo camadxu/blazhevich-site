@@ -10,7 +10,7 @@ Teachers, orchestras, conservatories
 
 This is not a single technique, and it is not a contest between cities. It is a network of teachers, orchestras, and conservatories. Singing, breathing, ensemble playing, and repertoire work show up in different traditions, and the boundaries between them are porous: Remington in Rochester held up the phrasing of Gardell Simons of Philadelphia as a model, and Alessi studied with Dodson at Curtis before he took charge of the trombones of the New York Philharmonic.
 
-[The music Rochut was waiting for: a letter from Boston](https://blazhevich.tech/en/us-schools.html#rochut-1927) [All articles and workshops](https://blazhevich.tech/en/schools.html#studies)
+[The music Rochut was waiting for: a letter from Boston](https://blazhevich.tech/en/almanac/rochut-1927.html) [Full almanac](https://blazhevich.tech/en/almanac.html)
 
 Divisions
 
@@ -104,27 +104,17 @@ Koussevitzky. The Library of Congress holds four of his letters to Koussevitzky 
 
 The bridge for Blazhevich. In 1948 Raichman published Blazhevich’s school in clefs under the title Clef Studies for Trombone. His archive, given by the family to Boston University, partly perished in a water leak, according to Kharlamov.[[3]](https://blazhevich.tech/en/about.html#s3)[[4]](https://blazhevich.tech/en/about.html#s4)
 
-[Jacob Raichman, portrait in a round frame](https://blazhevich.tech/assets/raichman-portrait.webp?v=2d9c09fb)Jacob Raichman — “now principal trombonist of the Boston Symphony Orchestra”, a photograph from Douglas Yeo’s article on the orchestra’s low brass (ITA Journal, autumn 1986). Photo from an open source: yeodoug.com.
+[Jacob Raichman, portrait in a round frame](https://blazhevich.tech/assets/raichman-portrait.webp?v=67187021)Jacob Raichman — “now principal trombonist of the Boston Symphony Orchestra”, a photograph from Douglas Yeo’s article on the orchestra’s low brass (ITA Journal, autumn 1986). Photo from an open source: yeodoug.com.
 
-[The Boston Symphony Orchestra trombone section, 1928](https://blazhevich.tech/assets/bso-trombones-1928.webp?v=2d9c09fb)The Boston Symphony Orchestra trombone section, 1928. Pictured: Jacob Raichman, Lucien Hansotte, Leroy Kenfield. Scan: ITA Journal, autumn 1986, via yeodoug.com.
+[The Boston Symphony Orchestra trombone section, 1928](https://blazhevich.tech/assets/bso-trombones-1928.webp?v=67187021)The Boston Symphony Orchestra trombone section, 1928. Pictured: Jacob Raichman, Lucien Hansotte, Leroy Kenfield. Scan: ITA Journal, autumn 1986, via yeodoug.com.
 
-[Donald Hunsberger in the 1950s, US Marine Band](https://blazhevich.tech/assets/hunsberger-usmc.webp?v=2d9c09fb)Donald Hunsberger (1929–2023) — trombonist of “The President’s Own” and long-time director of the Eastman School’s wind ensemble; he edited the Clef Studies for MCA Music in 1965. A 1950s photograph, Wikimedia Commons.
+[Donald Hunsberger in the 1950s, US Marine Band](https://blazhevich.tech/assets/hunsberger-usmc.webp?v=67187021)Donald Hunsberger (1929–2023) — trombonist of “The President’s Own” and long-time director of the Eastman School’s wind ensemble; he edited the Clef Studies for MCA Music in 1965. A 1950s photograph, Wikimedia Commons.
 
-[Brad Edwards with a trombone](https://blazhevich.tech/assets/edwards-trombone.webp?v=2d9c09fb)Brad Edwards — now professor at Arizona State University; author of “Introductory Studies in Tenor & Alto Clef” (2002), subtitled “Before Blazhevich”, leading up to the Clef Studies. Photo from an open source: asubones.org.
+[Brad Edwards with a trombone](https://blazhevich.tech/assets/edwards-trombone.webp?v=67187021)Brad Edwards — now professor at Arizona State University; author of “Introductory Studies in Tenor & Alto Clef” (2002), subtitled “Before Blazhevich”, leading up to the Clef Studies. Photo from an open source: asubones.org.
 
-## The music Rochut was waiting for: a letter from Boston
+## [Which scores did Rochut want?](https://blazhevich.tech/en/almanac/rochut-1927.html)
 
-[Read in Russian](https://blazhevich.tech/us-schools.html#rochut-1927)
-
-On 10 November 1927, Jacob Raichman wrote to Vladislav Blazhevich about his Boston Symphony Orchestra colleague Joannès Rochut. Rochut already knew Blazhevich’s études. When Raichman showed him more of the composer’s music, Rochut wanted to order copies for himself. He also planned to send some of the music to a friend who taught trombone at the Paris Conservatory.
-
-Raichman asked Blazhevich to help place the order and tell him where to send the money. He also mentioned a gift travelling the other way: Rochut was sending Blazhevich his own arrangements of Bach for two trombones.
-
-“Rochut is waiting for the music that he asked for with great impatience. I hope that you will not delay.”
-
-Translated from Russian by Andrey Kharlamov, as quoted by Douglas Yeo. ITA Journal, 2025. [Page 80, note 192 (PDF)](https://www.yeodoug.com/Yeo_ITAJ_January_2025_Joannes_Rochut.pdf#page=51)
-
-[All articles and workshops](https://blazhevich.tech/en/schools.html#studies)
+In November 1927, Jacob Raichman wrote to Blazhevich from Boston with a colleague’s request and an offer in return.
 
 ## Eastman: Emory Remington and the Trombone Choir
 
