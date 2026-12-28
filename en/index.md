@@ -178,9 +178,33 @@ The Moscow and St. Petersburg schools developed side by side, and Jacob Raichman
 
 ## News and articles
 
-[Latest issue: December 21, 2026](https://blazhevich.tech/en/news/2026-12-21.html)
+[Latest issue: December 28, 2026](https://blazhevich.tech/en/news/2026-12-28.html)
 
-Items: 32
+Items: 36
+
+Blazhevich AlmanacDecember 28, 2026trombonetuba
+
+### [Finding the pulse in Blazhevich’s syncopations](https://blazhevich.tech/en/almanac/world-practice.html)
+
+In Study No. 86 in Fink’s edition, the melody often stresses the third or sixth eighth note. How can a player keep feeling beats one and four? The Almanac offers a practice exercise and six recordings to compare.
+
+Last Row MusicDecember 21, 2026trombonealbum
+
+### [Songs for Last Trombone by Josh Cirtina](https://www.lastrowmusic.com/songs-for-last-trombone-by-josh-cirtina/)
+
+Josh Cirtina pairs songs by Barbara Strozzi, Amy Beach and Emily Hall with Telemann’s F minor Sonata. Daniel Schnyder’s Kislev opens the album and his bass trombone concerto subZERO closes it.
+
+Last Row MusicDecember 26, 2026trumpetalbum
+
+### [Music Is Invisible (Pentimento Volume Three) by Jon Hassell](https://www.lastrowmusic.com/music-is-invisible-pentimento-volume-three-by-jon-hassell/)
+
+Jon Hassell plays trumpet and keyboards alongside Rick Cox and John Von Seggern. Electric Forest, the last of four tracks, runs for over sixteen minutes.
+
+Last Row MusicDecember 20, 2026trombonealbum
+
+### [Fritze Continental Concerto for Bass Trombone by Charles Vernon](https://www.lastrowmusic.com/fritze-continental-concerto-for-bass-trombone-by-charles-vernon/)
+
+Charles Vernon performs Fritze’s Continental Concerto with the Middle Tennessee State University Wind Ensemble. Two fast movements frame an Andante cantabile. The programme also includes The Four Seasons in the Basque Country.
 
 NordicTrombone · TromboneChatMay 16, 2026trombone
 
@@ -290,7 +314,7 @@ From the Blazhevich archiveDecember 15, 2026trombone
 
 Rochut wanted to commission works from Blazhevich and send part of the scores to Paris. And what did he himself send to Moscow as a gift? Yakov Raichman wrote about it to Blazhevich on 10 November 1927.
 
-From the Blazhevich archiveDecember 15, 2026trombone
+Andrey Kharlamov · Jay FriedmanDecember 15, 2026trombone
 
 ### [Why the Ninth Concerto never came out in America](https://www.jayfriedman.net/blazhevich-destiny-of-works-in-the-west/)
 
@@ -300,7 +324,7 @@ From ITA materialsDecember 15, 2026trombone
 
 ### [Blazhevich’s Second Concerto in the final of the Gilberto Gagliardi Competition](https://trombone.net/competition/gilberto-gagliardi-tenor-trombone-competition/)
 
-In 2027 the finalists will play Blazhevich’s Second Concerto. For the preliminary round trombonists must record David Uber’s ‘Romance’ with live piano accompaniment.
+Finalists will perform Blazhevich’s Second Concerto in 2027. David Uber’s Romance is the preliminary round piece.
 
 Last Row MusicDecember 14, 2026trumpettuba
 
