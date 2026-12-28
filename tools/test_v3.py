@@ -68,6 +68,20 @@ for pre,other in (('', '../en/'), ('en/', '../../')):
 _ix=(ROOT/'site'/'index.html').read_text();_ie=(ROOT/'site'/'en'/'index.html').read_text()
 assert 'class="facts"' in _ix and 'id="ch-army"' in _ix and 'class="block bio-band"' in _ix
 assert 'class="facts"' in _ie and 'State Wind Orchestra of the USSR' in _ie
+# Короткие пути чтения: язык ссылки и её назначение проверяем вместе.
+for pre,home in [('',_ix),('en/',_ie)]:
+ root=ROOT/'site'/pre
+ assert ('href="#news"' in home.split('class="lede-links">')[1].split('</div>')[0])==('id="news"' in home)
+ assert 'class="bio-start" href="#ch-childhood"' in home
+ periods=re.findall(r'href="#(ch-[\w-]+)"',home.split('class="ll-v">')[1].split('</ol>')[0])
+ assert len(periods)==7 and all(home.count(f'id="{anchor}"')==1 for anchor in periods),pre
+ about=(root/'about.html').read_text()
+ assert 'href="#cover-credit"' in about and 'id="cover-credit"' in about and 'class="section-head poster"' not in about
+ for dossier in ('moscow','leningrad','us-schools','memoirs'):
+  text=(root/(dossier+'.html')).read_text()
+  assert text.count('id="contents"')==1 and text.count('href="#contents"')>=3,pre+dossier
+  if dossier=='memoirs':
+   assert all('href="#contents"' in group.split('</section>')[0] for group in text.split('class="memoir-group"')[1:])
 # каталог живёт на «Трудах»: карточки без панели поиска и фильтров (убрана по просьбе владельца 13.11.2026)
 # число карточек не зашито: каталог строится из данных; карточка без названия или подписи — брак
 cards={}
@@ -78,6 +92,12 @@ for page in ['works.html','en/works.html']:
  assert p.cards and all(c['textContent'].strip() for c in p.cards),page+': пустая карточка'
  assert 'data-catalog-filter' not in s and 'id="search"' not in s and 'id="count"' not in s
  assert 'id="concertos"' in s
+ nav=s.split('<div class="scores">')[1].split('</nav>')[0]
+ assert 'href="#catalog"' in nav and 'href="#solo"' in nav,page
+ assert ('Concerto scores' if page.startswith('en/') else 'Концерты: ноты') in nav,page
+ assert ('Guide to 13 concertos' if page.startswith('en/') else 'Обзор 13 концертов') in s.replace('\xa0',' '),page
+ catalogue=s.split('id="catalog">')[1].split('class="shelf-entry"')[0]
+ assert 'class="card-file"' in catalogue and 'href="https://' in catalogue,page
  cards[page]=len(p.cards)
  results.append({'page':page,'catalog_cards':len(p.cards),'filters':'removed'})
 assert cards['works.html']==cards['en/works.html'],'RU и EN каталог расходятся по числу карточек'
