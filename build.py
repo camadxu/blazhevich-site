@@ -729,7 +729,11 @@ def load_news():
             # Оригинал остаётся в data/news. Для карточки, метаданных и RSS выбираем один заголовок.
             title = i.get('title_ru') or (i.get('title') if i.get('lang', 'ru') == 'ru' else '')
             if title and title.strip() and _weburl(i.get('url')) and i.get('published'):
-                items.append(dict(i, title=title.strip()))
+                if i.get('lang', 'ru') != 'ru' and not i.get('media'):
+                    body = i.get('body_ru')
+                    if not isinstance(body, list) or not any(re.search('[А-Яа-яЁё]', p) for p in body):
+                        raise ValueError(f'{f.name}: нет русского текста статьи «{title}»')
+                items.append(dict(i, title=title.strip(), release=f.stem))
         items.sort(key=lambda i: i['published'], reverse=True)          # свежие выше…
         items.sort(key=lambda i: float(i.get('score', 0)), reverse=True)   # …но главный порядок — по оценке (сортировка устойчивая)
         if items:
@@ -754,6 +758,9 @@ def load_news_en(issues):
             out.append({'release': s['release'], 'items': items})
     return out
 
+def news_path(i):
+    return f'news/{i["release"]}.html#news-{i["id"]}'
+
 def news_card(i, lang='ru', *, compact=False):
     ru = lang == 'ru'
     instr, kind = (NEWS_INSTR, NEWS_KIND) if ru else (NEWS_INSTR_EN, NEWS_KIND_EN)
@@ -765,24 +772,36 @@ def news_card(i, lang='ru', *, compact=False):
     # Решение владельца 15.12.2026: иностранные статьи переводятся полностью — перевод живёт в
     # body_ru (список абзацев) и показывается в карточке с указанием источника оригинала.
     body_ru = i.get('body_ru') or []
+    title = _esc(i['title'])
+    original = ''
+    if ru and urlsplit(i['url']).hostname != 'blazhevich.tech':
+        original = f'<a href="{_esc(i["url"])}" rel="noopener">Оригинал</a>'
+        if i.get('media'):
+            title = f'<a href="{_esc(i["url"])}" rel="noopener">{title}</a>'
+        elif compact and body_ru:
+            title = f'<a href="{_esc(news_path(i))}">{title}</a>'
+    else:
+        title = f'<a href="{_esc(i["url"])}" rel="noopener">{title}</a>'
     if ru and body_ru:
         from_lang = {'en': 'с английского', 'de': 'с немецкого', 'fr': 'с французского',
                      'nl': 'с нидерландского'}.get(ilang) or f'с языка оригинала ({_esc(ilang)})'
         paras = ''.join(f'<p>{_esc(p)}</p>' for p in body_ru)
-        orig = f'<a href="{_esc(i["url"])}" rel="noopener">{_esc(i.get("source") or i["title"])}</a>'
-        body_html = (f'<div class="news-body" lang="ru">{paras}'
-                     f'<p class="news-trans">Перевод {from_lang} — blazhevich.tech · оригинал: {orig}</p></div>')
-        if compact or i.get('summary'):
-            body_html = f'<details class="news-text"><summary>Читать перевод</summary>{body_html}</details>'
+        body_html = f'<div class="news-body" lang="ru">{paras}</div>'
+        credit = i.get('credit_ru') or f'Перевод {from_lang} — blazhevich.tech'
+        if compact:
+            label = 'Читать разбор' if i.get('credit_ru') else 'Читать перевод'
+            body_html = f'<details class="news-text"><summary>{label}</summary>{body_html}</details>'
+        original = f'{_esc(credit)} · {original}'
     else:
         body_html = ''
     tags_html = ''.join(f'<span>{t}</span>' for t in tags)
     meta_tags = f'<span class="news-tags">{tags_html}</span>' if compact and tags else ''
-    return (f'<li class="news-item" data-agent-instruments="{_esc(" ".join(i.get("instruments", [])))}">'
+    return (f'<li class="news-item" id="news-{_esc(i["id"])}" data-agent-instruments="{_esc(" ".join(i.get("instruments", [])))}">'
             f'<p class="news-meta"><span class="news-source">{_esc(i.get("source", ""))}</span><time datetime="{_esc(i["published"])}">{date(i["published"])}</time>{meta_tags}</p>'
-            f'<h3><a href="{_esc(i["url"])}" rel="noopener">{_esc(i["title"])}</a></h3>'
+            f'<h3>{title}</h3>'
             + (f'<p class="news-sum">{_esc(i["summary"])}</p>' if i.get('summary') else '')
             + body_html
+            + (f'<p class="news-trans">{original}</p>' if original else '')
             + (f'<p class="news-tags">{tags_html}</p>' if tags and not compact else '')
             + (f'<p class="news-more">Об этом же: {more}</p>' if more else '') + '</li>')
 
@@ -852,7 +871,7 @@ def news_feed(issues):
     rfc = lambda iso: format_datetime(datetime.datetime.fromisoformat(iso + 'T00:00:00+00:00'))
     rows = [(i, s['release']) for s in issues for i in s['items']][:NEWS_FEED]
     items = ''.join(
-        f'  <item><title>{escape(i["title"])}</title><link>{escape(i["url"])}</link><guid isPermaLink="false">{escape(i.get("id") or i["url"])}</guid>'
+        f'  <item><title>{escape(i["title"])}</title><link>{escape(base + "/" + news_path(i) if i.get("body_ru") and not i.get("media") else i["url"])}</link><guid isPermaLink="false">{escape(i.get("id") or i["url"])}</guid>'
         f'<pubDate>{rfc(i["published"])}</pubDate><source url="{escape(base)}/news/{rel}.html">{escape(i.get("source", ""))}</source>'
         + (f'<description>{escape(i.get("summary") or " ".join(i.get("body_ru") or []))}</description>'
            if (i.get('summary') or i.get('body_ru')) else '') + '</item>\n' for i, rel in rows)

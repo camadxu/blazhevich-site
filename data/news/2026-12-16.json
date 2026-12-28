@@ -31,6 +31,7 @@
     }
    ],
    "id": "2026-12-16-01",
+   "media": true,
    "title_en": "How to prepare Blazhevich’s Etude No. 23: the second tuba piece at the TMEA 2027 audition",
    "summary_en": "At 0:23 Cutts shows how to divide the 6/4 bar into two groups of three beats. At 1:03 — which notes to slur and which to start with a separate attack."
   },
@@ -51,7 +52,8 @@
    "cluster": [],
    "id": "2026-12-16-02",
    "title_en": "Blazhevich. Duet No. 1, first movement",
-   "summary_en": "Christian Lindberg and Joseph Alessi play the first movement of the duet. The recording lasts barely a minute and a half. Try following each part on its own."
+   "summary_en": "Christian Lindberg and Joseph Alessi play the first movement of the duet. The recording lasts barely a minute and a half. Try following each part on its own.",
+   "media": true
   },
   {
    "title": "Blazhevich Trombone Concerto No.2",
@@ -70,7 +72,8 @@
    "cluster": [],
    "id": "2026-12-16-03",
    "title_en": "Blazhevich. Concerto No. 2 for trombone",
-   "summary_en": "A recording from Hao Guo’s video archive. Duration — 7 minutes 22 seconds."
+   "summary_en": "A recording from Hao Guo’s video archive. Duration — 7 minutes 22 seconds.",
+   "media": true
   },
   {
    "title": "Trombone Play Along Duet - Blazhevich Concert Duet No. 4",
@@ -90,6 +93,7 @@
    "score": 6,
    "cluster": [],
    "id": "2026-12-16-04",
+   "media": true,
    "title_en": "Play along: Blazhevich’s Concert Duet No. 4 for two trombones",
    "summary_en": "A link to the score in the IMSLP library is in the video description."
   },
@@ -110,7 +114,8 @@
    "kinds": [],
    "score": 5.5,
    "cluster": [],
-   "id": "2026-12-16-05"
+   "id": "2026-12-16-05",
+   "media": true
   },
   {
    "title": "Vladislav Blazhevich: Trombone Duet No 19 - Single",
@@ -131,7 +136,8 @@
    ],
    "score": 5.0,
    "cluster": [],
-   "id": "2026-12-16-06"
+   "id": "2026-12-16-06",
+   "media": true
   },
   {
    "title": "V Московский открытый конкурс исполнителей на медных духовых инструментах имени Т. А. Докшицера",
@@ -173,7 +179,8 @@
    ],
    "score": 4.0,
    "cluster": [],
-   "id": "2026-12-16-08"
+   "id": "2026-12-16-08",
+   "media": true
   },
   {
    "title": "Концерт № 7 в исполнении Антона Маслобоева: запись к 130-летию Блажевича",
@@ -201,7 +208,7 @@
    "source_en": "IHSMA",
    "lang": "en",
    "published": "2026-12-16",
-   "summary": "США, Айова. Ассоциация школьной музыки штата (IHSMA) включила в программу отбора в оркестр All-State 2026 года для тубы этюды № 14 и № 30 из первого тома «70 этюдов» Блажевича в издании Robert King. Тромбонистам в том же списке задан Воксман.",
+   "summary": "Тубистам задали этюды № 14 и 30 из первого тома Блажевича. В условиях есть и требование к инструменту: куда должен быть направлен раструб?",
    "title_en": "Iowa: two Blazhevich etudes for tuba at the All-State audition",
    "summary_en": "Iowa, USA. For the 2026 All-State auditions the state’s school music association (IHSMA) sets etudes Nos. 14 and 30 from volume one of Blazhevich’s 70 Studies for tuba, in the Robert King edition. Trombonists on the same list are set Voxman.",
    "instruments": [
@@ -210,17 +217,22 @@
    "kinds": [],
    "score": 3,
    "cluster": [],
-   "id": "2026-12-16-10"
+   "id": "2026-12-16-10",
+   "body_ru": [
+    "Из программы прослушиваний для исполнителей на духовых инструментах в оркестр штата Айова на 2026 год. Раздел «Туба».",
+    "Владислав Блажевич. «70 этюдов для тубы си-бемоль», том первый, издание Роберта Кинга: № 14 на странице 13 и № 30 на странице 29.",
+    "Прошедшим отбор тубистам для участия в оркестре понадобится туба с раструбом вверх. Если своей нет, её следует одолжить. Туба с раструбом вперёд и сузафон не подходят."
+   ]
   },
   {
    "title": "Examination of the Difficulty Levels of Vladislav Blazhevich's 70 Studies for Bb Flat Tuba Vol.I Method",
-   "title_ru": "Насколько трудны «70 этюдов» Блажевича для тубы? Исследование первого тома",
+   "title_ru": "Что труднее в этюдах № 17 и 19 для тубы? Разбор по данным Фатиха Акмана",
    "url": "https://socialsciencesresearchjournal.com/index.php/ssrj/article/view/154",
-   "source": "Social Sciences Research Journal",
+   "source": "Фатих Акман · Social Sciences Research Journal",
    "source_en": "Social Sciences Research Journal",
    "lang": "en",
    "published": "2023-08-22",
-   "summary": "Из 42 этюдов первого тома только № 4 попал на вторую ступень пятибалльной шкалы Международной ассоциации тубистов и исполнителей на эуфониуме (ITEA). Большинство этюдов отнесли к третьей и четвёртой ступеням. При оценке учитывали диапазон, подвижность, ритм, темп и особенности письма. Для проверки три эксперта независимо оценили десять случайно выбранных этюдов.",
+   "summary": "У двух этюдов одинаковая оценка трудности — 77 баллов. Но если у тубиста не получается семнадцатый, стоит ли отложить и девятнадцатый?",
    "title_en": "How difficult are Blazhevich’s tuba studies? A closer look at Volume I",
    "summary_en": "Of the 42 studies in Volume I, only No. 4 was rated at level two on the International Tuba Euphonium Association’s five-level scale. Most fell at levels three and four. The assessment covered range, dexterity, rhythm, tempo and compositional techniques. Three experts independently rated ten randomly selected studies to check consistency.",
    "instruments": [
@@ -229,7 +241,16 @@
    "kinds": [],
    "score": 3,
    "cluster": [],
-   "id": "2026-12-16-11"
+   "id": "2026-12-16-11",
+   "body_ru": [
+    "Откроем таблицу на странице 999. У этюдов № 17 и 19 по 25 баллов за диапазон. В остальных столбцах оценки расходятся. За техническую подвижность у семнадцатого — 30 баллов из 30 возможных, у девятнадцатого — 26. Зато в графе «Ритм и темп» соотношение обратное: 14 и 16. Ещё два балла разницы дают особенности письма: 8 и 10.",
+    "Если трудность именно в подвижности, попробуйте девятнадцатый. Но прежде чем играть, пройдите его ритм голосом под ровный счёт. Так можно услышать, где сбивается пульс, ещё до того, как придётся одновременно следить за дыханием и аппликатурой.",
+    "Другой пример — № 24 и 25. Здесь за соседними номерами скрывается резкая смена задачи. Оценка диапазона падает с 28 баллов до 21, а подвижности — поднимается с 16 до 26. Поэтому, выбирая этюд для занятия, полезнее смотреть на отдельные столбцы, чем на итоговую сумму.",
+    "Фатих Акман оценил по шкале Международной ассоциации тубистов и исполнителей на эуфониуме все 42 этюда первого тома. Второй том он не исследовал.",
+    "Чтобы проверить, насколько результат зависит от того, кто выставляет баллы, десять этюдов выбрали наугад. Три эксперта независимо оценили их повторно. Согласованность оценок проверили с помощью коэффициента каппа Флейса. Она оказалась статистически значимой.",
+    "Основная часть сборника пришлась на третью и четвёртую ступени. На вторую попал только этюд № 4."
+   ],
+   "credit_ru": "Редакционный разбор по данным исследования, с. 995–1014"
   },
   {
    "title": "Концертный марш \"Сталинский маршрут\" (Владислав Блажевич)",
@@ -272,7 +293,8 @@
    "kinds": [],
    "score": 4.8,
    "cluster": [],
-   "id": "2026-12-16-13"
+   "id": "2026-12-16-13",
+   "media": true
   }
  ]
 }

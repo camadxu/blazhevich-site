@@ -1,4 +1,5 @@
 from pathlib import Path
+from html import escape
 from html.parser import HTMLParser
 import re,json,subprocess,hashlib,os,sys
 ROOT=Path(__file__).resolve().parents[1]
@@ -193,14 +194,37 @@ for p in (ROOT/'data'/'news').glob('20??-??-??.json'):
 # На каждой главной доступны все заметки своей версии, в порядке выпусков, а не только свежий номер.
 def news_links(page):
  panel=page.split('id="news"',1)[1].split('</section>',1)[0]
- return re.findall(r'<h3[^>]*><a href="([^"]+)"',panel)
+ return re.findall(r'<li class="news-item"[^>]* id="([^"]+)"',panel)
 for prefix,issues in [('',_news),('en/',_news_en)]:
  if not issues: continue
  root=ROOT/'site'/prefix
  home=(root/'index.html').read_text(encoding='utf-8')
  links=[]
  for issue in sorted(issues,reverse=True):
-  links.extend(news_links((root/'news'/(issue.stem+'.html')).read_text(encoding='utf-8')))
+  page=(root/'news'/(issue.stem+'.html')).read_text(encoding='utf-8')
+  links.extend(news_links(page))
+  for x in json.loads(issue.read_text(encoding='utf-8'))['items']:
+   if prefix and not (x.get('title_en') and x.get('summary_en')): continue
+   key='news-'+x['id']
+   for html in (home,page):
+    assert f'id="{key}"' in html,key
+    card=html.split(f'id="{key}"',1)[1].split('</li>',1)[0]
+    title_links=re.findall(r'<h3[^>]*><a href="([^"]+)"',card)
+    if prefix or x['url'].startswith('https://blazhevich.tech/'):
+     target=x.get('url_en',x['url']) if prefix else x['url']
+     assert title_links==[escape(target)],key
+     continue
+    assert f'href="{escape(x["url"])}" rel="noopener">Оригинал' in card,key
+    if x.get('media'):
+     assert title_links==[escape(x['url'])] and x.get('summary'),key
+     continue
+    assert not any(link.startswith('http') for link in title_links),key
+    if x.get('body_ru'):
+     assert 'class="news-body" lang="ru"' in card,key
+     if html is home: assert f'href="news/{issue.stem}.html#{key}"' in card,key
+     else: assert '<details' not in card,key
+    elif x.get('lang')!='ru':
+     raise AssertionError(key+': нет перевода статьи')
  assert links and news_links(home)==links and 'data-agent-limit' not in home, prefix+'index.html: на главной нужна вся лента'
  assert home.index('id="news-stream"')<home.index('class="home-nav"'),prefix
  assert f'href="news/{max(issues).stem}.html"' in home and 'href="news/#archive"' in home,prefix

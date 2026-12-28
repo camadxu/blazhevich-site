@@ -357,7 +357,7 @@ for page in sorted(SITE.rglob('*.html')):
         errors.append(f'{page.relative_to(SITE)}: второй или непереведённый заголовок в ленте')
     if en and re.search('[А-Яа-яЁё]', re.sub('<[^>]+>', '', html)):
         errors.append(f'{page.relative_to(SITE)}: русский текст в английской ленте')
-    if not en and any(not re.search('[А-Яа-яЁё]', t) for t in re.findall(r'<h3[^>]*><a [^>]*>(.*?)</a></h3>', html)):
+    if not en and any(not re.search('[А-Яа-яЁё]', re.sub('<[^>]+>', '', t)) for t in re.findall(r'<h3[^>]*>(.*?)</h3>', html)):
         errors.append(f'{page.relative_to(SITE)}: заголовок без русского перевода')
     if re.search('ежедневн', html, re.I):
         errors.append(f'{page.relative_to(SITE)}: лента названа ежедневной — выпуски собираются вручную')
