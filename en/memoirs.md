@@ -122,6 +122,8 @@ Timofey Dokshizer — how he lost his sound after a week of Shcherbinin’s hour
 
 - [Gergiev in Turkey](https://blazhevich.tech/en/memoirs/gergiev-meaning.html) — welded a combined orchestra of the Mariinsky and the Turkish Presidential orchestra, strangers to each other, in a single rehearsal: a quarter of an hour later they played the symphony like one mechanism
 
+[Back to topics](https://blazhevich.tech/en/memoirs.html#contents)
+
 ### Lips, embouchure and breathing
 
 Warm-up and recovery, placing the mouthpiece, breathing and health. Otto Langey’s school of 1890 stands beside Shcherbinin’s advice to his pupils, Jacobs’s method and the everyday habits of orchestral players.
@@ -189,6 +191,8 @@ Langey places two thirds of the mouthpiece on the upper lip and one third on the
 - [Michel Laplace](https://blazhevich.tech/en/memoirs/laplace.html) — links the traditional image of the valve cornet's sound to conical-cup mouthpieces and the description of diaphragmatic abdominal breathing to Alexandre Petit's 1895 school
 
 - [Stephen Burns](https://blazhevich.tech/en/memoirs/burns.html) — thinks of the sound as a sphere, makes the singing tone his first exercise — play it, then sing it — and advises brass players a voice lesson or two
+
+[Back to topics](https://blazhevich.tech/en/memoirs.html#contents)
 
 ### Practice: routine and exercises
 
@@ -269,6 +273,8 @@ No one could come to Shcherbinin’s class with unlearned notes: the teacher wor
 - [Round table 1993](https://blazhevich.tech/en/memoirs/roundtable.html) — tell of American colleagues who had learned the music of Raymonda before the first rehearsal, and of the western habit of working through the text in the interval
 
 - [Valery Gergiev](https://blazhevich.tech/en/memoirs/gergiev-vandenko.html) — studied at night and from six in the morning occupied a classroom with an instrument, rehearsing on his own until nine, before the official classes
+
+[Back to topics](https://blazhevich.tech/en/memoirs.html#contents)
 
 ### A powerful sound: how it was built
 
@@ -361,6 +367,8 @@ Timofey Dokshizer called a screaming fortissimo the mark of no mastery: volume m
 - [Valery Gergiev](https://blazhevich.tech/en/memoirs/gergiev-vandenko.html) — demands the right coloring of every instrument and watches the line beyond which clarity dries a work out and its soul departs
 
 - [Gergiev in Turkey](https://blazhevich.tech/en/memoirs/gergiev-meaning.html) — demands softness from the cellos, belissimo from the violins and an unbroken phrase at rehearsal, refusing to let the tempo slow
+
+[Back to topics](https://blazhevich.tech/en/memoirs.html#contents)
 
 ### Blazhevich, Shcherbinin and the Moscow school
 
@@ -490,6 +498,8 @@ Then the classes it can be compared with: Dokshizer’s students at the Gnessin 
 
 - [Round table 1993](https://blazhevich.tech/en/memoirs/roundtable.html) — count that 95 percent of orchestral faculty graduates work in orchestras and demand that the conservatory train orchestral players, not soloists
 
+[Back to topics](https://blazhevich.tech/en/memoirs.html#contents)
+
 ## Catalogue of texts
 
 68 texts, 107 files
@@ -527,6 +537,8 @@ A biographical essay on the tuba player, composer and teacher Alexey Lebedev: th
 essay · Alexey Levashkin · PDF: original
 
 Alexey Levashkin’s recollections of his teacher, the tuba player Mikhail Anichkin: a path from regimental son to the Moscow Philharmonic and Bolshoi Theatre orchestras, first lessons, strictness, and why he did not become a teacher.
+
+[Back to topics](https://blazhevich.tech/en/memoirs.html#contents)
 
 ### Trombone
 
@@ -603,6 +615,8 @@ Trombonist Alexey Lobikov, soloist of the Mariinsky Theatre and prize winner of 
 essay · Alexey Levashkin · 2023 · PDF: original
 
 Alexey Levashkin's note on a photograph of the Capella of Saint Petersburg trombone section: a concert in memory of Viktor Sumarkin with Gershwin played by his class quartet, and a memory of receiving the Canadian tubist John Griffiths at the conservatory.
+
+[Back to topics](https://blazhevich.tech/en/memoirs.html#contents)
 
 ### Tuba
 
@@ -722,6 +736,8 @@ essay · tuba.org.ru · 2025 · PDF: original
 
 An essay on how the public in Russia began to recognize the tuba on philharmonic stages: Fyodor Shagov's solo career from a world premiere in Baden-Baden to the first tuba final of the Tchaikovsky Competition and a gala with Gergiev.
 
+[Back to topics](https://blazhevich.tech/en/memoirs.html#contents)
+
 ### Horn
 
 Philip Farkas and Dale Clevenger in Chicago, the Leningrad school of the Buyanovskys, European horn players and Otto Langey’s school of 1890.
@@ -834,6 +850,8 @@ book · Otto Langey · 1890 · PDF: original
 
 An 1890 French horn tutor from New York publisher Carl Fischer: from the rudiments of music to orchestral excerpts — mouthpiece placement, corner-of-the-mouth breathing, hand-in-bell scales, and the valve question settled in favor of valves.
 
+[Back to topics](https://blazhevich.tech/en/memoirs.html#contents)
+
 ### Trumpet
 
 Timofey Dokshizer and his pupils, Maurice André, Herbert Clarke, the French school of Michel Laplace, trumpeters of St Petersburg.
@@ -898,6 +916,8 @@ interview · A talk on the Morning in Petersburg program, Channel 78 · 2026 · 
 
 Mariinsky trumpeter Timur Martynov on the Prokofiev Is Ours! festival marking the composer's 135th birthday: concentrated immersion, a time machine, and a Prokofiev that keeps opening up to an orchestral player.
 
+[Back to topics](https://blazhevich.tech/en/memoirs.html#contents)
+
 ### Orchestra and conductors
 
 The USSR State Orchestra in Alexey Levashkin’s recollections, a 1993 round table of orchestral players and two conversations with Valery Gergiev.
@@ -925,6 +945,8 @@ Conductor Valery Gergiev on student nights with the scores of Prokofiev and Shos
 article · Alyona Palazhchenko, Komsomolskaya Pravda · PDF: original
 
 A report on the Mariinsky Theatre Symphony Orchestra's tour of Turkey: a rehearsal of the combined orchestra with Turkish colleagues in Ankara, Shostakovich's Seventh Symphony and a talk about the meaning of touring work.
+
+[Back to topics](https://blazhevich.tech/en/memoirs.html#contents)
 
 The texts were collected from public sources; copyright remains with the authors, publishers and heirs. The files are hosted for the study of the school and are removed at the rights holder’s request. [Write to the site](https://blazhevich.tech/en/contact.html)
 

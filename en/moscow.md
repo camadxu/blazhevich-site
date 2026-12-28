@@ -60,6 +60,8 @@ The trombone’s ancestor is the sackbut (Burgundy, 15th century). By the 17th c
 
 In 18th-century Russia the trombone was seen as a “church, Catholic” instrument, and the low brass in orchestras was often replaced by the horn band. According to one study, even in the St. Petersburg performance of Haydn’s Creation (1801) the trombone parts were played on horns ⚠. By the publication of Kozlovsky’s Requiem (1826) the horn band had given way to a group of three trombones — from then on the trombone became a regular orchestral instrument in Russia. For a long time there were no native brass players: musicians were recruited abroad.
 
+[Back to contents](https://blazhevich.tech/en/moscow.html#contents)
+
 1859–1916Bork
 
 ## Christoph Bork: where the Moscow school begins
@@ -80,6 +82,8 @@ Khristofor Ivanovich Bork (Christoph Borck; 7 July 1832, Havelberg, Prussia — 
 
 Bork drew up a “Programme of the trombone class (slide trombone in B♭)” — a manuscript in RGALI (fond 2099, op. 1, ff. 121–125), the first systematic trombone course in Russia. At the time the principal subject had one academic hour a week, and a class had two or three pupils. His pupils included V. M. Blazhevich and V. Gushchin; Bolotin’s dictionary adds K. M. Kupinsky, V. V. Derzhanovsky, S. Diev, I. Piorkovsky, A. Sobolevsky and S. Chesnokov ⚠.
 
+[Back to contents](https://blazhevich.tech/en/moscow.html#contents)
+
 1928Questionnaire
 
 ## Blazhevich in his own words
@@ -87,6 +91,8 @@ Bork drew up a “Programme of the trombone class (slide trombone in B♭)” �
 From the questionnaire Blazhevich filled in on leaving the theatre in 1928 (personal file, copy in the Glinka Museum): born on 3 August 1881 in Smolensk province, Katyn district, on the Trigubovka estate; Roman Catholic, son of a tenant landowner; reads, writes and speaks Polish and German. In 1900 he entered Bork’s class and in 1905 graduated from the Conservatory with the title of “free artist”; principal trombone of the Bolshoi Theatre in 1906–1928. In 1909–1911 he served as a musician in the band of the Alexander Military School, and in 1917–1918 as a warden of the 9th Combined Evacuation Hospital. During the war he declined to be evacuated with the Conservatory and stayed in Moscow.
 
 Blazhevich’s collection in the Glinka Museum holds an undated “List of students in Prof. Blazhevich’s class”: first thirteen trombonists, among them V. A. Shcherbinin and B. P. Grigoriev, then the tuba players; each with attendance in per cent and the professor’s comment, signed at the bottom “Professor /Blazhevich/”.
+
+[Back to contents](https://blazhevich.tech/en/moscow.html#contents)
 
 ## German and Austrian low brass players of the 19th century
 
@@ -105,6 +111,8 @@ Blazhevich’s collection in the Glinka Museum holds an undated “List of stude
 | I. V. Lipaev | — | Long-serving Bolshoi Theatre trombonist, author of the manuscript “The Past of the Bolshoi Theatre Orchestra” (1924).
 
 From the personal files of the Moscow office of the Imperial theatres (RGALI) and A. Levashkin’s book “Pictures from the History of the Tuba in Russia”.
+
+[Back to contents](https://blazhevich.tech/en/moscow.html#contents)
 
 ## People
 
@@ -266,6 +274,8 @@ K. M. Ladilov and V. A. Shcherbinin — a joint photograph from O. A. Makarishin
 
 No photographs of V. V. Golikov, M. N. Turusin, D. M. Piguzov or E. P. Nesterenko have been found in open sources yet; the section will grow. Ladilov and Shcherbinin appear in a joint photograph. The decision to publish open photographs of the masters of the school is the site owner’s (16.11.2026), that for photographs of current orchestral players is dated 19.11.2026; the rights to the photographs are not established at the sources, attribution is given in the captions.
 
+[Back to contents](https://blazhevich.tech/en/moscow.html#contents)
+
 Biographies
 
 ## The masters of the school: in brief
@@ -291,6 +301,8 @@ These notes were compiled on 16 November 2026 from open sources. Where the sourc
 - Dmitry Mikhailovich Piguzov (1938–2022) — bass trombonist of the Svetlanov State Academic Symphony Orchestra of Russia, People’s Artist of the Russian Federation ([Decree No. 962 of 2 September 2006](http://www.kremlin.ru/acts/bank/24274)). Graduated from the Rimsky-Korsakov Leningrad State Conservatory in 1964, according to the [State College of Wind Music faculty list](https://gudi1991.ucoz.ru/index/personalnyj_sostav_pedagogicheskikh_rabotnikov/0-173) and the [archived State Academic Symphony Orchestra biography](https://web.archive.org/web/20071013105036/http://gaso.ru:80/staff/artists/Tromboni/pigusov). These sources do not name his teacher. From 1987 he taught at the military conductors’ faculty of the Moscow Conservatory.
 
 The players speak of the school themselves: memoirs and essays on Shcherbinin, his pupils and Moscow’s tuba players are in the [Memoirs and interviews](https://blazhevich.tech/en/memoirs.html#school) section.
+
+[Back to contents](https://blazhevich.tech/en/moscow.html#contents)
 
 ## Who served where
 
@@ -384,6 +396,8 @@ Two approaches to endurance. What changes when each note needs a fresh start?
 
 - I. V. Lipaev (the Bolshoi trombonist from the table above) taught trombone and tuba at the Saratov Conservatory from 1912 (HBS, Yu. Gusev). B. Manzhora (“School of Trombone Technique”, Kiev 1976) — a method that grew out of Blazhevich.
 
+[Back to contents](https://blazhevich.tech/en/moscow.html#contents)
+
 ## The school today
 
 1946–2011Skobelev
@@ -404,6 +418,8 @@ He taught at the Moscow Conservatory from 1979 — associate professor, then pro
 
 His biography joins two lines: a Leningrad Conservatory education and a Moscow department. No information about an official page of the festival named after him has been found in open sources, so the name of the festival is not given here as an established fact.
 
+[Back to contents](https://blazhevich.tech/en/moscow.html#contents)
+
 According to the Moscow Conservatory department (N. A. Tokarev’s dissertation, Rostov, 2020), the trombone class is currently taught by V. B. Batashev, A. V. Starkov and E. B. Yusupov. The Conservatory’s English page: Erkin Yusupov — Professor, Acting Department Head (Trombone); Viktor Batashyov — Professor, Honored Artist of the RSFSR.
 
 Yegor Pavlov (b. 1982, MGASO): studied with A. T. Skobelev (tuba, Moscow Conservatory), A. N. Morozov, V. B. Batashev and V. V. Sumerkin; sackbut internship in the UK — a living example of the two schools crossing.
@@ -415,6 +431,8 @@ Erkin Yusupov: in the Bolshoi Theatre orchestra from 2003, principal trombone; t
 Bolshoi Theatre (bolshoi.ru snapshot 17.01.2022): principals Erkin Yusupov, Dmitry Zheleznov (from Grigoriev’s pupils), Valery Sushchenko; in the section — Alexander Zhigankov (from Batashev’s pupils).
 
 TSO named after Tchaikovsky: Dmitry Sharov — principal of the section, Batashev’s pupil. USSR State Symphony Orchestra: Arkady Starkov — principal (2016 data).
+
+[Back to contents](https://blazhevich.tech/en/moscow.html#contents)
 
 2026Today
 
@@ -441,6 +459,8 @@ Dmitry Bulkin — in 2008–2011 soloist-principal of the trombone section of th
 State Academic Symphony Capella of Russia (artistic director and chief conductor Valery Polyansky): ⚠ according to the biography in the “Brassmania” programme (2012), Konstantin Pachkaev’s place of work is the Capella; there is no other confirmation in open sources, and his staff status has not been verified. The Svetlanov State Academic Symphony Orchestra — see above (Arkady Starkov, 2016 data); GASO bass trombone — Dmitry Piguzov (1938–2022).
 
 Blazhevich’s name today. The site owner: in Russia the name of Blazhevich is undeservedly being forgotten. Not long ago Children’s Music School No. 80, which bore his name, was closed — its graduates work in many of Moscow’s leading ensembles. We have not found reports of the closing of School No. 80 in open sources; the wave of “reorganisations” of Moscow children’s art schools was written about at the end of 2024, and that it was precisely Children’s Music School No. 80 that bore Blazhevich’s name is confirmed by trade publications of 2019 — links in the sources.
+
+[Back to contents](https://blazhevich.tech/en/moscow.html#contents)
 
 ## Sources
 

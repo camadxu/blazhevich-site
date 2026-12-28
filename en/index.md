@@ -14,11 +14,15 @@ Trombonist of the Bolshoi Theatre, professor at the Moscow Conservatory, and aut
 
 This site gathers his scores, recordings, biography and the story of two Russian trombone schools. Facts are given with their sources, and disagreements between sources are marked.
 
+[Biography](https://blazhevich.tech/en/index.html#biography)[News](https://blazhevich.tech/en/index.html#news)
+
 ## The making of Blazhevich
 
 A life in music · 1881–1942
 
 From an orphan on a poor Smolensk farm to a professor at the Moscow Conservatory whose etudes are still assigned at American universities.
+
+[Read from the beginning](https://blazhevich.tech/en/index.html#ch-childhood)
 
 3 (15) August 1881born at the Tregubovka farm, Smolensk Governorate
 
@@ -30,19 +34,19 @@ Age 6lost his mother; his father was serving a hard-labour sentence
 
 A life in years · 1881–1942
 
-- Smolensk region1881–1893
+- [Smolensk region1881–1893](https://blazhevich.tech/en/index.html#ch-childhood)
 
-- Army bands1893–1900
+- [Army bands1893–1900](https://blazhevich.tech/en/index.html#ch-army)
 
-- Conservatory1900–1905
+- [Conservatory1900–1905](https://blazhevich.tech/en/index.html#ch-conservatory)
 
-- Bolshoi Theatre1905–1928
+- [Bolshoi Theatre1905–1928](https://blazhevich.tech/en/index.html#ch-bolshoi)
 
-- Conservatory professor1920–1942
+- [Conservatory professor1920–1942](https://blazhevich.tech/en/index.html#ch-teacher)
 
-- Persimfans1922–1932
+- [Persimfans1922–1932](https://blazhevich.tech/en/index.html#ch-bolshoi)
 
-- USSR State Wind Band1937–1939
+- [USSR State Wind Band1937–1939](https://blazhevich.tech/en/index.html#ch-conductor)
 
 1881–1893Smolensk region
 

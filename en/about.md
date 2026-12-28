@@ -8,6 +8,8 @@
 
 Transparency and sources
 
+The cover is an artistic composition. [Image sources and credits](https://blazhevich.tech/en/about.html#cover-credit)
+
 An independent project about the life, music and teaching legacy of Vladislav Blazhevich. It does not represent the Moscow Conservatory, the libraries or the performers it links to. To open the full PDFs in Works, verify your email with a one-time code. No account is needed. The site does not accept donations or competition entries. The Russian version is the primary one; this English page follows it. Bracketed source numbers here match the English list below, not the Russian one.
 
 [Русская версия →](https://blazhevich.tech/index.html)
