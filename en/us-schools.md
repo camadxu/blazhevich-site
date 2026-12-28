@@ -116,6 +116,8 @@ The bridge for Blazhevich. In 1948 Raichman published Blazhevich’s school in c
 
 In November 1927, Jacob Raichman wrote to Blazhevich from Boston with a colleague’s request and an offer in return.
 
+[Back to contents](https://blazhevich.tech/en/us-schools.html#contents)
+
 ## Eastman: Emory Remington and the Trombone Choir
 
 Emory Remington (1891 or 1892 – December 10, 1971) taught the trombone class at the Eastman School of Music in Rochester from 1922 to 1971, nearly half a century; Brass Bulletin dates the start to 1921, the year the school was founded. His students called him The Chief.[[1]](https://blazhevich.tech/en/us-schools.html#us1)[[2]](https://blazhevich.tech/en/us-schools.html#us2) The sources disagree on the year of his birth: Brass Bulletin (1978), the ITA Newsletter (1980), and a University of North Texas dissertation (2002) give 1891, Eastman’s official page and Wikipedia give 1892. One indirect argument for 1891: his centenary was formally celebrated in 1991.
@@ -154,6 +156,8 @@ Curtis Institute of Music, Philadelphia. Photograph: Daderot, Wikimedia Commons,
 
 Curtis produced Joseph Alessi (’81) and Blair Bollinger (’86), bass trombonist of the Philadelphia Orchestra since 1986.[[13]](https://blazhevich.tech/en/us-schools.html#us13)[[15]](https://blazhevich.tech/en/us-schools.html#us15) Blazhevich appears outright in Curtis’s entrance requirements: a technical etude of the candidate’s choice — Kopprasch, Tyrell, or Blazhevich — and a lyrical one — Bordogni or Rochut — plus reading in alto, tenor, and bass clefs.[[14]](https://blazhevich.tech/en/us-schools.html#us14)
 
+[Back to contents](https://blazhevich.tech/en/us-schools.html#contents)
+
 ## New York: Joseph Alessi
 
 Joseph Alessi became principal trombone of the New York Philharmonic in the spring of 1985. Before that he spent four seasons as second trombone in Philadelphia and one as principal in Montreal; he studied at Curtis and graduated in 1981.[[16]](https://blazhevich.tech/en/us-schools.html#us16)[[17]](https://blazhevich.tech/en/us-schools.html#us17) Since 1986 he has taught at Juilliard, and since 2007 at its Pre-College.[[16]](https://blazhevich.tech/en/us-schools.html#us16)
@@ -175,6 +179,8 @@ Michael Mulcahy joined the Chicago Symphony in 1989 at Georg Solti’s invitatio
 The department is staffed by working orchestral players: Randall Hawes, Timothy Higgins, Mulcahy, and R. Douglas Wright teach trombone; Reed Capshaw directs the Trombone Choir; Gene Pokorny and Matthew Gaunt teach tuba.[[21]](https://blazhevich.tech/en/us-schools.html#us21) Arnold Jacobs taught tuba here for more than twenty years — the same Chicago lineage.[[6]](https://blazhevich.tech/en/us-schools.html#us6)
 
 The link to Blazhevich is direct: Mulcahy took part in preparing the “Sequences” for the East-West International editions of 2007–2012.[[23]](https://blazhevich.tech/en/us-schools.html#us23) The university’s own biography, though, records a career rather than a special “Northwestern method”: a school cannot be derived from a text about a teacher. Mulcahy, Hawes, and Wright sit on the jury of the competition named after Kleinhammer (ITA, under 25) and appear among its finalists.[[22]](https://blazhevich.tech/en/us-schools.html#us22)
+
+[Back to contents](https://blazhevich.tech/en/us-schools.html#contents)
 
 ## What the Schools Share and How They Differ
 
@@ -215,6 +221,8 @@ Where the analogy ends. The material offers almost no technical parallels. The o
 | Leningrad | St. Petersburg — Leningrad Conservatory, Mariinsky Theatre, philharmonic | Türner, Volkov, Reiche, Kozlov, Venglovsky; today Andreev, Yakovlev | Spoken (the “Volkov method,” out of operatic singing) and in books: Türner’s schools, Venglovsky’s “Daily Exercises” | The Trombone Quartet of the Leningrad Philharmonic, with Kozlov’s pupils at its core | A singing sound, breathing and attack from operatic singing, repertoire, and ensemble practice
 
 The Moscow and Leningrad rows draw on the dossiers of the [Moscow](https://blazhevich.tech/en/moscow.html) and [Leningrad](https://blazhevich.tech/en/leningrad.html) schools; their sources are listed on those pages.
+
+[Back to contents](https://blazhevich.tech/en/us-schools.html#contents)
 
 ## Research, Articles, and Sheet Music
 

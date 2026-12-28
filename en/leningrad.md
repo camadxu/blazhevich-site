@@ -46,6 +46,8 @@ The common thread
 
 The “Volkov method” grew out of Russian operatic singing: well-developed breathing, a singing tone and a clear, “bell-like” attack. Volkov passed these principles on to his pupils, Kozlov to his, and Venglovsky fixed them in his teaching manuals and repertoire editions.
 
+[Back to contents](https://blazhevich.tech/en/leningrad.html#contents)
+
 ## Trombone teachers of the St. Petersburg — Leningrad Conservatory
 
 | Years | Teacher | Orchestral service
@@ -70,6 +72,8 @@ Franz de Paula Türner (Franz Iosifovich; 21.04.1831, Gritza, Austria — 24.02 
 
 Even before the Conservatory, the instrumental class of the Court Singing Chapel (from 1887) trained wind players in parallel; its teacher of trombone and tuba was Sergei Belkin (1836–1918). After the foreign musicians left in 1917, the Chapel kept Petrograd’s orchestras from losing their brass sections.
 
+[Back to contents](https://blazhevich.tech/en/leningrad.html#contents)
+
 1877–1933Volkov
 
 ## Pyotr Naumovich Volkov
@@ -79,6 +83,8 @@ Born on 12 (24) January 1877 in the village of Golovchino, Kursk province, into 
 From 1899 until his death he was principal trombone of the Mariinsky (Kirov) Theatre orchestra, whose brass section was famous for its “organ-like” sound and was admired by Nápravník, Coates, Mottl and Cooper. In the 1926/27 season he played in the Philharmonic orchestra: on 27 March 1927, at the Beethoven concert marking the centenary of the composer’s death (conducted by Malko and Glazunov), he took part in the “Equale” for trombone quartet — together with the Philharmonic orchestra players Mikhail Bogdanov, Pyotr Kurilov and Georgy Meshchanchuk.
 
 At the Conservatory from 1906: senior teacher from 1909, professor 1917–1933; in 1930–1933 he also led the orchestral department of the workers’ faculty. Pupils: V. V. Kuznetsov, N. Z. Kheifets (1888–1942), P. A. Kurilov, I. A. Gershkovich, I. Z. Ivanov, P. V. Petrov, B. I. Anisimov (1907–1997); Akim Kozlov began with Volkov at the workers’ faculty. According to the inscription on his trombone case, [Jacob Raichman](https://blazhevich.tech/en/us-schools.html#raichman) also graduated from Volkov’s class at the Conservatory in 1911 — in the Boston Symphony Orchestra from 1927, its principal trombone in 1930–1955; a friend of Blazhevich and the first publisher of his studies in America. Volkov died on 22 February 1933 in Leningrad.
+
+[Back to contents](https://blazhevich.tech/en/leningrad.html#contents)
 
 1908–1992Kozlov
 
@@ -93,6 +99,8 @@ He taught at the Conservatory from 1946 (associate professor 1958, professor 197
 Kozlov’s son, the orchestra’s double bass player, is Boris Akimovich Kozlov (the “100 Years of the St. Petersburg Philharmonic” project, 100philharmonia.spb.ru/persons/40260: “the name of Mravinsky entered the life of Boris Kozlov in early childhood”). The variant “Sergei” appeared in reference sources; we keep “Boris” after the project page.
 
 His section over the decades: Nikolai Korshunov, his fellow student in Reiche’s class (ZKR soloist 1937–1972, Conservatory professor, Sumerkin’s teacher), his pupil Georgy Danilov (in the orchestra 1947–1972, later the ensemble’s director), the bass trombone Alexei Evtushenko (1972–1995, later a conductor), Sumerkin’s successor at the leader’s desk Alexander Novakov (1976–2002) and Vladimir Lestov (1977–2020).
+
+[Back to contents](https://blazhevich.tech/en/leningrad.html#contents)
 
 1926–1994Venglovsky
 
@@ -114,6 +122,8 @@ Victor Fyodorovich Venglovsky (1926–1994) — soloist and leader of the Lening
 
 Playing in a quartet with his teacher and shaping the sound of the Bolshoi trombone section.
 
+[Back to contents](https://blazhevich.tech/en/leningrad.html#contents)
+
 ## The school today
 
 Current trombone teachers at the St. Petersburg Conservatory: Dmitry Anatolyevich Andreev and Igor Yuryevich Yakovlev (Honoured Artist of the Russian Federation; the Conservatory’s profile lists him as professor, early descriptions of the department as associate professor).
@@ -125,6 +135,8 @@ ZKR ASO of the St. Petersburg Philharmonia: Dmitry Andreev — leader of the tro
 musicAeterna under Teodor Currentzis: Gérard Costes, Arman Surtaev, Andrey Saltanov, Vladimir Kishchenko; tuba — Ivan Svatkovsky.
 
 The difference between the schools in legato (HBS, Yu. Gusev): Moscow (Blazhevich/Dikov/Sedrakyan) — “only by lips or the slide, without tongue or throat”; Leningrad (Reiche) — “possible the use of the tongue”.
+
+[Back to contents](https://blazhevich.tech/en/leningrad.html#contents)
 
 1933–2019Sumerkin
 
@@ -218,6 +230,8 @@ A discrepancy in the Conservatory’s reference: in the header the academic titl
 
 In the early version of the page the ensemble was called a “trombone quintet”, and the head of the assistantship — “M. N. Buyanovsky”. According to the Philharmonia’s databases and the Conservatory’s encyclopedia, Kafelnikov and Romanov are trumpeters, Glukhov a horn player, Galuzin a tuba player; the horn player of the brass quintet was V. M. Buyanovsky — son of the Mariinsky horn player M. N. Buyanovsky (he died in 1966, when Kafelnikov and Glukhov had not yet joined the orchestra). The initials of the assistantship have been corrected from “M. N.” to “V. M.” following the Conservatory’s reference.
 
+[Back to contents](https://blazhevich.tech/en/leningrad.html#contents)
+
 1939–2007Strautman
 
 ## Georgy Ivanovich Strautman
@@ -232,6 +246,8 @@ Pupils. Anatoly Skobelev (studied with him at Music School No. 11, later replace
 
 Editions. Compiler of “100 Studies for Trombone” (St. Petersburg: Kompozitor, books 1–2; the catalogue record is dated 1997, the imprint 1998) and of “The Trombonist’s Anthology. Concert Miniatures”.
 
+[Back to contents](https://blazhevich.tech/en/leningrad.html#contents)
+
 ZKR 1937–1972Korshunov
 
 ## Nikolai Sergeevich Korshunov
@@ -241,6 +257,8 @@ Service. Soloist of the orchestra of the Distinguished Ensemble — 35 years at 
 Class and recordings. From 1948 he taught at the Conservatory and ended his career as a professor; from his class came Viktor Sumerkin and the ZKR tuba player Valentin Galuzin. Serocki’s “Four Pieces” (1969) and Beethoven’s “Three Pieces” (1970) were recorded by the quartet with his participation — together with Venglovsky, Danilov and Kozlov.
 
 For a long time he was not on the page: Wikipedia mentioned Korshunov’s class with a reference to Bolotin’s handbook, and the department’s page did not name him. The person is confirmed by the “100 Years of the St. Petersburg Philharmonia” database; his life dates are 1910–1989 according to the card of the same project (persons/10772); the month and day of birth have not been found in open sources.
+
+[Back to contents](https://blazhevich.tech/en/leningrad.html#contents)
 
 b. 1968Yakovlev
 
@@ -257,6 +275,8 @@ Ensemble and recordings. Founder and artistic director of the Mariinsky Theatre 
 Teaching. At the Conservatory from 2004; he also teaches at its ten-year music school (trombone and tuba). From 2014 — chairman of the jury of the “Silver Sounds” competition (Petrozavodsk). Among his pupils are laureates of international competitions, soloists of the Mariinsky Theatre. He collects historical documents about trombonists.
 
 The Music House dates the All-Russian victory to 1991, the Conservatory profile — to February 1992 (Nizhny Novgorod); in the note on Sumerkin’s pupils’ victories the date 1991 is kept. The current official list of the Mariinsky Theatre orchestra is closed by an anti-bot check, so “to the present” is the wording of the Conservatory and the Music House.
+
+[Back to contents](https://blazhevich.tech/en/leningrad.html#contents)
 
 b. 1968Ignatiev
 
@@ -275,6 +295,8 @@ Soloist. The Philharmonia’s chronicle has preserved his concerts: Michael Hayd
 Ensemble and recordings. From 1997 — trombone of the Philharmonic brass quintet “Russian Brass”; with it the disc of Mussorgsky’s “Pictures at an Exhibition” was recorded (2004).
 
 Teaching. From 2002 he teaches at the Rimsky-Korsakov College, from 2007 — at the Conservatory; he also ran a class at the Herzen Russian State Pedagogical University. Master classes in England, Holland, Germany and the USA, at “Sirius” (Sochi); jury member of All-Russian and international competitions.
+
+[Back to contents](https://blazhevich.tech/en/leningrad.html#contents)
 
 ## Melodiya records
 
