@@ -228,10 +228,23 @@ def inner(h, crumb, href='index.html', prefix=''):
         panorama = (f'<img class="panorama" alt="" loading="lazy" src="{scene}.webp" '
                     f'srcset="{scene}-960.webp 960w, {scene}.webp 1920w" sizes="(max-width: 720px) 100vw, 48vw">')
         h = h.replace('</nav>', '</nav>' + panorama, 1)
-    poster = '' if name in ('memoirs', 'memoir', 'terms', 'contact') else ' poster'
+    poster = '' if name in ('memoirs', 'memoir', 'terms', 'contact', 'about') else ' poster'
     h = h.replace('<div class="section-head">',
                   f'<div class="section-head{poster}"><a class="crumb" href="{href}">← {crumb}</a>', 1)
     return re.sub(r'<h2>(.*?)</h2>', r'<h1 class="page-title">\1</h1>', h, count=1)
+
+def dossier_links(h, lang):
+    """Возврат к оглавлению страницы, не к общему меню сайта."""
+    back = 'К оглавлению' if lang == 'ru' else 'Back to contents'
+    link = f'<a class="chapter-return" href="#contents">{back}</a>'
+    h = h.replace('<nav class="dossier-toc"', '<nav id="contents" class="dossier-toc"', 1)
+    # Ссылки ставим между блоками, не внутри сетки портрета или таблицы.
+    h = re.sub(r'(?<=</article>)(\s+)(?=<article class="chapter")', rf'\1{link}\1', h)
+    starts = ('<h3 class="sub-h"', '<h3 id="m-where"', '<aside class="insight" aria-labelledby="m-bios"',
+              '<h3 id="us-eastman"', '<h3 id="us-ny"', '<h3 id="us-compare"', '<h3 id="us-reading"')
+    for start in starts:
+        h = h.replace(start, link + '\n  ' + start)
+    return h
 
 def heading_levels(html):
     """Действующее оглавление без скачков через уровень (решение владельца 23.11.2026). Теги не меняются — CSS завязан
@@ -475,9 +488,20 @@ def shelves_block(lang, prefix=''):
                 continue
             w = WORKS_BY_ID.get(it.get('file'))
             url = prefix + w['notes_url'] if w else it['url']
+            action = ''
+            if w:
+                label = 'Открыть PDF' if ru else 'Open PDF'
+                if w.get('pages'):
+                    label += f' · {w["pages"]} {"стр." if ru else "pp."}'
+                action = f'<a class="card-file" href="{e(url)}">{label}</a>'
+            elif url:
+                outside = 'Внешний сайт' if ru else 'External site'
+                action = f'<a href="{e(url)}">{e(pick(it, "url_title"))} <span>({outside})</span></a>'
+            edition = pick(it, 'edition')
             cards += (f'        <article class="card" data-instrument="{e(pick(it, "instrument"))}" id="shelf-{it["id"]}">'
-                      f'<h4>{e(pick(it, "title"))}</h4><div class="tag">{e(pick(it, "tag"))}</div><p>{e(pick(it, "description"))}</p>'
-                      + (f'<a href="{e(url)}">{e(pick(it, "url_title"))}</a>' if url else '') + '</article>\n')
+                      f'<h4>{e(pick(it, "title"))}</h4>'
+                      + (f'<div class="edition">{e(edition)}</div>' if edition else '') + action
+                      + f'<p><b>{e(pick(it, "tag"))}</b> · {e(pick(it, "description"))}</p></article>\n')
         if cards:
             out += (f'    <div class="shelf {cls}" id="shelf-cat-{shelf}"><h3 class="shelf-title">{t_ru if ru else t_en}</h3>\n'
                     f'      <div class="grid">\n{cards}      </div>\n    </div>\n')
@@ -519,8 +543,13 @@ def shelf_page(lang, prefix=''):
         heads = ('What', 'Edition', 'Status', 'Where to get it')
         own, own_rights, ext, label = 'Files on this site', 'File on this site, public domain', 'By link', 'Open PDF'
 
+    def row(key, *cells):
+        fields = ''.join(f'<td><span class="field-name" aria-hidden="true">{e(head)}</span>{value}</td>'
+                         for head, value in zip(heads, cells, strict=True))
+        return f'    <tr id="shelf-{key}">{fields}</tr>\n'
+
     def table(rows):
-        return ('<div class="table-scroll" tabindex="0" role="region" aria-label="' + e(title) + '"><table class="shelf-table">\n'
+        return ('<div class="table-scroll"><table class="shelf-table">\n'
                 '  <thead><tr>' + ''.join(f'<th scope="col">{e(x)}</th>' for x in heads) + '</tr></thead>\n  <tbody>\n'
                 + rows + '  </tbody>\n</table></div>\n')
 
@@ -532,16 +561,16 @@ def shelf_page(lang, prefix=''):
         src = (f'<a href="{e(w["source_url"])}">{e(source_title)}</a>' if w.get('source_url') else e(source_title))
         # статус прав по записи: своя запись реестра по умолчанию — общественное достояние, чужое переложение — rights
         rights = e(pick(w, 'rights')) if w.get('rights') else own_rights
-        rows += (f'    <tr id="shelf-{w["id"]}"><td><b>{e(pick(w, "title"))}</b></td><td>{e(pick(w, "edition"))}</td>'
-                 f'<td>{rights}</td><td><a href="{prefix}{w["notes_url"]}">{label}</a>&nbsp;· {src}</td></tr>\n')
+        rows += row(w['id'], f'<b>{e(pick(w, "title"))}</b>', e(pick(w, 'edition')), rights,
+                    f'<a href="{prefix}{w["notes_url"]}">{label}</a>&nbsp;· {src}')
     xrows = ''
     for it in SHELF:
         if not it.get('url') and not it.get('file'):   # карточка без издания и ссылки — на «Полке» не о чём сказать
             continue
         link = (f'<a href="{prefix}{WORKS_BY_ID[it["file"]]["notes_url"]}">{label}</a>' if it.get('file')
                 else f'<a href="{e(it["url"])}">{e(pick(it, "url_title"))}</a>')
-        xrows += (f'    <tr id="shelf-{it["id"]}"><td><b>{e(pick(it, "title"))}</b><br>{e(pick(it, "description"))}</td>'
-                  f'<td>{e(pick(it, "edition"))}</td><td>{e(pick(it, "rights"))}</td><td>{link}</td></tr>\n')
+        xrows += row(it['id'], f'<b>{e(pick(it, "title"))}</b><br>{e(pick(it, "description"))}',
+                     e(pick(it, 'edition')), e(pick(it, 'rights')), link)
     # секция «block», не «chapter»: grid главы зажимал .wrap в колонку 200px, таблица жила на своём min-width
     return ('<section id="shelf" class="block"><div class="wrap">\n  <div class="staff" aria-hidden="true"></div>\n'
             f'  <div class="section-head"><h2>{title}</h2><div class="eyebrow">{eye}</div><p>{lead}</p></div>\n'
@@ -1005,6 +1034,7 @@ def memoirs_hub(lang):
     by_id = {e['id']: e for e in MEMOIRS}
     toc = ''.join(f'<li><a href="#{t["id"]}"><span>{n:02d}.</span> {_txt(loc(t)["title"])}</a></li>' for n, t in enumerate(themes, 1)) \
         + f'<li><a href="#catalogue"><span>{len(themes) + 1:02d}.</span> {T["catalogue"]}</a></li>'
+    back = '<a class="chapter-return" href="#contents">' + ('К темам' if ru else 'Back to topics') + '</a>'
     blocks = ''
     for t in themes:
         point = lambda i: loc(by_id[i])['points'].get(t['id'], '').strip()   # отобранные по порядку темы, затем — остальные в порядке каталога
@@ -1016,7 +1046,7 @@ def memoirs_hub(lang):
         blocks += ('<article class="memoir-theme" id="{}"><h3>{}</h3>{}<ul class="memoir-points">{}</ul>'.format(
             t['id'], _txt(loc(t)['title']), _paras(loc(t)['text']), items(ids[:MEMOIR_SHOWN]))
             + (f'<details class="memoir-more"><summary>{len(more)} {_plural(len(more), T["texts"]) if ru else T["more"]}</summary>'
-               f'<ul class="memoir-points">{items(more)}</ul></details>' if more else '') + '</article>\n')
+               f'<ul class="memoir-points">{items(more)}</ul></details>' if more else '') + back + '</article>\n')
     def row(e):
         d = loc(e)
         meta = ' · '.join(x for x in (MEMOIR_KIND[e['kind']][0 if ru else 1], d['author'], e['year'],
@@ -1024,15 +1054,15 @@ def memoirs_hub(lang):
         return (f'<li class="memoir-row"><h4><a href="memoirs/{e["id"]}.html">{_txt(d["title"])}</a></h4>'
                 f'<p class="memoir-meta">{_txt(meta)}</p><p>{_txt(d["lead"])}</p></li>\n')
     catalogue = ''.join(
-        '<section class="memoir-group" id="g-{}"><h3>{}</h3>{}<ol class="memoir-index">{}</ol></section>\n'.format(
+        '<section class="memoir-group" id="g-{}"><h3>{}</h3>{}<ol class="memoir-index">{}</ol>{}</section>\n'.format(
             g['id'], _txt(loc(g)['title']), _paras(loc(g).get('text', [])),
-            ''.join('    ' + row(by_id[i]) for i in g['order']))
+            ''.join('    ' + row(by_id[i]) for i in g['order']), back)
         for g in groups)
     n_files = sum(1 + ('tr' in e) for e in MEMOIRS)
     head = MEMOIRS_INDEX
     return ('<section id="memoirs" class="block memoirs-hub"><div class="wrap">\n'
             f'  <div class="section-head"><h2>{_txt(head["title"][lang])}</h2><div class="eyebrow">{_txt(head["eyebrow"][lang])}</div>'
-            f'<p>{_txt(head["lead"][lang])}</p><nav class="dossier-toc memoir-toc" aria-label="{T["toc"]}"><ol>{toc}</ol></nav></div>\n'
+            f'<p>{_txt(head["lead"][lang])}</p><nav id="contents" class="dossier-toc memoir-toc" aria-label="{T["toc"]}"><ol>{toc}</ol></nav></div>\n'
             f'  <h2 id="themes">{T["themes"]}</h2>\n  <div class="memoir-themes">\n  {blocks}  </div>\n'
             f'  <h2 id="catalogue">{T["catalogue"]}</h2>\n'
             f'  <p class="note memoir-count">{len(MEMOIRS)} {_plural(len(MEMOIRS), T["texts"])}, '
@@ -1283,6 +1313,7 @@ for f, (ss, title, desc) in PAGES.items():
     if f == 'index.html':   # витрина: первый экран, вступление, биография + полоса «Школы», лента
         hdr = header(nav, '<a class="lang" href="en/index.html" hreflang="en" lang="en">EN</a>', 'index.html', hero_page=True)
         hero = sec('hero').replace('<!--home-menu-->', nav)
+        hero = hero.replace('<!--news-link-->', '<a href="#news">Новости</a>' if NEWS else '')
         # Шапка — banner-landmark перед main; CSS оставляет её fixed/sticky и показывает после hero.
         body = (hdr + '<main id="main">\n' + hero + bio_school('ru', sec('biography'), sec('schools'))
                 + (news_panel(NEWS) if NEWS else '') + '</main>\n')
@@ -1295,6 +1326,8 @@ for f, (ss, title, desc) in PAGES.items():
             content = inner(shelf_page('ru'), *crumb)
         elif f == 'memoirs.html':
             content = inner(memoirs_hub('ru'), *crumb)
+        elif f in EN_DOSSIERS:
+            content = inner(dossier_links(parts[0], 'ru'), *crumb)
         else:
             content = inner(parts[0], *crumb) + ''.join(parts[1:])
         body = header(nav, f'<a class="lang" href="{en_href}" hreflang="en" lang="en">EN</a>', 'index.html') \
@@ -1410,6 +1443,7 @@ if NEWS_EN:   # английское зеркало ленты: /en/news/ и п�
 hdr_en = header(nav_en, '<a class="lang" href="../index.html" hreflang="ru" lang="ru">RU</a>', 'index.html',
                 hero_page=True, skip_text='Skip to content')
 hero = en_secs['hero'].replace('<!--home-menu-->', nav_en)
+hero = hero.replace('<!--news-link-->', '<a href="#news">News</a>' if NEWS_EN else '')
 body = (hdr_en + '<main id="main">\n' + hero + bio_school('en', en_secs['biography'], en_secs['schools'])
         + (news_panel(NEWS_EN, 'en') if NEWS_EN else '') + '</main>\n')
 (OUT / 'en' / 'index.html').write_text(page(
@@ -1465,6 +1499,7 @@ for k, tgt in OLD_EN.items():   # старые адреса английских
 nav_en_dossier = nav_en.replace('<a href="schools.html">', '<a href="schools.html" class="active" aria-current="true">', 1)
 for f, (title, desc) in EN_DOSSIERS.items():
     src = re.sub(r'(src="|srcset="|, )assets/', r'\1../assets/', sec(f[:-5], 'en'))
+    src = dossier_links(src, 'en')
     body = (header(nav_en_dossier, f'<a class="lang" href="../{f}" hreflang="ru" lang="ru">RU</a>', 'index.html', skip_text='Skip to content')
             + '<main id="main">\n' + inner(src, 'The school and its lineage', 'schools.html', '../') + '</main>\n')
     body = relink(body, f, id_page_en, OLD_EN)
