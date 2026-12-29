@@ -404,15 +404,10 @@ section.block > .wrap > .facts-list{max-width:var(--measure)}
 .sources li:has(> b:only-child){list-style:none;margin:var(--s-2) 0 0 calc(var(--s-5) * -1);color:var(--ink)}
 .sources li:target{background:var(--tint)}
 .src-group{font-weight:600;color:var(--ink);margin:var(--s-4) 0 var(--s-2)}
-/* сноски: знак остаётся мелким, но зона нажатия расширена невидимой областью
-   и соседние ссылки раздвинуты, чтобы палец не попадал в чужую */
-.ref{font-size:.72em;line-height:0;margin-left:2px;white-space:nowrap}
-/* группа сносок [1][2][7] не отрывается на отдельную строку: невидимый соединитель (U+2060) запрещает разрыв
-   между точкой предложения и знаком сноски */
-.ref::before{content:"\2060"}
-.ref a{position:relative;text-decoration:none}
-.ref a::after{content:"";position:absolute;left:-3px;right:-3px;top:-9px;bottom:-9px}
-.ref a + a{margin-left:5px}
+/* У каждой сноски своя зона нажатия, без перекрытия соседних ссылок. */
+.ref{font-size:max(.78em,13px);line-height:0;margin-left:2px;vertical-align:baseline}
+.ref a{display:inline-block;min-width:26px;line-height:26px;text-align:center;vertical-align:baseline;text-decoration:none}
+.ref a + a{margin-left:2px}
 .ref a:hover{text-decoration:underline}
 
 /* ---------- Teachers and pupils (v3 additions) ---------- */

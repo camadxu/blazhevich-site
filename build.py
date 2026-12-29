@@ -1549,6 +1549,21 @@ for lang, folder, prefix, menu in [('ru', '', '', nav), ('en', 'en/', '../', nav
         (OUT / folder / name).write_text(page(lang, title + ' — Blazhevich', desc, folder + name, prefix,
                                               body if ru else en_words(body), fonts, site_footer(lang)))
 
+# Переключатель языка может ссылаться только на разделы, существующие в обеих версиях.
+def reading_ids(page_html):
+    main = page_html.partition('<main id="main">')[2].partition('</main>')[0]
+    return set(re.findall(r'<(?:section|article|div|h[2-4]|nav|tr|li)\b[^>]*?\sid="([\w-]+)"', main)) - {'hero', 'menu'}
+
+for en_path in (OUT / 'en').rglob('*.html'):
+    ru_path = OUT / en_path.relative_to(OUT / 'en')
+    if not ru_path.is_file():
+        continue
+    pair = {path: path.read_text() for path in (ru_path, en_path)}
+    shared = ' '.join(sorted(reading_ids(pair[ru_path]) & reading_ids(pair[en_path])))
+    if shared:
+        for path, markup in pair.items():
+            path.write_text(markup.replace('<body>', f'<body data-reading-ids="{shared}">', 1))
+
 from archive_markdown import export
 export(OUT, DOM or 'https://blazhevich.tech', EN_TWINS)
 
