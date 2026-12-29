@@ -68,6 +68,17 @@ for pre,other in (('', '../en/'), ('en/', '../../')):
 _ix=(ROOT/'site'/'index.html').read_text();_ie=(ROOT/'site'/'en'/'index.html').read_text()
 assert 'class="facts"' in _ix and 'id="ch-army"' in _ix and 'class="block bio-band"' in _ix
 assert 'class="facts"' in _ie and 'State Wind Orchestra of the USSR' in _ie
+# При смене языка разрешены только общие якоря двух страниц.
+for en_path in (ROOT/'site'/'en').rglob('*.html'):
+ ru_path=ROOT/'site'/en_path.relative_to(ROOT/'site'/'en')
+ if not ru_path.is_file():continue
+ pair=[p.read_text() for p in (en_path,ru_path)]
+ anchors=[set(re.findall(r'data-reading-ids="([^"]+)"',s)[0].split()) if 'data-reading-ids="' in s else set() for s in pair]
+ assert anchors[0]==anchors[1],en_path
+ for s in pair:
+  assert anchors[0]<=set(re.findall(r'\sid="([\w-]+)"',s)),en_path
+ if ru_path==ROOT/'site'/'works.html':assert {'catalog','solo','concertos'}<=anchors[0]
+ if ru_path==ROOT/'site'/'index.html':assert {'ch-army','ch-last','ch-teacher'}<=anchors[0]
 # Короткие пути чтения: язык ссылки и её назначение проверяем вместе.
 for pre,home in [('',_ix),('en/',_ie)]:
  root=ROOT/'site'/pre

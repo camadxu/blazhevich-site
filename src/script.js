@@ -66,6 +66,35 @@
     dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
     dlg.addEventListener('close',()=>{pic.removeAttribute('src');cap.textContent='';if(opener){opener.focus({preventScroll:true});opener=null}});
   }
+  /* При смене языка сохраняем главу, а не пиксели: длина перевода меняется.
+     Без JS остаётся обычная ссылка на парную страницу. */
+  const readingIds=document.body?.dataset?.readingIds;
+  if(readingIds){
+    const sections=readingIds.split(' ').map(id=>document.getElementById(id)).filter(Boolean);
+    const readingAnchor=()=>{
+      if(scrollY<1)return '';
+      const edge=parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0;
+      const atEnd=scrollY+innerHeight>=document.documentElement.scrollHeight-1;
+      let current='',top=-Infinity;
+      for(const el of sections){
+        const rect=el.getBoundingClientRect();
+        if(!rect.height)continue;
+        // У нот и мемуаров к отступу шапки добавляется scroll-margin самой главы.
+        const margin=parseFloat(getComputedStyle(el).scrollMarginTop)||0;
+        // У конца страницы браузер не всегда может поднять якорь до шапки.
+        if(el.matches(':target')&&rect.top>=0&&rect.top<innerHeight&&(atEnd||rect.top<=edge+margin+32))return el.id;
+        if(rect.top>edge+margin+32)continue;
+        if(rect.top>top){top=rect.top;current=el.id}
+      }
+      return current;
+    };
+    document.querySelectorAll('a[hreflang]').forEach(link=>{
+      if(link.hash)return;
+      const update=()=>{link.hash=readingAnchor()};
+      link.addEventListener('pointerdown',update);
+      link.addEventListener('click',update);
+    });
+  }
   /* Меню-поповер: после перехода к разделу закрывается, чтобы не висеть над текстом */
   const menu=document.getElementById('menu');
   if(menu&&menu.hidePopover)menu.addEventListener('click',e=>{if(e.target.closest('a'))menu.hidePopover()});
