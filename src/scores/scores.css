@@ -31,6 +31,27 @@
 .scores .recording{display:inline-block;margin-top:12px;font-size:16px}
 .scores .related a,.recording{font-weight:600;color:#111;text-underline-offset:4px}
 .scores a:focus-visible,.scores button:focus-visible{outline:3px solid currentColor;outline-offset:-3px}
+.duet-index{display:grid;grid-template-columns:3fr 2fr;gap:clamp(24px,4vw,60px);padding:24px 0;border-bottom:1px solid #999}
+.scores #duet-label{margin:0 0 12px;font-weight:600}
+.duet-numbers{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.duet-numbers a{display:grid;place-items:center;min-height:44px;border:1px solid #888;color:#111;text-decoration:none;font:500 19px/1 var(--display)}
+.duet-numbers a:hover,.duet-numbers a[aria-current]{background:#111;color:white;border-color:#111}
+.scores .duet-numbers a:focus-visible{outline-offset:-5px}
+.duet-sheet{background:var(--band);padding:20px 24px;align-self:start}
+.duet-pages>div{display:none;scroll-margin-top:32px}
+.duet-pages>div:target,.duet-pages>.duet-default{display:block}
+/* Keep :target usable even if the browser discards the :has() selector. */
+.duet-pages:not(:has(:target))>div:first-child{display:block}
+.duet-sheet .pdf{margin-top:16px}
+.duet-picker .recording{margin-top:16px}
+.scores .duet-sheet button{display:block;background:none;color:inherit;padding:8px 0 0;text-decoration:underline;text-underline-offset:4px;text-align:left;font-weight:500}
+.scores .duet-sheet button[hidden]{display:none}
+.duet-sheet .recording{line-height:1.4}
+@media(max-width:960px){
+  .duet-index{grid-template-columns:minmax(0,1fr);gap:18px}
+  .duet-sheet{grid-row:1;padding:16px}
+  .duet-numbers{grid-template-columns:repeat(auto-fit,minmax(44px,1fr))}
+}
 .scores dialog{background:white;color:#111;margin:auto;border:0;padding:0;width:min(960px,96vw);max-width:none;max-height:none}
 .scores dialog[open]{display:flex;flex-direction:column;height:94dvh}
 .scores dialog::backdrop{background:#000b}

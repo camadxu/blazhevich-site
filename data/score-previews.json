@@ -173,6 +173,37 @@
       "https://youtube.com/playlist?list=PLoicqoIlTClY27_iZAIfgLDqiMCylSQuL",
       "Брайан Уилсон · 38 дуэтов на YouTube",
       "Brian Wilson · 38 duets on YouTube"
+    ],
+    "starts": [
+      3, 5, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 19, 20, 21, 23, 24, 25, 27,
+      28, 29, 32, 33, 35, 36, 38, 39, 41, 44, 45, 47, 49, 51, 52, 54, 57, 59, 61
+    ],
+    "systems": {"12": 3, "18": 4, "21": 3, "25": 4, "28": 6, "34": 5},
+    "recordings": [
+      [
+        [1],
+        "https://classical.music.apple.com/us/album/1798450447",
+        "Three Tenors at Valudden · Apple Music",
+        "Three Tenors at Valudden · Apple Music"
+      ],
+      [
+        [2, 8, 38],
+        "https://music.apple.com/us/album/blazhevich-3-trombone-duets/1647643244",
+        "Келтон Кох и Адам Ханна · Apple Music",
+        "Kelton Koch and Adam Hanna · Apple Music"
+      ],
+      [
+        [4],
+        "https://www.youtube.com/watch?v=cFV9o7uTJZ8",
+        "Сыграть с Александром Бёрдиссом · YouTube",
+        "Play along with Alexander Burdiss · YouTube"
+      ],
+      [
+        [19],
+        "https://classical.music.apple.com/lu/album/1895656815",
+        "Кристиан Линдберг и Ахиллес Лиармакопулос · Apple Music",
+        "Christian Lindberg and Achilles Liarmakopoulos · Apple Music"
+      ]
     ]
   },
   "daily-collective-exercises": {

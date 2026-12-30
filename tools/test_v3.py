@@ -156,6 +156,21 @@ for pg in ['works.html','en/works.html']:
   assert 'files/'+fn+'.php'+('?lang=en' if pg.startswith('en/') else '') in s,(pg,fn)
  assert s.index('class="scores"') < s.index('id="works"'),pg
  assert set(re.findall(r'<article id="score-([\w-]+)"',s))==set(previews),pg
+ # Первые страницы по скану IMC № 1454. Номера PDF, не печатная пагинация.
+ starts=(3,5,7,8,9,10,11,13,14,15,16,17,19,20,21,23,24,25,27,
+         28,29,32,33,35,36,38,39,41,44,45,47,49,51,52,54,57,59,61)
+ duet_pdf='files/blazhevich-concert-duets-2-trombones.pdf.php'
+ if pg.startswith('en/'):duet_pdf='../'+duet_pdf+'?lang=en'
+ assert sorted(map(int,re.findall(r'id="duet-(\d+)"',s)))==list(range(1,39)),(pg,'38 дуэтов')
+ recordings={1:'1798450447',2:'1647643244',4:'cFV9o7uTJZ8',8:'1647643244',19:'1895656815',38:'1647643244'}
+ for n,start in enumerate(starts,1):
+  assert f'href="#duet-{n}"' in s,(pg,n)
+  detail=s.split(f'id="duet-{n}"',1)[1].split('</div>',1)[0]
+  assert f'href="{duet_pdf}#page={start}"' in detail,(pg,n,start)
+  # Только уже описанные в «Слушать» исполнения, без догадок о порядке плейлиста.
+  if n in recordings:assert recordings[n] in detail,(pg,n,'исполнение')
+ listen=(ROOT/'site'/pg).with_name('listen.html').read_text()
+ assert 'href="works.html#duet-4"' in listen,pg
  for key,pick in previews.items():
   for page,_,_ in pick['views']:
    assert f'/{key}-{page}.webp' in s,(pg,key,page)
