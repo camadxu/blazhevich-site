@@ -33,6 +33,38 @@ def score_selection(lang, registry, files_base, assets):
     def link(href, label, cls=''):
         return f'<a class="{cls}" href="{escape(href)}">{label}</a>'
 
+    def duet_index(pick, url, pages, playlist):
+        # В скане IMC № 1454 первая страница — обложка. В печати с. 2 = с. 3 PDF.
+        starts = pick['starts']
+        if (len(starts) != 38 or starts != sorted(set(starts))
+                or starts[0] != pick['views'][0][0] or starts[-1] > pages):
+            raise ValueError('concert-duets: invalid PDF page index')
+        recordings = {number: link(href, text(r, e), 'recording')
+                      for group, href, r, e in pick['recordings'] for number in group}
+        numbers, details = [], []
+        for n, page in enumerate(starts, 1):
+            title = text(f'Дуэт № {n}', f'Duet No. {n}')
+            numbers.append(f'<a href="#duet-{n}" aria-label="{title}">{n}</a>')
+            where = text(f'В сборнике: с. {page - 1}', f'Printed page {page - 1}')
+            system = pick['systems'].get(str(n))
+            if system:
+                where += text(f', {system}-я система', f', system {system}')
+            label = text(f'Ноты · PDF, с. {page}', f'Score · PDF, p. {page}')
+            score = link(f'{url}#page={page}', label, 'pdf')
+            details.append(f'<div id="duet-{n}" tabindex="-1"><h3>{title}</h3>'
+                           f'<p class="edition">{where}</p>{score}{recordings.get(n, "")}</div>')
+        return f'''<div class="duet-index">
+  <div class="duet-picker">
+    <p id="duet-label">{text('Выберите номер дуэта', 'Choose a duet')}</p>
+    <div class="duet-numbers" role="group" aria-labelledby="duet-label">{''.join(numbers)}</div>
+    {playlist}
+  </div>
+  <div class="duet-sheet">
+    <div class="duet-pages">{''.join(details)}</div>
+    <button type="button" hidden aria-live="polite">{text('Скопировать ссылку на дуэт', 'Copy link to this duet')}</button>
+  </div>
+</div>'''
+
     def entry(key):
         work, pick = works[key], picks[key]
         url = files_base + work['notes_url']
@@ -49,12 +81,17 @@ def score_selection(lang, registry, files_base, assets):
             actions = (link(f'{url}#page={part}', text('Партия тромбона', 'Trombone part'), 'pdf')
                        + link(f'{url}#page={piano}', text('Клавир', 'Piano score'), 'pdf secondary')
                        + f'<small>{text("Партия в PDF: с.", "Part in PDF: pp.")} {part}–{pages}</small>')
+        elif key == 'concert-duets':
+            actions = link(url, text('Весь сборник · PDF', 'Full book · PDF'), 'pdf')
         else:
             actions = link(url, text('Открыть PDF', 'Open PDF'), 'pdf')
-        audio = ''
+        audio, guide = '', ''
         if 'audio' in pick:
             href, r, e = pick['audio']
             audio = link(href, text(r, e), 'recording')
+        if key == 'concert-duets':
+            guide = duet_index(pick, url, pages, audio)
+            audio = ''
         return f'''<article id="score-{key}">
   <a class="scan" href="{assets}/{key}-{views[0][0]}.webp" aria-label="{text('Рассмотреть', 'Preview')}: {title}">
     <img src="{assets}/{key}.webp" alt="" loading="lazy" width="300" height="420">
@@ -64,7 +101,7 @@ def score_selection(lang, registry, files_base, assets):
     <div hidden>{preview}</div>
   </div>
   <div class="score-actions">{actions}</div>
-</article>'''
+</article>{guide}'''
 
     title = text('Ноты и записи', 'Scores and recordings')
     nav, sections = '', ''

@@ -37,3 +37,46 @@ if (viewer && viewer.showModal) {
     });
   }
 }
+
+// Fragment links and :target also work without this enhancement.
+const duets = document.querySelector('.duet-index');
+if (duets) {
+  const numbers = [...duets.querySelectorAll('.duet-numbers a')];
+  const copy = duets.querySelector('button');
+  const languageLinks = document.querySelectorAll('a.lang');
+  const ru = document.documentElement.lang === 'ru';
+  const label = copy.textContent;
+  let selected;
+  function updateDuet() {
+    const target = numbers.find(a => a.hash === location.hash);
+    const next = target || numbers[0];
+    if (next !== selected) copy.textContent = label;
+    selected = next;
+    if (!CSS.supports('selector(:has(*))')) {
+      duets.querySelector('#duet-1').classList.toggle('duet-default', !target);
+    }
+    for (const a of numbers) {
+      if (a === selected) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    }
+    for (const a of languageLinks) a.hash = target ? target.hash : '';
+  }
+  updateDuet();
+  window.addEventListener('hashchange', updateDuet);
+  if (navigator.clipboard?.writeText) {
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      const from = location.hash;
+      const url = new URL(selected.href);
+      url.search = '';
+      try {
+        await navigator.clipboard.writeText(url.href);
+        if (location.hash === from) copy.textContent = ru ? 'Ссылка скопирована' : 'Link copied';
+      } catch {
+        if (location.hash !== from) return;
+        location.hash = url.hash;
+        copy.textContent = ru ? 'Скопируйте адрес страницы' : 'Copy the page address';
+      }
+    });
+  }
+}
