@@ -16,7 +16,7 @@
 
 ## Школы и упражнения
 
-[ ](https://blazhevich.tech/assets/scores-3939e0c080/slide-trombone-school-1925-1.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-1.webp?v=67187021)
 
 ### Школа для раздвижного тромбона
 
@@ -24,11 +24,11 @@
 
 Москва, Музсектор Госиздата, 1925 · 90 с.
 
-[Титул · 1](https://blazhevich.tech/assets/scores-3939e0c080/slide-trombone-school-1925-1.webp?v=67187021)[Ноты · 46](https://blazhevich.tech/assets/scores-3939e0c080/slide-trombone-school-1925-46.webp?v=67187021)
+[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-1.webp?v=67187021)[Ноты · 46](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-46.webp?v=67187021)
 
 [Открыть PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf.php)
 
-[ ](https://blazhevich.tech/assets/scores-3939e0c080/sequences-3.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-3.webp?v=67187021)
 
 ### Секвенции
 
@@ -36,11 +36,11 @@
 
 Музгиз, 1925 по каталогу IMSLP · 31 с.
 
-[Упражнение № 1 · 3](https://blazhevich.tech/assets/scores-3939e0c080/sequences-3.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-3939e0c080/sequences-1.webp?v=67187021)
+[Упражнение № 1 · 3](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-3.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-1.webp?v=67187021)
 
 [Открыть PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf.php)
 
-[ ](https://blazhevich.tech/assets/scores-3939e0c080/trombone-school-45.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-45.webp?v=67187021)
 
 ### Школа для тромбона
 
@@ -48,7 +48,7 @@
 
 Год издания не указан · 88 с.
 
-[Ноты · 45](https://blazhevich.tech/assets/scores-3939e0c080/trombone-school-45.webp?v=67187021)[Предисловие · 1](https://blazhevich.tech/assets/scores-3939e0c080/trombone-school-1.webp?v=67187021)
+[Ноты · 45](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-45.webp?v=67187021)[Предисловие · 1](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-1.webp?v=67187021)
 
 [Открыть PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf.php)
 
@@ -56,7 +56,7 @@
 
 ## Концерты: ноты
 
-[ ](https://blazhevich.tech/assets/scores-3939e0c080/concerto-2-26.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-26.webp?v=67187021)
 
 ### Концерт № 2
 
@@ -66,11 +66,11 @@
 
 [Хао Го · Концерт № 2 на YouTube](https://www.youtube.com/watch?v=-5f5isB_45k)
 
-[Тромбон · 26](https://blazhevich.tech/assets/scores-3939e0c080/concerto-2-26.webp?v=67187021)[Клавир · 2](https://blazhevich.tech/assets/scores-3939e0c080/concerto-2-2.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-3939e0c080/concerto-2-1.webp?v=67187021)
+[Тромбон · 26](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-26.webp?v=67187021)[Клавир · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-2.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-1.webp?v=67187021)
 
 [Партия тромбона](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php#page=26)[Клавир](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php#page=2)Партия в PDF: с. 26–31
 
-[ ](https://blazhevich.tech/assets/scores-3939e0c080/concerto-5-37.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-37.webp?v=67187021)
 
 ### Концерт № 5
 
@@ -78,7 +78,7 @@
 
 Издание Universal Edition и Музсектора, 1930 · 41 с.
 
-[Тромбон · 37](https://blazhevich.tech/assets/scores-3939e0c080/concerto-5-37.webp?v=67187021)[Клавир · 2](https://blazhevich.tech/assets/scores-3939e0c080/concerto-5-2.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-3939e0c080/concerto-5-1.webp?v=67187021)
+[Тромбон · 37](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-37.webp?v=67187021)[Клавир · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-2.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-1.webp?v=67187021)
 
 [Партия тромбона](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php#page=37)[Клавир](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php#page=2)Партия в PDF: с. 37–41
 
@@ -86,7 +86,7 @@
 
 ## Дуэты
 
-[ ](https://blazhevich.tech/assets/scores-3939e0c080/concert-duets-3.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-3.webp?v=67187021)
 
 ### Концертные дуэты
 
@@ -94,17 +94,249 @@
 
 Нью-Йорк, International Music Company, № 1454 · 63 с.
 
+[Дуэт № 1 · 3](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-3.webp?v=67187021)[Титул · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-2.webp?v=67187021)
+
+[Весь сборник · PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php)
+
+Выберите номер дуэта
+
+[1](https://blazhevich.tech/works.html#duet-1)[2](https://blazhevich.tech/works.html#duet-2)[3](https://blazhevich.tech/works.html#duet-3)[4](https://blazhevich.tech/works.html#duet-4)[5](https://blazhevich.tech/works.html#duet-5)[6](https://blazhevich.tech/works.html#duet-6)[7](https://blazhevich.tech/works.html#duet-7)[8](https://blazhevich.tech/works.html#duet-8)[9](https://blazhevich.tech/works.html#duet-9)[10](https://blazhevich.tech/works.html#duet-10)[11](https://blazhevich.tech/works.html#duet-11)[12](https://blazhevich.tech/works.html#duet-12)[13](https://blazhevich.tech/works.html#duet-13)[14](https://blazhevich.tech/works.html#duet-14)[15](https://blazhevich.tech/works.html#duet-15)[16](https://blazhevich.tech/works.html#duet-16)[17](https://blazhevich.tech/works.html#duet-17)[18](https://blazhevich.tech/works.html#duet-18)[19](https://blazhevich.tech/works.html#duet-19)[20](https://blazhevich.tech/works.html#duet-20)[21](https://blazhevich.tech/works.html#duet-21)[22](https://blazhevich.tech/works.html#duet-22)[23](https://blazhevich.tech/works.html#duet-23)[24](https://blazhevich.tech/works.html#duet-24)[25](https://blazhevich.tech/works.html#duet-25)[26](https://blazhevich.tech/works.html#duet-26)[27](https://blazhevich.tech/works.html#duet-27)[28](https://blazhevich.tech/works.html#duet-28)[29](https://blazhevich.tech/works.html#duet-29)[30](https://blazhevich.tech/works.html#duet-30)[31](https://blazhevich.tech/works.html#duet-31)[32](https://blazhevich.tech/works.html#duet-32)[33](https://blazhevich.tech/works.html#duet-33)[34](https://blazhevich.tech/works.html#duet-34)[35](https://blazhevich.tech/works.html#duet-35)[36](https://blazhevich.tech/works.html#duet-36)[37](https://blazhevich.tech/works.html#duet-37)[38](https://blazhevich.tech/works.html#duet-38)
+
 [Брайан Уилсон · 38 дуэтов на YouTube](https://youtube.com/playlist?list=PLoicqoIlTClY27_iZAIfgLDqiMCylSQuL)
 
-[Дуэт № 1 · 3](https://blazhevich.tech/assets/scores-3939e0c080/concert-duets-3.webp?v=67187021)[Титул · 2](https://blazhevich.tech/assets/scores-3939e0c080/concert-duets-2.webp?v=67187021)
+### Дуэт № 1
 
-[Открыть PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php)
+В сборнике: с. 2
+
+[Ноты · PDF, с. 3](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=3)[Three Tenors at Valudden · Apple Music](https://classical.music.apple.com/us/album/1798450447)
+
+### Дуэт № 2
+
+В сборнике: с. 4
+
+[Ноты · PDF, с. 5](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=5)[Келтон Кох и Адам Ханна · Apple Music](https://music.apple.com/us/album/blazhevich-3-trombone-duets/1647643244)
+
+### Дуэт № 3
+
+В сборнике: с. 6
+
+[Ноты · PDF, с. 7](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=7)
+
+### Дуэт № 4
+
+В сборнике: с. 7
+
+[Ноты · PDF, с. 8](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=8)[Сыграть с Александром Бёрдиссом · YouTube](https://www.youtube.com/watch?v=cFV9o7uTJZ8)
+
+### Дуэт № 5
+
+В сборнике: с. 8
+
+[Ноты · PDF, с. 9](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=9)
+
+### Дуэт № 6
+
+В сборнике: с. 9
+
+[Ноты · PDF, с. 10](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=10)
+
+### Дуэт № 7
+
+В сборнике: с. 10
+
+[Ноты · PDF, с. 11](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=11)
+
+### Дуэт № 8
+
+В сборнике: с. 12
+
+[Ноты · PDF, с. 13](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=13)[Келтон Кох и Адам Ханна · Apple Music](https://music.apple.com/us/album/blazhevich-3-trombone-duets/1647643244)
+
+### Дуэт № 9
+
+В сборнике: с. 13
+
+[Ноты · PDF, с. 14](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=14)
+
+### Дуэт № 10
+
+В сборнике: с. 14
+
+[Ноты · PDF, с. 15](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=15)
+
+### Дуэт № 11
+
+В сборнике: с. 15
+
+[Ноты · PDF, с. 16](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=16)
+
+### Дуэт № 12
+
+В сборнике: с. 16, 3-я система
+
+[Ноты · PDF, с. 17](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=17)
+
+### Дуэт № 13
+
+В сборнике: с. 18
+
+[Ноты · PDF, с. 19](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=19)
+
+### Дуэт № 14
+
+В сборнике: с. 19
+
+[Ноты · PDF, с. 20](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=20)
+
+### Дуэт № 15
+
+В сборнике: с. 20
+
+[Ноты · PDF, с. 21](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=21)
+
+### Дуэт № 16
+
+В сборнике: с. 22
+
+[Ноты · PDF, с. 23](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=23)
+
+### Дуэт № 17
+
+В сборнике: с. 23
+
+[Ноты · PDF, с. 24](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=24)
+
+### Дуэт № 18
+
+В сборнике: с. 24, 4-я система
+
+[Ноты · PDF, с. 25](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=25)
+
+### Дуэт № 19
+
+В сборнике: с. 26
+
+[Ноты · PDF, с. 27](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=27)[Кристиан Линдберг и Ахиллес Лиармакопулос · Apple Music](https://classical.music.apple.com/lu/album/1895656815)
+
+### Дуэт № 20
+
+В сборнике: с. 27
+
+[Ноты · PDF, с. 28](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=28)
+
+### Дуэт № 21
+
+В сборнике: с. 28, 3-я система
+
+[Ноты · PDF, с. 29](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=29)
+
+### Дуэт № 22
+
+В сборнике: с. 31
+
+[Ноты · PDF, с. 32](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=32)
+
+### Дуэт № 23
+
+В сборнике: с. 32
+
+[Ноты · PDF, с. 33](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=33)
+
+### Дуэт № 24
+
+В сборнике: с. 34
+
+[Ноты · PDF, с. 35](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=35)
+
+### Дуэт № 25
+
+В сборнике: с. 35, 4-я система
+
+[Ноты · PDF, с. 36](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=36)
+
+### Дуэт № 26
+
+В сборнике: с. 37
+
+[Ноты · PDF, с. 38](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=38)
+
+### Дуэт № 27
+
+В сборнике: с. 38
+
+[Ноты · PDF, с. 39](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=39)
+
+### Дуэт № 28
+
+В сборнике: с. 40, 6-я система
+
+[Ноты · PDF, с. 41](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=41)
+
+### Дуэт № 29
+
+В сборнике: с. 43
+
+[Ноты · PDF, с. 44](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=44)
+
+### Дуэт № 30
+
+В сборнике: с. 44
+
+[Ноты · PDF, с. 45](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=45)
+
+### Дуэт № 31
+
+В сборнике: с. 46
+
+[Ноты · PDF, с. 47](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=47)
+
+### Дуэт № 32
+
+В сборнике: с. 48
+
+[Ноты · PDF, с. 49](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=49)
+
+### Дуэт № 33
+
+В сборнике: с. 50
+
+[Ноты · PDF, с. 51](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=51)
+
+### Дуэт № 34
+
+В сборнике: с. 51, 5-я система
+
+[Ноты · PDF, с. 52](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=52)
+
+### Дуэт № 35
+
+В сборнике: с. 53
+
+[Ноты · PDF, с. 54](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=54)
+
+### Дуэт № 36
+
+В сборнике: с. 56
+
+[Ноты · PDF, с. 57](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=57)
+
+### Дуэт № 37
+
+В сборнике: с. 58
+
+[Ноты · PDF, с. 59](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=59)
+
+### Дуэт № 38
+
+В сборнике: с. 60
+
+[Ноты · PDF, с. 61](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php#page=61)[Келтон Кох и Адам Ханна · Apple Music](https://music.apple.com/us/album/blazhevich-3-trombone-duets/1647643244)
 
 [Другие ансамбли](https://blazhevich.tech/works.html#shelf-cat-ensembles)
 
 ## Оркестр
 
-[ ](https://blazhevich.tech/assets/scores-3939e0c080/daily-collective-exercises-2.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-2.webp?v=67187021)
 
 ### Ежедневные коллективные упражнения
 
@@ -112,7 +344,7 @@
 
 М.: Музыка, 1991 · 25 с.
 
-[Партитура · 2](https://blazhevich.tech/assets/scores-3939e0c080/daily-collective-exercises-2.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-3939e0c080/daily-collective-exercises-1.webp?v=67187021)
+[Партитура · 2](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-2.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-1.webp?v=67187021)
 
 [Открыть PDF](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf.php)
 

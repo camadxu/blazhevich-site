@@ -132,6 +132,8 @@ Where is the beat in a syncopated étude? How do you carry a phrase across a cle
 
 - [Alexander Burdiss · play along with Duet No. 4YouTube](https://www.youtube.com/watch?v=cFV9o7uTJZ8)
 
+- [Score for Duet No. 4 and index of all 38 duetsScores](https://blazhevich.tech/en/works.html#duet-4)
+
 - [Miriam Snyder and Margaret Halbig · Concert Piece No. 5YouTube](https://www.youtube.com/watch?v=MoIwgLkhI64)
 
 - [Hao Guo · another reading of Concert Piece No. 5YouTube](https://www.youtube.com/watch?v=ahg_C753VZw)

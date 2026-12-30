@@ -1,6 +1,6 @@
 /* «Индустрия». Только внутренние страницы. Буквы остаются текстом,
    тромбон и сменные рисованные фоны не входят в документальный материал. */
-@font-face{font-family:Oswald;src:url(scores-3939e0c080/oswald.woff2) format('woff2');font-weight:200 700;font-display:swap}
+@font-face{font-family:Oswald;src:url(scores-fb696bcff9/oswald.woff2) format('woff2');font-weight:200 700;font-display:swap}
 @media screen{
   :root{
     --ink:#202322;--accent:#a42e1b;--accent-hi:#762011;--muted:#4c4539;

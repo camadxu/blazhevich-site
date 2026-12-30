@@ -140,6 +140,8 @@ Neue Etüden für Bass- und Kontrabasstuba · EP, 2026
 
 - [Александр Бёрдисс · сыграйте вместе дуэт № 4YouTube](https://www.youtube.com/watch?v=cFV9o7uTJZ8)
 
+- [Ноты дуэта № 4 и указатель всех 38 дуэтовТруды](https://blazhevich.tech/works.html#duet-4)
+
 - [Мириам Снайдер и Маргарет Хэлбиг · Концертная пьеса № 5YouTube](https://www.youtube.com/watch?v=MoIwgLkhI64)
 
 - [Хао Го · Концертная пьеса № 5YouTube](https://www.youtube.com/watch?v=ahg_C753VZw)
