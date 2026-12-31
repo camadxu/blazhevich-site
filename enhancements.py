@@ -16,7 +16,7 @@ PEOPLE=[
 ('Деятельность','Work','По очерку: солист Большого театра в 1926–1944; преподаватель МГК.','According to the essay: Bolshoi Theatre soloist in 1926–1944; Moscow Conservatory teacher.',3),
 ('Ученики','Pupils','Баташёв — по официальной биографии МГК; другие связи показаны отдельно ниже.','Batashev, according to his official Conservatory biography; further connections appear below.',2)]),
 ('batashev','Виктор Борисович Баташёв','Viktor Borisovich Batashev',[
-('Даты и написание','Dates and spelling','В очерке: 7 июня 1937; встречается написание «Баташов». Независимая сверка даты рождения не выполнена.','The essay gives 7 June 1937; the spelling Batashov also occurs. The birth date has not been independently corroborated.',3),
+('Дата рождения','Date of birth','В очерке указано 7 июня 1937 года. Независимая сверка даты рождения не выполнена.','The essay gives 7 June 1937. The birth date has not been independently corroborated.',3),
 ('Обучение и педагог','Studies and teacher','Училище 1956; Московская консерватория 1960, класс Щербинина.','Music college 1956; Moscow Conservatory 1960, class of Shcherbinin.',2),
 ('Работа и достижения','Work and awards','БСО 1959–2001; Женева 1958, I премия; Прага 1962, III премия. Преподавание с 1963 с перерывом; профессор с 1995.','Bolshoi Symphony Orchestra 1959–2001; Geneva 1958, first prize; Prague 1962, third prize. Teaching from 1963 with an interruption; professor from 1995.',2),
 ('Ученики и записи','Pupils and recordings','МГК называет Мажорина и Шарова; биография сообщает о записях в Фонде радио и на «Мелодии».','The Conservatory lists Mazhorin and Sharov; its biography mentions Radio Fund and Melodiya recordings.',2)]),

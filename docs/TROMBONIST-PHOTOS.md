@@ -10,6 +10,9 @@
 | Морозов А.Н. | `assets/trombonist-morozov.webp` | classicalmusicnews.ru (некролог, 2016) |
 | Пачкаев В.П. | `assets/trombonist-pachkaev.webp` | classicalmusicnews.ru (некролог, 2021) |
 | Херсонский Г. | `assets/trombonist-hersonsky.webp` | classicalmusicnews.ru (статья Э. Юсупова) |
+| Филиппов Н. Г. (1930–2001) | `assets/trombonist-filippov.webp` | Портрет предоставил тромбонист Рустем Ахметов, лично знавший музыканта. Заменяет оспоренный им портрет из «Пантеона России». |
+| Группа тромбонов джаз-оркестра Олега Лундстрема | `assets/lundstrem-trombones-1959.webp` | Снимок и атрибуция: Рустем Ахметов (1959 год, Н. Г. Филиппов — третий слева). [Казанский музыкальный колледж](http://music-collegekzn.ru/upper/our-pride/vyipuskniki/duxovyie-instrumentyi) подтверждает работу Филиппова в оркестре, но не датировку кадра. Автор портрета и фотограф группы неизвестны. |
+| Памятник Н. Г. Филиппову | `assets/filippov-memorial-kazan.webp` | Алексей Мошков (подпись на снимке сохранена). Арское кладбище, Казань — по письму Р. Ахметова. Имя, годы жизни и окончание Казанской консерватории сверены с надписью на памятнике. |
 | Райхман Я. | `assets/raichman-portrait.webp` | ITA Journal, осень 1986, скан статьи Д. Йео (yeodoug.com), круг-портрет |
 | Тромбонная группа БСО, 1928 | `assets/bso-trombones-1928.webp` | тот же скан (Райхман, Хансотте, Кенфилд) |
 | Хансбергер Д. | `assets/hunsberger-usmc.webp` | Wikimedia Commons «Donald R. Hunsberger, USMC.jpg», 1950-е |
