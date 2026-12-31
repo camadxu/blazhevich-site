@@ -6,7 +6,7 @@
 
 ## «Тяжёлый комплекс» Щербинина: что происходит после сильной ноты
 
-[К. Ладилов и В. Щербинин. Из статьи О. Макаришина, journalpro.ru.](https://blazhevich.tech/assets/trombonist-ladilov-shcherbinin.webp?v=67187021)К. Ладилов и В. Щербинин. Из статьи О. Макаришина, journalpro.ru.
+[К. Ладилов и В. Щербинин. Из статьи О. Макаришина, journalpro.ru.](https://blazhevich.tech/assets/trombonist-ladilov-shcherbinin.webp?v=f7c11d89)К. Ладилов и В. Щербинин. Из статьи О. Макаришина, journalpro.ru.
 
 Московская тромбоновая школа · Практикум
 

@@ -855,8 +855,8 @@ figcaption .src{display:block;margin-top:.5em;font-size:14px;line-height:1.55;le
 .plate-zoom:focus-visible{outline:2px solid var(--accent);outline-offset:var(--s-1)}
 .plate-view{border:0;padding:0;background:none;max-width:94vw;max-height:94vh;color:var(--paper)}
 .plate-view::backdrop{background:rgb(46 29 11/.9)}
-.plate-view figure{margin:0;display:grid;gap:var(--s-3);justify-items:center}
-.plate-view img{display:block;width:auto;height:auto;max-width:94vw;max-height:74vh;mix-blend-mode:normal;
+.plate-view figure{margin:0;display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-3);justify-items:center}
+.plate-view img{display:block;width:auto;height:auto;max-width:100%;max-height:74vh;mix-blend-mode:normal;
   background:var(--surface);padding:var(--s-3);border:1px solid var(--line)}
 .plate-view figcaption{max-width:64ch;font-size:14px;line-height:1.5;text-align:center;opacity:.95}
 .plate-view .src{display:block;margin-top:.5em;font-size:14px;line-height:1.55;color:var(--paper)}
@@ -871,6 +871,11 @@ figcaption .src{display:block;margin-top:.5em;font-size:14px;line-height:1.55;le
 .us-plate.is-small{max-width:440px}
 .table-scroll table.wide{min-width:860px}
 .faces{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--s-4);margin-top:var(--s-4)}
+.faces:has(> #lundstrem-1959){align-items:start}
+@media(min-width:900px){
+  /* Горизонтальный снимок оркестра между двумя вертикальными кадрами. */
+  .faces:has(> #lundstrem-1959){grid-template-columns:minmax(220px,1fr) minmax(220px,2.25fr) minmax(220px,1.28fr)}
+}
 .face{margin:0;display:grid;gap:var(--s-3);align-content:start}
 .face img{display:block;width:100%;height:auto}
 .face figcaption{font-size:14px;line-height:1.5;color:var(--muted)}

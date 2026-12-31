@@ -16,7 +16,7 @@ Previews are open to everyone. To open the full PDFs, use a code sent by email. 
 
 ## Methods & exercises
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-1.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-1.webp?v=f7c11d89)
 
 ### Method for Slide Trombone
 
@@ -24,11 +24,11 @@ Preface and instructions in Russian and German.
 
 Moscow, State Publishing House, Music Section, 1925 · 90 pp.
 
-[Title · 1](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-1.webp?v=67187021)[Music · 46](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-46.webp?v=67187021)
+[Title · 1](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-1.webp?v=f7c11d89)[Music · 46](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-46.webp?v=f7c11d89)
 
 [Open PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf.php?lang=en)
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-3.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-3.webp?v=f7c11d89)
 
 ### Sequences
 
@@ -36,11 +36,11 @@ Moscow, State Publishing House, Music Section, 1925 · 90 pp.
 
 Muzgiz, 1925 according to IMSLP · 31 pp.
 
-[Exercise 1 · 3](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-3.webp?v=67187021)[Title · 1](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-1.webp?v=67187021)
+[Exercise 1 · 3](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-3.webp?v=f7c11d89)[Title · 1](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-1.webp?v=f7c11d89)
 
 [Open PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf.php?lang=en)
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-45.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-45.webp?v=f7c11d89)
 
 ### Trombone Method
 
@@ -48,7 +48,7 @@ Archive scan without a title page. It opens with the preface.
 
 Edition undated · 88 pp.
 
-[Music · 45](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-45.webp?v=67187021)[Preface · 1](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-1.webp?v=67187021)
+[Music · 45](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-45.webp?v=f7c11d89)[Preface · 1](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-1.webp?v=f7c11d89)
 
 [Open PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf.php?lang=en)
 
@@ -56,7 +56,7 @@ Edition undated · 88 pp.
 
 ## Concerto scores
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-26.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-26.webp?v=f7c11d89)
 
 ### Concerto No. 2
 
@@ -66,11 +66,11 @@ Muzgiz edition, 1933 · 31 pp.
 
 [Hao Guo · Concerto No. 2 on YouTube](https://www.youtube.com/watch?v=-5f5isB_45k)
 
-[Trombone · 26](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-26.webp?v=67187021)[Piano · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-2.webp?v=67187021)[Title · 1](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-1.webp?v=67187021)
+[Trombone · 26](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-26.webp?v=f7c11d89)[Piano · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-2.webp?v=f7c11d89)[Title · 1](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-1.webp?v=f7c11d89)
 
 [Trombone part](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php?lang=en#page=26)[Piano score](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php?lang=en#page=2)Part in PDF: pp. 26–31
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-37.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-37.webp?v=f7c11d89)
 
 ### Concerto No. 5
 
@@ -78,7 +78,7 @@ E-flat major. Trombone, B-flat trumpet or bassoon with piano.
 
 Universal Edition and Muzsektor, 1930 · 41 pp.
 
-[Trombone · 37](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-37.webp?v=67187021)[Piano · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-2.webp?v=67187021)[Title · 1](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-1.webp?v=67187021)
+[Trombone · 37](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-37.webp?v=f7c11d89)[Piano · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-2.webp?v=f7c11d89)[Title · 1](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-1.webp?v=f7c11d89)
 
 [Trombone part](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php?lang=en#page=37)[Piano score](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php?lang=en#page=2)Part in PDF: pp. 37–41
 
@@ -86,7 +86,7 @@ Universal Edition and Muzsektor, 1930 · 41 pp.
 
 ## Duets
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-3.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-3.webp?v=f7c11d89)
 
 ### Concert Duets
 
@@ -94,7 +94,7 @@ Two trombones. Both parts on the same page.
 
 New York, International Music Company, No. 1454 · 63 pp.
 
-[Duet 1 · 3](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-3.webp?v=67187021)[Title · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-2.webp?v=67187021)
+[Duet 1 · 3](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-3.webp?v=f7c11d89)[Title · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-2.webp?v=f7c11d89)
 
 [Full book · PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php?lang=en)
 
@@ -336,7 +336,7 @@ Printed page 60
 
 ## Band
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-2.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-2.webp?v=f7c11d89)
 
 ### Daily Ensemble Exercises
 
@@ -344,7 +344,7 @@ Full score for wind band.
 
 Moscow: Muzyka, 1991 · 25 pp.
 
-[Score · 2](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-2.webp?v=67187021)[Title · 1](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-1.webp?v=67187021)
+[Score · 2](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-2.webp?v=f7c11d89)[Title · 1](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-1.webp?v=f7c11d89)
 
 [Open PDF](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf.php?lang=en)
 

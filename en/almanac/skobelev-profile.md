@@ -6,7 +6,7 @@
 
 ## Anatoly Tikhonovich Skobelev. Hearing the whole section
 
-[Anatoly Skobelev. Photograph: Klassika forum.](https://blazhevich.tech/assets/trombonist-skobelev.webp?v=67187021)Anatoly Skobelev. Photograph: Klassika forum.
+[Anatoly Skobelev. Photograph: Klassika forum.](https://blazhevich.tech/assets/trombonist-skobelev.webp?v=f7c11d89)Anatoly Skobelev. Photograph: Klassika forum.
 
 Leningrad · 16 April 1946 – 19 August 2011 · People’s Artist of the Russian Federation [Dates](https://ruspanteon.ru/skobelev-anatolij-tihonovich/)
 
