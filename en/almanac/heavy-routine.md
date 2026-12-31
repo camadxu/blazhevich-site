@@ -6,7 +6,7 @@
 
 ## Shcherbinin’s heavy routine. What comes after the loud note?
 
-[K. Ladilov and V. Shcherbinin. From O. Makarishin’s article, journalpro.ru.](https://blazhevich.tech/assets/trombonist-ladilov-shcherbinin.webp?v=67187021)K. Ladilov and V. Shcherbinin. From O. Makarishin’s article, journalpro.ru.
+[K. Ladilov and V. Shcherbinin. From O. Makarishin’s article, journalpro.ru.](https://blazhevich.tech/assets/trombonist-ladilov-shcherbinin.webp?v=f7c11d89)K. Ladilov and V. Shcherbinin. From O. Makarishin’s article, journalpro.ru.
 
 Imagine playing a scale twice. The first time, play down and back up at forte. The second time, play softly and lift the mouthpiece away between notes. Now every note has to start from scratch. Can you hear each pitch before you play it?
 

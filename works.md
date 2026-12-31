@@ -16,7 +16,7 @@
 
 ## Школы и упражнения
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-1.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-1.webp?v=f7c11d89)
 
 ### Школа для раздвижного тромбона
 
@@ -24,11 +24,11 @@
 
 Москва, Музсектор Госиздата, 1925 · 90 с.
 
-[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-1.webp?v=67187021)[Ноты · 46](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-46.webp?v=67187021)
+[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-1.webp?v=f7c11d89)[Ноты · 46](https://blazhevich.tech/assets/scores-fb696bcff9/slide-trombone-school-1925-46.webp?v=f7c11d89)
 
 [Открыть PDF](https://blazhevich.tech/files/blazhevich-slide-trombone-school-1925.pdf.php)
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-3.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-3.webp?v=f7c11d89)
 
 ### Секвенции
 
@@ -36,11 +36,11 @@
 
 Музгиз, 1925 по каталогу IMSLP · 31 с.
 
-[Упражнение № 1 · 3](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-3.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-1.webp?v=67187021)
+[Упражнение № 1 · 3](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-3.webp?v=f7c11d89)[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/sequences-1.webp?v=f7c11d89)
 
 [Открыть PDF](https://blazhevich.tech/files/blazhevich-sequences.pdf.php)
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-45.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-45.webp?v=f7c11d89)
 
 ### Школа для тромбона
 
@@ -48,7 +48,7 @@
 
 Год издания не указан · 88 с.
 
-[Ноты · 45](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-45.webp?v=67187021)[Предисловие · 1](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-1.webp?v=67187021)
+[Ноты · 45](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-45.webp?v=f7c11d89)[Предисловие · 1](https://blazhevich.tech/assets/scores-fb696bcff9/trombone-school-1.webp?v=f7c11d89)
 
 [Открыть PDF](https://blazhevich.tech/files/blazhevich-trombone-school.pdf.php)
 
@@ -56,7 +56,7 @@
 
 ## Концерты: ноты
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-26.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-26.webp?v=f7c11d89)
 
 ### Концерт № 2
 
@@ -66,11 +66,11 @@
 
 [Хао Го · Концерт № 2 на YouTube](https://www.youtube.com/watch?v=-5f5isB_45k)
 
-[Тромбон · 26](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-26.webp?v=67187021)[Клавир · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-2.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-1.webp?v=67187021)
+[Тромбон · 26](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-26.webp?v=f7c11d89)[Клавир · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-2.webp?v=f7c11d89)[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-1.webp?v=f7c11d89)
 
 [Партия тромбона](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php#page=26)[Клавир](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php#page=2)Партия в PDF: с. 26–31
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-37.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-37.webp?v=f7c11d89)
 
 ### Концерт № 5
 
@@ -78,7 +78,7 @@
 
 Издание Universal Edition и Музсектора, 1930 · 41 с.
 
-[Тромбон · 37](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-37.webp?v=67187021)[Клавир · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-2.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-1.webp?v=67187021)
+[Тромбон · 37](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-37.webp?v=f7c11d89)[Клавир · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-2.webp?v=f7c11d89)[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-1.webp?v=f7c11d89)
 
 [Партия тромбона](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php#page=37)[Клавир](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php#page=2)Партия в PDF: с. 37–41
 
@@ -86,7 +86,7 @@
 
 ## Дуэты
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-3.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-3.webp?v=f7c11d89)
 
 ### Концертные дуэты
 
@@ -94,7 +94,7 @@
 
 Нью-Йорк, International Music Company, № 1454 · 63 с.
 
-[Дуэт № 1 · 3](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-3.webp?v=67187021)[Титул · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-2.webp?v=67187021)
+[Дуэт № 1 · 3](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-3.webp?v=f7c11d89)[Титул · 2](https://blazhevich.tech/assets/scores-fb696bcff9/concert-duets-2.webp?v=f7c11d89)
 
 [Весь сборник · PDF](https://blazhevich.tech/files/blazhevich-concert-duets-2-trombones.pdf.php)
 
@@ -336,7 +336,7 @@
 
 ## Оркестр
 
-[ ](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-2.webp?v=67187021)
+[ ](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-2.webp?v=f7c11d89)
 
 ### Ежедневные коллективные упражнения
 
@@ -344,7 +344,7 @@
 
 М.: Музыка, 1991 · 25 с.
 
-[Партитура · 2](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-2.webp?v=67187021)[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-1.webp?v=67187021)
+[Партитура · 2](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-2.webp?v=f7c11d89)[Титул · 1](https://blazhevich.tech/assets/scores-fb696bcff9/daily-collective-exercises-1.webp?v=f7c11d89)
 
 [Открыть PDF](https://blazhevich.tech/files/blazhevich-daily-collective-exercises.pdf.php)
 

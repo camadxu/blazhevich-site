@@ -104,13 +104,13 @@ Koussevitzky. The Library of Congress holds four of his letters to Koussevitzky 
 
 The bridge for Blazhevich. In 1948 Raichman published Blazhevich’s school in clefs under the title Clef Studies for Trombone. His archive, given by the family to Boston University, partly perished in a water leak, according to Kharlamov.[[3]](https://blazhevich.tech/en/about.html#s3)[[4]](https://blazhevich.tech/en/about.html#s4)
 
-[Jacob Raichman, portrait in a round frame](https://blazhevich.tech/assets/raichman-portrait.webp?v=67187021)Jacob Raichman — “now principal trombonist of the Boston Symphony Orchestra”, a photograph from Douglas Yeo’s article on the orchestra’s low brass (ITA Journal, autumn 1986). Photo from an open source: yeodoug.com.
+[Jacob Raichman, portrait in a round frame](https://blazhevich.tech/assets/raichman-portrait.webp?v=f7c11d89)Jacob Raichman — “now principal trombonist of the Boston Symphony Orchestra”, a photograph from Douglas Yeo’s article on the orchestra’s low brass (ITA Journal, autumn 1986). Photo from an open source: yeodoug.com.
 
-[The Boston Symphony Orchestra trombone section, 1928](https://blazhevich.tech/assets/bso-trombones-1928.webp?v=67187021)The Boston Symphony Orchestra trombone section, 1928. Pictured: Jacob Raichman, Lucien Hansotte, Leroy Kenfield. Scan: ITA Journal, autumn 1986, via yeodoug.com.
+[The Boston Symphony Orchestra trombone section, 1928](https://blazhevich.tech/assets/bso-trombones-1928.webp?v=f7c11d89)The Boston Symphony Orchestra trombone section, 1928. Pictured: Jacob Raichman, Lucien Hansotte, Leroy Kenfield. Scan: ITA Journal, autumn 1986, via yeodoug.com.
 
-[Donald Hunsberger in the 1950s, US Marine Band](https://blazhevich.tech/assets/hunsberger-usmc.webp?v=67187021)Donald Hunsberger (1929–2023) — trombonist of “The President’s Own” and long-time director of the Eastman School’s wind ensemble; he edited the Clef Studies for MCA Music in 1965. A 1950s photograph, Wikimedia Commons.
+[Donald Hunsberger in the 1950s, US Marine Band](https://blazhevich.tech/assets/hunsberger-usmc.webp?v=f7c11d89)Donald Hunsberger (1929–2023) — trombonist of “The President’s Own” and long-time director of the Eastman School’s wind ensemble; he edited the Clef Studies for MCA Music in 1965. A 1950s photograph, Wikimedia Commons.
 
-[Brad Edwards with a trombone](https://blazhevich.tech/assets/edwards-trombone.webp?v=67187021)Brad Edwards — now professor at Arizona State University; author of “Introductory Studies in Tenor & Alto Clef” (2002), subtitled “Before Blazhevich”, leading up to the Clef Studies. Photo from an open source: asubones.org.
+[Brad Edwards with a trombone](https://blazhevich.tech/assets/edwards-trombone.webp?v=f7c11d89)Brad Edwards — now professor at Arizona State University; author of “Introductory Studies in Tenor & Alto Clef” (2002), subtitled “Before Blazhevich”, leading up to the Clef Studies. Photo from an open source: asubones.org.
 
 ## [Which scores did Rochut want?](https://blazhevich.tech/en/almanac/rochut-1927.html)
 

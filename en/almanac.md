@@ -24,7 +24,7 @@ Two approaches to endurance. What changes when each note needs a fresh start?
 
 ## People
 
-[Anatoly Skobelev. Photograph: Klassika forum.](https://blazhevich.tech/assets/trombonist-skobelev.webp?v=67187021)Anatoly Skobelev. Photograph: Klassika forum.
+[Anatoly Skobelev. Photograph: Klassika forum.](https://blazhevich.tech/assets/trombonist-skobelev.webp?v=f7c11d89)Anatoly Skobelev. Photograph: Klassika forum.
 
 ### [Anatoly Skobelev](https://blazhevich.tech/en/almanac/skobelev-profile.html)
 
@@ -32,7 +32,7 @@ Playing in a quartet with his teacher and shaping the sound of the Bolshoi tromb
 
 ## Research
 
-[Boston Symphony trombones, 1928. ITA Journal, Fall 1986. Scan: yeodoug.com.](https://blazhevich.tech/assets/bso-trombones-1928.webp?v=67187021)Boston Symphony trombones, 1928. ITA Journal, Fall 1986. Scan: yeodoug.com.
+[Boston Symphony trombones, 1928. ITA Journal, Fall 1986. Scan: yeodoug.com.](https://blazhevich.tech/assets/bso-trombones-1928.webp?v=f7c11d89)Boston Symphony trombones, 1928. ITA Journal, Fall 1986. Scan: yeodoug.com.
 
 ### [Blazhevich and Shostakovich](https://blazhevich.tech/en/almanac/style-dates.html)
 

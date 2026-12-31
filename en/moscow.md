@@ -168,8 +168,6 @@ b. 07.06.1937, Ramenskoye
 
 ### Viktor Borisovich Batashev
 
-- ⚠ The surname is given as on his Moscow Conservatory page: Batashev (Баташёв). Wikipedia and some discographies spell it Batashov.
-
 - 1956 — Moscow Conservatory music college; 1960 — Moscow Conservatory, Shcherbinin’s class; 1962 — assistantship.
 
 - 1958 — 1st prize at the Geneva International Competition: the first Soviet wind player to win a first prize at an international competition in a “capitalist country”; 1962 — 3rd prize at the Prague Spring.
@@ -266,11 +264,15 @@ Vyacheslav Pavlovich Pachkaev (1945–2021) — Kirov Theatre orchestra from 197
 
 Grigory Khersonsky (Vul) (b. 1937) — soloist of the All-Union Radio orchestra and the USSR State Symphony Orchestra, winner of the 1st prize at the 1963 All-Union Competition, from 1990 soloist of the Haifa orchestra. Photo: ClassicalMusicNews.
 
-Nikolai Grigorievich Filippov (1930–2001) — principal trombone of the Moscow Philharmonic orchestra in 1962–1985 (under Kondrashin), at the Gnesin from 1983, professor (1995), Honoured Artist of the RSFSR. Photo: “Pantheon of Russia”.
-
 Viktor Borisovich Batashev (b. 1937) — class of Vladimir Shcherbinin, 1st prize at Geneva (1958), soloist of the Tchaikovsky Symphony Orchestra in 1959–2001, professor at the Moscow Conservatory. Photo: Moscow Conservatory.
 
 K. M. Ladilov and V. A. Shcherbinin — a joint photograph from O. A. Makarishin’s article on the history of the trombone class of the Gnesin Institute — Gnesin Academy. Photo: journalpro.ru.
+
+[Portrait of trombonist Nikolai Grigorievich Filippov](https://blazhevich.tech/assets/trombonist-filippov.webp?v=f7c11d89)Nikolai Grigorievich Filippov (1930–2001), a graduate of the Kazan Conservatory and an Honoured Artist of the RSFSR, was principal trombone of the Moscow Philharmonic Orchestra from 1962 to 1985. He began teaching at the Gnesin Institute in 1983 and became a professor in 1995. Portrait courtesy of trombonist Rustem Akhmetov.
+
+[Four trombonists in light jackets and bow ties playing on stage](https://blazhevich.tech/assets/lundstrem-trombones-1959.webp?v=f7c11d89)The trombone section of Oleg Lundstrem’s jazz orchestra, 1959. Nikolai Filippov is third from the left. Photograph and identification courtesy of Rustem Akhmetov.
+
+[An engraved portrait of Nikolai Filippov holding his trombone on the headstone](https://blazhevich.tech/assets/filippov-memorial-kazan.webp?v=f7c11d89)Memorial to Nikolai Grigorievich Filippov (1930–2001) at Arsk Cemetery in Kazan. Photograph by Alexey Moshkov.
 
 No photographs of V. V. Golikov, M. N. Turusin, D. M. Piguzov or E. P. Nesterenko have been found in open sources yet; the section will grow. Ladilov and Shcherbinin appear in a joint photograph. The decision to publish open photographs of the masters of the school is the site owner’s (16.11.2026), that for photographs of current orchestral players is dated 19.11.2026; the rights to the photographs are not established at the sources, attribution is given in the captions.
 

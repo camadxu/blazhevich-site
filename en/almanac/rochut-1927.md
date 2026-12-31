@@ -6,7 +6,7 @@
 
 ## The music Rochut was waiting for: a letter from Boston
 
-[Boston Symphony trombones, 1928. ITA Journal, Fall 1986. Scan: yeodoug.com.](https://blazhevich.tech/assets/bso-trombones-1928.webp?v=67187021)Boston Symphony trombones, 1928. ITA Journal, Fall 1986. Scan: yeodoug.com.
+[Boston Symphony trombones, 1928. ITA Journal, Fall 1986. Scan: yeodoug.com.](https://blazhevich.tech/assets/bso-trombones-1928.webp?v=f7c11d89)Boston Symphony trombones, 1928. ITA Journal, Fall 1986. Scan: yeodoug.com.
 
 On 10 November 1927, Jacob Raichman wrote to Vladislav Blazhevich about his Boston Symphony Orchestra colleague Joannès Rochut. Rochut already knew Blazhevich’s études. When Raichman showed him more of the composer’s music, Rochut wanted to order copies for himself. He also planned to send some of the music to a friend who taught trombone at the Paris Conservatory.
 

@@ -24,7 +24,7 @@
 
 ## Личности
 
-[Анатолий Скобелев. Фото: форум «Классика».](https://blazhevich.tech/assets/trombonist-skobelev.webp?v=67187021)Анатолий Скобелев. Фото: форум «Классика».
+[Анатолий Скобелев. Фото: форум «Классика».](https://blazhevich.tech/assets/trombonist-skobelev.webp?v=f7c11d89)Анатолий Скобелев. Фото: форум «Классика».
 
 ### [Анатолий Скобелев](https://blazhevich.tech/almanac/skobelev-profile.html)
 
@@ -32,7 +32,7 @@
 
 ## Исследования
 
-[Тромбонисты Бостонского симфонического оркестра, 1928 год. ITA Journal, осень 1986. Скан: yeodoug.com.](https://blazhevich.tech/assets/bso-trombones-1928.webp?v=67187021)Тромбонисты Бостонского симфонического оркестра, 1928 год. ITA Journal, осень 1986. Скан: yeodoug.com.
+[Тромбонисты Бостонского симфонического оркестра, 1928 год. ITA Journal, осень 1986. Скан: yeodoug.com.](https://blazhevich.tech/assets/bso-trombones-1928.webp?v=f7c11d89)Тромбонисты Бостонского симфонического оркестра, 1928 год. ITA Journal, осень 1986. Скан: yeodoug.com.
 
 ### [Блажевич и Шостакович](https://blazhevich.tech/almanac/style-dates.html)
 
