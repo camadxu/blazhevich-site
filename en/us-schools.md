@@ -6,6 +6,8 @@
 
 ## American Trombone Schools
 
+[Musicians A–Z →](https://blazhevich.tech/en/people/index.html)
+
 Teachers, orchestras, conservatories
 
 This is not a single technique, and it is not a contest between cities. It is a network of teachers, orchestras, and conservatories. Singing, breathing, ensemble playing, and repertoire work show up in different traditions, and the boundaries between them are porous: Remington in Rochester held up the phrasing of Gardell Simons of Philadelphia as a model, and Alessi studied with Dodson at Curtis before he took charge of the trombones of the New York Philharmonic.

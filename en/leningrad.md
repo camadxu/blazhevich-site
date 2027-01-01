@@ -6,6 +6,8 @@
 
 ## The Leningrad trombone school
 
+[Musicians A–Z →](https://blazhevich.tech/en/people/index.html)
+
 [Türner](https://blazhevich.tech/en/leningrad.html#l-origins) → [Volkov](https://blazhevich.tech/en/leningrad.html#l-volkov) → [Kozlov](https://blazhevich.tech/en/leningrad.html#l-kozlov) → [Venglovsky](https://blazhevich.tech/en/leningrad.html#l-venglovsky)
 
 The St. Petersburg–Leningrad school is one of the oldest lines of Russian brass playing. Its documented history begins in 1870, when the Austrian Franz Türner took over the trombone class of the St. Petersburg Conservatory. Direct teacher-to-pupil succession carried the tradition through a century, up to 1994. This reference page was compiled in November 2026 from the St. Petersburg Conservatory, the St. Petersburg Philharmonia and other open sources.
@@ -216,11 +218,13 @@ Blazhevich in his work. Blazhevich’s concertos were in his repertoire, and the
 
 ## Dmitry Mikhailovich Piguzov
 
-A bass trombonist of the Leningrad school, Piguzov graduated from the Rimsky-Korsakov Leningrad State Conservatory in 1964.
+Dmitry Piguzov graduated from the Rimsky-Korsakov Leningrad State Conservatory in 1964. According to a recollection shared with the editors, he studied tenor trombone there but played bass trombone in Moscow in the State Academic Symphony Orchestra under Yevgeny Svetlanov.
 
-In Moscow he played in the Svetlanov State Academic Symphony Orchestra of Russia. In 1987 he began teaching at the Moscow Conservatory’s Faculty of Military Conducting.
+In 1987 he began teaching at the Moscow Conservatory’s Faculty of Military Conducting.
 
-He was named People’s Artist of the Russian Federation in 2006 ([Decree No. 962 of 2 September 2006](http://www.kremlin.ru/acts/bank/24274)).
+The same account recalls that when Mark Gorenstein took over the orchestra, he announced auditions for Piguzov’s bass trombone chair. Piguzov auditioned alongside the other candidates and retained his position. Gorenstein later supported his nomination for the title of People’s Artist of Russia.
+
+Piguzov was named People’s Artist of the Russian Federation by [Presidential Decree No. 962 of 2 September 2006](http://www.kremlin.ru/acts/bank/24274).
 
 The [State College of Wind Music faculty list](https://gudi1991.ucoz.ru/index/personalnyj_sostav_pedagogicheskikh_rabotnikov/0-173) and the [orchestra’s archived biography](https://web.archive.org/web/20071013105036/http://gaso.ru:80/staff/artists/Tromboni/pigusov) give his graduation year. Neither source names his teacher.
 
