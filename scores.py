@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 
 
+PREVIEWS = json.loads((Path(__file__).parent / 'data/score-previews.json').read_text(encoding='utf-8'))
+LAMBERT = 'https://www.caleblambertlowbrass.com/blazhevich-recording-project'
 GROUPS = (
     ('practice', 'Школы и упражнения', 'Methods & exercises',
      ('slide-trombone-school-1925', 'sequences', 'trombone-school'), (
@@ -11,8 +13,7 @@ GROUPS = (
          ('almanac/world-practice.html', 'Шесть этюдов с комментариями педагогов', 'Six studies with teaching notes'))),
     ('solo', 'Концерты: ноты', 'Concerto scores', ('concerto-2', 'concerto-5'), (
         ('#concertos', 'Все 13 концертов', 'All 13 concertos'),
-        ('https://www.caleblambertlowbrass.com/blazhevich-recording-project',
-         'Калеб Ламберт · записи концертов № 1–4', 'Caleb Lambert · Concertos Nos. 1–4'))),
+        (LAMBERT, 'Калеб Ламберт · записи концертов № 1–4', 'Caleb Lambert · Concertos Nos. 1–4'))),
     ('duets', 'Дуэты', 'Duets', ('concert-duets',), (
         ('#shelf-cat-ensembles', 'Другие ансамбли', 'Other ensembles'),)),
     ('band', 'Оркестр', 'Band', ('daily-collective-exercises',), (
@@ -23,7 +24,6 @@ GROUPS = (
 
 def score_selection(lang, registry, files_base, assets):
     """Адреса PDF и число страниц всегда берём из реестра, а не из макета."""
-    picks = json.loads((Path(__file__).parent / 'data/score-previews.json').read_text(encoding='utf-8'))
     works = {w['id']: w for w in registry}
     ru = lang == 'ru'
 
@@ -66,7 +66,7 @@ def score_selection(lang, registry, files_base, assets):
 </div>'''
 
     def entry(key):
-        work, pick = works[key], picks[key]
+        work, pick = works[key], PREVIEWS[key]
         url = files_base + work['notes_url']
         title = text(*pick['title'])
         pages = int(work['pages'])
@@ -77,6 +77,7 @@ def score_selection(lang, registry, files_base, assets):
                 raise ValueError(f'{key}: preview page {page} outside PDF')
             preview += link(f'{assets}/{key}-{page}.webp', f'{text(r, e)} · {page}')
         if key.startswith('concerto-'):
+            title = link(f'concertos/{work["number"]}.html', title)
             part, piano = views[0][0], views[1][0]
             actions = (link(f'{url}#page={part}', text('Партия тромбона', 'Trombone part'), 'pdf')
                        + link(f'{url}#page={piano}', text('Клавир', 'Piano score'), 'pdf secondary')
@@ -93,7 +94,7 @@ def score_selection(lang, registry, files_base, assets):
             guide = duet_index(pick, url, pages, audio)
             audio = ''
         return f'''<article id="score-{key}">
-  <a class="scan" href="{assets}/{key}-{views[0][0]}.webp" aria-label="{text('Рассмотреть', 'Preview')}: {title}">
+  <a class="scan" href="{assets}/{key}-{views[0][0]}.webp" aria-label="{text('Рассмотреть', 'Preview')}: {text(*pick['title'])}">
     <img src="{assets}/{key}.webp" alt="" loading="lazy" width="300" height="420">
   </a>
   <div><h3>{title}</h3><p>{text(*pick['description'])}</p>

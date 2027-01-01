@@ -6,8 +6,10 @@
   "key_en": "E♭ major",
   "date": "1923",
   "date_en": "1923",
-  "summary": "Опубликован только в Edition BIM. Тромбонист Бенни Слюшен получил копию рукописи в 1981 году в Москве, по Харламову, соглашения с семьёй не было.",
+  "summary": "В 1981 году в Москве тромбонист Бенни Слюшен получил копию рукописи. По ней вышло единственное издание концерта — Edition BIM. По сведениям Харламова, соглашения с семьёй Блажевича не было.",
   "summary_en": "Only edition: Edition BIM, from a manuscript copy that Benny Sluchin received in Moscow in 1981; according to Kharlamov, without an agreement with the family.",
+  "practice": "Послушайте начало у Калеба Ламберта дважды. Сначала проследите, куда тянется первая фраза тромбона. Затем слушайте только фортепиано: совпадает ли вершина фразы солиста с переменой гармонии?",
+  "practice_en": "Listen to the opening of Caleb Lambert’s recording twice. First, follow the direction of the trombone’s first phrase. Then listen just to the piano. Does a change of harmony coincide with the peak of the solo line?",
   "recordings": [
    "lambert"
   ]
@@ -19,8 +21,10 @@
   "key_en": "D♭ major",
   "date": "1924",
   "date_en": "1924",
-  "summary": "Музгиз, 1933. В 1939 году вышел в Бостоне (Cundy-Bettoney) — одно из двух первых американских изданий Блажевича. IMC, 1950.",
-  "summary_en": "Muzgiz 1933; Cundy-Bettoney, Boston 1939; IMC 1950.",
+  "summary": "В 1933 году концерт издал Музгиз, в 1939-м — бостонское издательство Cundy-Bettoney, в 1950-м — IMC. В 2026 году Cherry Classics выпустило переложение Анджело Кастроново для тромбона с духовым оркестром.",
+  "summary_en": "Muzgiz published the concerto in 1933, Cundy-Bettoney in Boston in 1939 and IMC in 1950. In 2026 Cherry Classics published Angelo Castronovo’s arrangement for trombone and wind ensemble.",
+  "practice": "На первой странице партии сравните два forte: вступление тромбона после фортепианного ritardando и начало Moderato non tanto с пометой espressivo. Сыграйте их подряд при одинаковой громкости. Удаётся ли передать смену характера только атакой и связностью звука?",
+  "practice_en": "Compare two forte entries on the first page of the part: the trombone’s entrance after the piano ritardando and the start of Moderato non tanto, marked espressivo. Play them back to back at the same volume. Can you convey the change of character through attack and legato alone?",
   "recordings": [
    "lambert"
   ]
@@ -28,12 +32,14 @@
  {
   "number": 3,
   "catalog_id": "VB-03",
+  "practice": "Сравните первые вступления солиста в Первом и Третьем концертах у Ламберта. Подхватывает ли тромбон движение фортепиано или задаёт свой темп фразы? Проверьте впечатление, пропев оба вступления.",
+  "practice_en": "Compare the soloist’s first entrances in Lambert’s recordings of Nos. 1 and 3. Does the trombone take up the piano’s momentum or set its own pace? Sing both openings to test your impression.",
   "key": "Ми-бемоль мажор",
   "key_en": "E♭ major",
   "date": "1924",
   "date_en": "1924",
-  "summary": "Одно опубликованное издание.",
-  "summary_en": "One published edition.",
+  "summary": "Как и Первый концерт, Третий написан в ми-бемоль мажоре. Известно одно печатное издание. Оба концерта записал Калеб Ламберт в рамках исследования сольных сочинений Блажевича в Университете Айовы.",
+  "summary_en": "Like No. 1, the Third Concerto is in E♭ major. One printed edition is known. Caleb Lambert recorded both concertos as part of his research into Blazhevich’s solo works at the University of Iowa.",
   "recordings": [
    "lambert"
   ]
@@ -41,12 +47,14 @@
  {
   "number": 4,
   "catalog_id": "VB-04",
+  "practice": "В записи Ламберта выберите переход, где после фортепиано вновь вступает тромбон. Остановите запись за мгновение до вступления и покажите его рукой. Что точнее подсказывает момент вдоха: пульс или окончание фортепианной фразы?",
+  "practice_en": "In Lambert’s recording, choose a passage where the trombone comes back in after the piano. Pause just before the entrance and give the cue yourself. Which helps you time the breath more precisely: the beat or the end of the piano phrase?",
   "key": "Си-бемоль мажор",
   "key_en": "B♭ major",
   "date": "1924",
   "date_en": "1924",
-  "summary": "Одно опубликованное издание.",
-  "summary_en": "One published edition.",
+  "summary": "Известно одно печатное издание. Четвёртый завершает серию из четырёх концертов, которые Калеб Ламберт записал и выложил в открытый доступ. В тот же проект вошла Миниатюра № 6.",
+  "summary_en": "One printed edition is known. No. 4 is the last of the four concertos Caleb Lambert recorded and made freely available. His project also includes Miniature No. 6.",
   "recordings": [
    "lambert"
   ]
@@ -58,8 +66,10 @@
   "key_en": "E♭ major",
   "date": "1924",
   "date_en": "1924",
-  "summary": "Музсектор Госиздата / Universal Edition, 1930; IMC, 1956. Часто был обязательной пьесой на конкурсах тромбонистов в Восточной Европе.",
-  "summary_en": "Muzsektor (State Publishing House) / Universal Edition 1930; IMC 1956. Often a set piece in Eastern European competitions.",
+  "summary": "Музсектор Госиздата / Universal Edition, 1930; IMC, 1956. Пятый концерт часто входил в обязательную программу конкурсов тромбонистов в Восточной Европе. Концертная пьеса № 5, изданная в 1938 году, — другое сочинение.",
+  "summary_en": "Muzsektor (State Publishing House) / Universal Edition, 1930; IMC, 1956. The Fifth Concerto was often a set piece at trombone competitions in Eastern Europe. Concert Sketch No. 5, published in 1938, is a different work.",
+  "practice": "У цифры 4 начинается Adagio с пометой piano dolcissimo. Начните на несколько тактов раньше, с фортепианной реплики в Animato. Вместе наметьте, как замедлить движение перед Adagio, чтобы тихое вступление прозвучало без лишней паузы.",
+  "practice_en": "At rehearsal mark 4 the Adagio begins piano dolcissimo. Start a few bars earlier, with the piano cue in the Animato. Agree on how to slow down together so the quiet entrance comes without an extra pause.",
   "recordings": []
  },
  {
@@ -69,8 +79,10 @@
   "key_en": "B♭ major",
   "date": "1924",
   "date_en": "1924",
-  "summary": "—",
-  "summary_en": "—",
+  "summary": "Как и Четвёртый концерт, Шестой написан в си-бемоль мажоре. В исследовании 2020 года Калеб Ламберт относит оба к числу опубликованных концертов.",
+  "summary_en": "Like No. 4, the Sixth Concerto is in B♭ major. In his 2020 study Caleb Lambert counts both among the published concertos.",
+  "practice": "Если у вас есть партия Шестого, сравните начало с записью Четвёртого. Для каждого вступления выберите место вдоха и укажите, к какому звуку ведёте первую фразу. Попробуйте объяснить разницу, не называя темпа.",
+  "practice_en": "If you have the part for No. 6, compare the opening with the recording of No. 4. For each entrance, decide where to breathe and which note to aim for in the first phrase. Try describing the difference without mentioning tempo.",
   "recordings": []
  },
  {
@@ -80,9 +92,13 @@
   "key_en": "E♭ major",
   "date": "1924",
   "date_en": "1924",
-  "summary": "—",
-  "summary_en": "—",
-  "recordings": []
+  "summary": "В японском каталоге Music8 указано издание Editions Marc Reift. 17 января 2011 года Антон Маслобоев и Мария Джемесюк сыграли концерт в Москве в Центральном доме работников искусств к 130-летию Блажевича.",
+  "summary_en": "The Japanese catalogue Music8 lists the Editions Marc Reift edition. On 17 January 2011 Anton Masloboev and Maria Dzhemesyuk performed the concerto at Moscow’s Central House of Art Workers to mark the 130th anniversary of Blazhevich’s birth.",
+  "practice": "Выберите в московской записи одну фразу тромбона. При повторном прослушивании следите за партией Марии Джемесюк. Что происходит у фортепиано, пока солист берёт дыхание? Попробуйте пропеть фразу, сохранив движение в паузе.",
+  "practice_en": "Choose a trombone phrase in the Moscow recording. On a second hearing, follow Maria Dzhemesyuk’s piano part. What does the piano do while the soloist breathes? Sing the phrase and try to keep the music moving through the rest.",
+  "recordings": [
+   "masloboev"
+  ]
  },
  {
   "number": 8,
@@ -91,8 +107,10 @@
   "key_en": "A♭ major",
   "date": "1925",
   "date_en": "1925",
-  "summary": "—",
-  "summary_en": "—",
+  "summary": "В списке сочинений ля-бемоль мажор указан у Восьмого и Тринадцатого концертов. Восьмой, по данным Калеба Ламберта (2020), был издан. Тринадцатый сохранился в рукописи.",
+  "summary_en": "The list of works gives A♭ major for both Nos. 8 and 13. According to Caleb Lambert (2020), No. 8 was published. No. 13 survives in manuscript.",
+  "practice": "Если у вас есть клавир, выберите место, где тромбон держит долгий звук. Сначала сыграйте его без изменения громкости, вслушиваясь в гармонию фортепиано. Затем проверьте, в какой момент звук хочется усилить или отпустить.",
+  "practice_en": "If you have the piano score, find a sustained trombone note. Play it first at a steady volume and listen to the harmony underneath. Then try to pinpoint when you want the sound to grow or recede.",
   "recordings": []
  },
  {
@@ -102,8 +120,10 @@
   "key_en": "E minor",
   "date": "1925 (в рукописи 1924)",
   "date_en": "1925 (MS 1924)",
-  "summary": "Первый изданный концерт (Музгиз, 1926). Райхман увёз его в Америку, но за пределами России концерт так и не издали.",
-  "summary_en": "First concerto published (Muzgiz 1926). Raichman took it to America, but it was never published outside Russia.",
+  "summary": "В списке сочинений стоит 1925 год, в рукописи — 1924-й. Первым из всех тринадцати в печать вышел именно Девятый (Музгиз, 1926). В том же году Яков Райхман увёз его в Америку, но за пределами России концерт так и не издали.",
+  "summary_en": "The list of works gives 1925, the manuscript 1924. No. 9 was the first of the thirteen to appear in print (Muzgiz, 1926). Raichman took it to America that year, but it was never published outside Russia.",
+  "practice": "В партии Девятого найдите окончание фразы, которое кажется вам завершённым. Попросите пианиста сыграть ещё один такт после него. Сохранилось ли ощущение точки или фортепиано ведёт дальше? Решите, как снять последний звук.",
+  "practice_en": "Find a phrase in No. 9 that sounds conclusive to you. Ask the pianist to play one bar beyond it. Does the ending still sound final, or does the piano carry the phrase onward? Decide how to release the last note.",
   "recordings": []
  },
  {
@@ -113,8 +133,10 @@
   "key_en": "F minor",
   "date": "1924",
   "date_en": "1924",
-  "summary": "Впервые издан в России в 1963 году, по Харламову, Leeds продавала русское издание в США без ведома семьи. Сам Блажевич считал его самым трудным.",
+  "summary": "Впервые издан в России в 1963 году. По сведениям Харламова, Leeds продавала русское издание в США без ведома семьи. Сам Блажевич считал этот концерт самым трудным.",
   "summary_en": "First published in Russia in 1963; according to Kharlamov, Leeds sold the Russian edition in the US without the family’s knowledge. Blazhevich considered it the hardest.",
+  "practice": "Выберите трудный для вас переход в Десятом. Сперва пропойте фразу в нужном темпе, затем сыграйте медленно, сохранив места дыхания. Что первым нарушает линию при ускорении: вдох, движение кулисы или работа языка?",
+  "practice_en": "Choose a transition you find difficult in No. 10. Sing it at the intended tempo, then play it slowly with the same breaths. As you speed up, what interrupts the line first: breathing, slide movement or tonguing?",
   "recordings": []
  },
  {
@@ -126,6 +148,8 @@
   "date_en": "1926 or 1930s",
   "summary": "Единственный концерт в сонатной форме. Написан для тромбона, а не для тубы, как иногда считают в США. Есть в архиве Уильяма Крамера в Университете штата Флорида.",
   "summary_en": "The only one in sonata form; written for trombone, not tuba. It is in William Cramer’s archive at Florida State University.",
+  "practice": "При работе с рукописью отметьте возвращения начальной темы. Чтобы отличить репризу от промежуточного напоминания о теме, проверьте, какая музыка следует дальше и в какой тональности возвращается побочная партия.",
+  "practice_en": "When studying the manuscript, mark each return of the opening theme. To distinguish the recapitulation from a passing reference, check what follows and in which key the second subject returns.",
   "recordings": []
  },
  {
@@ -137,6 +161,8 @@
   "date_en": "1926 or 1930s",
   "summary": "Существует только в рукописи.",
   "summary_en": "Manuscript only.",
+  "practice": "Если вы работаете с копией рукописи Двенадцатого, отделите авторские лиги от собственных пометок о дыхании. Запишите два варианта одной фразы с вдохом в разных местах. В каком из них лучше слышна длинная линия?",
+  "practice_en": "If you are working from a copy of the manuscript of No. 12, distinguish the composer’s slurs from your own breath marks. Record one phrase twice, moving the breath. Which version lets the listener hear the longer line?",
   "recordings": []
  },
  {
@@ -148,6 +174,8 @@
   "date_en": "1927 or 1930s",
   "summary": "Существует только в рукописи. Одна из рукописей озаглавлена «Концерт-фантазия».",
   "summary_en": "Manuscript only; one copy titled “Concert Fantasy.”",
+  "practice": "Название «Концерт-фантазия» само по себе не определяет форму. При чтении рукописи отметьте, где возвращается знакомая тема, а где начинается новый материал. Какие переходы стоит сыграть с пианистом отдельно?",
+  "practice_en": "The title “Concert Fantasy” alone does not tell us the form. As you read the manuscript, mark the returns of familiar themes and the start of new material. Which transitions would you rehearse separately with the pianist?",
   "recordings": []
  }
 ]

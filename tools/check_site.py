@@ -43,6 +43,7 @@ PAGES += [f'{pre}people/{i}.html' for pre in ('', 'en/') for i in ['index', *(p[
 ALMANAC = json.loads((MEMOIR_DATA.parent / 'almanac.json').read_text(encoding='utf-8'))
 PAGES += [f'{pre}memoirs.html' for pre in ('', 'en/')]
 PAGES += [f'{pre}almanac/{i}.html' for pre in ('', 'en/') for i in ALMANAC]
+PAGES += [f'{pre}concertos/{i}.html' for pre in ('', 'en/') for i in range(1, 14)]
 # старый адрес → (страница, обязательный якорь; '?' = якорь optional, пока глава переносится)
 STUBS = (('scores.html', 'works.html', ''), ('concertos.html', 'works.html', 'concertos'), ('usa.html', 'us-schools.html', '?'),
          ('biography.html', 'index.html', 'biography'))

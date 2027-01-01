@@ -18,6 +18,7 @@ import argparse, atexit, datetime, hashlib, html, json, pathlib, re, shutil, tim
 from urllib.parse import quote, urlsplit
 from scores import score_selection
 import almanac
+import concertos
 import site_search
 import musicians
 
@@ -405,7 +406,6 @@ validate_works(WORKS_REGISTRY)
 # в identifier разметки и станет анкором постоянных ссылок и цитат (data/works.md).
 CONCERTS_PATH = ROOT / 'data' / 'concerts.json'
 CONCERTS = json.loads(CONCERTS_PATH.read_text(encoding='utf-8')) if CONCERTS_PATH.exists() else []
-CONCERT_RECORDING = {'lambert': ('запись Ламберта', 'Lambert recording')}
 
 def validate_concerts(registry):
     """Реестр концертов не молча ломает страницу: номер, каталожный ID и тексты проверяются сборкой."""
@@ -419,28 +419,34 @@ def validate_concerts(registry):
         if not re.fullmatch(r'VB-\d{2}', cid) or cid in seen_id:
             raise SystemExit(f'data/concerts.json: плохой или повторный catalog_id {cid!r} (у № {n})')
         seen_id.add(cid)
-        for field in ('key', 'key_en', 'date', 'date_en', 'summary', 'summary_en'):
-            if not c.get(field):
+        for field in ('key', 'key_en', 'date', 'date_en', 'summary', 'summary_en', 'practice', 'practice_en'):
+            if not isinstance(c.get(field), str) or not c[field].strip():
                 raise SystemExit(f'data/concerts.json: у концерта № {n} пусто поле {field}')
-        unknown = set(c.get('recordings', [])) - set(CONCERT_RECORDING)
+            if field.endswith('_en') and re.search('[А-Яа-яЁё]', c[field]):
+                raise SystemExit(f'data/concerts.json: у концерта № {n} кириллица в {field}')
+        unknown = set(c.get('recordings', [])) - set(concertos.RECORDINGS)
         if unknown:
             raise SystemExit(f'data/concerts.json: у концерта № {n} неизвестная запись {sorted(unknown)!r}')
     if seen_num != set(range(1, 14)):
         raise SystemExit('data/concerts.json: в реестре должны быть 13 концертов (№ 1–13)')
 
 validate_concerts(CONCERTS)
+CONCERTO_PATHS = {f'concertos/{c["number"]}.html': c for c in sorted(CONCERTS, key=lambda c: c['number'])}
+CONCERTO_SCORES = {w['number']: w for w in WORKS_REGISTRY if w.get('number')}
+EN_TWINS.update(CONCERTO_PATHS)
 
 def concerts_table_rows(lang):
     """Строки таблицы концертов: 4-я колонка — пояснение из реестра и чип записи, если она есть."""
     e = lambda t: html.escape(str(t), quote=False)
     ru = lang == 'ru'
     out = []
-    for c in sorted(CONCERTS, key=lambda x: x['number']):
+    for path, c in CONCERTO_PATHS.items():
         key = c['key'] if ru else c['key_en']
         date = c['date'] if ru else c['date_en']
         cell = e(c['summary'] if ru else c['summary_en'])
-        for rec in c.get('recordings', []):
-            cell += f' <span class="chip">{e(CONCERT_RECORDING[rec][0 if ru else 1])}</span>'
+        cell += f' <a class="concert-open" href="{path}">{concertos.title(c["number"], lang)} →</a>'
+        if c.get('recordings'):
+            cell += f' <span class="chip">{"есть запись" if ru else "recording available"}</span>'
         out.append(f'        <tr><td>{c["number"]}</td><td>{e(key)}</td><td>{e(date)}</td><td>{cell}</td></tr>')
     return '\n'.join(out)
 
@@ -530,6 +536,7 @@ def link_concertos(h, lang, prefix=''):
     return h
 
 def work_render(h, lang, prefix=''):
+    h = h.replace('<!--concert-index-->', concertos.selector(lang))
     h = h.replace('<!--concert-rows-->', concerts_table_rows(lang))
     return link_concertos(h.replace('<!--catalog-->', shelves_block(lang, prefix)), lang, prefix)
 
@@ -698,15 +705,18 @@ def jsonld(path, lang, url, title, desc):
                    'url': f'{DOM}/contact.html', 'contactType': 'Corrections and rights inquiries'}
         wp['mainEntity' if name == 'contact.html' else 'mentions'] = {'@id': contact['@id']}
         g.append(contact)
-    if path in ('works.html', 'en/works.html'):   # список концертов живёт на странице «Трудов»
+    if name == 'works.html' or name in CONCERTO_PATHS:
         items = []
-        for c in sorted(CONCERTS, key=lambda x: x['number']):
+        for detail, c in CONCERTO_PATHS.items():
+            if name not in ('works.html', detail):
+                continue
             n = c['number']
-            compose = {'@type': 'MusicComposition', '@id': f'{url}#concerto-{n}',
+            address = f'{DOM}/' + ('' if ru else 'en/') + detail
+            compose = {'@type': 'MusicComposition', '@id': address + '#work',
                        'identifier': {'@type': 'PropertyValue', 'propertyID': 'Blazhevich catalogue',
                                       'value': c['catalog_id']},
                        'name': f'Концерт № {n} для тромбона' if ru else f'Trombone Concerto No. {n}',
-                       'composer': {'@id': person['@id']}, 'url': f'{url}#concertos'}
+                       'composer': {'@id': person['@id']}, 'url': address}
             key = c['key'] if ru else c['key_en']
             date = c['date'] if ru else c['date_en']
             if key != '—':
@@ -714,15 +724,19 @@ def jsonld(path, lang, url, title, desc):
             if re.fullmatch(r'\d{4}', date):   # спорные даты («1926 или 1930-е») в разметку не идут
                 compose['dateCreated'] = date
             # карточка IMSLP того же концерта — только если она уже записана в реестре трудов
-            imslp = next((w['source_url'] for w in WORKS_REGISTRY
-                          if w.get('number') == n and (w.get('source_url') or '').startswith('https://imslp.org/')), '')
-            if imslp:
+            imslp = CONCERTO_SCORES.get(n, {}).get('source_url') or ''
+            if imslp.startswith('https://imslp.org/'):
                 compose['sameAs'] = imslp
-            items.append({'@type': 'ListItem', 'position': n, 'item': compose})
-        g.append({'@type': 'ItemList', '@id': f'{url}#concertos-list',
-                  'name': '13 концертов для тромбона' if ru else 'The 13 trombone concertos',
-                  'numberOfItems': len(items), 'itemListElement': items})
-        wp['mainEntity'] = {'@id': f'{url}#concertos-list'}
+            if name == detail:
+                g.append(compose)
+                wp['mainEntity'] = {'@id': compose['@id']}
+            else:
+                items.append({'@type': 'ListItem', 'position': n, 'item': compose})
+        if items:
+            g.append({'@type': 'ItemList', '@id': f'{url}#concertos-list',
+                      'name': '13 концертов для тромбона' if ru else 'The 13 trombone concertos',
+                      'numberOfItems': len(items), 'itemListElement': items})
+            wp['mainEntity'] = {'@id': f'{url}#concertos-list'}
     if path in CRUMBS:
         g.append({'@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': i, 'name': n_, 'item': f'{DOM}/{u}'} for i, (n_, u) in enumerate(CRUMBS[path], 1)]})
@@ -1156,6 +1170,8 @@ OG = {
     'us-schools.html': ('og-us-schools.jpg', 'Истменская школа музыки в Рочестере', 'The Eastman School of Music in Rochester'),
 }
 
+OG.update(dict.fromkeys(CONCERTO_PATHS, OG['works.html']))
+
 def head(title, desc, path, lang, prefix, fonts):
     url = f'{DOM}/{path}'.replace('/index.html', '/') if DOM else ''
     og_file, alt_ru, alt_en = OG.get(path.removeprefix('en/'), OG_DEFAULT)
@@ -1555,6 +1571,23 @@ for lang, folder, prefix, menu in [('ru', '', '', nav), ('en', 'en/', '../', nav
                                               folder + path, base, body if ru else en_words(body), fonts,
                                               article_footer if ru else article_footer_en))
 
+    (OUT / folder / 'concertos').mkdir()
+    concert_menu = menu.replace('href="', 'href="../').replace(
+        '<a href="../works.html">', '<a href="../works.html" class="active" aria-current="true">', 1)
+    for path, c in CONCERTO_PATHS.items():
+        title = concertos.title(c['number'], lang)
+        desc = c['summary'] if ru else c['summary_en']
+        CRUMBS[folder + path] = [('Главная' if ru else 'Home', folder),
+                                 ('13 концертов' if ru else '13 concertos', folder + 'works.html#concertos'),
+                                 (title, folder + path)]
+        switch = f'<a class="lang" href="../{mirror}{path}" hreflang="{other}" lang="{other}">{other.upper()}</a>'
+        content = concertos.article(c, lang, CONCERTO_SCORES.get(c['number']), base)
+        body = (header(concert_menu, switch, '../index.html', skip_text=skip)
+                + '<main id="main">' + content + '</main>')
+        (OUT / folder / path).write_text(page(lang, _esc(f'{title} — Blazhevich'), _esc(desc), folder + path,
+                                              base, body if ru else en_words(body), fonts,
+                                              article_footer if ru else article_footer_en))
+
     for name, (title, desc, text) in INFO[lang].items():
         twin = ('en/' if ru else '../') + name
         switch = f'<a class="lang" href="{twin}" hreflang="{other}" lang="{other}">{other.upper()}</a>'
@@ -1590,7 +1623,7 @@ if a.release:
     today = datetime.date.fromisoformat(a.lastmod).isoformat() if a.lastmod else datetime.date.today().isoformat()
     urls = [''] + [f for f in PAGES if f != 'index.html'] + ['en/', 'en/shelf.html', 'en/memoirs.html'] + [f'en/{f}' for f in (*EN_PAGES, *EN_DOSSIERS)]
     urls += [f'{p}memoirs/{e["id"]}.html' for e in MEMOIRS for p in ('', 'en/')]   # страницы текстов «Мемуаров», оба языка
-    urls += [prefix + name for prefix in ('', 'en/') for name in ('almanac.html', *ARTICLE_PATHS, *INFO['ru'])]
+    urls += [prefix + name for prefix in ('', 'en/') for name in ('almanac.html', *ARTICLE_PATHS, *CONCERTO_PATHS, *INFO['ru'])]
     urls += [prefix + name.replace('/index.html', '/') for prefix in ('', 'en/') for name in PEOPLE_PATHS]
     def sitemap_url(u, lastmod):
         """Адрес + языковые пары (hreflang), те же, что в <head> страницы; для поисковиков без обхода HTML."""
