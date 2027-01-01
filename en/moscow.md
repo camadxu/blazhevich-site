@@ -194,12 +194,6 @@ b. 1924
 
 - Honoured Cultural Worker of the RSFSR — [decree of 2 December 1991](http://www.kremlin.ru/acts/bank/505/print).
 
-### Dmitry Mikhailovich Piguzov
-
-- Graduated from the Rimsky-Korsakov Leningrad State Conservatory in 1964, according to the [State College of Wind Music faculty list](https://gudi1991.ucoz.ru/index/personalnyj_sostav_pedagogicheskikh_rabotnikov/0-173) and the [archived State Academic Symphony Orchestra biography](https://web.archive.org/web/20071013105036/http://gaso.ru:80/staff/artists/Tromboni/pigusov). Neither source names his teacher.
-
-- People’s Artist of the Russian Federation — [Decree No. 962 of 2 September 2006](http://www.kremlin.ru/acts/bank/24274).
-
 17.02.1917, Baku — 1993
 
 ### Mamed Mirzoevich Zeinalov
@@ -274,7 +268,7 @@ K. M. Ladilov and V. A. Shcherbinin — a joint photograph from O. A. Makarishin
 
 [An engraved portrait of Nikolai Filippov holding his trombone on the headstone](https://blazhevich.tech/assets/filippov-memorial-kazan.webp?v=f7c11d89)Memorial to Nikolai Grigorievich Filippov (1930–2001) at Arsk Cemetery in Kazan. Photograph by Alexey Moshkov.
 
-No photographs of V. V. Golikov, M. N. Turusin, D. M. Piguzov or E. P. Nesterenko have been found in open sources yet; the section will grow. Ladilov and Shcherbinin appear in a joint photograph. The decision to publish open photographs of the masters of the school is the site owner’s (16.11.2026), that for photographs of current orchestral players is dated 19.11.2026; the rights to the photographs are not established at the sources, attribution is given in the captions.
+No photographs of V. V. Golikov, M. N. Turusin or E. P. Nesterenko have been found in open sources yet; the section will grow. Ladilov and Shcherbinin appear in a joint photograph. The decision to publish open photographs of the masters of the school is the site owner’s (16.11.2026), that for photographs of current orchestral players is dated 19.11.2026; the rights to the photographs are not established at the sources, attribution is given in the captions.
 
 [Back to contents](https://blazhevich.tech/en/moscow.html#contents)
 
@@ -299,8 +293,6 @@ These notes were compiled on 16 November 2026 from open sources. Where the sourc
 - Konstantin Mikhailovich Ladilov (1927–1983) — soloist of the Gorky Opera and Ballet Theatre orchestra (1947–1955) and the USSR State Symphony Orchestra (1957–1983). Graduated from the Gorky Conservatory in 1952 in the class of Vladimir Shcherbinin; taught in Gorky and at the Gnesin Institute. Honoured Artist of the RSFSR (1979; in the body of the Wikipedia article — 1978).
 
 - Mikhail Nikolaevich Turusin (b. 1924) — class of Vladimir Shcherbinin at the Moscow Conservatory (1947–1952). Soloist of the Bolshoi Theatre orchestra (1948–1959 and 1963–1975), the Radio and Television Symphony Orchestra (1960–1963). Teaching at the Moscow Conservatory from 1965, professor from 1990; his personal collection is kept in RGALI. “Honoured Cultural Worker of the RSFSR” — [decree of 2 December 1991](http://www.kremlin.ru/acts/bank/505/print).
-
-- Dmitry Mikhailovich Piguzov (1938–2022) — bass trombonist of the Svetlanov State Academic Symphony Orchestra of Russia, People’s Artist of the Russian Federation ([Decree No. 962 of 2 September 2006](http://www.kremlin.ru/acts/bank/24274)). Graduated from the Rimsky-Korsakov Leningrad State Conservatory in 1964, according to the [State College of Wind Music faculty list](https://gudi1991.ucoz.ru/index/personalnyj_sostav_pedagogicheskikh_rabotnikov/0-173) and the [archived State Academic Symphony Orchestra biography](https://web.archive.org/web/20071013105036/http://gaso.ru:80/staff/artists/Tromboni/pigusov). These sources do not name his teacher. From 1987 he taught at the military conductors’ faculty of the Moscow Conservatory.
 
 The players speak of the school themselves: memoirs and essays on Shcherbinin, his pupils and Moscow’s tuba players are in the [Memoirs and interviews](https://blazhevich.tech/en/memoirs.html#school) section.
 
@@ -348,9 +340,7 @@ The players speak of the school themselves: memoirs and essays on Shcherbinin, h
 
 | M. N. Turusin | b. 1924 | Radio and Television Symphony Orchestra | 1960–1963 | —
 
-| D. M. Piguzov | 1938–2022 | Svetlanov State Academic Symphony Orchestra of Russia | not given | bass trombonist
-
-Khersonsky and Ladilov fall outside the logic of the theatre line: the former worked at All-Union Radio, the USSR State Symphony Orchestra and in Haifa, the latter in Gorky and the USSR State Symphony Orchestra; neither served at the Mariinsky or the Bolshoi Theatre. Sources of the notes: Pantheon of Russia and obituaries (Skobelev, Nesterenko), Wikipedia (Golikov, Pachkaev, Morozov, Khersonsky, Ladilov), partita.ru (Khersonsky), the Nizhny Novgorod Biographical Encyclopedia (Ladilov), the collection “Shcherbinin and his pupils” on tuba.org.ru. The titles of Turusin and Piguzov were checked against decrees of the President; the links are given in the notes.
+Khersonsky and Ladilov fall outside the logic of the theatre line: the former worked at All-Union Radio, the USSR State Symphony Orchestra and in Haifa, the latter in Gorky and the USSR State Symphony Orchestra; neither served at the Mariinsky or the Bolshoi Theatre. Sources of the notes: Pantheon of Russia and obituaries (Skobelev, Nesterenko), Wikipedia (Golikov, Pachkaev, Morozov, Khersonsky, Ladilov), partita.ru (Khersonsky), the Nizhny Novgorod Biographical Encyclopedia (Ladilov), the collection “Shcherbinin and his pupils” on tuba.org.ru. The note on Turusin links to the presidential decree conferring his title.
 
 Outside the class
 
@@ -458,7 +448,7 @@ Dmitry Bulkin — in 2008–2011 soloist-principal of the trombone section of th
 
 ⚠ Bulkin: work in a symphony orchestra, solo programmes at the Philharmonic and taking part in ensembles are different forms of work, not one continuous length of service in the ASO. Kirill Koloskov and Yuri Kolosov are different musicians; both are listed in the TSO trombone section. For Sharov, the general personnel page calls him “1st/2nd trombone” and his personal page principal trombone.
 
-State Academic Symphony Capella of Russia (artistic director and chief conductor Valery Polyansky): ⚠ according to the biography in the “Brassmania” programme (2012), Konstantin Pachkaev’s place of work is the Capella; there is no other confirmation in open sources, and his staff status has not been verified. The Svetlanov State Academic Symphony Orchestra — see above (Arkady Starkov, 2016 data); GASO bass trombone — Dmitry Piguzov (1938–2022).
+State Academic Symphony Capella of Russia (artistic director and chief conductor Valery Polyansky): ⚠ according to the biography in the “Brassmania” programme (2012), Konstantin Pachkaev’s place of work is the Capella; there is no other confirmation in open sources, and his staff status has not been verified. The Svetlanov State Academic Symphony Orchestra — see above (Arkady Starkov, 2016 data). For the orchestra’s bass trombonist [Dmitry Piguzov](https://blazhevich.tech/en/leningrad.html#l-piguzov), see the Leningrad trombone school.
 
 Blazhevich’s name today. The site owner: in Russia the name of Blazhevich is undeservedly being forgotten. Not long ago Children’s Music School No. 80, which bore his name, was closed — its graduates work in many of Moscow’s leading ensembles. We have not found reports of the closing of School No. 80 in open sources; the wave of “reorganisations” of Moscow children’s art schools was written about at the end of 2024, and that it was precisely Children’s Music School No. 80 that bore Blazhevich’s name is confirmed by trade publications of 2019 — links in the sources.
 
@@ -487,8 +477,6 @@ Blazhevich’s name today. The site owner: in Russia the name of Blazhevich is u
 - [Decree No. 539 of 30.05.1997](https://rulaws.ru/president/Ukaz-Prezidenta-RF-ot-30.05.1997-N-539/) — People’s Artist of the Russian Federation (A. T. Skobelev); [record of the act](https://yeltsin.ru/archive/act/39151) (in Russian).
 
 - [Pantheon of Russia: A. T. Skobelev](https://ruspanteon.ru/skobelev-anatolij-tihonovich) (in Russian) — biography, titles, years of service.
-
-- [Decree No. 962 of 02.09.2006](http://www.kremlin.ru/acts/bank/24274) — People’s Artist of the Russian Federation (D. M. Piguzov).
 
 - A. I. Ivanov. “Christoph Bork: from archival sources” // Art Education and Science. 2021. No. 1 (26). DOI 10.36871/hon.202101013 (in Russian).
 
