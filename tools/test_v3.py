@@ -264,7 +264,8 @@ for prefix,issues in [('',_news),('en/',_news_en)]:
  assert home.index('id="news-stream"')<home.index('class="home-nav"'),prefix
  assert f'href="news/{max(issues).stem}.html"' in home and 'href="news/#archive"' in home,prefix
 # английское зеркало ленты: индекс и по адресу на переводённый выпуск
-assert len(_urls)==24+2*(1+len(studies)+len(_mids))+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
+_people=json.loads((ROOT/'data/entities/persons.json').read_text(encoding='utf-8'))
+assert len(_urls)==24+2*(2+len(_people)+len(studies)+len(_mids))+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
 assert 'biography.html' not in _sm
 # hreflang в sitemap повторяет языковые пары из <head> тех же страниц (ru, en, x-default)
 _dom=os.environ.get('BLZ_DOMAIN','https://blazhevich.tech').rstrip('/')

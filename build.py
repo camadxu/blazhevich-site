@@ -19,6 +19,7 @@ from urllib.parse import quote, urlsplit
 from scores import score_selection
 import almanac
 import site_search
+import musicians
 
 ROOT = pathlib.Path(__file__).parent
 
@@ -148,6 +149,9 @@ EN_TWINS = {*INFO['ru'], 'works.html', 'listen.html', 'schools.html', 'about.htm
             'moscow.html', 'leningrad.html', 'us-schools.html', 'memoirs.html', 'almanac.html'}
 ARTICLE_PATHS = [f'almanac/{slug}.html' for slug in almanac.ARTICLES]
 EN_TWINS.update(ARTICLE_PATHS)
+PEOPLE = musicians.load(ROOT / 'data/entities/persons.json')
+PEOPLE_PATHS = ['people/index.html', *(f'people/{key}.html' for key in PEOPLE)]
+EN_TWINS.update(PEOPLE_PATHS)
 # досье-подстраницы: крошка ведёт на родительский раздел, в меню подсвечен он же
 PARENT_RU = {f: ('schools', 'Школа и традиция') for f in ('moscow.html', 'leningrad.html', 'us-schools.html')}
 PARENT_RU['memoirs.html'] = ('almanac', 'Альманах')
@@ -1211,6 +1215,9 @@ def page(lang, title, desc, path, prefix, body, fonts, footer):
                   lambda match: match[1] + suffix, body)
     if lang == 'ru':
         body, footer = typo(body), typo(footer)
+    if path.removeprefix('en/') in ('schools.html', 'moscow.html', 'leningrad.html', 'us-schools.html'):
+        directory = 'Музыканты от А до Я' if lang == 'ru' else 'Musicians A–Z'
+        body = body.replace('</h2>', f'</h2><p><a href="people/index.html">{directory} →</a></p>', 1)
     body = heading_levels(body)
     html = ('<!doctype html>\n'
             f'<html lang="{lang}">\n<head>\n<meta charset="utf-8">\n'
@@ -1558,6 +1565,20 @@ for lang, folder, prefix, menu in [('ru', '', '', nav), ('en', 'en/', '../', nav
         (OUT / folder / name).write_text(page(lang, title + ' — Blazhevich', desc, folder + name, prefix,
                                               body if ru else en_words(body), fonts, site_footer(lang)))
 
+    (OUT / folder / 'people').mkdir()
+    directory = 'Музыканты' if ru else 'Musicians'
+    people_nav = menu.replace('href="', 'href="../')
+    for filename, label, desc, content in musicians.pages(PEOPLE, lang):
+        path = 'people/' + filename
+        switch = f'<a class="lang" href="../{mirror}{path}" hreflang="{other}" lang="{other}">{other.upper()}</a>'
+        body = (header(people_nav, switch, '../index.html', skip_text=skip)
+                + '<main id="main"><div class="wrap block musicians">' + content + '</div></main>')
+        title = label if filename == 'index.html' else label + ' — ' + directory
+        fonts = f'<link rel="stylesheet" href="{base}assets/{FONTS_FILE}">'
+        (OUT / folder / path).write_text(page(lang, _esc(title + ' — Blazhevich'), _esc(desc), folder + path,
+                                              base, body if ru else en_words(body), fonts,
+                                              article_footer if ru else article_footer_en))
+
 from archive_markdown import export
 export(OUT, DOM or 'https://blazhevich.tech', EN_TWINS)
 
@@ -1566,11 +1587,12 @@ if a.release:
     urls = [''] + [f for f in PAGES if f != 'index.html'] + ['en/', 'en/shelf.html', 'en/memoirs.html'] + [f'en/{f}' for f in (*EN_PAGES, *EN_DOSSIERS)]
     urls += [f'{p}memoirs/{e["id"]}.html' for e in MEMOIRS for p in ('', 'en/')]   # страницы текстов «Мемуаров», оба языка
     urls += [prefix + name for prefix in ('', 'en/') for name in ('almanac.html', *ARTICLE_PATHS, *INFO['ru'])]
+    urls += [prefix + name.replace('/index.html', '/') for prefix in ('', 'en/') for name in PEOPLE_PATHS]
     def sitemap_url(u, lastmod):
         """Адрес + языковые пары (hreflang), те же, что в <head> страницы; для поисковиков без обхода HTML."""
         row = f'  <url><loc>{DOM}/{u}</loc><lastmod>{lastmod}</lastmod>'
         twin = '' if u in ('', 'en/') else u.removeprefix('en/')
-        if twin == '' or twin in EN_TWINS or twin in NEWS_EN_TWINS or twin in MEMOIR_TWINS:
+        if twin == '' or twin == 'people/' or twin in EN_TWINS or twin in NEWS_EN_TWINS or twin in MEMOIR_TWINS:
             pair = ['', 'en/'] if twin == '' else [twin, f'en/{twin}']
             row += ''.join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{DOM}/{p}"/>' for h, p in zip(('ru', 'en', 'x-default'), (*pair, pair[0])))
         else:   # страница только по-русски (лента): ссылка на себя
