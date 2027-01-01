@@ -1568,7 +1568,8 @@ for lang, folder, prefix, menu in [('ru', '', '', nav), ('en', 'en/', '../', nav
     (OUT / folder / 'people').mkdir()
     directory = 'Музыканты' if ru else 'Musicians'
     people_nav = menu.replace('href="', 'href="../')
-    for filename, label, desc, content in musicians.pages(PEOPLE, lang):
+    memoirs_by_id = {entry['id']: entry for entry in MEMOIRS}
+    for filename, label, desc, content in musicians.pages(PEOPLE, lang, memoirs_by_id):
         path = 'people/' + filename
         switch = f'<a class="lang" href="../{mirror}{path}" hreflang="{other}" lang="{other}">{other.upper()}</a>'
         body = (header(people_nav, switch, '../index.html', skip_text=skip)

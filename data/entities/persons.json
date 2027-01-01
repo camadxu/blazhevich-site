@@ -113,7 +113,10 @@
       "viaf": "1948156133187358430001"
     },
     "bio": "Ученик Блажевича, солист Большого театра в 1926–1944 годах и профессор Московской консерватории; первый русский во главе московской школы.",
-    "bio_en": "Blazhevich’s pupil, Bolshoi Theatre soloist 1926–1944 and professor at the Moscow Conservatory; the first Russian to head the Moscow school."
+    "bio_en": "Blazhevich’s pupil, Bolshoi Theatre soloist 1926–1944 and professor at the Moscow Conservatory; the first Russian to head the Moscow school.",
+    "memoirs": [
+      "scherbinin"
+    ]
   },
   {
     "id": "grigoriev",
@@ -137,7 +140,10 @@
     "aka": [],
     "authority": {},
     "bio": "Ученик Блажевича, солист Большого театра в 1929–1960 годах; с 1944 года — первый педагог класса тромбона Гнесинского института.",
-    "bio_en": "Blazhevich’s pupil, Bolshoi Theatre soloist 1929–1960; from 1944 the first teacher of the trombone class at the Gnesin Institute."
+    "bio_en": "Blazhevich’s pupil, Bolshoi Theatre soloist 1929–1960; from 1944 the first teacher of the trombone class at the Gnesin Institute.",
+    "memoirs": [
+      "levashkin-grigoriev"
+    ]
   },
   {
     "id": "batashev",
@@ -491,7 +497,10 @@
       "wikidata": "Q4445985"
     },
     "bio": "Ученик Коршунова; солист оркестра Ленинградской филармонии, профессор консерватории, народный артист России (2004).",
-    "bio_en": "Korshunov’s pupil; soloist of the Leningrad Philharmonic orchestra, professor at the Conservatory, People’s Artist of Russia (2004)."
+    "bio_en": "Korshunov’s pupil; soloist of the Leningrad Philharmonic orchestra, professor at the Conservatory, People’s Artist of Russia (2004).",
+    "memoirs": [
+      "levashkin-capella-trombones"
+    ]
   },
   {
     "id": "raichman",
@@ -544,7 +553,16 @@
       "musicbrainz": "00255e3f-a7bc-49c5-aebb-4c6a7f89e250"
     },
     "bio": "Тубист Чикагского симфонического оркестра в 1944–1988 годах и педагог; его устный метод преподавания известен как «Song and Wind».",
-    "bio_en": "Tubist of the Chicago Symphony Orchestra 1944–1988 and teacher; his oral teaching method is known as Song and Wind."
+    "bio_en": "Tubist of the Chicago Symphony Orchestra 1944–1988 and teacher; his oral teaching method is known as Song and Wind.",
+    "memoirs": [
+      "bobo",
+      "frederiksen",
+      "jacobs-lecture",
+      "jacobs-radio",
+      "jostlein",
+      "russo",
+      "schwendener"
+    ]
   },
   {
     "id": "alessi",
@@ -1150,5 +1168,790 @@
     "bio": "Преподаватель тромбона в Северо-Западном университете.",
     "bio_en": "Trombone teacher at Northwestern University.",
     "source": "us-schools.html#us-northwestern"
+  },
+  {
+    "id": "andre",
+    "name": "Морис Андре",
+    "name_en": "Maurice André",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "andre-bio",
+      "andre-midi"
+    ]
+  },
+  {
+    "id": "baumann",
+    "name": "Херман Бауман",
+    "name_en": "Hermann Baumann",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "bio-baumann"
+    ]
+  },
+  {
+    "id": "bell",
+    "name": "Уильям Джон Белл",
+    "name_en": "William John Bell",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "levashkin-bell",
+      "bio-bell"
+    ]
+  },
+  {
+    "id": "civil",
+    "name": "Алан Сивил",
+    "name_en": "Alan Civil",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "bio-civil"
+    ]
+  },
+  {
+    "id": "damm",
+    "name": "Петер Дамм",
+    "name_en": "Peter Damm",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "bio-damm"
+    ]
+  },
+  {
+    "id": "horner",
+    "name": "Антон Хорнер",
+    "name_en": "Anton Horner",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "bio-horner"
+    ]
+  },
+  {
+    "id": "james",
+    "name": "Айфор Джеймс",
+    "name_en": "Ifor James",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "bio-james"
+    ]
+  },
+  {
+    "id": "johnson",
+    "name": "Томми Джонсон",
+    "name_en": "Tommy Johnson",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "bio-johnson"
+    ]
+  },
+  {
+    "id": "kotas",
+    "name": "Хелен Котас",
+    "name_en": "Helen Kotas",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "bio-kotas"
+    ]
+  },
+  {
+    "id": "tuckwell",
+    "name": "Барри Такуэлл",
+    "name_en": "Barry Tuckwell",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "bio-tuckwell"
+    ]
+  },
+  {
+    "id": "brown",
+    "name": "Кит (Вернон) Браун",
+    "name_en": "Keith (Vernon) Brown",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "brown"
+    ]
+  },
+  {
+    "id": "burns",
+    "name": "Стивен Бёрнс",
+    "name_en": "Stephen Burns",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "burns"
+    ]
+  },
+  {
+    "id": "m-buyanovsky",
+    "name": "Михаил Буяновский",
+    "name_en": "Mikhail Buyanovsky",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "m-buyanovsky",
+      "buyanovsky-father"
+    ]
+  },
+  {
+    "id": "serebryakov",
+    "name": "Павел Серебряков",
+    "name_en": "Pavel Serebryakov",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "buyanovsky-serebryakov"
+    ]
+  },
+  {
+    "id": "clarke",
+    "name": "Герберт Л. Кларк",
+    "name_en": "Herbert L. Clarke",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "clarke"
+    ]
+  },
+  {
+    "id": "clevenger",
+    "name": "Дейл Клевенджер",
+    "name_en": "Dale Clevenger",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "clevenger-developing",
+      "clevenger-duffie"
+    ]
+  },
+  {
+    "id": "dokshizer",
+    "name": "Тимофей Александрович Докшицер",
+    "name_en": "Timofey Dokshizer",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "prokopov-dokshizer90",
+      "dokshizer"
+    ]
+  },
+  {
+    "id": "farkas",
+    "name": "Филип Фаркас",
+    "name_en": "Philip Farkas",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "farkas"
+    ]
+  },
+  {
+    "id": "friedman",
+    "name": "Джей Фридман",
+    "name_en": "Jay Friedman",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "friedman"
+    ]
+  },
+  {
+    "id": "gergiev",
+    "name": "Валерий Гергиев",
+    "name_en": "Valery Gergiev",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "gergiev-vandenko",
+      "gergiev-meaning"
+    ]
+  },
+  {
+    "id": "gilev",
+    "name": "Александр Гилев",
+    "name_en": "Alexander Gilev",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "gilev"
+    ]
+  },
+  {
+    "id": "kleinhammer",
+    "name": "Эдвард Кляйнхаммер",
+    "name_en": "Edward Kleinhammer",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "kleinhammer"
+    ]
+  },
+  {
+    "id": "langey",
+    "name": "Отто Ланге",
+    "name_en": "Otto Langey",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "langey"
+    ]
+  },
+  {
+    "id": "leshchinsky",
+    "name": "Сергей Лещинский",
+    "name_en": "Sergey Leshchinsky",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "leshchinsky"
+    ]
+  },
+  {
+    "id": "anichkin",
+    "name": "Михаил Аничкин",
+    "name_en": "Mikhail Anichkin",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "levashkin-anichkin"
+    ]
+  },
+  {
+    "id": "baadsvik",
+    "name": "Эйстейн Бодсвик",
+    "name_en": "Oystein Baadsvik",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "levashkin-baadsvik"
+    ]
+  },
+  {
+    "id": "alexey-lebedev",
+    "name": "Алексей Константинович Лебедев",
+    "name_en": "Alexey Konstantinovich Lebedev",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "levashkin-lebedev",
+      "levashkin-macheho"
+    ]
+  },
+  {
+    "id": "machekho",
+    "name": "Владимир Мачехо",
+    "name_en": "Vladimir Machekho",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "levashkin-macheho",
+      "levashkin-gosorkestr"
+    ]
+  },
+  {
+    "id": "levashkin",
+    "name": "Алексей Левашкин",
+    "name_en": "Alexey Levashkin",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "levashkin-memoirs"
+    ]
+  },
+  {
+    "id": "torchinsky",
+    "name": "Эйб Торчински",
+    "name_en": "Abe Torchinsky",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "torchinsky",
+      "levashkin-torchinsky"
+    ]
+  },
+  {
+    "id": "lobikov",
+    "name": "Алексей Лобиков",
+    "name_en": "Alexey Lobikov",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "lobikov"
+    ]
+  },
+  {
+    "id": "martynov",
+    "name": "Тимур Мартынов",
+    "name_en": "Timur Martynov",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "martynov"
+    ]
+  },
+  {
+    "id": "moore",
+    "name": "Рассел «Большой Вождь» Мур",
+    "name_en": "Russell \"Big Chief\" Moore",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "moore"
+    ]
+  },
+  {
+    "id": "phillips",
+    "name": "Харви Филлипс",
+    "name_en": "Harvey Phillips",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "phillips"
+    ]
+  },
+  {
+    "id": "pilafian",
+    "name": "Сэм Пилафиан",
+    "name_en": "Sam Pilafian",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "pilafian"
+    ]
+  },
+  {
+    "id": "pokorny",
+    "name": "Джин Покорни",
+    "name_en": "Gene Pokorny",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "pokorny"
+    ]
+  },
+  {
+    "id": "prokopov",
+    "name": "Вячеслав Прокопов",
+    "name_en": "Vyacheslav Prokopov",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "prokopov-life"
+    ]
+  },
+  {
+    "id": "ginetsinsky",
+    "name": "Даниил Гинецинский",
+    "name_en": "Daniil Ginetsinsky",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "taburetkin"
+    ]
+  },
+  {
+    "id": "shagov",
+    "name": "Фёдор Шагов",
+    "name_en": "Fyodor Shagov",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "tuba-solo-russia"
+    ]
+  },
+  {
+    "id": "v-buyanovsky",
+    "name": "Виталий Буяновский",
+    "name_en": "Vitaly Buyanovsky",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "v-buyanovsky",
+      "zook"
+    ]
+  },
+  {
+    "id": "vernon",
+    "name": "Чарльз Вернон",
+    "name_en": "Charles Vernon",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "vernon"
+    ]
+  },
+  {
+    "id": "grigory-volkov",
+    "name": "Григорий Волков",
+    "name_en": "Grigory Volkov",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "volkov"
+    ]
+  },
+  {
+    "id": "yeo",
+    "name": "Дуглас Йео",
+    "name_en": "Douglas Yeo",
+    "born": "",
+    "died": "",
+    "schools": [],
+    "roles": [],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "",
+    "bio_en": "",
+    "memoirs": [
+      "yeo-bso-perspective",
+      "yeo-two-orchestras"
+    ]
   }
 ]

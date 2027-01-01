@@ -20,7 +20,7 @@ def load(path):
     return people
 
 
-def pages(people, lang):
+def pages(people, lang, memoirs):
     ru = lang == 'ru'
     name, bio = ('name', 'bio') if ru else ('name_en', 'bio_en')
     title = 'Музыканты' if ru else 'Musicians'
@@ -47,7 +47,8 @@ def pages(people, lang):
         years = '–'.join(p[k][:4] for k in ('born', 'died')) if p['born'] and p['died'] else ''
         if years:
             body += f'<div class="eyebrow">{years}</div>'
-        copy = p[bio]
+        articles = [memoirs[slug] for slug in p.get('memoirs', [])]
+        copy = p[bio] or articles[0][lang]['lead']
         if copy.startswith(('(', '—')):
             copy = p[name] + ' ' + copy
         body += '<p>' + escape(copy) + '</p>'
@@ -55,8 +56,16 @@ def pages(people, lang):
             if p[field]:
                 body += f'<h2>{heading}</h2><ul>' + ''.join('<li>' + link(people[i], people[i][name]) + '</li>' for i in p[field]) + '</ul>'
         source = p.get('source')
-        if not source:
+        if not source and p['schools']:
             source = {'moscow': 'moscow', 'petersburg': 'leningrad', 'usa': 'us-schools', 'europe': 'schools'}[p['schools'][0]] + '.html'
         more = 'К материалам о школе' if ru else 'Explore the school'
-        body += f'<p><a href="../{escape(source)}">{more} →</a></p>'
+        if source:
+            body += f'<p><a href="../{escape(source)}">{more} →</a></p>'
+        if articles:
+            heading = 'Мемуары и интервью' if ru else 'Memoirs and interviews'
+            body += f'<h2>{heading}</h2><ul>'
+            for article in articles:
+                href = '../memoirs/' + article['id'] + '.html'
+                body += f'<li><a href="{href}">{escape(article[lang]["title"])}</a></li>'
+            body += '</ul>'
         yield key + '.html', p[name], copy[:155], body
