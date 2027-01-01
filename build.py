@@ -1217,7 +1217,7 @@ def page(lang, title, desc, path, prefix, body, fonts, footer):
         body, footer = typo(body), typo(footer)
     if path.removeprefix('en/') in ('schools.html', 'moscow.html', 'leningrad.html', 'us-schools.html'):
         directory = 'Музыканты от А до Я' if lang == 'ru' else 'Musicians A–Z'
-        body = body.replace('</h2>', f'</h2><p><a href="people/index.html">{directory} →</a></p>', 1)
+        body = body.replace('</h1>', f'</h1><p><a href="people/index.html">{directory} →</a></p>', 1)
     body = heading_levels(body)
     html = ('<!doctype html>\n'
             f'<html lang="{lang}">\n<head>\n<meta charset="utf-8">\n'
