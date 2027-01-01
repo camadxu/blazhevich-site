@@ -68,26 +68,44 @@ class SchoolProfiles(unittest.TestCase):
 
     def test_verified_school_facts_are_sourced_in_both_languages(self):
         decrees = ('/acts/bank/24274', '/acts/bank/11005', '/acts/bank/21144')
-        for language, schools, moscow, piguzov, title in (
-            ('ru', 'src/ru/schools.html', 'src/ru/moscow.html', 'Пигузов',
-             'Заслуженный работник культуры РСФСР'),
-            ('en', 'src/en/page.html', 'src/en/moscow.html', 'Piguzov',
-             'Honoured Cultural Worker of the RSFSR'),
+        for language, schools, title in (
+            ('ru', 'src/ru/schools.html', 'Заслуженный работник культуры РСФСР'),
+            ('en', 'src/en/page.html', 'Honoured Cultural Worker of the RSFSR'),
         ):
             with self.subTest(language=language):
                 school_source = read(schools)
                 for decree in decrees:
                     self.assertIn(decree, school_source)
-                piguzov_nodes = [node for node in parse(moscow)
-                                 if node['tag'] in {'li', 'article'}
-                                 and piguzov in node['text'] and '1964' in node['text']]
-                self.assertTrue(piguzov_nodes, 'documented graduation must replace the old gap')
-                for source in (school_source, read(moscow)):
+                for source in (school_source, read(f'src/{language}/moscow.html')):
                     self.assertIn('/acts/bank/505/print', source)
                     self.assertIn(title, source)
-                    self.assertIn('gudi1991.ucoz.ru/', source)
         self.assertNotIn('Окончание консерватории, класс в училище', read('src/ru/moscow.html'))
         self.assertNotIn('списки народных артистов РФ (Турусин', read('src/ru/moscow.html'))
+
+    def test_piguzov_belongs_to_the_leningrad_school(self):
+        for language, overview, name in (
+            ('ru', 'src/ru/schools.html', 'Пигузов'),
+            ('en', 'src/en/page.html', 'Piguzov'),
+        ):
+            with self.subTest(language=language):
+                leningrad = f'src/{language}/leningrad.html'
+                moscow = f'src/{language}/moscow.html'
+                profiles = [node for node in parse(leningrad)
+                            if node['tag'] == 'article' and name in node['text']]
+                self.assertEqual(len(profiles), 1)
+                for year in ('1964', '1987'):
+                    self.assertIn(year, profiles[0]['text'])
+                target = 'leningrad.html#' + profiles[0]['attrs']['id']
+                for page in (overview, moscow):
+                    self.assertTrue(any(node['attrs'].get('href') == target and name in node['text']
+                                        for node in parse(page)), page)
+                for node in parse(moscow):
+                    if node['tag'] in {'li', 'tr', 'h3', 'h4'}:
+                        self.assertNotIn(name, node['text'])
+                for page in (overview, leningrad):
+                    self.assertIn('gudi1991.ucoz.ru/', read(page))
+                    self.assertIn('/acts/bank/24274', read(page))
+                self.assertIn('/staff/artists/Tromboni/pigusov', read(leningrad))
 
 
 if __name__ == '__main__':
