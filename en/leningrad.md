@@ -212,6 +212,20 @@ The department’s page adds in a general phrase that graduates play in the orch
 
 Blazhevich in his work. Blazhevich’s concertos were in his repertoire, and the articles on Blazhevich in Brass Bulletin and Trombonist are the Leningrad school’s printed texts about the Moscow author. That Sumerkin studied from Blazhevich’s schools or studies is not shown by the sources.
 
+1938–2022Piguzov
+
+## Dmitry Mikhailovich Piguzov
+
+A bass trombonist of the Leningrad school, Piguzov graduated from the Rimsky-Korsakov Leningrad State Conservatory in 1964.
+
+In Moscow he played in the Svetlanov State Academic Symphony Orchestra of Russia. In 1987 he began teaching at the Moscow Conservatory’s Faculty of Military Conducting.
+
+He was named People’s Artist of the Russian Federation in 2006 ([Decree No. 962 of 2 September 2006](http://www.kremlin.ru/acts/bank/24274)).
+
+The [State College of Wind Music faculty list](https://gudi1991.ucoz.ru/index/personalnyj_sostav_pedagogicheskikh_rabotnikov/0-173) and the [orchestra’s archived biography](https://web.archive.org/web/20071013105036/http://gaso.ru:80/staff/artists/Tromboni/pigusov) give his graduation year. Neither source names his teacher.
+
+[Back to contents](https://blazhevich.tech/en/leningrad.html#contents)
+
 1944–2012Vinogradov
 
 ## Boris Parfentyevich Vinogradov

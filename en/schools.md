@@ -88,7 +88,7 @@ Pupils: A. N. Morozov (professor at the Moscow Conservatory), V. V. Golikov and 
 
 - Viktor Vasilyevich Sumerkin — People’s Artist of the Russian Federation, [Decree No. 932 of 19 July 2004](http://kremlin.ru/acts/bank/21144).
 
-- Dmitry Mikhailovich Piguzov — People’s Artist of the Russian Federation, [Decree No. 962 of 2 September 2006](http://www.kremlin.ru/acts/bank/24274). He graduated from the Rimsky-Korsakov Leningrad State Conservatory in 1964, as recorded in the [State College of Wind Music faculty list](https://gudi1991.ucoz.ru/index/personalnyj_sostav_pedagogicheskikh_rabotnikov/0-173). His teacher has not yet been identified in the sources consulted.
+- [Dmitry Mikhailovich Piguzov](https://blazhevich.tech/en/leningrad.html#l-piguzov) — People’s Artist of the Russian Federation, [Decree No. 962 of 2 September 2006](http://www.kremlin.ru/acts/bank/24274). He [graduated from the Leningrad Conservatory in 1964](https://gudi1991.ucoz.ru/index/personalnyj_sostav_pedagogicheskikh_rabotnikov/0-173).
 
 Viktor Borisovich Batashev is listed as an Honoured Artist of Russia by the [Moscow Conservatory](https://www.mosconsv.ru/ru/eventdet/120631). Mikhail Nikolaevich Turusin held a different documented title: “Honoured Cultural Worker of the RSFSR”, awarded by the [decree of 2 December 1991](http://www.kremlin.ru/acts/bank/505/print). These are selected examples, not an exhaustive list of decorated trombonists.
 
