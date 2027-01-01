@@ -48,6 +48,8 @@ for page in [*HUB,'moscow.html','leningrad.html','us-schools.html']:
   if page in ('schools.html','moscow.html','leningrad.html','us-schools.html'):
    main=(ROOT/'site'/pre/page).read_text().split('<main',1)[1].split('</main>',1)[0]
    assert main.count('href="people/index.html"')==1,'нет единственного входа в указатель: '+pre+page
+   intro=main.split('</h1>',1)[1].split('<p>',1)[1].split('</p>',1)[0]
+   assert re.search(r'\S\s*<br><a href="people/index\.html">[^<]+</a>$',intro),'ссылка должна завершать вводный абзац: '+pre+page
 # Из альманаха и по старым адресам — к статье и её переводу.
 studies={'schools':'practice-guide','moscow':'heavy-routine','listen':'world-practice',
          'leningrad':'skobelev-profile','us-schools':'rochut-1927','works':'style-dates'}
