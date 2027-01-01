@@ -58,7 +58,7 @@ Edition undated · 88 pp.
 
 [ ](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-2-26.webp?v=f7c11d89)
 
-### Concerto No. 2
+### [Concerto No. 2](https://blazhevich.tech/en/concertos/2.html)
 
 D-flat major. Trombone and piano.
 
@@ -72,7 +72,7 @@ Muzgiz edition, 1933 · 31 pp.
 
 [ ](https://blazhevich.tech/assets/scores-fb696bcff9/concerto-5-37.webp?v=f7c11d89)
 
-### Concerto No. 5
+### [Concerto No. 5](https://blazhevich.tech/en/concertos/5.html)
 
 E-flat major. Trombone, B-flat trumpet or bassoon with piano.
 
@@ -380,31 +380,31 @@ He had ten concert pieces (Friedman’s count) or five (Kharlamov’s). Only Con
 
 | No. | Key | Date | Publication history
 
-| 1 | E♭ major | 1923 | Only edition: Edition BIM, from a manuscript copy that Benny Sluchin received in Moscow in 1981; according to Kharlamov, without an agreement with the family. Lambert recording
+| 1 | E♭ major | 1923 | Only edition: Edition BIM, from a manuscript copy that Benny Sluchin received in Moscow in 1981; according to Kharlamov, without an agreement with the family. [Concerto No. 1 →](https://blazhevich.tech/en/concertos/1.html) recording available
 
-| 2 | D♭ major | 1924 | Muzgiz 1933; Cundy-Bettoney, Boston 1939; IMC 1950. Lambert recording[PDF, 31 pp.](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php?lang=en)
+| 2 | D♭ major | 1924 | Muzgiz published the concerto in 1933, Cundy-Bettoney in Boston in 1939 and IMC in 1950. In 2026 Cherry Classics published Angelo Castronovo’s arrangement for trombone and wind ensemble. [Concerto No. 2 →](https://blazhevich.tech/en/concertos/2.html) recording available[PDF, 31 pp.](https://blazhevich.tech/files/blazhevich-concerto-2-piano-1933.pdf.php?lang=en)
 
-| 3 | E♭ major | 1924 | One published edition. Lambert recording
+| 3 | E♭ major | 1924 | Like No. 1, the Third Concerto is in E♭ major. One printed edition is known. Caleb Lambert recorded both concertos as part of his research into Blazhevich’s solo works at the University of Iowa. [Concerto No. 3 →](https://blazhevich.tech/en/concertos/3.html) recording available
 
-| 4 | B♭ major | 1924 | One published edition. Lambert recording
+| 4 | B♭ major | 1924 | One printed edition is known. No. 4 is the last of the four concertos Caleb Lambert recorded and made freely available. His project also includes Miniature No. 6. [Concerto No. 4 →](https://blazhevich.tech/en/concertos/4.html) recording available
 
-| 5 | E♭ major | 1924 | Muzsektor (State Publishing House) / Universal Edition 1930; IMC 1956. Often a set piece in Eastern European competitions.[PDF, 41 pp.](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php?lang=en)
+| 5 | E♭ major | 1924 | Muzsektor (State Publishing House) / Universal Edition, 1930; IMC, 1956. The Fifth Concerto was often a set piece at trombone competitions in Eastern Europe. Concert Sketch No. 5, published in 1938, is a different work. [Concerto No. 5 →](https://blazhevich.tech/en/concertos/5.html)[PDF, 41 pp.](https://blazhevich.tech/files/blazhevich-concerto-5-piano-1930.pdf.php?lang=en)
 
-| 6 | B♭ major | 1924 | —
+| 6 | B♭ major | 1924 | Like No. 4, the Sixth Concerto is in B♭ major. In his 2020 study Caleb Lambert counts both among the published concertos. [Concerto No. 6 →](https://blazhevich.tech/en/concertos/6.html)
 
-| 7 | E♭ major | 1924 | —
+| 7 | E♭ major | 1924 | The Japanese catalogue Music8 lists the Editions Marc Reift edition. On 17 January 2011 Anton Masloboev and Maria Dzhemesyuk performed the concerto at Moscow’s Central House of Art Workers to mark the 130th anniversary of Blazhevich’s birth. [Concerto No. 7 →](https://blazhevich.tech/en/concertos/7.html) recording available
 
-| 8 | A♭ major | 1925 | —
+| 8 | A♭ major | 1925 | The list of works gives A♭ major for both Nos. 8 and 13. According to Caleb Lambert (2020), No. 8 was published. No. 13 survives in manuscript. [Concerto No. 8 →](https://blazhevich.tech/en/concertos/8.html)
 
-| 9 | E minor | 1925 (MS 1924) | First concerto published (Muzgiz 1926). Raichman took it to America, but it was never published outside Russia.
+| 9 | E minor | 1925 (MS 1924) | The list of works gives 1925, the manuscript 1924. No. 9 was the first of the thirteen to appear in print (Muzgiz, 1926). Raichman took it to America that year, but it was never published outside Russia. [Concerto No. 9 →](https://blazhevich.tech/en/concertos/9.html)
 
-| 10 | F minor | 1924 | First published in Russia in 1963; according to Kharlamov, Leeds sold the Russian edition in the US without the family’s knowledge. Blazhevich considered it the hardest.
+| 10 | F minor | 1924 | First published in Russia in 1963; according to Kharlamov, Leeds sold the Russian edition in the US without the family’s knowledge. Blazhevich considered it the hardest. [Concerto No. 10 →](https://blazhevich.tech/en/concertos/10.html)
 
-| 11 | — | 1926 or 1930s | The only one in sonata form; written for trombone, not tuba. It is in William Cramer’s archive at Florida State University.
+| 11 | — | 1926 or 1930s | The only one in sonata form; written for trombone, not tuba. It is in William Cramer’s archive at Florida State University. [Concerto No. 11 →](https://blazhevich.tech/en/concertos/11.html)
 
-| 12 | — | 1926 or 1930s | Manuscript only.
+| 12 | — | 1926 or 1930s | Manuscript only. [Concerto No. 12 →](https://blazhevich.tech/en/concertos/12.html)
 
-| 13 | A♭ major | 1927 or 1930s | Manuscript only; one copy titled “Concert Fantasy.”
+| 13 | A♭ major | 1927 or 1930s | Manuscript only; one copy titled “Concert Fantasy.” [Concerto No. 13 →](https://blazhevich.tech/en/concertos/13.html)
 
 Keys and dates follow the English Wikipedia list of compositions; Kharlamov dates all recovered manuscripts to 1924 and Nos. 11–13 probably to the 1930s: the mid-1920s class syllabus does not yet list them. According to Lambert (2020), Concertos No. 1–10 are published. Lambert first recorded the first four concertos and Miniature No. 6 for open access; the recordings stream free on his site ([Recording project](https://www.caleblambertlowbrass.com/blazhevich-recording-project); see “Listen”).[[2]](https://blazhevich.tech/en/about.html#s2)[[3]](https://blazhevich.tech/en/about.html#s3)[[6]](https://blazhevich.tech/en/about.html#s6)
 
