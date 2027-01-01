@@ -1195,10 +1195,8 @@ section.news-panel .news-foot{max-width:none;border-top:1px solid var(--rule);pa
 
 /* ---------- Доводка 30.11.2026: на телефоне шапка в одну строку — бренд · «Меню» · язык;
    ссылки разделов уходят в поповер (#menu), высота шапки держится в 64px ---------- */
-/* 25.12.2026: порог поднят с 560 до 980px (на «Трудах» свой, 960px). Полная навигация (6–7 ссылок, RU и EN) влезает
-   в одну строку с брендом только от 981px; на 561–980 она падала во вторую-третью строку (шапка 103–152px
-   вместо 64px), кнопка языка уходила из ряда, а липкие заголовки прятались под шапкой. */
-@media(max-width:980px){
+/* На узком экране оставляем в шапке бренд, меню, поиск и язык в один ряд. */
+@media(max-width:1100px){
   /* 63 + 1px нижней линейки header = 64: шапка не выше --header-h */
   .bar{flex-wrap:nowrap;justify-content:space-between;min-height:calc(var(--header-h) - 1px);padding-block:0}
   .bar nav > a:not(.lang){display:none}
@@ -1272,4 +1270,51 @@ section.news-panel .news-foot{max-width:none;border-top:1px solid var(--rule);pa
 @media (min-width:621px) and (max-width:900px){
   .memoir-toc ol{grid-template-columns:repeat(2,minmax(0,1fr))}
   .memoir-toc a{font-size:19px}
+}
+
+/* Общий указатель RU + EN. Первый экран витрины остаётся без шапки. */
+.bar nav{flex-wrap:nowrap}
+.search-open,.search-close{display:grid;place-items:center;flex:none;width:44px;height:44px;
+  background:transparent;border:0;color:var(--ink);cursor:pointer;padding:0}
+.search-open:hover,.search-close:hover{color:var(--accent);background:var(--surface)}
+.search-close{font:400 32px/1 var(--body)}
+@media(max-width:440px){
+  #top-bar .bar{gap:4px}
+  #top-bar .bar nav{gap:0}
+  #top-bar .lang{margin:0;padding-inline:8px!important}
+  #top-bar .brand{font-size:clamp(14px,4.5vw,18px);letter-spacing:.08em}
+  #top-bar .fab{padding-inline:8px;letter-spacing:0}
+}
+html:has(.site-search[open]){overflow:hidden}
+.site-search{width:min(690px,94vw);max-width:none;max-height:80vh;max-height:80dvh;
+  margin:10vh auto auto;margin-top:10dvh;color:var(--ink);background:var(--paper) var(--grain);
+  padding:0;border:1px solid var(--rule);box-shadow:0 16px 54px #1d100b55;font:16px/1.45 var(--body)}
+.site-search[open]{display:flex;flex-direction:column}
+.site-search::backdrop{background:rgba(26,19,13,.55)}
+.search-bar{display:flex;align-items:center;flex:none;gap:8px;margin:8px 16px 0;border-bottom:2px solid var(--ink)}
+.search-bar:focus-within{border-color:var(--accent)}
+.search-bar .search-field{min-width:0;margin:0;padding:0 4px;border:none;background:none;outline:none;
+  color:var(--ink);font:500 clamp(16px,3.6vw,21px)/1.4 var(--body);min-height:56px}
+.search-field::-webkit-search-cancel-button{appearance:none}
+.search-hint{padding:12px 20px;color:var(--muted);font-size:14px}
+.search-list{overflow:auto;overscroll-behavior:contain;min-height:0;scroll-padding-block:4px}
+.search-examples{display:flex;flex-wrap:wrap;gap:0 20px;padding:0 20px 12px}
+.search-examples button,.search-more{min-height:44px;padding:0;border:0;background:none;color:var(--accent);
+  text-decoration:underline;text-underline-offset:.25em;font:500 16px var(--body);cursor:pointer}
+.search-more{display:block;width:100%;border-top:1px solid var(--line);min-height:52px}
+.site-search .search-hit{display:block;color:var(--ink);padding:14px 20px 16px;
+  border-top:1px solid var(--line);text-decoration:none;overflow-wrap:anywhere}
+.search-hit:hover,.search-hit:focus-visible,.search-more:hover{background:var(--surface)}
+.search-hit:focus-visible,.search-more:focus-visible{outline-offset:-3px}
+.search-source{display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--muted)}
+.search-source b{color:var(--accent);font-size:12px;letter-spacing:.1em}
+.search-title{display:block;margin:4px 0;font:600 clamp(21px,3vw,26px)/1.14 var(--display)}
+.search-snippet{display:block;font-size:15px;line-height:1.5}
+.search-hit mark{background:transparent;color:var(--accent);font-weight:700;text-decoration:underline;
+  text-decoration-color:var(--rule);text-underline-offset:.13em;text-decoration-thickness:1px}
+@media(max-width:560px),(max-height:540px){
+  .site-search{margin-top:3dvh;max-height:94dvh}
+  .search-bar{margin:4px 10px 0;gap:2px}
+  .site-search .search-hit,.search-examples,.search-hint{padding-inline:14px}
+  .search-bar .search-field{min-height:48px}
 }

@@ -18,6 +18,7 @@ import argparse, atexit, datetime, hashlib, html, json, pathlib, re, shutil, tim
 from urllib.parse import quote, urlsplit
 from scores import score_selection
 import almanac
+import site_search
 
 ROOT = pathlib.Path(__file__).parent
 
@@ -201,10 +202,15 @@ def header(nav_html, lang_link, home, hero_page=False, skip_text='Перейти
     # «Меню» — на всех страницах: на телефоне шапка в одну строку, разделы живут в поповере.
     # На витрине поповером служит меню первого экрана (#menu в hero), на внутренних — свой ниже.
     fab = '<button class="fab" type="button" popovertarget="menu">Меню</button>\n'
+    search = ('<button type="button" class="search-open" hidden aria-label="Поиск по сайту" '
+              'title="Поиск по сайту (Ctrl+K)" aria-haspopup="dialog" aria-keyshortcuts="Control+k Meta+k">'
+              '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+              'stroke-width="2" stroke-linecap="round" aria-hidden="true">'
+              '<circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5 5"/></svg></button>' if lang_link else '')
     pop = '' if hero_page else f'<nav id="menu" class="hero-menu" popover aria-label="Разделы">{nav_html}</nav>\n'
     return (f'<a class="skip" href="#main">{skip_text}</a>\n' + DRAFT
             + f'<header id="top-bar"{bar_cls}><div class="wrap bar">\n  <a href="{home}" class="brand" aria-label="Blazhevich — на главную">Blazhevich</a>\n'
-            f'  {fab}<nav aria-label="Основная навигация">{nav_html}{lang_link}</nav>\n</div></header>\n' + pop)
+            f'  {fab}<nav aria-label="Основная навигация">{nav_html}{search}{lang_link}</nav>\n</div></header>\n' + pop)
 
 # архивная виньетка в шапке раздела: декоративная (alt=""), источники снимков — в «О проекте»
 VIGNETTE = {'works': 'v-conservatory-portico.webp', 'listen': 'v-bolshoi-colonnade.webp',
@@ -585,7 +591,7 @@ def stub(target, title, lang):
 
 EN_WORDS = [('Перейти к содержимому', 'Skip to content'), ('Основная навигация', 'Main navigation'), ('на главную', 'home'),
             ('Предварительный просмотр · не опубликовано', 'Preview · not published'),
-            ('Меню', 'Menu'), ('aria-label="Разделы"', 'aria-label="Sections"')]
+            ('Меню', 'Menu'), ('Поиск по сайту', 'Search the site'), ('aria-label="Разделы"', 'aria-label="Sections"')]
 def en_words(html):
     for ru, en_ in EN_WORDS:
         html = html.replace(ru, en_)
@@ -1195,7 +1201,10 @@ def head(title, desc, path, lang, prefix, fonts):
     m.append(fonts)
     return '\n'.join(m)
 
+public_pages = {}  # Только страницы из общего шаблона, без PHP, заглушек и переадресаций.
+
 def page(lang, title, desc, path, prefix, body, fonts, footer):
+    public_pages[path + 'index.html' if path.endswith('/') else path] = prefix
     # Включая старые ручные ссылки. Оставляем #page= после параметра языка.
     suffix = '.php?lang=en' if lang == 'en' else '.php'
     body = re.sub(r'(href="(?:\.\./)*files/[a-zA-Z0-9_-]+\.pdf)(?=["#])',
@@ -1608,6 +1617,8 @@ try:
     _enhancements.apply()
 finally:
     _enhancements.ROOT = _enhancements_root
+
+site_search.install(OUT, public_pages, (SRC / 'search.js').read_text(encoding='utf-8'))
 
 # Подмена начинается только после полной генерации и enhancements.apply(). Если Windows
 # держит сам каталог открытым предпросмотром, обновляем его содержимое из готового staging.
