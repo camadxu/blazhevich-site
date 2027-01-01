@@ -38,6 +38,8 @@ PAGES = ['index.html', *HUB, 'moscow.html', 'leningrad.html', 'us-schools.html',
 MEMOIR_DATA = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'memoirs'
 MEMOIR_IDS = sorted(p.stem for p in MEMOIR_DATA.glob('*.json') if p.stem != 'index') if MEMOIR_DATA.is_dir() else []
 PAGES += [f'{pre}memoirs/{i}.html' for pre in ('', 'en/') for i in MEMOIR_IDS]
+PEOPLE = json.loads((MEMOIR_DATA.parent / 'entities' / 'persons.json').read_text(encoding='utf-8'))
+PAGES += [f'{pre}people/{i}.html' for pre in ('', 'en/') for i in ['index', *(p['id'] for p in PEOPLE)]]
 ALMANAC = json.loads((MEMOIR_DATA.parent / 'almanac.json').read_text(encoding='utf-8'))
 PAGES += [f'{pre}memoirs.html' for pre in ('', 'en/')]
 PAGES += [f'{pre}almanac/{i}.html' for pre in ('', 'en/') for i in ALMANAC]

@@ -7,6 +7,17 @@ const data=fs.readFileSync(path.join(assets,file),'utf8');
 const rows=JSON.parse(data.slice(data.indexOf('=')+1,data.lastIndexOf(';')));
 const createSearch=require('../src/search.js');
 const search=createSearch(rows);
+for(const [slug,ru,en] of [
+  ['rochut','Жоаннес Рошю','Joannes Rochut'],
+  ['gibson','Уильям Гибсон','William Gibson'],
+  ['bollinger','Блэр Боллинджер','Blair Bollinger']
+]){
+  for(const [lang,name] of [['ru',ru],['en',en]]){
+    const card=(lang==='en'?'en/':'')+`people/${slug}.html#main`;
+    assert.equal(search(name,lang)[0]?.url,card,name);
+    assert.ok(search(name.split(' ')[1],lang).slice(0,5).some(hit=>hit.url===card),name);
+  }
+}
 for(const [queries,destination] of [
   [['Блажевич','blazhevich','BlazheviCH'],'index.html#biography'],
   [['Филиппов','Fill','Filippov','филИП','Nikolai Филиппов'],'moscow.html#filippov'],

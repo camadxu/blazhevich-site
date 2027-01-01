@@ -45,6 +45,9 @@ for page in (ROOT/'site'/'en'/'news').glob('*.html'):
 for page in [*HUB,'moscow.html','leningrad.html','us-schools.html']:
  for pre in ('','en/'):
   assert (ROOT/'site'/pre/page).exists(),'нет страницы '+pre+page
+  if page in ('schools.html','moscow.html','leningrad.html','us-schools.html'):
+   main=(ROOT/'site'/pre/page).read_text().split('<main',1)[1].split('</main>',1)[0]
+   assert main.count('href="people/index.html"')==1,'нет единственного входа в указатель: '+pre+page
 # Из альманаха и по старым адресам — к статье и её переводу.
 studies={'schools':'practice-guide','moscow':'heavy-routine','listen':'world-practice',
          'leningrad':'skobelev-profile','us-schools':'rochut-1927','works':'style-dates'}
@@ -264,7 +267,8 @@ for prefix,issues in [('',_news),('en/',_news_en)]:
  assert home.index('id="news-stream"')<home.index('class="home-nav"'),prefix
  assert f'href="news/{max(issues).stem}.html"' in home and 'href="news/#archive"' in home,prefix
 # английское зеркало ленты: индекс и по адресу на переводённый выпуск
-assert len(_urls)==24+2*(1+len(studies)+len(_mids))+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
+_people=json.loads((ROOT/'data/entities/persons.json').read_text(encoding='utf-8'))
+assert len(_urls)==24+2*(2+len(_people)+len(studies)+len(_mids))+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
 assert 'biography.html' not in _sm
 # hreflang в sitemap повторяет языковые пары из <head> тех же страниц (ru, en, x-default)
 _dom=os.environ.get('BLZ_DOMAIN','https://blazhevich.tech').rstrip('/')
@@ -305,5 +309,5 @@ def digest():return {str(p.relative_to(ROOT/'site')):hashlib.sha256(p.read_bytes
 # сразу после сборки с теми же параметрами (по умолчанию — параметры релиза v3).
 _lastmod=os.environ.get('BLZ_LASTMOD','2026-11-09');_domain=os.environ.get('BLZ_DOMAIN','https://blazhevich.tech')
 before=digest();subprocess.run([sys.executable,'build.py','--release','--domain',_domain,'--lastmod',_lastmod],cwd=ROOT,check=True);assert before==digest()
-report={'tests':results,'repeat_build_identical':True,'file_count':len(before),'content_pages':2*(len(HUB)+5+len(studies)+len(_mids)),'error_page':True,'browser_test':'NOT RUN','live_publication':'NOT PERFORMED'}
+report={'tests':results,'repeat_build_identical':True,'file_count':len(before),'content_pages':2*(len(HUB)+6+len(studies)+len(_mids)+len(_people)),'error_page':True,'browser_test':'NOT RUN','live_publication':'NOT PERFORMED'}
 (ROOT/'TEST-RESULTS.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False))
