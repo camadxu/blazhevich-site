@@ -653,9 +653,16 @@
     "students": [],
     "aka": [],
     "authority": {},
-    "bio": "Бас-тромбонист ленинградской школы. В 1964 году окончил Ленинградскую государственную консерваторию имени Н. А. Римского-Корсакова.",
-    "bio_en": "A bass trombonist of the Leningrad school, Piguzov graduated from the Rimsky-Korsakov Leningrad State Conservatory in 1964.",
-    "source": "leningrad.html#l-piguzov"
+    "bio": "По воспоминаниям, переданным редакции, Пигузов окончил Ленинградскую консерваторию в 1964 году как тенор-тромбонист, а в Госоркестре под управлением Евгения Светланова играл на бас-тромбоне. Когда Марк Горенштейн возглавил оркестр и объявил конкурс на его место, Пигузов сыграл наравне с другими претендентами и сохранил своё место. По тем же воспоминаниям, Горенштейн поддержал его выдвижение на звание народного артиста Российской Федерации. Звание присвоено в 2006 году указом Президента РФ.",
+    "bio_en": "According to a recollection shared with the editors, Piguzov graduated from the Leningrad Conservatory in 1964 as a tenor trombonist and played bass trombone in the State Academic Symphony Orchestra under Yevgeny Svetlanov. When Mark Gorenstein took over and opened his chair to competition, Piguzov auditioned alongside the other candidates and retained his position. The same account credits Gorenstein with supporting his nomination for the title of People’s Artist of the Russian Federation, conferred by presidential decree in 2006.",
+    "source": "leningrad.html#l-piguzov",
+    "references": [
+      {
+        "url": "http://www.kremlin.ru/acts/bank/24274",
+        "ru": "О присвоении звания: Указ Президента РФ от 2 сентября 2006 года № 962",
+        "en": "Award of the honorary title: Presidential Decree No. 962 of 2 September 2006"
+      }
+    ]
   },
   {
     "id": "vinogradov",
@@ -1953,5 +1960,84 @@
       "yeo-bso-perspective",
       "yeo-two-orchestras"
     ]
+  },
+  {
+    "id": "rochut",
+    "name": "Жоаннес Рошю",
+    "name_en": "Joannès Rochut",
+    "born": "",
+    "died": "",
+    "schools": [
+      "usa"
+    ],
+    "roles": [
+      "trombonist"
+    ],
+    "teacher": [],
+    "students": [],
+    "aka": [
+      "Joannes Rochut"
+    ],
+    "authority": {},
+    "bio": "В 1925–1930 годах Жоаннес Рошю был первым тромбонистом Бостонского симфонического оркестра. В письме от 10 ноября 1927 года его коллега Яков Райхман рассказал Владиславу Блажевичу, как Рошю, уже знакомый с его этюдами, захотел заказать и другие сочинения. В подарок Блажевичу Рошю посылал свои переложения музыки Баха для двух тромбонов.",
+    "bio_en": "Joannès Rochut was principal trombone of the Boston Symphony Orchestra from 1925 to 1930. In a letter dated 10 November 1927, his colleague Jacob Raichman told Vladislav Blazhevich that Rochut already knew his études and wanted to order more of his music. As a gift to Blazhevich, Rochut was sending his own arrangements of Bach for two trombones.",
+    "source": "almanac/rochut-1927.html",
+    "source_label": {
+      "ru": "Письмо Якова Райхмана из Бостона",
+      "en": "Jacob Raichman’s letter from Boston"
+    },
+    "memoirs": [
+      "bso1986",
+      "double-valve",
+      "yeo-two-orchestras"
+    ]
+  },
+  {
+    "id": "gibson",
+    "name": "Уильям Гибсон",
+    "name_en": "William Gibson",
+    "born": "",
+    "died": "",
+    "schools": [
+      "usa"
+    ],
+    "roles": [
+      "trombonist"
+    ],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "С 1955 по 1975 год Уильям Гибсон возглавлял группу тромбонов Бостонского симфонического оркестра. Он играл под управлением Мюнша, Лайнсдорфа, Стейнберга и Озавы. После ухода Гибсона его место по конкурсу занял Рональд Баррон, до того игравший в оркестре партию второго тромбона.",
+    "bio_en": "William Gibson was principal trombone of the Boston Symphony Orchestra from 1955 to 1975, playing under Munch, Leinsdorf, Steinberg and Ozawa. When Gibson retired, Ronald Barron, the orchestra’s second trombonist, won the audition for the principal chair.",
+    "memoirs": [
+      "bso1986",
+      "yeo-two-orchestras"
+    ]
+  },
+  {
+    "id": "bollinger",
+    "name": "Блэр Боллинджер",
+    "name_en": "Blair Bollinger",
+    "born": "",
+    "died": "",
+    "schools": [
+      "usa"
+    ],
+    "roles": [
+      "trombonist",
+      "teacher"
+    ],
+    "teacher": [],
+    "students": [],
+    "aka": [],
+    "authority": {},
+    "bio": "В 1986 году Блэр Боллинджер окончил Кёртисовский институт музыки в Филадельфии и в том же году стал бас-тромбонистом Филадельфийского оркестра. Позднее он вернулся в институт уже как педагог. В Джульярдской школе в Нью-Йорке Боллинджер преподаёт бас-тромбон.",
+    "bio_en": "Blair Bollinger graduated from the Curtis Institute of Music in Philadelphia in 1986 and joined the Philadelphia Orchestra as bass trombonist that same year. He later returned to Curtis as a faculty member. He also teaches bass trombone at the Juilliard School in New York.",
+    "source": "us-schools.html#us-curtis",
+    "source_label": {
+      "ru": "Филадельфия и Кёртисовский институт музыки",
+      "en": "Philadelphia and the Curtis Institute of Music"
+    }
   }
 ]
