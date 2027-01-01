@@ -1,3 +1,13 @@
+.musicians{padding-block:clamp(5rem,10vw,9rem);overflow-wrap:anywhere;line-height:1.6}
+.musicians h1{font:normal clamp(2rem,5vw,4rem)/1.1 Georgia,serif;margin:1.5rem 0}
+.musicians h2{font:normal 1.7rem/1.2 Georgia,serif;margin:1.25rem 0 .5rem}
+.musicians p{max-width:65ch;font-size:1.15rem;margin:1.5rem 0}
+.musicians a{text-decoration:underline;text-underline-offset:.2em}
+.musicians nav{display:flex;flex-wrap:wrap;margin:1rem 0}
+.musicians nav a{padding:.6rem;font-weight:bold}
+.musicians .names{columns:19rem 3;column-gap:2rem}
+.musicians section{break-inside:avoid;border-top:1px solid currentColor;scroll-margin-top:7rem;padding-bottom:1.5rem}
+.musicians ul{list-style:none;padding:0}.musicians li{margin:.6rem 0}
 /* ---------- Плашка cookie (25.12.2026): бумага, гарнитура и цвета сайта — до этого была старая палитра
    (#faf4e6, #213449) с Georgia. В один ряд: текст слева, кнопки справа, высота около 50 px — на первом визите
    плашка не закрывает надпись BLAZHEVICH (отступ низа первого экрана 42–96 px). На «Трудах» берёт её ч/б токены.

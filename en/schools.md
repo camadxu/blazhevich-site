@@ -10,6 +10,8 @@ Two schools of the Russian trombone
 
 The Moscow and St. Petersburg schools developed side by side, and Jacob Raichman linked both of them with America. Below: who the professors studied with, and whom they trained themselves. Gaps in the sources are marked in the text.
 
+[Musicians A–Z →](https://blazhevich.tech/en/people/index.html)
+
 [Almanac](https://blazhevich.tech/en/almanac.html) [A trombonist’s workshop](https://blazhevich.tech/en/almanac/practice-guide.html) [Memoirs and interviews](https://blazhevich.tech/en/memoirs.html)
 
 ## Dossiers
