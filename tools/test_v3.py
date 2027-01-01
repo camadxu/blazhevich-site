@@ -185,6 +185,34 @@ assert 'Источник файла' in _w and 'href="https://imslp.org/' in _w 
 # ссылки на свои PDF стоят в строках концертов № 2 и № 5 таблицы
 for n,fn in ((2,'blazhevich-concerto-2-piano-1933.pdf'),(5,'blazhevich-concerto-5-piano-1930.pdf')):
  row=re.search(r'<tr><td>%d</td>.*?</tr>'%n,_w,re.S);assert row and 'files/'+fn+'.php' in row[0],('концерт',n)
+# Отдельные страницы всех концертов, включая номера без нот и записей.
+concertos=[f'concertos/{n}.html' for n in range(1,14)]
+_dom=os.environ.get('BLZ_DOMAIN','https://blazhevich.tech').rstrip('/')
+for pre,mirror in (('', '../en/'),('en/', '../../')):
+ works=(ROOT/'site'/pre/'works.html').read_text()
+ index=works.split('<nav class="concert-index"',1)[1].split('</nav>',1)[0]
+ assert re.findall(r'href="(concertos/\d+\.html)"',index)==concertos,pre
+ for n,pg in enumerate(concertos,1):
+  row=re.search(r'<tr><td>%d</td>.*?</tr>'%n,works,re.S)
+  assert row and f'href="{pg}"' in row[0],(pre,pg,'нет входа из таблицы')
+  s=(ROOT/'site'/pre/pg).read_text()
+  assert (ROOT/'site'/pre/pg).with_suffix('.md').is_file(),pre+pg
+  graph=json.loads(re.search(r'application/ld\+json">(.*?)</script>',s)[1])['@graph']
+  comp,=[obj for obj in graph if obj['@type']=='MusicComposition']
+  assert comp['url']==f'{_dom}/{pre}{pg}' and comp['identifier']['value']==f'VB-{n:02}',pre+pg
+  assert ('dateCreated' in comp)==(n not in (9,11,12,13)),pre+pg
+  assert ('musicalKey' in comp)==(n not in (11,12)),pre+pg
+  assert f'class="lang" href="{mirror}{pg}"' in s and 'href="../works.html#concertos"' in s,pre+pg
+  assert set(map(int,re.findall(r'href="(\d+)\.html"',s)))==set(range(1,14)),pre+pg
+  assert ('blazhevich-recording-project' in s)==(n<=4),pre+pg
+  assert ('bgpUtg1Fg7I' in s)==(n==7) and ('-5f5isB_45k' in s)==(n==2),pre+pg
+  assert s.count('class="concert-material"')==int(n in (1,2,3,4,7))+int(n in (2,5)),pre+pg
+  assert not re.search(r'href="(?:\.\./)*files/[^"#]+\.pdf["#]',s),pre+pg
+  if n in (2,5):
+   pdf=next(w['notes_url'] for w in _wreg if w.get('number')==n)
+   gate=('../../'+pdf+'.php?lang=en' if pre else '../'+pdf+'.php')
+   for p in (2,{2:26,5:37}[n]):assert f'href="{gate}#page={p}"' in s,(pre,pg,p)
+  else:assert '.pdf.php' not in s,pre+pg
 # «Полка тромбониста»: страница из data/shelf.json на обоих языках, вход с «Трудов», в sitemap
 _shelf=json.loads((ROOT/'data'/'shelf.json').read_text(encoding='utf-8'))
 for pg,label in (('shelf.html','Полка тромбониста'),('en/shelf.html','Trombonist’s shelf')):
@@ -270,10 +298,10 @@ for prefix,issues in [('',_news),('en/',_news_en)]:
  assert f'href="news/{max(issues).stem}.html"' in home and 'href="news/#archive"' in home,prefix
 # английское зеркало ленты: индекс и по адресу на переводённый выпуск
 _people=json.loads((ROOT/'data/entities/persons.json').read_text(encoding='utf-8'))
-assert len(_urls)==24+2*(2+len(_people)+len(studies)+len(_mids))+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
+assert all(f'{_dom}/{pre}{pg}' in _urls for pre in ('','en/') for pg in concertos)
+assert len(_urls)==24+2*(2+len(_people)+len(studies)+len(_mids)+len(concertos))+(1 if _news else 0)+len(_news)+(1 if _news_en else 0)+len(_news_en) and len(set(_urls))==len(_urls),f'sitemap: {len(_urls)} адресов'
 assert 'biography.html' not in _sm
 # hreflang в sitemap повторяет языковые пары из <head> тех же страниц (ru, en, x-default)
-_dom=os.environ.get('BLZ_DOMAIN','https://blazhevich.tech').rstrip('/')
 _blocks=dict(zip(_urls,[b for b in _sm.split('<url>')[1:]]))   # _sm делится перед каждым <url>
 for _u in _urls:
  _rel=_u[len(_dom):].lstrip('/')
@@ -311,5 +339,5 @@ def digest():return {str(p.relative_to(ROOT/'site')):hashlib.sha256(p.read_bytes
 # сразу после сборки с теми же параметрами (по умолчанию — параметры релиза v3).
 _lastmod=os.environ.get('BLZ_LASTMOD','2026-11-09');_domain=os.environ.get('BLZ_DOMAIN','https://blazhevich.tech')
 before=digest();subprocess.run([sys.executable,'build.py','--release','--domain',_domain,'--lastmod',_lastmod],cwd=ROOT,check=True);assert before==digest()
-report={'tests':results,'repeat_build_identical':True,'file_count':len(before),'content_pages':2*(len(HUB)+6+len(studies)+len(_mids)+len(_people)),'error_page':True,'browser_test':'NOT RUN','live_publication':'NOT PERFORMED'}
+report={'tests':results,'repeat_build_identical':True,'file_count':len(before),'content_pages':2*(len(HUB)+6+len(studies)+len(_mids)+len(_people)+len(concertos)),'error_page':True,'browser_test':'NOT RUN','live_publication':'NOT PERFORMED'}
 (ROOT/'TEST-RESULTS.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False))

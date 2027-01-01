@@ -22,7 +22,10 @@ for(const [queries,destination] of [
   [['Блажевич','blazhevich','BlazheviCH'],'index.html#biography'],
   [['Филиппов','Fill','Filippov','филИП','Nikolai Филиппов'],'moscow.html#filippov'],
   [['Пигузов','Piguzov'],'leningrad.html#l-piguzov'],
-  [['концерт 2','Концерт № 2','Concerto No. 2'],'works.html#score-concerto-2']
+  ...Array.from({length:13},(_,i)=>{
+    const n=i+1;
+    return [[`концерт ${n}`,`Концерт № ${n}`,`Concerto No. ${n}`],`concertos/${n}.html#main`];
+  })
 ]){
   for(const query of queries){
     for(const lang of ['ru','en']){
@@ -30,6 +33,13 @@ for(const [queries,destination] of [
       const pair=[destination,'en/'+destination];
       assert.deepEqual(links,lang==='en'?pair.reverse():pair,`${lang} ${query}: ${links}`);
     }
+  }
+}
+// Keep the score entries reachable alongside the new bilingual articles.
+for(const n of [2,5]){
+  for(const [lang,query] of [['ru',`Концерт № ${n}`],['en',`Concerto No. ${n}`]]){
+    const score=(lang==='en'?'en/':'')+`works.html#score-concerto-${n}`;
+    assert.ok(search(query,lang).slice(0,6).some(hit=>hit.url===score),score);
   }
 }
 for(const q of ['Джо','Joe','joe','JOE']){
