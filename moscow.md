@@ -6,11 +6,11 @@
 
 ## Московская тромбоновая школа
 
-[Музыканты от А до Я →](https://blazhevich.tech/people/index.html)
-
 [Борк](https://blazhevich.tech/moscow.html#m-bork) → [Блажевич](https://blazhevich.tech/moscow.html#m-blazhevich) → [Щербинин](https://blazhevich.tech/moscow.html#p-shcherbinin)
 
 Подробный очерк о преемственности московской школы: от первых тромбонистов Большого театра до учеников Щербинина и гнесинской ветви. Собрано 10 ноября 2026 года по открытым источникам и архивным описям. Знаком ⚠ отмечены расходящиеся или непроверенные сведения.
+
+[Музыканты от А до Я →](https://blazhevich.tech/people/index.html)
 
 Автограф В. М. Блажевича, 1903 г.
 

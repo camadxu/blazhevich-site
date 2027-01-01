@@ -6,11 +6,11 @@
 
 ## Школа и традиция
 
-[Музыканты от А до Я →](https://blazhevich.tech/people/index.html)
-
 Две школы русского тромбона
 
 Московская и петербургская школы складывались параллельно, а Яков Райхман связал их обе с Америкой. Ниже показано, у кого учились профессора и кого выучили сами. Пробелы в источниках отмечены прямо в тексте.
+
+[Музыканты от А до Я →](https://blazhevich.tech/people/index.html)
 
 [Альманах](https://blazhevich.tech/almanac.html) [Мастерская тромбониста](https://blazhevich.tech/almanac/practice-guide.html) [Мемуары и интервью](https://blazhevich.tech/memoirs.html)
 

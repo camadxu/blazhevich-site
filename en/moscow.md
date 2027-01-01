@@ -6,11 +6,11 @@
 
 ## The Moscow trombone school
 
-[Musicians A–Z →](https://blazhevich.tech/en/people/index.html)
-
 [Bork](https://blazhevich.tech/en/moscow.html#m-bork) → [Blazhevich](https://blazhevich.tech/en/moscow.html#m-blazhevich) → [Shcherbinin](https://blazhevich.tech/en/moscow.html#p-shcherbinin)
 
 A detailed account of the succession of the Moscow school: from the first trombonists of the Bolshoi Theatre to Shcherbinin’s pupils and the Gnesin branch. Compiled on 10 November 2026 from open sources and archival inventories. The sign ⚠ marks conflicting or unverified information.
+
+[Musicians A–Z →](https://blazhevich.tech/en/people/index.html)
 
 Autograph of V. M. Blazhevich, 1903
 

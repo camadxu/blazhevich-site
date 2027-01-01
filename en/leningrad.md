@@ -6,11 +6,11 @@
 
 ## The Leningrad trombone school
 
-[Musicians A–Z →](https://blazhevich.tech/en/people/index.html)
-
 [Türner](https://blazhevich.tech/en/leningrad.html#l-origins) → [Volkov](https://blazhevich.tech/en/leningrad.html#l-volkov) → [Kozlov](https://blazhevich.tech/en/leningrad.html#l-kozlov) → [Venglovsky](https://blazhevich.tech/en/leningrad.html#l-venglovsky)
 
 The St. Petersburg–Leningrad school is one of the oldest lines of Russian brass playing. Its documented history begins in 1870, when the Austrian Franz Türner took over the trombone class of the St. Petersburg Conservatory. Direct teacher-to-pupil succession carried the tradition through a century, up to 1994. This reference page was compiled in November 2026 from the St. Petersburg Conservatory, the St. Petersburg Philharmonia and other open sources.
+
+[Musicians A–Z →](https://blazhevich.tech/en/people/index.html)
 
 The St. Petersburg Conservatory on Theatre Square, archival photograph
 
