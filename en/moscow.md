@@ -38,6 +38,8 @@ the Conservatory branch
 
 - M. A. Izmalkov b. 1933soloist of the Moscow Philharmonic orchestra
 
+- [Sh. G. Nizamutdinov](https://blazhevich.tech/en/moscow.html#p-nizamutdinov) — trombone class at the Kazan Conservatory, 1957–1997
+
 - A. Zhukovsky, Klavdia Moreinis (the first woman trombonist in the USSR); tuba players Dosadin, Machekho, Anichkin, Kuzmichev and others.
 
 B. P. Grigoriev1906 — ?Bolshoi Theatre soloist 1929–1960; from 1944 the first trombone teacher of the Gnesin Institute
@@ -245,6 +247,22 @@ After O. A. Makarishin’s article “A History of the Trombone Class of the Gne
 - Ilya Vladimirovich Geller — Gnesin Institute 1996 (Filippov’s class); CD “Penta of time”.
 
 - Vladimir Nikolaevich Dosadin (tuba) — pupil of Grigoriev, soloist of the Grand Symphony Orchestra; from 1973 the first teacher of the Gnesin tuba class.
+
+The Kazan branch of Blazhevich’s school
+
+## Shamil Gilmutdinovich Nizamutdinov
+
+Born on 14 December 1930 in the village of Arslan, Buzdyak District, Bashkir ASSR.
+
+- From Zhytomyr to Moscow. Nizamutdinov studied with Zelman Roitfarb at Zhytomyr Music College. In 1952 he entered the Moscow Conservatory to study trombone with [Vladimir Shcherbinin](https://blazhevich.tech/en/moscow.html#p-shcherbinin), a pupil of Blazhevich. He graduated in 1957 and began teaching in Kazan that same year. Among his students in Kazan was trombonist Grigory Roitfarb, the son of Zelman Roitfarb.
+
+- Morning practice. In [Boris Turchinsky’s account](https://proza.ru/2021/12/07/294), trumpeter Alex Roizman recalled how Nizamutdinov would come to the student residence in the morning to wake the wind players. They began the day with the same set of exercises Shcherbinin had taught in Moscow.
+
+- Teaching in Kazan. Nizamutdinov taught at the Kazan Conservatory until 1997. He headed the wind department from 1962 to 1977 and became professor of trombone in 1993. For more than twenty years he lectured on the history of wind performance. The conservatory credits him with training more than fifty trombonists and nine tuba players.
+
+- On stage. In 1966–1967 Nizamutdinov was artistic director of the Tatar Philharmonic. In the 1970s he founded the conservatory’s student wind orchestra. Under his direction it gave the first performances of many works by Tatar composers. He arranged more than a hundred works for trombone. At [a concert in his honour in Kazan](https://we-from-arslanovo.ru/izvestnye-ludi/nizamutdinov-shamil) in April 2001 he played his own transcription of R. Yakhin’s romance Spring.
+
+- ⚠ Date of death. The [Tatar Encyclopaedia](https://tatarica.org/ru/razdely/kultura/iskusstvo/muzyka/personalii/nizamutdinov-shamil-gilmutdinovich) and Boris Turchinsky’s account give 23 May 2003. The [Kazan Conservatory’s faculty directory](https://www.kazancons.ru/26-about/professories.html?start=45&template=accessibility) gives 2005.
 
 ## The masters of the school in portraits
 
